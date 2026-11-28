@@ -35,7 +35,20 @@ import FruitAndVegetables from './FruitAndVegetables/FruitAndVegetables';
 import Country from './Country/Country';
 import Uhr from './Uhr/Uhr';
 import Music from './Music/Music';
+import TypeOfMeat from './TypeOfMeat/TypeOfMeat';
+import TypeOfFish from './TypeOfFish/TypeOfFish';
+import M5bozat from './M5bozat/M5bozat';
+import Talagaa from './Talagaa/Talagaa';
+import Matba5 from './Matba5/Matba5';
+import Tawapel from './Tawapel/Tawapel';
+
+//
 import Gdwal from './Gdwal/Gdwal';
+
+//
+import Shahd from './Shahd/Shahd';
+
+
 //
 import AllTopic from './AllTopic/AllTopic';
 import ImportWords from './AllTopic/ImportWords';
@@ -506,9 +519,16 @@ function App() {
                   { to: "/ReverseWords", label: "الكلمه و عكسها A1 - C2" },
                   { to: "/Animals", label: "الحيوانات و الحشرات" },
                   { to: "/FruitAndVegetables", label: "الفاكهه و الخضراوات" },
+                  { to: "/Matba5", label: "المطبخ" },
+                  // { to: "/Tawapel", label: "البهارات و التوابل و السوائل" },
+                  // { to: "/Talagaa", label: "دلع كرشك - التلاجه" },
+                  // { to: "/M5bozat", label: "المخبوزات" },
+                  // { to: "/TypeOfMeat", label: "انواع اللحوم" },
+                  { to: "/TypeOfFish", label: "انواع الاسماك" },
                   { to: "/Country", label: 'أسماء الدول' },
                   { to: "/Uhr", label: 'الساعه' },
                   { to: "/Music", label: 'التعلم بالاغانى' },
+                  { to: "/Shahd", label: 'تعلم من خلال قطعه' },
                 ].map((item, index) => (
                   <Link key={index} to={item.to} className="nav-link-item" style={{ fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
                     {item.label}
@@ -652,7 +672,7 @@ function App() {
                 <br/>
               </Link>
 
-              <Link to="/Gdwal" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" , display:"none"}}>
+              <Link to="/Gdwal" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" ,visibility:'hidden'}}>
               جدول
                 <br/>
               </Link>
@@ -694,7 +714,15 @@ function App() {
         <Route path="/AllTopic/Clothes" element={<Clothes />} />
         <Route path="/AllTopic/Weather" element={<Weather />} />
         <Route path="/AllTopic/Internet" element={<Internet />} />
+        <Route path="/Shahd" element={<Shahd />} />
+        <Route path="/TypeOfMeat" element={<TypeOfMeat />} />
+        <Route path="/TypeOfFish" element={<TypeOfFish />} />
+        <Route path="/M5bozat" element={<M5bozat/>} />
+        <Route path="/Talagaa" element={<Talagaa/>} />
+        <Route path="/Matba5" element={<Matba5/>} />
+        <Route path="/Tawapel" element={<Tawapel/>} />
 
+{/*  */}
         <Route path="/grad4" element={<Grad4 />} />
         <Route path="/grad4/Lektion2X1" element={<Lektion2X1 />} />
         <Route path="/grad4/Lektion3X1" element={<Lektion3X1 />} />
@@ -732,6 +760,7 @@ function App() {
         <Route path="/tamreed2" element={<Tamreed2 />} />
         <Route path="/tamreed3" element={<Tamreed3 />} />
         <Route path="/tamreed4" element={<Tamreed4 />} />
+
 
         <Route path="*" element={<EmptyPage />} />
       </Routes>

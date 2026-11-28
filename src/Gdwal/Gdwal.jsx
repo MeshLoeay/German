@@ -24,66 +24,93 @@ const Gdwal = () => {
   ];
 
   // 1. بيانات الجدول الأول (الأحد - الخميس)
-  const [tableData1, setTableData1] = useState(
-    defaultTeachers.map(item => ({ ...item, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }))
-  );
+  const [tableData1, setTableData1] = useState(() => {
+    const saved = localStorage.getItem('gdwal_tableData1');
+    return saved ? JSON.parse(saved) : defaultTeachers.map(item => ({ ...item, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }));
+  });
 
   // 2. بيانات الجدول الثاني (السبت - الخميس)
-  const [tableData2, setTableData2] = useState(
-    defaultTeachers.map(item => ({ ...item, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }))
-  );
+  const [tableData2, setTableData2] = useState(() => {
+    const saved = localStorage.getItem('gdwal_tableData2');
+    return saved ? JSON.parse(saved) : defaultTeachers.map(item => ({ ...item, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }));
+  });
 
-  // 3. تواريخ أسفل أيام الأسبوع للجدول الأول (تم إرجاع الحجم الطبيعي)
-  const [dates1, setDates1] = useState({
-    sun1: '', sun2: '', mon1: '', mon2: '', tue1: '', tue2: '', wed1: '', wed2: '', thu1: '', thu2: ''
+  // 3. تواريخ أسفل أيام الأسبوع للجدول الأول
+  const [dates1, setDates1] = useState(() => {
+    const saved = localStorage.getItem('gdwal_dates1');
+    return saved ? JSON.parse(saved) : { sun1: '', sun2: '', mon1: '', mon2: '', tue1: '', tue2: '', wed1: '', wed2: '', thu1: '', thu2: '' };
   });
 
   // 4. تواريخ أسفل أيام الأسبوع للجدول الثاني
-  const [dates2, setDates2] = useState({
-    sat1: '', sat2: '', sun1: '', sun2: '', mon1: '', mon2: '', tue1: '', tue2: '', wed1: '', wed2: '', thu1: '', thu2: ''
+  const [dates2, setDates2] = useState(() => {
+    const saved = localStorage.getItem('gdwal_dates2');
+    return saved ? JSON.parse(saved) : { sat1: '', sat2: '', sun1: '', sun2: '', mon1: '', mon2: '', tue1: '', tue2: '', wed1: '', wed2: '', thu1: '', thu2: '' };
   });
 
-  // بيانات الهيدر المزدوج للتاريخ
-  const [headerInfo, setHeaderInfo] = useState({
-    fromDay: '', fromMonth: '', fromYear: '2026',
-    toDay: '', toMonth: '', toYear: '2026',
+  // 5. بيانات الهيدر المزدوج للتاريخ (السنة العربية ٢٠٢٦)
+  const [headerInfo, setHeaderInfo] = useState(() => {
+    const saved = localStorage.getItem('gdwal_headerInfo');
+    return saved ? JSON.parse(saved) : { fromDay: '', fromMonth: '', fromYear: '٢٠٢٦', toDay: '', toMonth: '', toYear: '٢٠٢٦' };
   });
+
+  // حفظ التغيرات في LocalStorage
+  useEffect(() => {
+    localStorage.setItem('gdwal_tableData1', JSON.stringify(tableData1));
+  }, [tableData1]);
+
+  useEffect(() => {
+    localStorage.setItem('gdwal_tableData2', JSON.stringify(tableData2));
+  }, [tableData2]);
+
+  useEffect(() => {
+    localStorage.setItem('gdwal_dates1', JSON.stringify(dates1));
+  }, [dates1]);
+
+  useEffect(() => {
+    localStorage.setItem('gdwal_dates2', JSON.stringify(dates2));
+  }, [dates2]);
+
+  useEffect(() => {
+    localStorage.setItem('gdwal_headerInfo', JSON.stringify(headerInfo));
+  }, [headerInfo]);
 
   useEffect(() => {
     const styleTag = document.createElement('style');
     styleTag.id = 'table-responsive-styles';
     styleTag.innerHTML = `
+      .doc-table {
+        table-layout: fixed !important;
+      }
       .doc-table th, .doc-table td {
         border: 1px solid #000 !important;
-        padding: 8px 4px 12px 4px !important;
+        padding: 11px 2px !important;
         text-align: center;
         vertical-align: middle;
         box-sizing: border-box;
+        overflow: hidden;
       }
       .doc-table th {
         background-color: #f8f9fa;
-        font-size: 13px;
+        font-size: 17px;
+        font-weight: bold;
         line-height: 1.5;
       }
       .doc-table input {
-        line-height: 1.8 !important;
-        height: auto !important;
-        padding: 2px 0 !important;
+        line-height: 1.5 !important;
+        height: 100% !important;
+        min-height: 26px !important;
+        padding: 5px 2px !important;
         margin: 0 !important;
         box-sizing: border-box !important;
+        border: none !important;
+        outline: none !important;
+        background: transparent !important;
+        vertical-align: middle !important;
+        font-weight: bold !important;
+        width: 100% !important;
       }
-      @media screen and (max-width: 1024px) {
-        .responsive-rotate-wrapper {
-          transform: rotate(90deg);
-          transform-origin: center center;
-          margin: 180px 0;
-        }
-      }
-      @media screen and (min-width: 1025px) {
-        .responsive-rotate-wrapper {
-          transform: none !important;
-          margin: 0 !important;
-        }
+      .doc-table input:focus {
+        background-color: #e8f0fe !important;
       }
     `;
     document.head.appendChild(styleTag);
@@ -111,6 +138,14 @@ const Gdwal = () => {
 
   const clearNamesAndSubjects1 = () => setTableData1(tableData1.map(row => ({ ...row, name: '', subject: '' })));
   const clearNamesAndSubjects2 = () => setTableData2(tableData2.map(row => ({ ...row, name: '', subject: '' })));
+
+  const restoreDefault1 = () => {
+    setTableData1(defaultTeachers.map(item => ({ ...item, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
+  };
+
+  const restoreDefault2 = () => {
+    setTableData2(defaultTeachers.map(item => ({ ...item, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
+  };
 
   const clearFields1 = () => setTableData1(tableData1.map(row => ({ ...row, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
   const clearFields2 = () => setTableData2(tableData2.map(row => ({ ...row, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
@@ -193,14 +228,15 @@ const Gdwal = () => {
         <p>مكتب توجيه المواد التجارية</p>
       </div>
       <div style={styles.headerCenter}>
-        <h2 style={{ margin: '0 0 5px 0', fontSize: '18px' }}>الموجهون العموم والأوائل</h2>
-        <h3 style={{ margin: 0, fontSize: '16px' }}>والموجهون</h3>
+        <h2 style={{ margin: '0 0 5px 0', fontSize: '22px', fontWeight: 'bold' }}>الموجهون العموم والأوائل</h2>
+        <h3 style={{ margin: 0, fontSize: '20px', fontWeight: 'bold' }}>والموجهون</h3>
       </div>
       <div style={styles.headerLeft}>
         <div style={styles.dateLine}>
           <span>من</span>
           <input
             type="text"
+            autoComplete="off"
             value={headerInfo.fromDay}
             onChange={(e) => setHeaderInfo({ ...headerInfo, fromDay: e.target.value })}
             style={styles.blankDateInput}
@@ -208,6 +244,7 @@ const Gdwal = () => {
           <span>/</span>
           <input
             type="text"
+            autoComplete="off"
             value={headerInfo.fromMonth}
             onChange={(e) => setHeaderInfo({ ...headerInfo, fromMonth: e.target.value })}
             style={styles.blankDateInput}
@@ -215,15 +252,17 @@ const Gdwal = () => {
           <span>/</span>
           <input
             type="text"
+            autoComplete="off"
             value={headerInfo.fromYear}
             onChange={(e) => setHeaderInfo({ ...headerInfo, fromYear: e.target.value })}
-            style={{ ...styles.blankDateInput, width: '45px' }}
+            style={styles.yearInput}
           />
         </div>
         <div style={{ ...styles.dateLine, marginTop: '6px' }}>
           <span>إلى</span>
           <input
             type="text"
+            autoComplete="off"
             value={headerInfo.toDay}
             onChange={(e) => setHeaderInfo({ ...headerInfo, toDay: e.target.value })}
             style={styles.blankDateInput}
@@ -231,6 +270,7 @@ const Gdwal = () => {
           <span>/</span>
           <input
             type="text"
+            autoComplete="off"
             value={headerInfo.toMonth}
             onChange={(e) => setHeaderInfo({ ...headerInfo, toMonth: e.target.value })}
             style={styles.blankDateInput}
@@ -238,9 +278,10 @@ const Gdwal = () => {
           <span>/</span>
           <input
             type="text"
+            autoComplete="off"
             value={headerInfo.toYear}
             onChange={(e) => setHeaderInfo({ ...headerInfo, toYear: e.target.value })}
-            style={{ ...styles.blankDateInput, width: '45px' }}
+            style={styles.yearInput}
           />
         </div>
       </div>
@@ -258,20 +299,21 @@ const Gdwal = () => {
     </div>
   );
 
-  // رأس اليوم مع التواريخ بحجمها الطبيعي الأصلي
   const renderDayThWithSplitDate = (dayName, prefix, datesState, setDatesState) => (
-    <th style={{ verticalAlign: 'middle', padding: '6px 2px' }}>
-      <div style={{ fontWeight: 'bold', marginBottom: '4px', fontSize: '13px' }}>{dayName}</div>
+    <th style={styles.dayCol}>
+      <div style={{ fontWeight: 'bold', marginBottom: '4px', fontSize: '17px' }}>{dayName}</div>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2px' }}>
         <input
           type="text"
+          autoComplete="off"
           value={datesState[`${prefix}1`]}
           onChange={(e) => setDatesState({ ...datesState, [`${prefix}1`]: e.target.value })}
           style={styles.splitDateInput}
         />
-        <span style={{ fontSize: '13px', fontWeight: 'bold' }}>/</span>
+        <span style={{ fontSize: '17px', fontWeight: 'bold' }}>/</span>
         <input
           type="text"
+          autoComplete="off"
           value={datesState[`${prefix}2`]}
           onChange={(e) => setDatesState({ ...datesState, [`${prefix}2`]: e.target.value })}
           style={styles.splitDateInput}
@@ -289,38 +331,43 @@ const Gdwal = () => {
           <button style={styles.pngBtn} onClick={() => exportAsImage(table1Ref, 'جدول_الأحد')}>🖼️ حفظ صورة</button>
           <button style={styles.pdfBtn} onClick={() => exportAsPDF(table1Ref, 'جدول_الأحد')}>📄 حفظ PDF</button>
           <button style={styles.clearNameBtn} onClick={clearNamesAndSubjects1}>❌ مسح الأسماء والمواد</button>
+          <button style={styles.restoreBtn} onClick={restoreDefault1}>🔄 استعادة الأسماء الأصلية</button>
           <button style={styles.clearFieldsBtn} onClick={clearFields1}>🧹 تفريغ الخانات</button>
         </div>
 
-        <div className="responsive-rotate-wrapper">
+        <div style={styles.tableWrapper}>
           <div ref={table1Ref} style={styles.documentPage} dir="rtl">
             <RenderHeader />
             <table className="doc-table" style={styles.table}>
               <thead>
                 <tr>
-                  <th style={{ width: '35px' }}>م</th>
-                  <th style={{ width: '180px' }}>الاسم</th>
-                  <th style={{ width: '130px' }}>المادة</th>
+                  <th style={styles.idCol}>م</th>
+                  <th style={styles.nameCol}>الاسم</th>
+                  <th style={styles.subjectCol}>المادة</th>
                   {renderDayThWithSplitDate('الأحد', 'sun', dates1, setDates1)}
                   {renderDayThWithSplitDate('الإثنين', 'mon', dates1, setDates1)}
                   {renderDayThWithSplitDate('الثلاثاء', 'tue', dates1, setDates1)}
                   {renderDayThWithSplitDate('الأربعاء', 'wed', dates1, setDates1)}
                   {renderDayThWithSplitDate('الخميس', 'thu', dates1, setDates1)}
-                  <th style={{ width: '65px' }}>ملاحظات</th>
+                  <th style={styles.notesCol}>ملاحظات</th>
                 </tr>
               </thead>
               <tbody>
                 {tableData1.map((row, idx) => (
                   <tr key={row.id}>
                     <td style={{ fontWeight: 'bold' }}>{row.id}</td>
-                    <td><input style={styles.boldTableInput} value={row.name} onChange={(e) => handleInput1Change(idx, 'name', e.target.value)} /></td>
-                    <td><input style={styles.boldTableInput} value={row.subject} onChange={(e) => handleInput1Change(idx, 'subject', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.sun} onChange={(e) => handleInput1Change(idx, 'sun', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.mon} onChange={(e) => handleInput1Change(idx, 'mon', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.tue} onChange={(e) => handleInput1Change(idx, 'tue', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.wed} onChange={(e) => handleInput1Change(idx, 'wed', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.thu} onChange={(e) => handleInput1Change(idx, 'thu', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.notes || ''} onChange={(e) => handleInput1Change(idx, 'notes', e.target.value)} /></td>
+                    <td style={styles.nameCol}>
+                      <input autoComplete="off" style={styles.nameColumnInput} value={row.name} onChange={(e) => handleInput1Change(idx, 'name', e.target.value)} />
+                    </td>
+                    <td style={styles.subjectCol}>
+                      <input autoComplete="off" style={styles.subjectColumnInput} value={row.subject} onChange={(e) => handleInput1Change(idx, 'subject', e.target.value)} />
+                    </td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.sun} onChange={(e) => handleInput1Change(idx, 'sun', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.mon} onChange={(e) => handleInput1Change(idx, 'mon', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.tue} onChange={(e) => handleInput1Change(idx, 'tue', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.wed} onChange={(e) => handleInput1Change(idx, 'wed', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.thu} onChange={(e) => handleInput1Change(idx, 'thu', e.target.value)} /></td>
+                    <td style={styles.notesCol}><input autoComplete="off" style={styles.notesColumnInput} value={row.notes || ''} onChange={(e) => handleInput1Change(idx, 'notes', e.target.value)} /></td>
                   </tr>
                 ))}
               </tbody>
@@ -341,41 +388,46 @@ const Gdwal = () => {
           <button style={styles.pngBtn} onClick={() => exportAsImage(table2Ref, 'جدول_السبت')}>🖼️ حفظ صورة</button>
           <button style={styles.pdfBtn} onClick={() => exportAsPDF(table2Ref, 'جدول_السبت')}>📄 حفظ PDF</button>
           <button style={styles.clearNameBtn} onClick={clearNamesAndSubjects2}>❌ مسح الأسماء والمواد</button>
+          <button style={styles.restoreBtn} onClick={restoreDefault2}>🔄 استعادة الأسماء الأصلية</button>
           <button style={styles.clearFieldsBtn} onClick={clearFields2}>🧹 تفريغ الخانات</button>
         </div>
 
-        <div className="responsive-rotate-wrapper">
+        <div style={styles.tableWrapper}>
           <div ref={table2Ref} style={styles.documentPage} dir="rtl">
             <RenderHeader />
             <h4 style={styles.sectionTitle}>الجدول الثاني (من السبت إلى الخميس)</h4>
             <table className="doc-table" style={styles.table}>
               <thead>
                 <tr>
-                  <th style={{ width: '35px' }}>م</th>
-                  <th style={{ width: '180px' }}>الاسم</th>
-                  <th style={{ width: '130px' }}>المادة</th>
+                  <th style={styles.idCol}>م</th>
+                  <th style={styles.nameCol}>الاسم</th>
+                  <th style={styles.subjectCol}>المادة</th>
                   {renderDayThWithSplitDate('السبت', 'sat', dates2, setDates2)}
                   {renderDayThWithSplitDate('الأحد', 'sun', dates2, setDates2)}
                   {renderDayThWithSplitDate('الإثنين', 'mon', dates2, setDates2)}
                   {renderDayThWithSplitDate('الثلاثاء', 'tue', dates2, setDates2)}
                   {renderDayThWithSplitDate('الأربعاء', 'wed', dates2, setDates2)}
                   {renderDayThWithSplitDate('الخميس', 'thu', dates2, setDates2)}
-                  <th style={{ width: '65px' }}>ملاحظات</th>
+                  <th style={styles.notesCol}>ملاحظات</th>
                 </tr>
               </thead>
               <tbody>
                 {tableData2.map((row, idx) => (
                   <tr key={row.id}>
                     <td style={{ fontWeight: 'bold' }}>{row.id}</td>
-                    <td><input style={styles.boldTableInput} value={row.name} onChange={(e) => handleInput2Change(idx, 'name', e.target.value)} /></td>
-                    <td><input style={styles.boldTableInput} value={row.subject} onChange={(e) => handleInput2Change(idx, 'subject', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.sat} onChange={(e) => handleInput2Change(idx, 'sat', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.sun} onChange={(e) => handleInput2Change(idx, 'sun', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.mon} onChange={(e) => handleInput2Change(idx, 'mon', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.tue} onChange={(e) => handleInput2Change(idx, 'tue', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.wed} onChange={(e) => handleInput2Change(idx, 'wed', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.thu} onChange={(e) => handleInput2Change(idx, 'thu', e.target.value)} /></td>
-                    <td><input style={styles.tableCellBoldInput} value={row.notes} onChange={(e) => handleInput2Change(idx, 'notes', e.target.value)} /></td>
+                    <td style={styles.nameCol}>
+                      <input autoComplete="off" style={styles.nameColumnInput} value={row.name} onChange={(e) => handleInput2Change(idx, 'name', e.target.value)} />
+                    </td>
+                    <td style={styles.subjectCol}>
+                      <input autoComplete="off" style={styles.subjectColumnInput} value={row.subject} onChange={(e) => handleInput2Change(idx, 'subject', e.target.value)} />
+                    </td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.sat} onChange={(e) => handleInput2Change(idx, 'sat', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.sun} onChange={(e) => handleInput2Change(idx, 'sun', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.mon} onChange={(e) => handleInput2Change(idx, 'mon', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.tue} onChange={(e) => handleInput2Change(idx, 'tue', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.wed} onChange={(e) => handleInput2Change(idx, 'wed', e.target.value)} /></td>
+                    <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.thu} onChange={(e) => handleInput2Change(idx, 'thu', e.target.value)} /></td>
+                    <td style={styles.notesCol}><input autoComplete="off" style={styles.notesColumnInput} value={row.notes} onChange={(e) => handleInput2Change(idx, 'notes', e.target.value)} /></td>
                   </tr>
                 ))}
               </tbody>
@@ -402,8 +454,10 @@ const styles = {
     padding: '30px 10px',
     backgroundColor: '#eceff1',
     minHeight: '100vh',
+    position:'absolute',
+    top:"90px",
+    right:'0',
     fontFamily: 'Segoe UI, Tahoma, Geneva, Verdana, sans-serif',
-    overflowX: 'hidden',
   },
   tableCard: {
     display: 'flex',
@@ -411,6 +465,13 @@ const styles = {
     alignItems: 'center',
     marginBottom: '50px',
     width: '100%',
+  },
+  tableWrapper: {
+    width: '1050px',
+    maxWidth: '1250px',
+    overflowX: 'auto',
+    paddingBottom: '10px',
+    margin: '0 auto',
   },
   actionsBar: {
     display: 'flex',
@@ -420,20 +481,23 @@ const styles = {
     justifyContent: 'center',
   },
   pngBtn: {
-    padding: '8px 16px', fontSize: '13px', fontWeight: 'bold', backgroundColor: '#00695c', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
+    padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#00695c', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
   },
   pdfBtn: {
-    padding: '8px 16px', fontSize: '13px', fontWeight: 'bold', backgroundColor: '#c62828', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
+    padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#c62828', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
   },
   clearNameBtn: {
-    padding: '8px 16px', fontSize: '13px', fontWeight: 'bold', backgroundColor: '#ef6c00', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
+    padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#ef6c00', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
+  },
+  restoreBtn: {
+    padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#2e7d32', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
   },
   clearFieldsBtn: {
-    padding: '8px 16px', fontSize: '13px', fontWeight: 'bold', backgroundColor: '#455a64', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
+    padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#455a64', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
   },
   addRowBtnInside: {
     padding: '6px 16px',
-    fontSize: '13px',
+    fontSize: '17px',
     fontWeight: 'bold',
     backgroundColor: '#1976d2',
     color: '#fff',
@@ -443,7 +507,7 @@ const styles = {
   },
   removeRowBtnInside: {
     padding: '6px 16px',
-    fontSize: '13px',
+    fontSize: '17px',
     fontWeight: 'bold',
     backgroundColor: '#d32f2f',
     color: '#fff',
@@ -452,16 +516,21 @@ const styles = {
     cursor: 'pointer',
   },
   documentPage: {
-    width: '1050px',
+    width: '1500px',
+    minWidth: '1050px',
+    position: 'relative',
+    right: '0',
     backgroundColor: '#ffffff',
     padding: '25px 35px',
     border: '1px solid #b0bec5',
     boxShadow: '0 0 12px rgba(0,0,0,0.1)',
     color: '#000000',
     boxSizing: 'border-box',
+    margin: '0 auto',
+    fontWeight: 'bold',
   },
   headerRow: {
-    display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '15px', fontSize: '13px', fontWeight: 'bold',
+    display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '15px', fontSize: '17px', fontWeight: 'bold',
   },
   headerRight: { textAlign: 'right', lineHeight: '1.5' },
   headerCenter: { textAlign: 'center' },
@@ -474,41 +543,75 @@ const styles = {
   blankDateInput: {
     border: 'none',
     outline: 'none',
-    fontSize: '14px',
+    fontSize: '18px',
+    fontFamily: 'inherit',
+    fontWeight: 'bold',
+    background: 'transparent',
+    textAlign: 'center',
+    width: '45px',
+    borderBottom: '1px solid #000',
+    padding: '2px 0',
+  },
+  yearInput: {
+    border: 'none',
+    outline: 'none',
+    fontSize: '18px',
     fontFamily: 'inherit',
     fontWeight: 'bold',
     background: 'transparent',
     textAlign: 'center',
     width: '55px',
-    borderBottom: '1px solid #000',
+    borderBottom: 'none',
+    padding: '2px 0',
   },
   splitDateInput: {
     border: 'none',
     outline: 'none',
-    fontSize: '13px', // تم إرجاع حجم الخط للتاريخ كما كان أصلاً
+    fontSize: '17px',
     fontFamily: 'inherit',
     fontWeight: 'bold',
     background: 'transparent',
     textAlign: 'center',
     width: '38px',
     borderBottom: '1px dashed #666',
-    marginTop: '4px',
+    marginTop: '2px',
+    padding: '2px 0',
   },
   sectionTitle: {
-    margin: '15px 0 8px 0', fontSize: '14px', fontWeight: 'bold', color: '#333', textAlign: 'right',
+    margin: '15px 0 8px 0', fontSize: '18px', fontWeight: 'bold', color: '#333', textAlign: 'right',
   },
   table: {
     width: '100%', borderCollapse: 'collapse', border: '2px solid #000000', marginBottom: '10px',
   },
-  // خانات اليوم في الجدول (بجانب مادة محاسبة مالية): تكبير الخط إلى 14px وجعله عريضاً Bold
-  tableCellBoldInput: {
-    width: '100%', border: 'none', outline: 'none', padding: '0', fontSize: '14px', fontFamily: 'inherit', fontWeight: 'bold', backgroundColor: 'transparent', textAlign: 'center', display: 'block',
+  idCol: {
+    width: '35px', minWidth: '35px', maxWidth: '35px',
   },
-  boldTableInput: {
-    width: '100%', border: 'none', outline: 'none', padding: '0', fontSize: '12px', fontFamily: 'inherit', fontWeight: 'bold', backgroundColor: 'transparent', textAlign: 'center', display: 'block',
+  nameCol: {
+    width: '200px', minWidth: '200px', maxWidth: '200px',
+  },
+  subjectCol: {
+    width: '160px', minWidth: '160px', maxWidth: '160px',
+  },
+  notesCol: {
+    width: '100px', minWidth: '100px', maxWidth: '100px',
+  },
+  dayCol: {
+    verticalAlign: 'middle',
+  },
+  nameColumnInput: {
+    width: '100%', border: 'none', outline: 'none', padding: '5px 2px', fontSize: '16px', fontFamily: 'inherit', fontWeight: 'bold', backgroundColor: 'transparent', textAlign: 'center', display: 'block', boxSizing: 'border-box',
+  },
+  subjectColumnInput: {
+    width: '100%', border: 'none', outline: 'none', padding: '5px 2px', fontSize: '16px', fontFamily: 'inherit', fontWeight: 'bold', backgroundColor: 'transparent', textAlign: 'center', display: 'block', boxSizing: 'border-box',
+  },
+  notesColumnInput: {
+    width: '100%', border: 'none', outline: 'none', padding: '5px 2px', fontSize: '15px', fontFamily: 'inherit', fontWeight: 'bold', backgroundColor: 'transparent', textAlign: 'center', display: 'block', boxSizing: 'border-box',
+  },
+  tableCellBoldInput: {
+    width: '100%', border: 'none', outline: 'none', padding: '5px 2px', fontSize: '18px', fontFamily: 'inherit', fontWeight: 'bold', backgroundColor: 'transparent', textAlign: 'center', display: 'block', boxSizing: 'border-box',
   },
   footerRow: {
-    display: 'flex', justifyContent: 'space-between', marginTop: '20px', padding: '0 10px', fontSize: '13px', fontWeight: 'bold', textAlign: 'center',
+    display: 'flex', justifyContent: 'space-between', marginTop: '20px', padding: '0 10px', fontSize: '17px', fontWeight: 'bold', textAlign: 'center',
   },
   footerCol: { flex: 1 },
 };

@@ -13,9 +13,9 @@ const expressionsData = [
   // القسم الثاني: الوداع والرحيل
   { id: 7, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Tschüss', pronunciation: 'تشوس', arabic: 'سلام (وداعاً)' },
   { id: 8, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Auf Wiedersehen', pronunciation: 'أوف فيدرزيهن', arabic: 'إلى اللقاء' },
-  { id: 9, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis bald', pronunciation: 'بيس بالد', arabic: 'إلى قريب' },
-  { id: 10, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis morgen', pronunciation: 'بيس مورغن', arabic: 'إلى الغد' },
-  { id: 11, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis später', pronunciation: 'بيس شبيلتر', arabic: 'إلى اللقاء لاحقاً' },
+  { id: 9, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis bald', pronunciation: 'بيس بالد', arabic: 'اراك قريبا' },
+  { id: 10, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis morgen', pronunciation: 'بيس مورغن', arabic: 'اراك غدا' },
+  { id: 11, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis später', pronunciation: 'بيس شبيلتر', arabic: 'اراك لاحقا' },
   { id: 12, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Schönen Tag noch', pronunciation: 'شينن تاغ نوخ', arabic: 'أتمنى لك بقية يوم سعيد' },
   { id: 13, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Schönes Wochenende', pronunciation: 'شينس فوخنإنده', arabic: 'عطلة نهاية أسبوع سعيدة' },
 

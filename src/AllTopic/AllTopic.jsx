@@ -95,7 +95,7 @@ export default function AllTopic() {
     },
     {
       to: "/AllTopic/TravelPage",
-      label: "السفر",
+      label: "السفر و السياحه و الفنادق",
       isSpecial: true
     },
     {

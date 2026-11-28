@@ -1,233 +1,303 @@
 import React, { useState } from 'react';
 
-const travelData = [
-  // مجموعة 1: المفردات الأساسية (الصور 1 - 40)
-  { id: 1, german: "die Reise", arabic: "الرحلة", pronunciation: "دي رايزه", group: "المفردات الأساسية" },
-  { id: 2, german: "der Urlaub", arabic: "العطلة", pronunciation: "دِر أورلاوب", group: "المفردات الأساسية" },
-  { id: 3, german: "das Ticket", arabic: "التذكرة", pronunciation: "داس تيكت", group: "المفردات الأساسية" },
-  { id: 4, german: "der Pass", arabic: "جواز السفر", pronunciation: "دِر پاس", group: "المفردات الأساسية" },
-  { id: 5, german: "der Koffer", arabic: "الحقيبة", pronunciation: "دِر كوفر", group: "المفردات الأساسية" },
-  { id: 6, german: "der Rucksack", arabic: "حقيبة الظهر", pronunciation: "دِر روكساك", group: "المفردات الأساسية" },
-  { id: 7, german: "die Grenze", arabic: "الحدود", pronunciation: "دي غريبنتسه", group: "المفردات الأساسية" },
-  { id: 8, german: "das Ausland", arabic: "الخارج", pronunciation: "داس أوسلانت", group: "المفردات الأساسية" },
-  { id: 9, german: "die Botschaft", arabic: "السفارة", pronunciation: "دي بوتشافت", group: "المفردات الأساسية" },
-  { id: 10, german: "das Visum", arabic: "التأشيرة", pronunciation: "داس فيزوم", group: "المفردات الأساسية" },
-  { id: 11, german: "der Zoll", arabic: "الجمارك", pronunciation: "دِر تسول", group: "المفردات الأساسية" },
-  { id: 12, german: "die Versicherung", arabic: "التأمين", pronunciation: "دي فرزيشرونغ", group: "المفردات الأساسية" },
-  { id: 13, german: "der Flug", arabic: "الرحلة الجوية", pronunciation: "دِر فلوغ", group: "المفردات الأساسية" },
-  { id: 14, german: "der Flughafen", arabic: "المطار", pronunciation: "دِر فلوغهافن", group: "المفردات الأساسية" },
-  { id: 15, german: "das Terminal", arabic: "الصالة", pronunciation: "داس تيرمينال", group: "المفردات الأساسية" },
-  { id: 16, german: "der Sitzplatz", arabic: "المقعد", pronunciation: "دِر زيتسپلاتس", group: "المفردات الأساسية" },
-  { id: 17, german: "das Gepäck", arabic: "الأمتعة", pronunciation: "داس غيبك", group: "المفردات الأساسية" },
-  { id: 18, german: "die Ankunft", arabic: "الوصول", pronunciation: "دي آنكونفت", group: "المفردات الأساسية" },
-  { id: 19, german: "die Abfahrt", arabic: "المغادرة", pronunciation: "دي أبفارت", group: "المفردات الأساسية" },
-  { id: 20, german: "die Verspätung", arabic: "التأخير", pronunciation: "دي فيرشبيتونغ", group: "المفردات الأساسية" },
-  { id: 21, german: "die Reservierung", arabic: "الحجز", pronunciation: "دي رزيرفيرونغ", group: "المفردات الأساسية" },
-  { id: 22, german: "die Rezeption", arabic: "الاستقبال", pronunciation: "دي ريتسيبسيون", group: "المفردات الأساسية" },
-  { id: 23, german: "der Aufenthalt", arabic: "الإقامة", pronunciation: "دِر أوفنتهالت", group: "المفردات الأساسية" },
-  { id: 24, german: "die Sehenswürdigkeit", arabic: "المعلم السياحي", pronunciation: "دي زيهنسفيورديكايت", group: "المفردات الأساسية" },
-  { id: 25, german: "das Denkmal", arabic: "النصب التذكاري", pronunciation: "داس دينكمال", group: "المفردات الأساسية" },
-  { id: 26, german: "die Führung", arabic: "الجولة", pronunciation: "دي فيورونغ", group: "المفردات الأساسية" },
-  { id: 27, german: "der Reiseführer", arabic: "المرشد السياحي", pronunciation: "دِر رايزفيورر", group: "المفردات الأساسية" },
-  { id: 28, german: "die Postkarte", arabic: "البطاقة البريدية", pronunciation: "دي پوستكارته", group: "المفردات الأساسية" },
-  { id: 29, german: "das Souvenir", arabic: "الهدية التذكارية", pronunciation: "داس زوفينير", group: "المفردات الأساسية" },
-  { id: 30, german: "das Geld", arabic: "المال", pronunciation: "داس غيلت", group: "المفردات الأساسية" },
-  { id: 31, german: "die Währung", arabic: "العملة", pronunciation: "دي فيرونغ", group: "المفردات الأساسية" },
-  { id: 32, german: "der Wechselkurs", arabic: "سعر الصرف", pronunciation: "دِر فيكسل كورس", group: "المفردات الأساسية" },
-  { id: 33, german: "die Kreditkarte", arabic: "بطاقة الائتمان", pronunciation: "دي كريديتكارته", group: "المفردات الأساسية" },
-  { id: 34, german: "das Bargeld", arabic: "النقد", pronunciation: "داس بارغيلت", group: "المفردات الأساسية" },
-  { id: 35, german: "das Trinkgeld", arabic: "البقشيش", pronunciation: "داس ترينكغيلت", group: "المفردات الأساسية" },
-  { id: 36, german: "die Buchung", arabic: "الحجز", pronunciation: "دي بوخونغ", group: "المفردات الأساسية" },
-  { id: 37, german: "die Rundreise", arabic: "الجولة", pronunciation: "دي روندرايزه", group: "المفردات الأساسية" },
-  { id: 38, german: "das Abenteuer", arabic: "المغامرة", pronunciation: "داس أبنتوير", group: "المفردات الأساسية" },
-  { id: 39, german: "die Unterkunft", arabic: "المأوى / سكن الإقامة", pronunciation: "دي أونتركونفت", group: "المفردات الأساسية" },
-  { id: 40, german: "der Kiosk", arabic: "الكشك", pronunciation: "دِر كيوسك", group: "المفردات الأساسية" },
+// قائمة مفردات السفر، السياحة، الفنادق، المطاعم، التسوق، الاتجاهات والطقس (250 كلمة)
+const travelAndHotelData = [
+  // مجموعة 1: المفردات الأساسية للسفر
+  { id: 1, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Reise', pronunciation: 'دي رايزه', arabic: 'الرحلة' },
+  { id: 2, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Urlaub', pronunciation: 'دِر أورلاوب', arabic: 'العطلة' },
+  { id: 3, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Ticket', pronunciation: 'داس تيكت', arabic: 'التذكرة' },
+  { id: 4, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Pass', pronunciation: 'دِر پاس', arabic: 'جواز السفر' },
+  { id: 5, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Koffer', pronunciation: 'دِر كوفر', arabic: 'الحقيبة' },
+  { id: 6, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Rucksack', pronunciation: 'دِر روكساك', arabic: 'حقيبة الظهر' },
+  { id: 7, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Grenze', pronunciation: 'دي غريبنتسه', arabic: 'الحدود' },
+  { id: 8, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Ausland', pronunciation: 'داس أوسلانت', arabic: 'الخارج' },
+  { id: 9, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Botschaft', pronunciation: 'دي بوتشافت', arabic: 'السفارة' },
+  { id: 10, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Visum', pronunciation: 'داس فيزوم', arabic: 'التأشيرة' },
+  { id: 11, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Zoll', pronunciation: 'دِر تسول', arabic: 'الجمارك' },
+  { id: 12, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Versicherung', pronunciation: 'دي فرزيشرونغ', arabic: 'التأمين' },
+  { id: 13, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Flug', pronunciation: 'دِر فلوغ', arabic: 'الرحلة الجوية' },
+  { id: 14, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Flughafen', pronunciation: 'دِر فلوغهافن', arabic: 'المطار' },
+  { id: 15, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Terminal', pronunciation: 'داس تيرمينال', arabic: 'الصالة' },
+  { id: 16, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Sitzplatz', pronunciation: 'دِر زيتسپلاتس', arabic: 'المقعد' },
+  { id: 17, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Gepäck', pronunciation: 'داس غيبك', arabic: 'الأمتعة' },
+  { id: 18, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Ankunft', pronunciation: 'دي آنكونفت', arabic: 'الوصول' },
+  { id: 19, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Abfahrt', pronunciation: 'دي أبفارت', arabic: 'المغادرة' },
+  { id: 20, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Verspätung', pronunciation: 'دي فيرشبيتونغ', arabic: 'التأخير' },
+  { id: 21, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Reservierung', pronunciation: 'دي رزيرفيرونغ', arabic: 'الحجز' },
+  { id: 22, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Rezeption', pronunciation: 'دي ريتسيبسيون', arabic: 'الاستقبال' },
+  { id: 23, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Aufenthalt', pronunciation: 'دِر أوفنتهالت', arabic: 'الإقامة' },
+  { id: 24, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Sehenswürdigkeit', pronunciation: 'دي زيهنسفيورديكايت', arabic: 'المعلم السياحي' },
+  { id: 25, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Denkmal', pronunciation: 'داس دينكمال', arabic: 'النصب التذكاري' },
+  { id: 26, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Führung', pronunciation: 'دي فيورونغ', arabic: 'الجولة' },
+  { id: 27, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Reiseführer', pronunciation: 'دِر رايزفيورر', arabic: 'المرشد السياحي' },
+  { id: 28, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Postkarte', pronunciation: 'دي پوستكارته', arabic: 'البطاقة البريدية' },
+  { id: 29, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Souvenir', pronunciation: 'داس زوفينير', arabic: 'الهدية التذكارية' },
+  { id: 30, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Geld', pronunciation: 'داس غيلت', arabic: 'المال' },
+  { id: 31, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Währung', pronunciation: 'دي فيرونغ', arabic: 'العملة' },
+  { id: 32, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Wechselkurs', pronunciation: 'دِر فيكسل كورس', arabic: 'سعر الصرف' },
+  { id: 33, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Kreditkarte', pronunciation: 'دي كريديتكارته', arabic: 'بطاقة الائتمان' },
+  { id: 34, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Bargeld', pronunciation: 'داس بارغيلت', arabic: 'النقد' },
+  { id: 35, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Trinkgeld', pronunciation: 'داس ترينكغيلت', arabic: 'البقشيش' },
+  { id: 36, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Buchung', pronunciation: 'دي بوخونغ', arabic: 'الحجز' },
+  { id: 37, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Rundreise', pronunciation: 'دي روندرايزه', arabic: 'الجولة' },
+  { id: 38, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'das Abenteuer', pronunciation: 'داس أبنتوير', arabic: 'المغامرة' },
+  { id: 39, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'die Unterkunft', pronunciation: 'دي أونتركونفت', arabic: 'المأوى / سكن الإقامة' },
+  { id: 40, categoryNum: 1, categoryTitle: 'المفردات الأساسية للسفر', german: 'der Kiosk', pronunciation: 'دِر كيوسك', arabic: 'الكشك' },
 
   // مجموعة 2: الفنادق ووسائل النقل والمطار
-  { id: 41, german: "das Hotel", arabic: "الفندق", pronunciation: "داس هوتيل", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 42, german: "die Flugkarte", arabic: "تذكرة الطيران", pronunciation: "دي فلوغكارته", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 43, german: "der Bahnhof", arabic: "محطة القطار", pronunciation: "دِر باهن هوف", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 44, german: "das Gleis", arabic: "رصيف القطار", pronunciation: "داس غلايس", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 45, german: "der Flugsteig", arabic: "بوابة المغادرة (Gate)", pronunciation: "دِر فلوغشتايغ", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 46, german: "die Bordkarte", arabic: "بطاقة الصعود للطائرة", pronunciation: "دي بوردكارته", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 47, german: "der Personalausweis", arabic: "بطاقة الهوية الشخصية", pronunciation: "دِر بيرسونال أوسفايس", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 48, german: "das Einzelzimmer", arabic: "غرفة مفردة", pronunciation: "داس آينتسل تسيمر", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 49, german: "das Doppelzimmer", arabic: "غرفة مزدوجة", pronunciation: "داس دوپل تسيمر", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 50, german: "die Vollpension", arabic: "إقامة كاملة مع الوجبات", pronunciation: "دي فول بنسيون", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 51, german: "die Halbpension", arabic: "إقامة مع وجبتين", pronunciation: "دي هالب بنسيون", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 52, german: "der Mietwagen", arabic: "سيارة مستأجرة", pronunciation: "دِر ميت فاغن", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 53, german: "die Reiseagentur", arabic: "وكالة السفر", pronunciation: "دي رايزه أجينتور", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 54, german: "der Tourist", arabic: "السائح", pronunciation: "دِر تور يست", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 55, german: "die Passkontrolle", arabic: "تفتيش الجوازات", pronunciation: "دي پاس كونتروله", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 56, german: "die Sicherheitskontrolle", arabic: "التفتيش الأمني", pronunciation: "دي زيشرهليتس كونتروله", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 57, german: "das Handgepäck", arabic: "أمتعة اليد", pronunciation: "داس هاند غيبك", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 58, german: "die Gepäckausgabe", arabic: "منطقة استلام الأمتعة", pronunciation: "دي غيبك أوسغابه", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 59, german: "der Informationsschalter", arabic: "مكتب الاستعلامات", pronunciation: "دِر إنفورماسيونس شالتر", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 60, german: "die Stadtrundfahrt", arabic: "جولة حول المدينة", pronunciation: "دي شتاتوند فارت", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 61, german: "die Reiseversicherung", arabic: "تأمين السفر", pronunciation: "دي رايزه فيرزيشرونغ", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 62, german: "der Schalter", arabic: "شباك التذاكر / كاونتر الخدمة", pronunciation: "دِر شالتر", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 63, german: "das Konsulat", arabic: "القنصلية", pronunciation: "داس كونسولات", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 64, german: "der Fahrplan", arabic: "جدول مواعيد الرحلات", pronunciation: "دِر فاهرپلان", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 65, german: "der Notausgang", arabic: "مخرج الطوارئ", pronunciation: "دِر نوت أوسغانغ", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 66, german: "die Ferienwohnung", arabic: "شقة مفروشة للعطلات", pronunciation: "دي فيرين فونونغ", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 67, german: "die Jugendherberge", arabic: "بيوت الشباب (سكن اقتصادي)", pronunciation: "دي يوغند هيربيرغه", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 68, german: "der Zwischenstopp", arabic: "ترانزيت / توقف مؤقت", pronunciation: "دِر تسفيشين شتوب", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 69, german: "die Fluggesellschaft", arabic: "شركة الطيران", pronunciation: "دي فلوغ غيزيلشافت", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 70, german: "der Taxistand", arabic: "موقف سيارات الأجرة", pronunciation: "دِر تاكسي شتاند", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 71, german: "die Fahrkarte", arabic: "تذكرة المواصلات", pronunciation: "دي فاهركارته", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 72, german: "der Fahrkartenautomat", arabic: "ماكينة شراء التذاكر", pronunciation: "دِر فاهر كارتن أوتومات", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 73, german: "das Reiseziel", arabic: "وجهة السفر / المقصد", pronunciation: "داس رايزه تسيل", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 74, german: "die Hauptsaison", arabic: "موسم الذروة السياحي", pronunciation: "دي هاوبت زيسون", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 75, german: "die Nebensaison", arabic: "الموسم السياحي المنخفض", pronunciation: "دي نيبن زيسون", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 76, german: "der Reisebegleiter", arabic: "المرافق في السفر", pronunciation: "دِر رايزه بيغلايتر", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 77, german: "der Zollbeamte", arabic: "موظف الجمرك", pronunciation: "دِر تسول بيآمته", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 78, german: "die Gepäckaufgabe", arabic: "شباك تسليم الأمتعة", pronunciation: "دي غيبك أوفغابه", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 79, german: "das Fundbüro", arabic: "مكتب المفقودات", pronunciation: "داس فوند بيورو", group: "الفنادق ووسائل النقل والمطار" },
-  { id: 80, german: "der Stadtplan", arabic: "خريطة المدينة", pronunciation: "دِر شتات پلان", group: "الفنادق ووسائل النقل والمطار" },
+  { id: 41, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'das Hotel', pronunciation: 'داس هوتيل', arabic: 'الفندق' },
+  { id: 42, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Flugkarte', pronunciation: 'دي فلوغكارته', arabic: 'تذكرة الطيران' },
+  { id: 43, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Bahnhof', pronunciation: 'دِر باهن هوف', arabic: 'محطة القطار' },
+  { id: 44, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'das Gleis', pronunciation: 'داس غلايس', arabic: 'رصيف القطار' },
+  { id: 45, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Flugsteig', pronunciation: 'دِر فلوغشتايغ', arabic: 'بوابة المغادرة (Gate)' },
+  { id: 46, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Bordkarte', pronunciation: 'دي بوردكارته', arabic: 'بطاقة الصعود للطائرة' },
+  { id: 47, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Personalausweis', pronunciation: 'دِر بيرسونال أوسفايس', arabic: 'بطاقة الهوية الشخصية' },
+  { id: 48, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'das Einzelzimmer', pronunciation: 'داس آينتسل تسيمر', arabic: 'غرفة مفردة' },
+  { id: 49, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'das Doppelzimmer', pronunciation: 'داس دوپل تسيمر', arabic: 'غرفة مزدوجة' },
+  { id: 50, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Vollpension', pronunciation: 'دي فول بنسيون', arabic: 'إقامة كاملة مع الوجبات' },
+  { id: 51, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Halbpension', pronunciation: 'دي هالب بنسيون', arabic: 'إقامة مع وجبتين' },
+  { id: 52, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Mietwagen', pronunciation: 'دِر ميت فاغن', arabic: 'سيارة مستأجرة' },
+  { id: 53, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Reiseagentur', pronunciation: 'دي رايزه أجينتور', arabic: 'وكالة السفر' },
+  { id: 54, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Tourist', pronunciation: 'دِر تور يست', arabic: 'السائح' },
+  { id: 55, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Passkontrolle', pronunciation: 'دي پاس كونتروله', arabic: 'تفتيش الجوازات' },
+  { id: 56, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Sicherheitskontrolle', pronunciation: 'دي زيشرهليتس كونتروله', arabic: 'التفتيش الأمني' },
+  { id: 57, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'das Handgepäck', pronunciation: 'داس هاند غيبك', arabic: 'أمتعة اليد' },
+  { id: 58, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Gepäckausgabe', pronunciation: 'دي غيبك أوسغابه', arabic: 'منطقة استلام الأمتعة' },
+  { id: 59, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Informationsschalter', pronunciation: 'دِر إنفورماسيونس شالتر', arabic: 'مكتب الاستعلامات' },
+  { id: 60, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Stadtrundfahrt', pronunciation: 'دي شتاتوند فارت', arabic: 'جولة حول المدينة' },
+  { id: 61, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Reiseversicherung', pronunciation: 'دي رايزه فيرزيشرونغ', arabic: 'تأمين السفر' },
+  { id: 62, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Schalter', pronunciation: 'دِر شالتر', arabic: 'شباك التذاكر / كاونتر الخدمة' },
+  { id: 63, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'das Konsulat', pronunciation: 'داس كونسولات', arabic: 'القنصلية' },
+  { id: 64, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Fahrplan', pronunciation: 'دِر فاهرپلان', arabic: 'جدول مواعيد الرحلات' },
+  { id: 65, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Notausgang', pronunciation: 'دِر نوت أوسغانغ', arabic: 'مخرج الطوارئ' },
+  { id: 66, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Ferienwohnung', pronunciation: 'دي فيرين فونونغ', arabic: 'شقة مفروشة للعطلات' },
+  { id: 67, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Jugendherberge', pronunciation: 'دي يوغند هيربيرغه', arabic: 'بيوت الشباب (سكن اقتصادي)' },
+  { id: 68, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Zwischenstopp', pronunciation: 'دِر تسفيشين شتوب', arabic: 'ترانزيت / توقف مؤقت' },
+  { id: 69, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Fluggesellschaft', pronunciation: 'دي فلوغ غيزيلشافت', arabic: 'شركة الطيران' },
+  { id: 70, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Taxistand', pronunciation: 'دِر تاكسي شتاند', arabic: 'موقف سيارات الأجرة' },
+  { id: 71, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Fahrkarte', pronunciation: 'دي فاهركارته', arabic: 'تذكرة المواصلات' },
+  { id: 72, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Fahrkartenautomat', pronunciation: 'دِر فاهر كارتن أوتومات', arabic: 'ماكينة شراء التذاكر' },
+  { id: 73, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'das Reiseziel', pronunciation: 'داس رايزه تسيل', arabic: 'وجهة السفر / المقصد' },
+  { id: 74, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Hauptsaison', pronunciation: 'دي هاوبت زيسون', arabic: 'موسم الذروة السياحي' },
+  { id: 75, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Nebensaison', pronunciation: 'دي نيبن زيسون', arabic: 'الموسم السياحي المنخفض' },
+  { id: 76, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Reisebegleiter', pronunciation: 'دِر رايزه بيغلايتر', arabic: 'المرافق في السفر' },
+  { id: 77, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Zollbeamte', pronunciation: 'دِر تسول بيآمته', arabic: 'موظف الجمرك' },
+  { id: 78, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'die Gepäckaufgabe', pronunciation: 'دي غيبك أوفغابه', arabic: 'شباك تسليم الأمتعة' },
+  { id: 79, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'das Fundbüro', pronunciation: 'داس فوند بيورو', arabic: 'مكتب المفقودات' },
+  { id: 80, categoryNum: 2, categoryTitle: 'الفنادق ووسائل النقل والمطار', german: 'der Stadtplan', pronunciation: 'دِر شتات پلان', arabic: 'خريطة المدينة' },
 
   // مجموعة 3: المواصلات العامة والبحرية
-  { id: 81, german: "die Bushaltestelle", arabic: "محطة الحافلة (الباص)", pronunciation: "دي بوس هالتشتيله", group: "المواصلات العامة والبحرية" },
-  { id: 82, german: "die U-Bahn", arabic: "مترو الأنفاق", pronunciation: "دي أوباهن", group: "المواصلات العامة والبحرية" },
-  { id: 83, german: "die S-Bahn", arabic: "قطار الضواحي السريع", pronunciation: "دي إسباهن", group: "المواصلات العامة والبحرية" },
-  { id: 84, german: "die Fähre", arabic: "العبّارة / الباخرة البحرية", pronunciation: "دي فيره", group: "المواصلات العامة والبحرية" },
-  { id: 85, german: "das Kreuzfahrtschiff", arabic: "السفينة السياحية (الكركروز)", pronunciation: "داس كرويتس فارت شيف", group: "المواصلات العامة والبحرية" },
-  { id: 86, german: "der Zug", arabic: "القطار", pronunciation: "دِر تسوغ", group: "المواصلات العامة والبحرية" },
-  { id: 87, german: "die Flugnummer", arabic: "رقم الرحلة الجوية", pronunciation: "دي فلوغ نومر", group: "المواصلات العامة والبحرية" },
-  { id: 88, german: "die Durchsage", arabic: "الإعلان الصوتي / النداء", pronunciation: "دي دورش زاغه", group: "المواصلات العامة والبحرية" },
-  { id: 89, german: "der Warteraum", arabic: "قاعة الانتظار", pronunciation: "دِر فارت راوم", group: "المواصلات العامة والبحرية" },
-  { id: 90, german: "die Gepäckaufbewahrung", arabic: "مكتب الأمانات / حفظ الأمتعة", pronunciation: "دي غيبك أوف بيفاهرونغ", group: "المواصلات العامة والبحرية" },
-  { id: 91, german: "der Fahrpreis", arabic: "سعر التذكرة / الأجرة", pronunciation: "دِر فاهر برايس", group: "المواصلات العامة والبحرية" },
-  { id: 92, german: "die Gültigkeit", arabic: "صلاحية التذكرة أو الوثيقة", pronunciation: "دي غيلتيغكايت", group: "المواصلات العامة والبحرية" },
-  { id: 93, german: "das Navi", arabic: "جهاز الملاحة / GPS", pronunciation: "داس نافي", group: "المواصلات العامة والبحرية" },
-  { id: 94, german: "die Umbuchung", arabic: "تغيير ميعاد الحجز", pronunciation: "دي أوم بوخونغ", group: "المواصلات العامة والبحرية" },
-  { id: 95, german: "die Stornierung", arabic: "إلغاء الحجز", pronunciation: "دي شتورنيرونغ", group: "المواصلات العامة والبحرية" },
-  { id: 96, german: "der Ausflug", arabic: "النزهة / الرحلة القصيرة", pronunciation: "دِر أوس فلوغ", group: "المواصلات العامة والبحرية" },
-  { id: 97, german: "das Warten", arabic: "الانتظار", pronunciation: "داس فارتن", group: "المواصلات العامة والبحرية" },
-  { id: 98, german: "der Notfall", arabic: "حالة الطوارئ", pronunciation: "دِر نوت فال", group: "المواصلات العامة والبحرية" },
-  { id: 99, german: "die Einreise", arabic: "الدخول للبلد", pronunciation: "دي آين رايزه", group: "المواصلات العامة والبحرية" },
-  { id: 100, german: "die Ausreise", arabic: "المغادرة من البلد", pronunciation: "دي أوس رايزه", group: "المواصلات العامة والبحرية" },
+  { id: 81, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Bushaltestelle', pronunciation: 'دي بوس هالتشتيله', arabic: 'محطة الحافلة (الباص)' },
+  { id: 82, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die U-Bahn', pronunciation: 'دي أوباهن', arabic: 'مترو الأنفاق' },
+  { id: 83, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die S-Bahn', pronunciation: 'دي إسباهن', arabic: 'قطار الضواحي السريع' },
+  { id: 84, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Fähre', pronunciation: 'دي فيره', arabic: 'العبّارة / الباخرة البحرية' },
+  { id: 85, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'das Kreuzfahrtschiff', pronunciation: 'داس كرويتس فارت شيف', arabic: 'السفينة السياحية (الكركروز)' },
+  { id: 86, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'der Zug', pronunciation: 'دِر تسوغ', arabic: 'القطار' },
+  { id: 87, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Flugnummer', pronunciation: 'دي فلوغ نومر', arabic: 'رقم الرحلة الجوية' },
+  { id: 88, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Durchsage', pronunciation: 'دي دورش زاغه', arabic: 'الإعلان الصوتي / النداء' },
+  { id: 89, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'der Warteraum', pronunciation: 'دِر فارت راوم', arabic: 'قاعة الانتظار' },
+  { id: 90, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Gepäckaufbewahrung', pronunciation: 'دي غيبك أوف بيفاهرونغ', arabic: 'مكتب الأمانات / حفظ الأمتعة' },
+  { id: 91, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'der Fahrpreis', pronunciation: 'دِر فاهر برايس', arabic: 'سعر التذكرة / الأجرة' },
+  { id: 92, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Gültigkeit', pronunciation: 'دي غيلتيغكايت', arabic: 'صلاحية التذكرة أو الوثيقة' },
+  { id: 93, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'das Navi', pronunciation: 'داس نافي', arabic: 'جهاز الملاحة / GPS' },
+  { id: 94, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Umbuchung', pronunciation: 'دي أوم بوخونغ', arabic: 'تغيير ميعاد الحجز' },
+  { id: 95, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Stornierung', pronunciation: 'دي شتورنيرونغ', arabic: 'إلغاء الحجز' },
+  { id: 96, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'der Ausflug', pronunciation: 'دِر أوس فلوغ', arabic: 'النزهة / الرحلة القصيرة' },
+  { id: 97, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'das Warten', pronunciation: 'داس فارتن', arabic: 'الانتظار' },
+  { id: 98, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'der Notfall', pronunciation: 'دِر نوت فال', arabic: 'حالة الطوارئ' },
+  { id: 99, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Einreise', pronunciation: 'دي آين رايزه', arabic: 'الدخول للبلد' },
+  { id: 100, categoryNum: 3, categoryTitle: 'المواصلات العامة والبحرية', german: 'die Ausreise', pronunciation: 'دي أوس رايزه', arabic: 'المغادرة من البلد' },
 
   // مجموعة 4: الشواطئ والطبيعة والإقامة الفندقية
-  { id: 101, german: "der Strand", arabic: "الشاطئ", pronunciation: "دِر شتراند", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 102, german: "das Meer", arabic: "البحر", pronunciation: "داس مير", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 103, german: "der Berg", arabic: "الجبل", pronunciation: "دِر بيرغ", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 104, german: "der See", arabic: "البحيرة", pronunciation: "دِر زي", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 105, german: "die Küste", arabic: "الساحل", pronunciation: "دي كيوسته", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 106, german: "die Insel", arabic: "الجزيرة", pronunciation: "دي إينزل", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 107, german: "der Campingplatz", arabic: "موقع التخييم", pronunciation: "دِر كامبينغ بلاتس", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 108, german: "das Wohnmobil", arabic: "سيارة التخييم (الكرفان)", pronunciation: "داس فون موبيل", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 109, german: "der Sonnenschirm", arabic: "مظلة الشمس / الشمسية", pronunciation: "دِر زونن شيرم", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 110, german: "die Sonnencreme", arabic: "واقي الشمس", pronunciation: "دي زونن كريم", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 111, german: "die Auslandskrankenversicherung", arabic: "التأمين الصحي الدولي", pronunciation: "دي أوسلاندس كرانكن فيرزيشرونغ", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 112, german: "der Zimmer-Schlüssel", arabic: "مفتاح الغرفة", pronunciation: "دِر تسيمر شلوسل", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 113, german: "der Safe", arabic: "خزنة الأمانات", pronunciation: "دِر سيف", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 114, german: "die Minibar", arabic: "الثلاجة الصغيرة في الغرفة", pronunciation: "دي ميني بار", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 115, german: "die Klimaanlage", arabic: "مكيف الهواء", pronunciation: "دي كليما أنلاغه", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 116, german: "der Meerblick", arabic: "الإطلالة على البحر", pronunciation: "دِر مير بليك", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 117, german: "der Zimmerservice", arabic: "خدمة الغرف", pronunciation: "دِر تسيمر سيرفيس", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 118, german: "der Mietwagenanbieter", arabic: "شركة تأجير السيارات", pronunciation: "دِر ميت فاغن آنبيتر", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 119, german: "die Reiseapotheke", arabic: "حقيبة الأدوية للسفر", pronunciation: "دي رايزه أبوتيكه", group: "الشواطئ والطبيعة والإقامة" },
-  { id: 120, german: "der Reisescheck", arabic: "شيك المسافر", pronunciation: "دِر رايزه شيك", group: "الشواطئ والطبيعة والإقامة" },
+  { id: 101, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Strand', pronunciation: 'دِر شتراند', arabic: 'الشاطئ' },
+  { id: 102, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'das Meer', pronunciation: 'داس مير', arabic: 'البحر' },
+  { id: 103, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Berg', pronunciation: 'دِر بيرغ', arabic: 'الجبل' },
+  { id: 104, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der See', pronunciation: 'دِر زي', arabic: 'البحيرة' },
+  { id: 105, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'die Küste', pronunciation: 'دي كيوسته', arabic: 'الساحل' },
+  { id: 106, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'die Insel', pronunciation: 'دي إينزل', arabic: 'الجزيرة' },
+  { id: 107, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Campingplatz', pronunciation: 'دِر كامبينغ بلاتس', arabic: 'موقع التخييم' },
+  { id: 108, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'das Wohnmobil', pronunciation: 'داس فون موبيل', arabic: 'سيارة التخييم (الكرفان)' },
+  { id: 109, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Sonnenschirm', pronunciation: 'دِر زونن شيرم', arabic: 'مظلة الشمس / الشمسية' },
+  { id: 110, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'die Sonnencreme', pronunciation: 'دي زونن كريم', arabic: 'واقي الشمس' },
+  { id: 111, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'die Auslandskrankenversicherung', pronunciation: 'دي أوسلاندس كرانكن فيرزيشرونغ', arabic: 'التأمين الصحي الدولي' },
+  { id: 112, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Zimmer-Schlüssel', pronunciation: 'دِر تسيمر شلوسل', arabic: 'مفتاح الغرفة' },
+  { id: 113, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Safe', pronunciation: 'دِر سيف', arabic: 'خزنة الأمانات' },
+  { id: 114, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'die Minibar', pronunciation: 'دي ميني بار', arabic: 'الثلاجة الصغيرة في الغرفة' },
+  { id: 115, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'die Klimaanlage', pronunciation: 'دي كليما أنلاغه', arabic: 'مكيف الهواء' },
+  { id: 116, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Meerblick', pronunciation: 'دِر مير بليك', arabic: 'الإطلالة على البحر' },
+  { id: 117, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Zimmerservice', pronunciation: 'دِر تسيمر سيرفيس', arabic: 'خدمة الغرف' },
+  { id: 118, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Mietwagenanbieter', pronunciation: 'دِر ميت فاغن آنبيتر', arabic: 'شركة تأجير السيارات' },
+  { id: 119, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'die Reiseapotheke', pronunciation: 'دي رايزه أبوتيكه', arabic: 'حقيبة الأدوية للسفر' },
+  { id: 120, categoryNum: 4, categoryTitle: 'الشواطئ والطبيعة والإقامة', german: 'der Reisescheck', pronunciation: 'دِر رايزه شيك', arabic: 'شيك المسافر' },
 
   // مجموعة 5: الجبال والغابات والمغامرات الطبيعية
-  { id: 121, german: "die Landschaft", arabic: "المنظر الطبيعي", pronunciation: "دي لاندشافت", group: "الجبال والغابات والمغامرات" },
-  { id: 122, german: "das Tal", arabic: "الوادى", pronunciation: "داس تال", group: "الجبال والغابات والمغامرات" },
-  { id: 123, german: "der Wald", arabic: "الغابة", pronunciation: "دِر فالد", group: "الجبال والغابات والمغامرات" },
-  { id: 124, german: "der Fluss", arabic: "النهر", pronunciation: "دِر فلوس", group: "الجبال والغابات والمغامرات" },
-  { id: 125, german: "der Wasserfall", arabic: "الشلال", pronunciation: "دِر فاسرفال", group: "الجبال والغابات والمغامرات" },
-  { id: 126, german: "die Wüste", arabic: "الصحراء", pronunciation: "دي فوسته", group: "الجبال والغابات والمغامرات" },
-  { id: 127, german: "die Höhle", arabic: "الكهف", pronunciation: "دي هوهله", group: "الجبال والغابات والمغامرات" },
-  { id: 128, german: "das Nationalpark", arabic: "المنتزه الوطني / المحمية", pronunciation: "داس ناشيونال پارك", group: "الجبال والغابات والمغامرات" },
-  { id: 129, german: "die Wanderkarte", arabic: "خريطة مسار المشي لمسافات طويلة", pronunciation: "دي فاندير كارته", group: "الجبال والغابات والمغامرات" },
-  { id: 130, german: "der Wanderweg", arabic: "مسار المشي السياحي", pronunciation: "دِر فاندير فيغ", group: "الجبال والغابات والمغامرات" },
-  { id: 131, german: "der Liegestuhl", arabic: "كرسي الاسترخاء (على الشاطئ)", pronunciation: "دِر ليغه شتول", group: "الجبال والغابات والمغامرات" },
-  { id: 132, german: "das Handtuch", arabic: "منشفة / فوطة", pronunciation: "داس هاند توخ", group: "الجبال والغابات والمغامرات" },
-  { id: 133, german: "die Badehose", arabic: "سروال السباحة للرجال", pronunciation: "دي باد هوزه", group: "الجبال والغابات والمغامرات" },
-  { id: 134, german: "der Badeanzug", arabic: "ملابس السباحة للنساء", pronunciation: "دِر باد آنتسوغ", group: "الجبال والغابات والمغامرات" },
-  { id: 135, german: "die Sonnenbrille", arabic: "النظارات الشمسية", pronunciation: "دي زونن بريله", group: "الجبال والغابات والمغامرات" },
-  { id: 136, german: "der Reisebericht", arabic: "تقرير الرحلة / مدونة السفر", pronunciation: "دِر رايزه بيريشت", group: "الجبال والغابات والمغامرات" },
-  { id: 137, german: "die Reisedauer", arabic: "مدة الرحلة", pronunciation: "دي رايزه داور", group: "الجبال والغابات والمغامرات" },
-  { id: 138, german: "das Fernweh", arabic: "الحنين إلى السفر والترحال", pronunciation: "داس فيرن فيه", group: "الجبال والغابات والمغامرات" },
-  { id: 139, german: "die Erholung", arabic: "الاستجمام والراحة", pronunciation: "دي إرهولونغ", group: "الجبال والغابات والمغامرات" },
-  { id: 140, german: "der Urlauber", arabic: "المصطاف / السائح في عطلة", pronunciation: "دِر أورلاوبر", group: "الجبال والغابات والمغامرات" },
+  { id: 121, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'die Landschaft', pronunciation: 'دي لاندشافت', arabic: 'المنظر الطبيعي' },
+  { id: 122, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'das Tal', pronunciation: 'داس تال', arabic: 'الوادى' },
+  { id: 123, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'der Wald', pronunciation: 'دِر فالد', arabic: 'الغابة' },
+  { id: 124, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'der Fluss', pronunciation: 'دِر فلوس', arabic: 'النهر' },
+  { id: 125, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'der Wasserfall', pronunciation: 'دِر فاسرفال', arabic: 'الشلال' },
+  { id: 126, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'die Wüste', pronunciation: 'دي فوسته', arabic: 'الصحراء' },
+  { id: 127, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'die Höhle', pronunciation: 'دي هوهله', arabic: 'الكهف' },
+  { id: 128, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'das Nationalpark', pronunciation: 'داس ناشيونال پارك', arabic: 'المنتزه الوطني / المحمية' },
+  { id: 129, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'die Wanderkarte', pronunciation: 'دي فاندير كارته', arabic: 'خريطة مسار المشي لمسافات طويلة' },
+  { id: 130, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'der Wanderweg', pronunciation: 'دِر فاندير فيغ', arabic: 'مسار المشي السياحي' },
+  { id: 131, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'der Liegestuhl', pronunciation: 'دِر ليغه شتول', arabic: 'كرسي الاسترخاء (على الشاطئ)' },
+  { id: 132, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'das Handtuch', pronunciation: 'داس هاند توخ', arabic: 'منشفة / فوطة' },
+  { id: 133, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'die Badehose', pronunciation: 'دي باد هوزه', arabic: 'سروال السباحة للرجال' },
+  { id: 134, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'der Badeanzug', pronunciation: 'دِر باد آنتسوغ', arabic: 'ملابس السباحة للنساء' },
+  { id: 135, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'die Sonnenbrille', pronunciation: 'دي زونن بريله', arabic: 'النظارات الشمسية' },
+  { id: 136, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'der Reisebericht', pronunciation: 'دِر رايزه بيريشت', arabic: 'تقرير الرحلة / مدونة السفر' },
+  { id: 137, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'die Reisedauer', pronunciation: 'دي رايزه داور', arabic: 'مدة الرحلة' },
+  { id: 138, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'das Fernweh', pronunciation: 'داس فيرن فيه', arabic: 'الحنين إلى السفر والترحال' },
+  { id: 139, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'die Erholung', pronunciation: 'دي إرهولونغ', arabic: 'الاستجمام والراحة' },
+  { id: 140, categoryNum: 5, categoryTitle: 'الجبال والغابات والمغامرات', german: 'der Urlauber', pronunciation: 'دِر أورلاوبر', arabic: 'المصطاف / السائح في عطلة' },
 
   // مجموعة 6: الطيران وحالات الطوارئ والقيادة
-  { id: 141, german: "der Passagier", arabic: "الراكب / المسافر", pronunciation: "دِر پاساغير", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 142, german: "die Flugbegleiterin", arabic: "مضيفة الطيران", pronunciation: "دي فلوغ بيغلايتيرين", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 143, german: "der Pilot", arabic: "طيار", pronunciation: "دِر پيلوت", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 144, german: "das Flugzeug", arabic: "الطائرة", pronunciation: "داس فلوغ تسويغ", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 145, german: "der Hubschraub", arabic: "طائرة مروحية (هليكوبتر)", pronunciation: "دِر هوپ شتراوب", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 146, german: "die Landung", arabic: "الهبوط (للطائرة)", pronunciation: "دي لاندونغ", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 147, german: "der Start", arabic: "الإقلاع (للطائرة)", pronunciation: "دِر شتارت", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 148, german: "die Autobahnvignette", arabic: "ملصق رسوم الطرق السريعة", pronunciation: "دي أوتوبان فينيته", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 149, german: "die Tankstelle", arabic: "محطة وقود السيارات", pronunciation: "دي تانك شتيله", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 150, german: "der Stau", arabic: "ازدحام مروري / زحمة سير", pronunciation: "دِر شتاو", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 151, german: "die Panne", arabic: "عطل مفاجئ في السيارة", pronunciation: "دي پانه", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 152, german: "der Abschleppdienst", arabic: "خدمة قطر السيارات المعطلة", pronunciation: "دِر آپ شليپ دينست", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 153, german: "die Reisekrankheit", arabic: "دوار السفر أو البحر", pronunciation: "دي رايزه كرانكهايت", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 154, german: "das Pflaster", arabic: "لاصة طبية / بندايد", pronunciation: "داس پفلاستر", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 155, german: "die Höhensonne", arabic: "أشعة الشمس المرتفعة / الجبلية", pronunciation: "دي هيهين زونه", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 156, german: "das Trekking", arabic: "رحلات السير الطويلة في الطبيعة", pronunciation: "داس تريكيغ", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 157, german: "die Orientierung", arabic: "تحديد الاتجاهات / الاهتداء بالمكان", pronunciation: "دي أورينتيرونغ", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 158, german: "der Kompass", arabic: "البوصلة", pronunciation: "دِر كومپاس", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 159, german: "das Taschenmesser", arabic: "سكين جيب متعدد الاستخدامات", pronunciation: "داس تاشين ميسر", group: "الطيران وحالات الطوارئ والقيادة" },
-  { id: 160, german: "die Taschenlampe", arabic: "مصباح يدوي", pronunciation: "دي تاشين لامپي", group: "الطيران وحالات الطوارئ والقيادة" },
+  { id: 141, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'der Passagier', pronunciation: 'دِر پاساغير', arabic: 'الراكب / المسافر' },
+  { id: 142, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Flugbegleiterin', pronunciation: 'دي فلوغ بيغلايتيرين', arabic: 'مضيفة الطيران' },
+  { id: 143, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'der Pilot', pronunciation: 'دِر پيلوت', arabic: 'طيار' },
+  { id: 144, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'das Flugzeug', pronunciation: 'داس فلوغ تسويغ', arabic: 'الطائرة' },
+  { id: 145, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'der Hubschraub', pronunciation: 'دِر هوپ شتراوب', arabic: 'طائرة مروحية (هليكوبتر)' },
+  { id: 146, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Landung', pronunciation: 'دي لاندونغ', arabic: 'الهبوط (للطائرة)' },
+  { id: 147, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'der Start', pronunciation: 'دِر شتارت', arabic: 'الإقلاع (للطائرة)' },
+  { id: 148, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Autobahnvignette', pronunciation: 'دي أوتوبان فينيته', arabic: 'ملصق رسوم الطرق السريعة' },
+  { id: 149, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Tankstelle', pronunciation: 'دي تانك شتيله', arabic: 'محطة وقود السيارات' },
+  { id: 150, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'der Stau', pronunciation: 'دِر شتاو', arabic: 'ازدحام مروري / زحمة سير' },
+  { id: 151, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Panne', pronunciation: 'دي پانه', arabic: 'عطل مفاجئ في السيارة' },
+  { id: 152, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'der Abschleppdienst', pronunciation: 'دِر آپ شليپ دينست', arabic: 'خدمة قطر السيارات المعطلة' },
+  { id: 153, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Reisekrankheit', pronunciation: 'دي رايزه كرانكهايت', arabic: 'دوار السفر أو البحر' },
+  { id: 154, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'das Pflaster', pronunciation: 'داس پفلاستر', arabic: 'لاصة طبية / بندايد' },
+  { id: 155, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Höhensonne', pronunciation: 'دي هيهين زونه', arabic: 'أشعة الشمس المرتفعة / الجبلية' },
+  { id: 156, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'das Trekking', pronunciation: 'داس تريكيغ', arabic: 'رحلات السير الطويلة في الطبيعة' },
+  { id: 157, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Orientierung', pronunciation: 'دي أورينتيرونغ', arabic: 'تحديد الاتجاهات / الاهتداء بالمكان' },
+  { id: 158, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'der Kompass', pronunciation: 'دِر كومپاس', arabic: 'البوصلة' },
+  { id: 159, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'das Taschenmesser', pronunciation: 'داس تاشين ميسر', arabic: 'سكين جيب متعدد الاستخدامات' },
+  { id: 160, categoryNum: 6, categoryTitle: 'الطيران وحالات الطوارئ والقيادة', german: 'die Taschenlampe', pronunciation: 'دي تاشين لامپي', arabic: 'مصباح يدوي' },
 
   // مجموعة 7: الخدمات السياحية والترفيهية والتنقلات داخل المدن
-  { id: 161, german: "der Reiseleiter", arabic: "قائد الرحلة الجماعية", pronunciation: "دِر رايزه لايتر", group: "الخدمات السياحية الإضافية" },
-  { id: 162, german: "die Ortsangabe", arabic: "تحديد الموقع الجغرافي", pronunciation: "دي أورتس آنغابه", group: "الخدمات السياحية الإضافية" },
-  { id: 163, german: "die Weltkarte", arabic: "خريطة العالم", pronunciation: "دي فيلت كارته", group: "الخدمات السياحية الإضافية" },
-  { id: 164, german: "der Globus", arabic: "الكرة الأرضية", pronunciation: "دِر غلوبوس", group: "الخدمات السياحية الإضافية" },
-  { id: 165, german: "das Zelt", arabic: "الخيمة (للتخييم)", pronunciation: "داس تسيلت", group: "الخدمات السياحية الإضافية" },
-  { id: 166, german: "der Schlafsack", arabic: "كيس النوم المخصص للتخييم", pronunciation: "دِر شلاف ساك", group: "الخدمات السياحية الإضافية" },
-  { id: 167, german: "das Lagerfeuer", arabic: "نار المخيم", pronunciation: "داس لاغر فوير", group: "الخدمات السياحية الإضافية" },
-  { id: 168, german: "der Ausblick", arabic: "الإطلالة البانورامية", pronunciation: "دِر أوس بليك", group: "الخدمات السياحية الإضافية" },
-  { id: 169, german: "die Hauptstraße", arabic: "الشارع الرئيسي", pronunciation: "دي هاوبت شتراسه", group: "الخدمات السياحية الإضافية" },
-  { id: 170, german: "die Seitenstraße", arabic: "شارع جانبي / فرعي", pronunciation: "دي زايتن شتراسه", group: "الخدمات السياحية الإضافية" },
-  { id: 171, german: "die Fußgängerzone", arabic: "منطقة مخصصة للمشاة فقط", pronunciation: "دي فوس غينغر تسونه", group: "الخدمات السياحية الإضافية" },
-  { id: 172, german: "die Stadtmitte", arabic: "وسط المدينة / دوان تاون", pronunciation: "دي شتات ميته", group: "الخدمات السياحية الإضافية" },
-  { id: 173, german: "die Vorstadt", arabic: "ضواحي المدينة", pronunciation: "دي فور شتات", group: "الخدمات السياحية الإضافية" },
-  { id: 174, german: "der Hafen", arabic: "الميناء البحري", pronunciation: "دِر هافن", group: "الخدمات السياحية الإضافية" },
-  { id: 175, german: "die Anlegestelle", arabic: "مرسى القوارب أو السفن", pronunciation: "دي آنليغه شتيله", group: "الخدمات السياحية الإضافية" },
-  { id: 176, german: "das Motorboot", arabic: "قارب سُريّ بمحرك", pronunciation: "داس موتور بوت", group: "الخدمات السياحية الإضافية" },
-  { id: 177, german: "die Seilbahn", arabic: "التلفريك / القطار المعلق", pronunciation: "دي زيل باهن", group: "الخدمات السياحية الإضافية" },
-  { id: 178, german: "die Treppe", arabic: "الدرج / السلم", pronunciation: "دي تريپه", group: "الخدمات السياحية الإضافية" },
-  { id: 179, german: "der Aufzug", arabic: "المصعد الكهربائي (الأسانسير)", pronunciation: "دِر أوف تسوغ", group: "الخدمات السياحية الإضافية" },
-  { id: 180, german: "die Hotelhalle", arabic: "بهو الفندق / اللوبي", pronunciation: "دي هوتيل هاله", group: "الخدمات السياحية الإضافية" },
+  { id: 161, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'der Reiseleiter', pronunciation: 'دِر رايزه لايتر', arabic: 'قائد الرحلة الجماعية' },
+  { id: 162, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Ortsangabe', pronunciation: 'دي أورتس آنغابه', arabic: 'تحديد الموقع الجغرافي' },
+  { id: 163, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Weltkarte', pronunciation: 'دي فيلت كارته', arabic: 'خريطة العالم' },
+  { id: 164, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'der Globus', pronunciation: 'دِر غلوبوس', arabic: 'الكرة الأرضية' },
+  { id: 165, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'das Zelt', pronunciation: 'داس تسيلت', arabic: 'الخيمة (للتخييم)' },
+  { id: 166, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'der Schlafsack', pronunciation: 'دِر شلاف ساك', arabic: 'كيس النوم المخصص للتخييم' },
+  { id: 167, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'das Lagerfeuer', pronunciation: 'داس لاغر فوير', arabic: 'نار المخيم' },
+  { id: 168, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'der Ausblick', pronunciation: 'دِر أوس بليك', arabic: 'الإطلالة البانورامية' },
+  { id: 169, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Hauptstraße', pronunciation: 'دي هاوبت شتراسه', arabic: 'الشارع الرئيسي' },
+  { id: 170, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Seitenstraße', pronunciation: 'دي زايتن شتراسه', arabic: 'شارع جانبي / فرعي' },
+  { id: 171, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Fußgängerzone', pronunciation: 'دي فوس غينغر تسونه', arabic: 'منطقة مخصصة للمشاة فقط' },
+  { id: 172, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Stadtmitte', pronunciation: 'دي شتات ميته', arabic: 'وسط المدينة / دوان تاون' },
+  { id: 173, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Vorstadt', pronunciation: 'دي فور شتات', arabic: 'ضواحي المدينة' },
+  { id: 174, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'der Hafen', pronunciation: 'دِر هافن', arabic: 'الميناء البحري' },
+  { id: 175, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Anlegestelle', pronunciation: 'دي آنليغه شتيله', arabic: 'مرسى القوارب أو السفن' },
+  { id: 176, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'das Motorboot', pronunciation: 'داس موتور بوت', arabic: 'قارب سُريّ بمحرك' },
+  { id: 177, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Seilbahn', pronunciation: 'دي زيل باهن', arabic: 'التلفريك / القطار المعلق' },
+  { id: 178, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Treppe', pronunciation: 'دي تريپه', arabic: 'الدرج / السلم' },
+  { id: 179, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'der Aufzug', pronunciation: 'دِر أوف تسوغ', arabic: 'المصعد الكهربائي (الأسانسير)' },
+  { id: 180, categoryNum: 7, categoryTitle: 'الخدمات السياحية الإضافية', german: 'die Hotelhalle', pronunciation: 'دي هوتيل هاله', arabic: 'بهو الفندق / اللوبي' },
 
   // مجموعة 8: المطارات والإجراءات الجمركية المتقدمة
-  { id: 181, german: "der Metalldetektor", arabic: "جهاز كشف المعادن", pronunciation: "دي ميتال ديتكتور", group: "المطارات والإجراءات الجمركية" },
-  { id: 182, german: "die Zollerklärung", arabic: "إقرار جمركي للبضائع", pronunciation: "دي تسول إيركلارونغ", group: "المطارات والإجراءات الجمركية" },
-  { id: 183, german: "der Sicherheitsbeamte", arabic: "رجل الأمن / ضابط التفتيش", pronunciation: "دِر زيشرهايتس بيآمته", group: "المطارات والإجراءات الجمركية" },
-  { id: 184, german: "die Passkontrollstelle", arabic: "نقطة مراقبة جوازات السفر", pronunciation: "دي پاس كونترول شتيله", group: "المطارات والإجراءات الجمركية" },
-  { id: 185, german: "das Visumantragsformular", arabic: "استمارة طلب تأشيرة الدخول", pronunciation: "داس فيزوم أنتراتس فورمولار", group: "المطارات والإجراءات الجمركية" },
-  { id: 186, german: "die Flugzeugkabine", arabic: "مقصورة الركاب في الطائرة", pronunciation: "دي فلوغ تسويغ كابينه", group: "المطارات والإجراءات الجمركية" },
-  { id: 187, german: "der Notausgangssitz", arabic: "مقعد مخرج الطوارئ في الطائرة", pronunciation: "دِر نوت أوسغانغس زيتس", group: "المطارات والإجراءات الجمركية" },
-  { id: 188, german: "die Sicherheitsunterweisung", arabic: "إرشادات وتعليمات الأمان", pronunciation: "دي زيشرهايتس أونتر فايزونغ", group: "المطارات والإجراءات الجمركية" },
-  { id: 189, german: "die Rettungsweste", arabic: "سترة النجاة (طوارئ الطائرة أو السفينة)", pronunciation: "دي ريتونغ فيسته", group: "المطارات والإجراءات الجمركية" },
-  { id: 190, german: "die Sauerstoffmaske", arabic: "قناع الأكسجين للطوارئ", pronunciation: "دي زاور شتوف ماسكه", group: "المطارات والإجراءات الجمركية" },
-  { id: 191, german: "das Flugticket", arabic: "تذكرة السفر الجوي", pronunciation: "داس فلوغ تيكت", group: "المطارات والإجراءات الجمركية" },
-  { id: 192, german: "der Online-Check-in", arabic: "تسجيل السفر عبر الإنترنت مسبقاً", pronunciation: "دِر أونلاين تشيك إن", group: "المطارات والإجراءات الجمركية" },
-  { id: 193, german: "der Gepäckanhänger", arabic: "بطاقة تعريف الحقائب والأمتعة", pronunciation: "دِر غيبك أن هانغر", group: "المطارات والإجراءات الجمركية" },
-  { id: 194, german: "die Gewichtsbegrenzung", arabic: "الحد الأقصى المسموح به للوزن", pronunciation: "دي غيڤيتس بيغレンزونغ", group: "المطارات والإجراءات الجمركية" },
-  { id: 195, german: "das Uebergepäck", arabic: "الأمتعة الزائدة عن الوزن المسموح", pronunciation: "داس إيبر غيبك", group: "المطارات والإجراءات الجمركية" },
-  { id: 196, german: "der Duty-free-Shop", arabic: "متجر السوق الحرة في المطار", pronunciation: "دِر دوتي فري شوب", group: "المطارات والإجراءات الجمركية" },
-  { id: 197, german: "die Fluggesellschafts-Lounge", arabic: "صالة كبار الشخصيات لشركة الطيران", pronunciation: "دي فلوغ غيزيلشافتس لاونج", group: "المطارات والإجراءات الجمركية" },
-  { id: 198, german: "der Abflughafen", arabic: "مطار المغادرة الأصلي", pronunciation: "دِر أبفلوغ هافن", group: "المطارات والإجراءات الجمركية" },
-  { id: 199, german: "der Zielflughafen", arabic: "مطار الوصول النهائي", pronunciation: "دِر تسيل فلوغهافن", group: "المطارات والإجراءات الجمركية" },
-  { id: 200, german: "die Grenzpolizei", arabic: "شرطة الحدود / أمن المنافذ", pronunciation: "دي غرينتس بوليتساي", group: "المطارات والإجراءات الجمركية" }
+  { id: 181, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'der Metalldetektor', pronunciation: 'دي ميتال ديتكتور', arabic: 'جهاز كشف المعادن' },
+  { id: 182, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Zollerklärung', pronunciation: 'دي تسول إيركلارونغ', arabic: 'إقرار جمركي للبضائع' },
+  { id: 183, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'der Sicherheitsbeamte', pronunciation: 'دِر زيشرهايتس بيآمته', arabic: 'رجل الأمن / ضابط التفتيش' },
+  { id: 184, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Passkontrollstelle', pronunciation: 'دي پاس كونترول شتيله', arabic: 'نقطة مراقبة جوازات السفر' },
+  { id: 185, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'das Visumantragsformular', pronunciation: 'داس فيزوم أنتراتس فورمولار', arabic: 'استمارة طلب تأشيرة الدخول' },
+  { id: 186, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Flugzeugkabine', pronunciation: 'دي فلوغ تسويغ كابينه', arabic: 'مقصورة الركاب في الطائرة' },
+  { id: 187, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'der Notausgangssitz', pronunciation: 'دِر نوت أوسغانغس زيتس', arabic: 'مقعد مخرج الطوارئ في الطائرة' },
+  { id: 188, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Sicherheitsunterweisung', pronunciation: 'دي زيشرهايتس أونتر فايزونغ', arabic: 'إرشادات وتعليمات الأمان' },
+  { id: 189, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Rettungsweste', pronunciation: 'دي ريتونغ فيسته', arabic: 'سترة النجاة (طوارئ الطائرة أو السفينة)' },
+  { id: 190, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Sauerstoffmaske', pronunciation: 'دي زاور شتوف ماسكه', arabic: 'قناع الأكسجين للطوارئ' },
+  { id: 191, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'das Flugticket', pronunciation: 'داس فلوغ تيكت', arabic: 'تذكرة السفر الجوي' },
+  { id: 192, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'der Online-Check-in', pronunciation: 'دِر أونلاين تشيك إن', arabic: 'تسجيل السفر عبر الإنترنت مسبقاً' },
+  { id: 193, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'der Gepäckanhänger', pronunciation: 'دِر غيبك أن هانغر', arabic: 'بطاقة تعريف الحقائب والأمتعة' },
+  { id: 194, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Gewichtsbegrenzung', pronunciation: 'دي غيڤيتس بيغレンزونغ', arabic: 'الحد الأقصى المسموح به للوزن' },
+  { id: 195, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'das Uebergepäck', pronunciation: 'داس إيبر غيبك', arabic: 'الأمتعة الزائدة عن الوزن المسموح' },
+  { id: 196, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'der Duty-free-Shop', pronunciation: 'دِر دوتي فري شوب', arabic: 'متجر السوق الحرة في المطار' },
+  { id: 197, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Fluggesellschafts-Lounge', pronunciation: 'دي فلوغ غيزيلشافتس لاونج', arabic: 'صالة كبار الشخصيات لشركة الطيران' },
+  { id: 198, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'der Abflughafen', pronunciation: 'دِر أبفلوغ هافن', arabic: 'مطار المغادرة الأصلي' },
+  { id: 199, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'der Zielflughafen', pronunciation: 'دِر تسيل فلوغهافن', arabic: 'مطار الوصول النهائي' },
+  { id: 200, categoryNum: 8, categoryTitle: 'المطارات والإجراءات الجمركية', german: 'die Grenzpolizei', pronunciation: 'دي غرينتس بوليتساي', arabic: 'شرطة الحدود / أمن المنافذ' },
+
+  // مجموعة 9: المطاعم وطلب الطعام (Im Restaurant)
+  { id: 201, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'das Restaurant', pronunciation: 'داس رستوران', arabic: 'المطعم' },
+  { id: 202, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'die Speisekarte', pronunciation: 'دي شبيزه كارته', arabic: 'قائمة الطعام' },
+  { id: 203, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'die Bestellung', pronunciation: 'دي بيشتيلونغ', arabic: 'الطلب' },
+  { id: 204, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'der Kellner', pronunciation: 'دِر كيلنر', arabic: 'الجرسون / النادل' },
+  { id: 205, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'die Kellnerin', pronunciation: 'دي كيلنارين', arabic: 'الجرسونة / النادلة' },
+  { id: 206, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'das Frühstück', pronunciation: 'داس فروشتوك', arabic: 'وجبة الإفطار' },
+  { id: 207, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'das Mittagessen', pronunciation: 'داس ميتاغ إيسن', arabic: 'وجبة الغداء' },
+  { id: 208, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'das Abendessen', pronunciation: 'داس آبند إيسن', arabic: 'وجبة العشاء' },
+  { id: 209, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'das Buffet', pronunciation: 'داس بوفيه', arabic: 'البوفيه المفتوح' },
+  { id: 210, categoryNum: 9, categoryTitle: 'المطاعم وطلب الطعام', german: 'die Rechnung', pronunciation: 'دي ريشنونغ', arabic: 'الفاتورة / الحساب' },
+
+  // مجموعة 10: الطوارئ والصحة عند السفر (Notfälle & Gesundheit)
+  { id: 211, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'die Apotheke', pronunciation: 'دي أبوتيكه', arabic: 'الصيدلية' },
+  { id: 212, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'das Krankenhaus', pronunciation: 'داس كرانكن هاوس', arabic: 'المستشفى' },
+  { id: 213, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'der Arzt', pronunciation: 'دِر آرتست', arabic: 'الطبيب' },
+  { id: 214, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'das Medikament', pronunciation: 'داس ميديكامنت', arabic: 'الدواء' },
+  { id: 215, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'die Schmerzen', pronunciation: 'دي شميرتسن', arabic: 'الآلام / الأوجاع' },
+  { id: 216, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'der Verlust', pronunciation: 'دِر فيرلوست', arabic: 'فقدان شيء / ضياع' },
+  { id: 217, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'die Polizei', pronunciation: 'دي بوليتساي', arabic: 'الشرطة' },
+  { id: 218, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'der Diebstahl', pronunciation: 'داس ديبشتال', arabic: 'السرقة' },
+  { id: 219, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'die Unfallversicherung', pronunciation: 'دي أونفال فيرزيشرونغ', arabic: 'تأمين الحوادث' },
+  { id: 220, categoryNum: 10, categoryTitle: 'الطوارئ والصحة عند السفر', german: 'die Rettung', pronunciation: 'دي ريتونغ', arabic: 'الإنقاذ / الإسعاف' },
+
+  // مجموعة 11: التسوق والتذكارات (Einkaufen & Souvenirs)
+  { id: 221, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'das Einkaufszentrum', pronunciation: 'داس آينكاوفس تسينتروم', arabic: 'مركز التسوق / المول' },
+  { id: 222, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'der Supermarkt', pronunciation: 'دِر سوبرماركت', arabic: 'السوبرماركت' },
+  { id: 223, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'der Rabatt', pronunciation: 'دِر رابات', arabic: 'الخصم / التخفيض' },
+  { id: 224, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'die Kasse', pronunciation: 'دي كاسه', arabic: 'الخزينة / الكاشير' },
+  { id: 225, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'die Größe', pronunciation: 'دي غروسه', arabic: 'المقاس / الحجم' },
+  { id: 226, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'die Anprobekabine', pronunciation: 'دي آنپروبه كابينه', arabic: 'غرفة قياس الملابس' },
+  { id: 227, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'der Kassenbon', pronunciation: 'دِر كاسين بون', arabic: 'إيصال الدفع / الفاتورة' },
+  { id: 228, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'der Umtausch', pronunciation: 'دِر أومتاوش', arabic: 'الاستبدال' },
+  { id: 229, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'das Angebot', pronunciation: 'داس آنغيبوت', arabic: 'العرض التجاري' },
+  { id: 230, categoryNum: 11, categoryTitle: 'التسوق والتذكارات', german: 'der Laden', pronunciation: 'دِر لادن', arabic: 'المحل / المتجر' },
+
+  // مجموعة 12: السؤال عن الاتجاهات والموقع (Wegbeschreibung & Orientierung)
+  { id: 231, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'die Richtung', pronunciation: 'دي ريشتونغ', arabic: 'الاتجاه' },
+  { id: 232, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'geradeaus', pronunciation: 'غيراده أوس', arabic: 'مباشرةً / للأمام' },
+  { id: 233, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'links', pronunciation: 'لينكس', arabic: 'يساراً' },
+  { id: 234, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'rechts', pronunciation: 'ريخست', arabic: 'يميناً' },
+  { id: 235, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'die Kreuzung', pronunciation: 'دي كرويتسونغ', arabic: 'التقاطع المروري' },
+  { id: 236, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'die Ampel', pronunciation: 'دي أمپل', arabic: 'إشارة المرور الضوئية' },
+  { id: 237, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'in der Nähe', pronunciation: 'إن دير نيه', arabic: 'بالقرب من هنا' },
+  { id: 238, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'weit weg', pronunciation: 'فايت فيك', arabic: 'بعيد جداً' },
+  { id: 239, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'die Adresse', pronunciation: 'دي أدريسه', arabic: 'العنوان' },
+  { id: 240, categoryNum: 12, categoryTitle: 'الاتجاهات والموقع', german: 'der Weg', pronunciation: 'دِر فيغ', arabic: 'الطريق' },
+
+  // مجموعة 13: الطقس والمناخ (Wetter & Klima)
+  { id: 241, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'das Wetter', pronunciation: 'داس فيتر', arabic: 'الطقس / الجو' },
+  { id: 242, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'die Temperatur', pronunciation: 'دي تيمبيراتور', arabic: 'درجة الحرارة' },
+  { id: 243, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'die Sonne', pronunciation: 'دي زونه', arabic: 'الشمس' },
+  { id: 244, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'sonnig', pronunciation: 'زونيغ', arabic: 'مشمس' },
+  { id: 245, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'der Regen', pronunciation: 'دِر ريغن', arabic: 'المطر' },
+  { id: 246, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'regnerisch', pronunciation: 'رينيش', arabic: 'ممطر' },
+  { id: 247, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'der Schnee', pronunciation: 'دِر شنيه', arabic: 'الثلج' },
+  { id: 248, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'der Wind', pronunciation: 'دِر فينت', arabic: 'الرياح' },
+  { id: 249, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'die Wolke', pronunciation: 'دي فولكه', arabic: 'السحابة / الغيمة' },
+  { id: 250, categoryNum: 13, categoryTitle: 'الطقس والمناخ', german: 'die Wettervorhersage', pronunciation: 'دي فيتر فورهيرزاغه', arabic: 'النشرة الجوية' }
 ];
 
-export default function TravelAndTourismPage() {
+export default function GermanTravelPage() {
   const [searchTerm, setSearchTerm] = useState('');
 
+  // دالة تشغيل الصوت عبر متصفح الويب
   const speakGerman = (text) => {
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.lang = 'de-DE';
-      utterance.rate = 0.9;
+      utterance.rate = 0.85;
       window.speechSynthesis.speak(utterance);
+    }
+  };
+
+  // دالة التمرير السلس للمجموعة في نفس الصفحة
+  const scrollToCategory = (categoryNum) => {
+    const targetElement = document.getElementById(`category-${categoryNum}`);
+    if (targetElement) {
+      targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   };
 
@@ -237,9 +307,9 @@ export default function TravelAndTourismPage() {
       const firstWord = parts[0].toLowerCase();
       let wordColor = 'inherit';
 
-      if (firstWord === 'der') wordColor = '#00bfff'; // لبنى
-      else if (firstWord === 'das') wordColor = '#22c55e'; // أخضر
-      else if (firstWord === 'die') wordColor = '#ec4899'; // بمبي
+      if (firstWord === 'der') wordColor = '#00bfff';
+      else if (firstWord === 'das') wordColor = '#22c55e';
+      else if (firstWord === 'die') wordColor = '#ec4899';
 
       if (wordColor !== 'inherit') {
         return (
@@ -252,30 +322,65 @@ export default function TravelAndTourismPage() {
     return germanStr;
   };
 
-  const filteredData = travelData.filter(
+  const filteredData = travelAndHotelData.filter(
     (item) =>
       item.german.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.arabic.includes(searchTerm)
+      item.arabic.includes(searchTerm) ||
+      item.categoryTitle.toLowerCase().includes(searchTerm.toLowerCase())
   );
 
+  // استخراج العناوين الفريدة لعمل أزرار التنقل السريع
+  const categoriesList = Array.from(
+    new Set(travelAndHotelData.map((item) => JSON.stringify({ num: item.categoryNum, title: item.categoryTitle })))
+  ).map((str) => JSON.parse(str));
+
+  let lastCategoryNum = null;
+
   return (
-    <div style={{ padding: '15px 15px 40px 15px', color: 'inherit', background: 'transparent' }}>
+    <div style={{ width: '100%', padding: '15px 0 40px 0', color: 'inherit', background: 'transparent', boxSizing: 'border-box' }}>
       <style>{`
         .page-title {
           text-align: center;
           font-size: 1.5rem;
           font-weight: 900;
-          margin-bottom: 15px;
+          margin-bottom: 10px;
           color: inherit;
+        }
+        .toc-container {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 8px;
+          margin: 15px auto 25px auto;
+          width: 95%;
+          max-width: 900px;
+        }
+        .toc-button {
+          background: transparent;
+          border: 1px solid currentColor;
+          color: inherit;
+          padding: 6px 12px;
+          border-radius: 15px;
+          font-size: 0.75rem;
+          font-weight: bold;
+          cursor: pointer;
+          transition: all 0.2s ease;
+          outline: none;
+        }
+        .toc-button:hover {
+          background-color: #00bfff;
+          border-color: #00bfff;
+          color: #ffffff;
         }
         .search-container {
           display: flex;
           justify-content: center;
           margin-bottom: 30px;
+          width: 100%;
         }
         .search-input {
-          width: 100%;
-          max-width: 400px;
+          width: 90%;
+          max-width: 90%;
           padding: 8px 12px;
           border-radius: 20px;
           border: 1px solid currentColor;
@@ -287,6 +392,31 @@ export default function TravelAndTourismPage() {
           box-sizing: border-box;
           direction: rtl;
         }
+        .category-heading {
+          text-align: center;
+          font-size: 1.0rem;
+          font-weight: 900;
+          margin: 30px 0 15px 0;
+          color: #00bfff;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 8px;
+          width: 100%;
+          scroll-margin-top: 20px;
+        }
+        .category-badge {
+          background-color: #ff3333;
+          color: #ffffff;
+          border-radius: 50%;
+          width: 22px;
+          height: 22px;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+        }
         .cards-container {
           display: flex;
           flex-direction: column;
@@ -296,8 +426,8 @@ export default function TravelAndTourismPage() {
         }
         .vocab-card {
           position: relative;
-          width: 100%;
-          max-width: 400px;
+          width: 90%;
+          max-width: 90%;
           border: 2px solid currentColor;
           border-radius: 30px 6px;
           padding: 14px 16px 14px 16px;
@@ -326,15 +456,15 @@ export default function TravelAndTourismPage() {
           position: absolute;
           top: -10px;
           left: 20px;
-          width: 20px;
-          height: 20px;
+          width: 22px;
+          height: 22px;
           border-radius: 50%;
           background-color: #ff3333;
           color: #ffffff;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 0.6rem;
+          font-size: 0.65rem;
           font-weight: bold;
           z-index: 2;
         }
@@ -390,13 +520,26 @@ export default function TravelAndTourismPage() {
         }
       `}</style>
 
-      <h1 className="page-title">السفر والسياحة (Reise und Tourismus)</h1>
+      <h1 className="page-title">مفردات السفر والسياحة والفنادق (250 كلمة)</h1>
+
+      {/* شريط الأزرار السريعة للتنقل داخل نفس الصفحة */}
+      <div className="toc-container">
+        {categoriesList.map((cat) => (
+          <button
+            key={cat.num}
+            onClick={() => scrollToCategory(cat.num)}
+            className="toc-button"
+          >
+            {cat.num}. {cat.title}
+          </button>
+        ))}
+      </div>
 
       {/* حقل البحث */}
       <div className="search-container">
         <input
           type="text"
-          placeholder="ابحث عن كلمة ألمانية أو عربية..."
+          placeholder="ابحث عن كلمة ألمانية، عربية، أو تصنيف..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           className="search-input"
@@ -405,29 +548,41 @@ export default function TravelAndTourismPage() {
 
       {/* حاوية الكروت */}
       <div className="cards-container">
-        {filteredData.map((item, index) => (
-          <div
-            key={item.id}
-            className="vocab-card"
-            onClick={() => speakGerman(item.german)}
-          >
-            {/* رقم الكارت */}
-            <div className="item-number">{index + 1}</div>
+        {filteredData.map((item) => {
+          const showHeading = item.categoryNum !== lastCategoryNum;
+          lastCategoryNum = item.categoryNum;
 
-            {/* شريط النطق */}
-            <div className="pronunciation-wrapper">
-              <span className="speaker-left">🔊</span>
-              <span>{item.pronunciation}</span>
-              <span className="speaker-right">🔊</span>
-            </div>
+          return (
+            <React.Fragment key={item.id}>
+              {showHeading && (
+                <div id={`category-${item.categoryNum}`} className="category-heading">
+                  <span className="category-badge">{item.categoryNum}</span>
+                  <span>{item.categoryTitle}</span>
+                </div>
+              )}
+              <div
+                className="vocab-card"
+                onClick={() => speakGerman(item.german)}
+              >
+                {/* رقم الكارت */}
+                <div className="item-number">{item.id}</div>
 
-            {/* الكلمات */}
-            <div className="vocab-main-row">
-              <div className="arabic-word">{item.arabic}</div>
-              <div className="german-word">{renderColoredGermanWord(item.german)}</div>
-            </div>
-          </div>
-        ))}
+                {/* شريط النطق */}
+                <div className="pronunciation-wrapper">
+                  <span className="speaker-left">🔊</span>
+                  <span>{item.pronunciation}</span>
+                  <span className="speaker-right">🔊</span>
+                </div>
+
+                {/* الكلمات */}
+                <div className="vocab-main-row">
+                  <div className="arabic-word">{item.arabic}</div>
+                  <div className="german-word">{renderColoredGermanWord(item.german)}</div>
+                </div>
+              </div>
+            </React.Fragment>
+          );
+        })}
       </div>
     </div>
   );

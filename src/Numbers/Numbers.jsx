@@ -218,6 +218,7 @@ export default function GermanNumbersApp() {
     setCheckedAnswers(false);
   };
 
+// eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => {
     handleRender('0-100');
     generateRandomList(0, 100, 15);
