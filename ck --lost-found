@@ -1,0 +1,32 @@
+[33mcommit f696b83fbc7c1bc73c243b745f159f0be1274f28[m
+Author: MeshLoeay <totatotatotatota680@yahoo.com>
+Date:   Sun Nov 15 22:55:10 2026 +0200
+
+    update
+
+ src/SentencesFromLife/Sentences1.jsx        | 228 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences10.jsx       | 214 [32m++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences11.jsx       | 214 [32m++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences12.jsx       | 222 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences13.jsx       | 223 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences14.jsx       | 229 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences15.jsx       | 223 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences16.jsx       | 227 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences17.jsx       | 226 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences18.jsx       | 223 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences19.jsx       | 220 [32m++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences2.jsx        | 238 [32m++++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences20.jsx       | 226 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences21.jsx       | 239 [32m+++++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences22.jsx       | 221 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences23.jsx       | 237 [32m++++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences24.jsx       | 248 [32m++++++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences3.jsx        | 215 [32m++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences4.jsx        | 218 [32m++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences5.jsx        | 224 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences6.jsx        | 220 [32m++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences7.jsx        | 233 [32m++++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences8.jsx        | 221 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/Sentences9.jsx        | 224 [32m+++++++++++++++++++++++++[m
+ src/SentencesFromLife/SentencesFromLife.jsx | 124 [32m++++++++++++++[m
+ 25 files changed, 5537 insertions(+)
