@@ -19,8 +19,7 @@
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
-    "up": "git add . && git commit -m \"update\" && git push origin v2 && npm run deploy"
-  },
+"up": "git add . && git commit -m \"update\" && git push origin v5 && npm run deploy"  },
   "eslintConfig": {
     "extends": [
       "react-app",
