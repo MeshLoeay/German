@@ -1305,7 +1305,7 @@ const questionsData = [
       { de: "Ich bleibe zu Hause und entspanne mich.", ar: "سأبقى في المنزل وأرتاح." }
     ]
   },
-  {
+ {
     id: 135,
     de: "Gibt es hier ein gutes Hotel?",
     ar: "هل يوجد هنا فندق جيد؟",
@@ -1314,9 +1314,7 @@ const questionsData = [
       { de: "Nein, aber ich kenne eine schöne Pension.", ar: "لا، لكني أعرف نزلاً جميلاً." }
     ]
   }
-];
-
-export default function GermanApp() {
+];export default function GermanApp() {
   // السرعة الأساسية مضبوطة على 1.0 تماماً
   const [currentSpeechRate, setCurrentSpeechRate] = useState(1.0);
   const [germanVoice, setGermanVoice] = useState(null);
@@ -1327,28 +1325,36 @@ export default function GermanApp() {
 
   useEffect(() => {
     const checkDarkMode = () => {
-      const isDark = document.body.classList.contains('dark') ||
-                     document.documentElement.getAttribute('data-bs-theme') === 'dark' ||
-                     window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark =
+        document.body.classList.contains("dark") ||
+        document.documentElement.getAttribute("data-bs-theme") === "dark" ||
+        window.matchMedia("(prefers-color-scheme: dark)").matches;
       setIsDarkMode(isDark);
     };
 
     checkDarkMode();
 
     const observer = new MutationObserver(checkDarkMode);
-    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-bs-theme', 'class'] });
-    observer.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-bs-theme", "class"]
+    });
+    observer.observe(document.body, {
+      attributes: true,
+      attributeFilter: ["class"]
+    });
 
     const loadVoices = () => {
-      if (!('speechSynthesis' in window)) return;
+      if (!("speechSynthesis" in window)) return;
       const voices = window.speechSynthesis.getVoices();
-      const foundVoice = voices.find(v => v.lang === 'de-DE' && v.name.includes('Google')) ||
-                         voices.find(v => v.lang === 'de-DE') ||
-                         voices.find(v => v.lang.startsWith('de'));
+      const foundVoice =
+        voices.find((v) => v.lang === "de-DE" && v.name.includes("Google")) ||
+        voices.find((v) => v.lang === "de-DE") ||
+        voices.find((v) => v.lang.startsWith("de"));
       setGermanVoice(foundVoice);
     };
 
-    if ('speechSynthesis' in window) {
+    if ("speechSynthesis" in window) {
       window.speechSynthesis.onvoiceschanged = loadVoices;
       loadVoices();
     }
@@ -1357,13 +1363,13 @@ export default function GermanApp() {
   }, []);
 
   const speakText = (text) => {
-    if ('speechSynthesis' in window) {
+    if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
       if (germanVoice) {
         utterance.voice = germanVoice;
       }
-      utterance.lang = 'de-DE';
+      utterance.lang = "de-DE";
       utterance.rate = currentSpeechRate;
       utterance.pitch = 1.0;
       window.speechSynthesis.speak(utterance);
@@ -1371,63 +1377,112 @@ export default function GermanApp() {
   };
 
   const toggleAnswers = (id) => {
-    setOpenAnswers(prev => ({
+    setOpenAnswers((prev) => ({
       ...prev,
       [id]: !prev[id]
     }));
   };
 
-  // ألوان ديناميكية متغيرة تماماً حسب المود (أسود صريح للّايت مود، وأبيض للدارك مود)
-  const dynamicTextColor = isDarkMode ? '#ffffff' : '#000000';
-  const itemBorderColor = isDarkMode ? 'rgba(255, 255, 255, 0.9)' : '#000000';
+  // ألوان ديناميكية متغيرة تماماً حسب المود
+  const dynamicTextColor = isDarkMode ? "#ffffff" : "#000000";
+  const itemBorderColor = isDarkMode ? "rgba(255, 255, 255, 0.9)" : "#000000";
   const itemBorder = `1.5px solid ${itemBorderColor}`;
-  const dynamicTextShadow = isDarkMode ? '0 1px 3px rgba(0,0,0,0.5)' : 'none';
+  const dynamicTextShadow = isDarkMode ? "0 1px 3px rgba(0,0,0,0.5)" : "none";
 
   return (
-    <div className="container-fluid py-4" style={{ fontFamily: 'Cairo, sans-serif', direction: 'rtl', color: dynamicTextColor, minHeight: '100vh' }}>
-      <div className="container mx-auto" style={{ maxWidth: '800px' }}>
-
-        {/* العناوين والسرعة في منتصف الصفحة تماماً (توسيط كامل) */}
-        <div style={{ textAlign: 'center', margin: '0 auto', marginBottom: '30px' }} className="d-flex flex-column align-items-center justify-content-center">
-          <div style={{ fontSize: '0.85rem', fontWeight: 'bold', marginBottom: '5px', color: isDarkMode ? '#adb5bd' : '#333333', textAlign: 'center' }}>
+    <div
+      className="container-fluid"
+      style={{
+        fontFamily: "Cairo, sans-serif",
+        direction: "rtl",
+        color: dynamicTextColor,
+        minHeight: "100vh",
+        padding: "0 5px"
+      }}
+    >
+      <div
+        className="container mx-auto"
+        style={{
+          maxWidth: "800px",
+          padding: "0 5px"
+        }}
+      >
+        {/* العناوين والسرعة في منتصف الصفحة تماماً */}
+        <div
+          style={{ textAlign: "center", margin: "0 auto", marginBottom: "20px" }}
+          className="d-flex flex-column align-items-center justify-content-center"
+        >
+          <div
+            style={{
+              fontSize: "0.85rem",
+              fontWeight: "bold",
+              marginBottom: "5px",
+              color: isDarkMode ? "#adb5bd" : "#333333",
+              textAlign: "center"
+            }}
+          >
             أهم {questionsData.length} سؤالاً فى الـ A1
           </div>
-          <h3 style={{ fontWeight: 'bold', color: '#dc3545', marginBottom: '15px', textAlign: 'center' }}>تعلم اللغة الألمانية - المستوى A1</h3>
+          <h3
+            style={{
+              fontWeight: "bold",
+              color: "#dc3545",
+              marginBottom: "12px",
+              textAlign: "center"
+            }}
+          >
+            تعلم اللغة الألمانية - المستوى A1
+          </h3>
 
-          <div style={{
-            borderRadius: '30px 6px 30px 6px',
-            padding: '8px 18px',
-            backgroundColor: 'transparent',
-            border: itemBorder,
-            display: 'inline-flex',
-            gap: '12px',
-            alignItems: 'center',
-            justifyContent: 'center',
-            textAlign: 'center',
-            transition: 'all 0.3s ease'
-          }}>
-            <span style={{ fontSize: '0.85rem', fontWeight: 'bold', color: dynamicTextColor }}>السرعة:</span>
-            <div style={{
-              borderRadius: '30px 6px 30px 6px',
-              padding: '3px',
-              display: 'inline-flex',
-              gap: '2px'
-            }}>
+          <div
+            style={{
+              borderRadius: "30px 6px 30px 6px",
+              padding: "5px 14px",
+              backgroundColor: "transparent",
+              border: itemBorder,
+              display: "inline-flex",
+              gap: "10px",
+              alignItems: "center",
+              justifyContent: "center",
+              textAlign: "center",
+              transition: "all 0.3s ease"
+            }}
+          >
+            <span
+              style={{
+                fontSize: "0.85rem",
+                fontWeight: "bold",
+                color: dynamicTextColor
+              }}
+            >
+              السرعة:
+            </span>
+            <div
+              style={{
+                borderRadius: "30px 6px 30px 6px",
+                padding: "2px",
+                display: "inline-flex",
+                gap: "2px"
+              }}
+            >
               {[0.5, 1.0, 1.5].map((rate) => (
                 <button
                   key={rate}
                   type="button"
                   onClick={() => setCurrentSpeechRate(rate)}
                   style={{
-                    fontSize: '0.8rem',
-                    padding: '4px 12px',
-                    borderRadius: '30px 6px 30px 6px',
-                    border: 'none',
-                    background: currentSpeechRate === rate ? '#0d6efd' : 'transparent',
-                    color: currentSpeechRate === rate ? '#fff' : dynamicTextColor,
-                    boxShadow: currentSpeechRate === rate ? '0 2px 5px rgba(13,110,253,0.3)' : 'none',
-                    cursor: 'pointer',
-                    transition: 'all 0.2s'
+                    fontSize: "0.8rem",
+                    padding: "3px 10px",
+                    borderRadius: "30px 6px 30px 6px",
+                    border: "none",
+                    background: currentSpeechRate === rate ? "#0d6efd" : "transparent",
+                    color: currentSpeechRate === rate ? "#fff" : dynamicTextColor,
+                    boxShadow:
+                      currentSpeechRate === rate
+                        ? "0 2px 5px rgba(13,110,253,0.3)"
+                        : "none",
+                    cursor: "pointer",
+                    transition: "all 0.2s"
                   }}
                 >
                   {rate}x
@@ -1437,195 +1492,261 @@ export default function GermanApp() {
           </div>
         </div>
 
-        {/* حاوية الأسئلة مع مسافة 30 بكسل بين العناصر */}
-        <div id="questions-container" className="d-flex flex-column" style={{ gap: '30px' }}>
+        {/* حاوية الأسئلة */}
+        <div
+          id="questions-container"
+          className="d-flex flex-column"
+          style={{ gap: "24px" }}
+        >
           {questionsData.map((q) => {
             const isOpen = !!openAnswers[q.id];
             return (
               <div
                 key={q.id}
                 style={{
-                  position: 'relative',
-                  paddingTop: '15px'
+                  position: "relative",
+                  paddingTop: "12px"
                 }}
               >
-                <div style={{
-                  border: itemBorder,
-                  borderRadius: '30px 6px 30px 6px',
-                  padding: '20px 15px 15px 15px',
-                  position: 'relative',
-                  backgroundColor: 'transparent',
-                  transition: 'all 0.3s ease'
-                }}>
-
+                <div
+                  style={{
+                    border: itemBorder,
+                    borderRadius: "30px 6px 30px 6px",
+                    padding: "15px 10px 10px 10px",
+                    position: "relative",
+                    backgroundColor: "transparent",
+                    transition: "all 0.3s ease"
+                  }}
+                >
                   {/* رقم السؤال في يمين البوردر من الأعلى */}
-                  <div style={{
-                    position: 'absolute',
-                    top: '-12px',
-                    right: '25px',
-                    backgroundColor: '#0d6efd',
-                    color: '#fff',
-                    fontWeight: 'bold',
-                    borderRadius: '30px 6px 30px 6px',
-                    padding: '2px 12px',
-                    fontSize: '0.75rem',
-                    zIndex: 3
-                  }}>
+                  <div
+                    style={{
+                      position: "absolute",
+                      top: "-12px",
+                      right: "20px",
+                      backgroundColor: "#0d6efd",
+                      color: "#fff",
+                      fontWeight: "bold",
+                      borderRadius: "30px 6px 30px 6px",
+                      padding: "2px 10px",
+                      fontSize: "0.75rem",
+                      zIndex: 3
+                    }}
+                  >
                     السؤال رقم {q.id}
                   </div>
 
                   {/* السؤال الرئيسي ونطقه بالصوت */}
-                  <div className="p-1">
+                  <div>
                     <div
                       style={{
-                        position: 'relative',
-                        display: 'flex',
-                        justifyContent: 'space-between',
-                        alignItems: 'center',
-                        padding: '12px 15px',
-                        borderRadius: '30px 6px 30px 6px',
-                        cursor: 'pointer',
-                        direction: 'ltr',
-                        gap: '15px',
-                        backgroundColor: 'transparent',
+                        position: "relative",
+                        display: "flex",
+                        flexWrap: "wrap-reverse",
+                        justifyContent: "space-between",
+                        alignItems: "center",
+                        padding: "8px 12px",
+                        borderRadius: "30px 6px 30px 6px",
+                        cursor: "pointer",
+                        direction: "ltr",
+                        gap: "6px 12px",
+                        backgroundColor: "transparent",
                         border: itemBorder,
-                        transition: 'all 0.3s ease'
+                        transition: "all 0.3s ease"
                       }}
                       onClick={() => speakText(q.de)}
                     >
-                      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', flex: 1, minWidth: 0 }}>
-                        <span style={{ textAlign: 'left', fontFamily: 'Readex Pro, sans-serif', fontWeight: 700, color: '#0d6efd', fontSize: '0.9rem', wordBreak: 'break-word', width: '100%' }}>
-                          {q.de}
-                        </span>
-                      </div>
+                      {/* النص الألماني */}
+                      <span
+                        style={{
+                          textAlign: "left",
+                          fontFamily: "Readex Pro, sans-serif",
+                          fontWeight: 700,
+                          color: "#0d6efd",
+                          fontSize: "0.9rem",
+                          flex: "9 1 auto"
+                        }}
+                      >
+                        {q.de}
+                      </span>
 
                       {/* السماعة العلوية في المنتصف تماماً على البوردر */}
-                      <i className="fas fa-volume-up" style={{
-                        position: 'absolute',
-                        top: '-12px',
-                        left: '50%',
-                        transform: 'translateX(-50%)',
-                        border: itemBorder,
-                        borderRadius: '50%',
-                        width: '26px',
-                        height: '26px',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        fontSize: '0.75rem',
-                        zIndex: 5,
-                        backgroundColor: isDarkMode ? '#212529' : '#ffffff',
-                        color: dynamicTextColor
-                      }}></i>
+                      <i
+                        className="fas fa-volume-up"
+                        style={{
+                          position: "absolute",
+                          top: "-12px",
+                          left: "50%",
+                          transform: "translateX(-50%)",
+                          border: itemBorder,
+                          borderRadius: "50%",
+                          width: "24px",
+                          height: "24px",
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          fontSize: "0.7rem",
+                          zIndex: 5,
+                          backgroundColor: isDarkMode ? "#212529" : "#ffffff",
+                          color: dynamicTextColor
+                        }}
+                      ></i>
 
-                      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', flex: 1, minWidth: 0 }}>
-                        <span style={{ textAlign: 'right', fontWeight: 600, color: dynamicTextColor, fontSize: '0.9rem', wordBreak: 'break-word', width: '100%', direction: 'rtl', textShadow: dynamicTextShadow }}>
-                          {q.ar}
-                        </span>
-                      </div>
+                      {/* النص العربي */}
+                      <span
+                        style={{
+                          textAlign: "right",
+                          fontWeight: 600,
+                          color: dynamicTextColor,
+                          fontSize: "0.9rem",
+                          direction: "rtl",
+                          textShadow: dynamicTextShadow,
+                          flex: "9 1 auto",
+                          marginLeft: "auto"
+                        }}
+                      >
+                        {q.ar}
+                      </span>
                     </div>
                   </div>
 
-                  {/* زر عرض/إخفاء الإجابات (أخضر للعرض، أحمر للإخفاء) مع مسافة آمنة وعدد الإجابات بدون خلفية */}
-                  <div className="px-1" style={{ marginTop: '16px', marginBottom: '8px' }}>
+                  {/* زر عرض/إخفاء الإجابات */}
+                  <div style={{ marginTop: "10px", marginBottom: "4px" }}>
                     <button
                       type="button"
                       onClick={() => toggleAnswers(q.id)}
                       style={{
-                        width: '100%',
-                        padding: '10px 18px',
-                        borderRadius: '30px 6px 30px 6px',
-                        border: isOpen ? '1px solid #dc3545' : '1px solid #198754',
+                        width: "100%",
+                        padding: "7px 14px",
+                        borderRadius: "30px 6px 30px 6px",
+                        border: isOpen ? "1px solid #dc3545" : "1px solid #198754",
                         background: isOpen
-                          ? (isDarkMode ? 'rgba(220, 53, 69, 0.2)' : 'rgba(220, 53, 69, 0.1)')
-                          : (isDarkMode ? 'rgba(25, 135, 84, 0.2)' : 'rgba(25, 135, 84, 0.1)'),
-                        color: isOpen ? '#dc3545' : '#198754',
-                        fontWeight: '700',
-                        fontSize: '0.85rem',
-                        cursor: 'pointer',
-                        display: 'flex',
-                        justifyContent: 'space-between',
-                        alignItems: 'center',
-                        transition: 'all 0.25s ease-in-out'
+                          ? isDarkMode
+                            ? "rgba(220, 53, 69, 0.2)"
+                            : "rgba(220, 53, 69, 0.1)"
+                          : isDarkMode
+                          ? "rgba(25, 135, 84, 0.2)"
+                          : "rgba(25, 135, 84, 0.1)",
+                        color: isOpen ? "#dc3545" : "#198754",
+                        fontWeight: "700",
+                        fontSize: "0.85rem",
+                        cursor: "pointer",
+                        display: "flex",
+                        justifyContent: "space-between",
+                        alignItems: "center",
+                        transition: "all 0.25s ease-in-out"
                       }}
                     >
                       <span className="d-flex align-items-center gap-2">
-                        <i className={`fas ${isOpen ? 'fa-eye-slash' : 'fa-eye'}`}></i>
-                        {isOpen ? 'إخفاء الإجابات' : 'عرض الإجابات المتاحة'}
+                        <i className={`fas ${isOpen ? "fa-eye-slash" : "fa-eye"}`}></i>
+                        {isOpen ? "إخفاء الإجابات" : "عرض الإجابات المتاحة"}
                       </span>
-                      {/* عرض عدد الإجابات بدون أي خلفية */}
-                      <span style={{ fontSize: '0.75rem', fontWeight: 'bold', color: isOpen ? '#dc3545' : '#198754' }}>
+                      <span
+                        style={{
+                          fontSize: "0.75rem",
+                          fontWeight: "bold",
+                          color: isOpen ? "#dc3545" : "#198754"
+                        }}
+                      >
                         {q.answers.length} إجابات
                       </span>
                     </button>
                   </div>
 
-                  {/* قائمة الإجابات مع مسافة بسيطة (12 بكسل) بين كل إجابة وأخرى */}
+                  {/* قائمة الإجابات */}
                   {isOpen && (
-                    <div style={{ padding: '5px 5px', marginTop: '12px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    <div
+                      style={{
+                        paddingTop: "6px",
+                        marginTop: "8px",
+                        display: "flex",
+                        flexDirection: "column",
+                        gap: "10px"
+                      }}
+                    >
                       {q.answers.map((ans, idx) => (
                         <div
                           key={idx}
                           style={{
-                            position: 'relative',
-                            display: 'flex',
-                            justifyContent: 'space-between',
-                            alignItems: 'center',
-                            padding: '10px 12px',
-                            borderRadius: '30px 6px 30px 6px',
-                            cursor: 'pointer',
-                            direction: 'ltr',
-                            gap: '15px',
+                            position: "relative",
+                            display: "flex",
+                            flexWrap: "wrap-reverse",
+                            justifyContent: "space-between",
+                            alignItems: "center",
+                            padding: "10px 12px",
+                            borderRadius: "30px 6px 30px 6px",
+                            cursor: "pointer",
+                            direction: "ltr",
+                            gap: "4px 12px",
                             border: itemBorder,
-                            backgroundColor: 'transparent',
-                            transition: 'all 0.3s ease'
+                            backgroundColor: "transparent",
+                            transition: "all 0.3s ease"
                           }}
                           onClick={(e) => {
                             e.stopPropagation();
                             speakText(ans.de);
                           }}
                         >
-                          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', flex: 1, minWidth: 0 }}>
-                            <span style={{ textAlign: 'left', fontFamily: 'Readex Pro, sans-serif', fontWeight: 600, color: '#e83e8c', fontSize: '0.85rem', wordBreak: 'break-word', width: '100%' }}>
-                              {ans.de}
-                            </span>
-                          </div>
+                          {/* الإجابة بالألماني */}
+                          <span
+                            style={{
+                              textAlign: "left",
+                              fontFamily: "Readex Pro, sans-serif",
+                              fontWeight: 600,
+                              color: "#e83e8c",
+                              fontSize: "0.85rem",
+                              flex: "9 1 auto"
+                            }}
+                          >
+                            {ans.de}
+                          </span>
 
                           {/* سماعة الإجابة في المنتصف تماماً على البوردر */}
-                          <i className="fas fa-volume-up" style={{
-                            position: 'absolute',
-                            top: '-12px',
-                            left: '50%',
-                            transform: 'translateX(-50%)',
-                            border: itemBorder,
-                            borderRadius: '50%',
-                            width: '26px',
-                            height: '26px',
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            fontSize: '0.75rem',
-                            zIndex: 5,
-                            backgroundColor: isDarkMode ? '#212529' : '#ffffff',
-                            color: dynamicTextColor
-                          }}></i>
+                          <i
+                            className="fas fa-volume-up"
+                            style={{
+                              position: "absolute",
+                              top: "-12px",
+                              left: "50%",
+                              transform: "translateX(-50%)",
+                              border: itemBorder,
+                              borderRadius: "50%",
+                              width: "24px",
+                              height: "24px",
+                              display: "flex",
+                              alignItems: "center",
+                              justifyContent: "center",
+                              fontSize: "0.7rem",
+                              zIndex: 5,
+                              backgroundColor: isDarkMode ? "#212529" : "#ffffff",
+                              color: dynamicTextColor
+                            }}
+                          ></i>
 
-                          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', flex: 1, minWidth: 0 }}>
-                            <span style={{ textAlign: 'right', color: dynamicTextColor, fontSize: '0.85rem', fontWeight: 500, wordBreak: 'break-word', width: '100%', direction: 'rtl', textShadow: dynamicTextShadow }}>
-                              {ans.ar}
-                            </span>
-                          </div>
+                          {/* الإجابة بالعربي */}
+                          <span
+                            style={{
+                              textAlign: "right",
+                              color: dynamicTextColor,
+                              fontSize: "0.85rem",
+                              fontWeight: 500,
+                              direction: "rtl",
+                              textShadow: dynamicTextShadow,
+                              flex: "9 1 auto",
+                              marginLeft: "auto"
+                            }}
+                          >
+                            {ans.ar}
+                          </span>
                         </div>
                       ))}
                     </div>
                   )}
-
                 </div>
               </div>
             );
           })}
         </div>
-
       </div>
     </div>
   );

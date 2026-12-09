@@ -2,35 +2,35 @@ import React, { useState } from 'react';
 
 const animalsAndMeatData = [
   // أولاً: الحيوانات واللحوم الأساسية
-  { id: 1, category: "الحيوانات واللحوم الأساسية", german: "das Rind", plural: "die Rinder", arabic: "البقر (البقرة)", img: "https://images.unsplash.com/photo-1546445317-29f4545e9d53?w=250&q=80" },
-  { id: 2, category: "الحيوانات واللحوم الأساسية", german: "das Rindfleisch", arabic: "لحم البقر", img: "https://images.unsplash.com/photo-1603048297172-c92544798d5a?w=250&q=80" },
+  { id: 1, category: "الحيوانات واللحوم الأساسية", german: "das Rind", plural: "die Rinder", arabic: "البقر (البقرة)", img:  process.env.PUBLIC_URL + "/12.jpg" },
+  { id: 2, category: "الحيوانات واللحوم الأساسية", german: "das Rindfleisch", arabic: "لحم البقر", img: "https://cdn.mafrservices.com/sys-master-root/h5e/ha8/30490083688478/439753_main.jpg" },
 
-  { id: 3, category: "الحيوانات واللحوم الأساسية", german: "das Kalb", plural: "die Kälber", arabic: "العجل", img: "https://images.unsplash.com/photo-1596733430284-f7437764b1a9?w=250&q=80" },
-  { id: 4, category: "الحيوانات واللحوم الأساسية", german: "das Kalbfleisch", arabic: "لحم العجل (البتلو)", img: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=250&q=80" },
+  { id: 3, category: "الحيوانات واللحوم الأساسية", german: "das Kalb", plural: "die Kälber", arabic: "العجل", img: "https://www.meatbarakah.com/cdn/shop/files/Cow.png?v=1783195819&width=990" },
+  { id: 4, category: "الحيوانات واللحوم الأساسية", german: "das Kalbfleisch", arabic: "لحم العجل (البتلو)", img: "https://cdn.salla.sa/DGWNy/hPpm3CoQFtXlMISuJu8URORGUPsZDZ1eS7zZNQj1.jpg" },
 
-  { id: 5, category: "الحيوانات واللحوم الأساسية", german: "das Schaf", plural: "die Schafe", arabic: "الخروف", img: "https://images.unsplash.com/photo-1484557985045-edf25e08da73?w=250&q=80" },
-  { id: 6, category: "الحيوانات واللحوم الأساسية", german: "das Hammelfleisch", arabic: "لحم الضأن / الخروف", img: "https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?w=250&q=80" },
+  { id: 5, category: "الحيوانات واللحوم الأساسية", german: "das Schaf", plural: "die Schafe", arabic: "الخروف", img: "https://marketplace.canva.com/MADBoQlFJX4/1/thumbnail_large-1/canva-sheep-isolated-on-white-MADBoQlFJX4.jpg" },
+  { id: 6, category: "الحيوانات واللحوم الأساسية", german: "das Hammelfleisch", arabic: "لحم الضأن / الخروف", img: "https://png.pngtree.com/png-clipart/20250518/original/pngtree-isolated-lamb-thigh-meat-png-image_21024413.png" },
 
-  { id: 7, category: "الحيوانات واللحوم الأساسية", german: "das Lamm", plural: "die Lämmer", arabic: "الحمل", img: "https://images.unsplash.com/photo-1524024973431-2ad916746881?w=250&q=80" },
-  { id: 8, category: "الحيوانات واللحوم الأساسية", german: "das Lammfleisch", arabic: "لحم الحمل", img: "https://images.unsplash.com/photo-1615937657715-bc7b4b7962c1?w=250&q=80" },
+  { id: 7, category: "الحيوانات واللحوم الأساسية", german: "das Lamm", plural: "die Lämmer", arabic: "الحمل", img: "https://marketplace.canva.com/z4yJU/MAHN9oz4yJU/1/tl/canva-baby-goat-on-transparent-background-MAHN9oz4yJU.png" },
+  { id: 8, category: "الحيوانات واللحوم الأساسية", german: "das Lammfleisch", arabic: "لحم الحمل", img: "https://png.pngtree.com/png-clipart/20250513/original/pngtree-raw-lamb-leg-fresh-cut-of-mutton-prime-meat-png-image_20958157.png" },
 
-  { id: 9, category: "الحيوانات واللحوم الأساسية", german: "das Reh", plural: "die Rehe", arabic: "الغزال", img: "https://images.unsplash.com/photo-1484406566174-9da000fda645?w=250&q=80" },
-  { id: 10, category: "الحيوانات واللحوم الأساسية", german: "das Wildfleisch", arabic: "لحم الغزال / الطرائد", img: "https://images.unsplash.com/photo-1544025162-d76694265947?w=250&q=80" },
+  { id: 9, category: "الحيوانات واللحوم الأساسية", german: "das Reh", plural: "die Rehe", arabic: "الغزال", img: "https://png.pngtree.com/png-clipart/20241231/original/pngtree-deer-png-image_18419164.png" },
+  { id: 10, category: "الحيوانات واللحوم الأساسية", german: "das Wildfleisch", arabic: "لحم الغزال / الطرائد", img: "https://png.pngtree.com/png-clipart/20250816/original/pngtree-venison-steak-isolated-on-white-background-cutout-png-image_21435135.png" },
 
-  { id: 11, category: "الحيوانات واللحوم الأساسية", german: "das Huhn", plural: "die Hühner", arabic: "الدجاجة", img: "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=250&q=80" },
-  { id: 12, category: "الحيوانات واللحوم الأساسية", german: "das Hühnerfleisch", arabic: "لحم الدجاج", img: "https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=250&q=80" },
+{ id: 11, category: "الحيوانات واللحوم الأساسية", german: "das Huhn", plural: "die Hühner", arabic: "الدجاج (عام / كطائر)", img: "https://png.pngtree.com/png-clipart/20240428/original/pngtree-chicken-hen-bird-poultry-animal-png-image_14965891.png" },
+{ id: 12, category: "الحيوانات واللحوم الأساسية", german: "das Hühnerfleisch", arabic: "لحم الدجاج (عام)", img: "https://cdn.mafrservices.com/pim-content/EGY/media/product/651856/1742982004/651856_main.jpg" },
 
-  { id: 13, category: "الحيوانات واللحوم الأساسية", german: "das Hähnchen", plural: "die Hähnchen", arabic: "الدجاج (الصغير)", img: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=250&q=80" },
-  { id: 14, category: "الحيوانات واللحوم الأساسية", german: "das Hähnchenfleisch", arabic: "لحم الدجاج", img: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=250&q=80" },
+{ id: 13, category: "الحيوانات واللحوم الأساسية", german: "das Hähnchen", plural: "die Hähnchen", arabic: "فراخ / دجاج صغير (للأكل غالباً)", img: "https://static.srpcdigital.com/styles/1037xauto/public/2024-06/695167.jpeg.webp" },
+{ id: 14, category: "الحيوانات واللحوم الأساسية", german: "das Hähnchenfleisch", arabic: "لحم الفراخ (شائع في الطبخ)", img: "https://png.pngtree.com/png-clipart/20240325/original/pngtree-chicken-meat-isolated-on-white-png-image_14681363.png" },
 
-  { id: 15, category: "الحيوانات واللحوم الأساسية", german: "die Pute", plural: "die Puten", arabic: "الديك الرومي", img: "https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?w=250&q=80" },
-  { id: 16, category: "الحيوانات واللحوم الأساسية", german: "das Putenfleisch", arabic: "لحم الديك الرومي", img: "https://images.unsplash.com/photo-1615937691194-97dbd3f3dc29?w=250&q=80" },
+  { id: 15, category: "الحيوانات واللحوم الأساسية", german: "die Pute", plural: "die Puten", arabic: "الديك الرومي", img: "https://static.wikia.nocookie.net/animals/images/b/b3/Turkey.png/revision/latest?cb=20160421132729&path-prefix=ar" },
+  { id: 16, category: "الحيوانات واللحوم الأساسية", german: "das Putenfleisch", arabic: "لحم الديك الرومي", img: "https://elmarada.org/wp-content/uploads/2020/10/2015_9_8_15_43_37_182.jpg" },
 
-  { id: 17, category: "الحيوانات واللحوم الأساسية", german: "die Ente", plural: "die Enten", arabic: "البط", img: "https://images.unsplash.com/photo-1459682687441-7761439a709d?w=250&q=80" },
-  { id: 18, category: "الحيوانات واللحوم الأساسية", german: "das Entenfleisch", arabic: "لحم البط", img: "https://images.unsplash.com/photo-1580554530778-ca36943938b2?w=250&q=80" },
+  { id: 17, category: "الحيوانات واللحوم الأساسية", german: "die Ente", plural: "die Enten", arabic: "البط", img: "https://png.pngtree.com/png-clipart/20240418/original/pngtree-male-mallard-duck-chatting-water-on-transparent-background-png-image_14882241.png" },
+  { id: 18, category: "الحيوانات واللحوم الأساسية", german: "das Entenfleisch", arabic: "لحم البط", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLwVkJm9TNoYAuqMijPsJINq8YlLL_tDm-gBfLvZaSeQ&s=10" },
 
-  { id: 19, category: "الحيوانات واللحوم الأساسية", german: "die Gans", plural: "die Gänse", arabic: "الأوز", img: "https://images.unsplash.com/photo-1555852095-64e7428df0fa?w=250&q=80" },
-  { id: 20, category: "الحيوانات واللحوم الأساسية", german: "das Gänsefleisch", arabic: "لحم الأوز", img: "https://images.unsplash.com/photo-1606728035253-49e8a23146de?w=250&q=80" },
+  { id: 19, category: "الحيوانات واللحوم الأساسية", german: "die Gans", plural: "die Gänse", arabic: "الأوز", img: "https://png.pngtree.com/png-clipart/20250507/original/pngtree-a-realistic-plush-style-white-goose-with-curved-neck-detailed-feathers-png-image_20941107.png" },
+  { id: 20, category: "الحيوانات واللحوم الأساسية", german: "das Gänsefleisch", arabic: "لحم الأوز", img: "https://cdn.mafrservices.com/pim-content/EGY/media/product/672805/1771837200/672805_1.jpg" },
 
   { id: 21, category: "الحيوانات واللحوم الأساسية", german: "das Kaninchen", plural: "die Kaninchen", arabic: "الأرنب", img: "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=250&q=80" },
   { id: 22, category: "الحيوانات واللحوم الأساسية", german: "das Kaninchenfleisch", arabic: "لحم الأرانب", img: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=250&q=80" },

@@ -6,12 +6,12 @@ const produceData = [
   { id: 1, name: "der Apfel", pluralWord: "Äpfel", ar: "تفاحة", cat: "fruit", article: "der", img: "https://www.elsupplier.com/_next/image?url=https%3A%2F%2Fportal.elsupplier.com%2Fbackend%2Fpublic%2Fstorage%2Fproducts%2F1580298068.jpeg&w=640&q=50" },
   { id: 2, name: "der Pfirsich", pluralWord: "Pfirsiche", ar: "خوخ", cat: "fruit", article: "der", img: "https://cdn.salla.sa/AzeKdY/acc638ca-7583-4e0f-a721-40fd7a179456-1000x1000-m0h5mDrB5EACmjTOHWVqgVHDoG3RFyV6rSDcTmS6.jpg" },
   { id: 3, name: "der Granatapfel", pluralWord: "Granatäpfel", ar: "رمان", cat: "fruit", article: "der", img: "https://png.pngtree.com/background/20250120/original/pngtree-ripe-pomegranate-fruit-fresh-picture-image_15405041.jpg" },
-  { id: 5, name: "der Saft", pluralWord: "Säfte", ar: "عصير", cat: "fruit", article: "der", img: "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=300&auto=format&fit=crop&q=80" },
+  { id: 5, name: "der Saft", pluralWord: "Säfte", ar: "عصير", cat: "fruit", article: "der", img: "https://png.pngtree.com/png-vector/20260428/ourmid/pngtree-refreshing-layered-strawberry-and-mango-smoothie-with-mint-straw-png-image_19193056.webp" },
   { id: 6, name: "der Feigenkaktus", pluralWord: "Feigenkakteen", ar: "تين شوكي", cat: "fruit", article: "der", img: "https://cdn.mafrservices.com/sys-master-root/h35/h8a/11007951405086/438496_main.jpg" },
   { id: 7, name: "der Kaki", pluralWord: "Kakis", ar: "كاكا", cat: "fruit", article: "der", img: "https://alarabkitchen.com/wp-content/uploads/2024/10/%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D9%83%D8%A7%D9%83%D8%A7-%D9%81%D9%8A-%D8%AE%D9%81%D8%B6-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%85-%D9%88%D8%AA%D9%82%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%A8.jpg" },
 
   // Das (محايد)
-  { id: 8, name: "das Obst", pluralWord: "", ar: "فاكهة", cat: "fruit", article: "das", img: "https://vid.alarabiya.net/images/2023/08/27/5504f7c7-8899-4b09-920d-22d4d43d7c3d/5504f7c7-8899-4b09-920d-22d4d43d7c3d_16x9_1200x676.jpg?width=801" },
+  { id: 8, name: "das Obst", pluralWord: "", ar: "فاكهة", cat: "fruit", article: "das", img: "https://i.ebayimg.com/images/g/hdUAAOSwZWVm7yhO/s-l960.webp" },
 
   // Die (مؤنث)
   { id: 9, name: "die Banane", pluralWord: "Bananen", ar: "موزة", cat: "fruit", article: "die", img: "https://q8eg.com/wp-content/uploads/2022/08/20246.imgcache.jpg" },
@@ -62,7 +62,7 @@ const produceData = [
   { id: 44, name: "der Fenchel", pluralWord: "Fenchel", ar: "شبت / شمر", cat: "veg", article: "der", img: "https://png.pngtree.com/png-clipart/20250415/original/pngtree-fresh-dill-herb-bundle-for-culinary-creativity-png-image_20753374.png" },
 
   // Das (محايد)
-  { id: 45, name: "das Gemüse", pluralWord: "", ar: "خضروات مشكلة", cat: "veg", article: "das", img: "https://reef-misr.com/wp-content/uploads/2024/12/mixed1.jpg" },
+  { id: 45, name: "das Gemüse", pluralWord: "", ar: "خضروات مشكلة", cat: "veg", article: "das", img: "https://agri.ahram.org.eg/Media/News/2025/8/27/19_2025-638918885285549714-554.jpg" },
   { id: 46, name: "das Radieschen", pluralWord: "Radieschen", ar: "فجل أحمر", cat: "veg", article: "das", img: "https://media.zid.store/a44a5136-8837-49cc-b57e-bca87eaa69ed/11194c5a-b2ec-44dd-91a2-b9cd1420231a.webp" },
   { id: 47, name: "das Kraut", pluralWord: "Kräuter", ar: "ملفوف / كرنب", cat: "veg", article: "das", img: "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/f0fb95dd-58f1-482f-ad0b-a0ccf6e380f4.png" },
   { id: 48, name: "das Basilikum", pluralWord: "", ar: "ريحان", cat: "veg", article: "das", img: "https://cdn.mafrservices.com/sys-master-root/hc5/h66/16764254552094/365352_main.jpg" },
@@ -83,7 +83,7 @@ const produceData = [
   { id: 61, name: "die Erbse", pluralWord: "Erbsen", ar: "بسلة / بازلاء", cat: "veg", article: "die", img: "https://images.ninelife.io/products/HAB0DKV8DS2D/1_6116OTpHtKL_desktop.webp" },
   { id: 62, name: "die Bohne", pluralWord: "Bohnen", ar: "فاصوليا", cat: "veg", article: "die", img: "https://i.ebayimg.com/images/g/RlgAAeSwWtdqNOUg/s-l1600.webp" },
   { id: 63, name: "die Linse", pluralWord: "Linsen", ar: "عدس", cat: "veg", article: "die", img: "https://www.justfood.tv/UserFiles/orange80016012024.jpg" },
-  { id: 64, name: "die Okra", pluralWord: "Okras", ar: "بامية", cat: "veg", article: "die", img:  process.env.PUBLIC_URL + "/13.jpg" },
+  { id: 64, name: "die Okra", pluralWord: "Okras", ar: "بامية", cat: "veg", article: "die", img:  process.env.PUBLIC_URL + "/German/13.jpg" },
   { id: 65, name: "die Malve", pluralWord: "Malven", ar: "ملوخية", cat: "veg", article: "die", img: "https://shopfreshway.com/wp-content/uploads/2020/05/MULOKHIA-BUNCH.jpg" },
   { id: 66, name: "die Auberginen", pluralWord: "Auberginen", ar: "بتنجان / باذنجان", cat: "veg", article: "die", img: "https://kumquaty.com/public/uploads/all/6sjUgfAB8mDOjn7KqDtrWWjBq9GKPynkzsN4KRhD.jpg" },
   { id: 67, name: "die Kichererbse", pluralWord: "Kichererbsen", ar: "حمص", cat: "veg", article: "die", img: "https://i.ebayimg.com/images/g/6zcAAOSwADxcBnJ9/s-l960.webp" },

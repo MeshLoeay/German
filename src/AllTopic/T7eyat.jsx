@@ -12,12 +12,12 @@ const expressionsData = [
 
   // القسم الثاني: الوداع والرحيل
   { id: 7, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Tschüss', pronunciation: 'تشوس', arabic: 'سلام (وداعاً)' },
-  { id: 8, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Auf Wiedersehen', pronunciation: 'أوف فيدرزيهن', arabic: 'إلى اللقاء' },
+  { id: 8, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Auf Wiedersehen', pronunciation: 'آوف فيدرزيهن', arabic: 'إلى اللقاء' },
   { id: 9, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis bald', pronunciation: 'بيس بالد', arabic: 'اراك قريبا' },
   { id: 10, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis morgen', pronunciation: 'بيس مورغن', arabic: 'اراك غدا' },
-  { id: 11, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis später', pronunciation: 'بيس شبيلتر', arabic: 'اراك لاحقا' },
-  { id: 12, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Schönen Tag noch', pronunciation: 'شينن تاغ نوخ', arabic: 'أتمنى لك بقية يوم سعيد' },
-  { id: 13, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Schönes Wochenende', pronunciation: 'شينس فوخنإنده', arabic: 'عطلة نهاية أسبوع سعيدة' },
+  { id: 11, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Bis später', pronunciation: 'بيس شبِيتَر', arabic: 'اراك لاحقا' },
+  { id: 12, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Schönen Tag noch', pronunciation: 'شُونِن تاغ نوخ', arabic: 'أتمنى لك بقية يوم سعيد' },
+  { id: 13, categoryNum: 2, categoryTitle: 'الوداع ونهاية اللقاء', german: 'Schönes Wochenende', pronunciation: 'شُونِس فوخن إنده', arabic: 'عطلة نهاية أسبوع سعيدة' },
 
   // القسم الثالث: التعارف والأسئلة الشخصية
   { id: 14, categoryNum: 3, categoryTitle: 'التعارف والأسئلة الشخصية', german: 'Wie geht\'s?', pronunciation: 'في غيتس', arabic: 'كيف حالك؟' },
@@ -47,12 +47,12 @@ const expressionsData = [
   { id: 34, categoryNum: 5, categoryTitle: 'الموافقة، الرفض والاعتذار', german: 'Es tut mir leid', pronunciation: 'إس توت مير لايد', arabic: 'أنا آسف' },
 
   // القسم السادس: المساعدة والاستفسارات في الشارع
-  { id: 35, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Sprichst du Arabisch?', pronunciation: 'شپريشتست دو أرابيش', arabic: 'هل تتكلم العربية؟' },
+  { id: 35, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Sprichst du Arabisch?', pronunciation: 'شپريشست دو أرابيش', arabic: 'هل تتكلم العربية؟' },
   { id: 36, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Ich verstehe nicht', pronunciation: 'إش فرشتيه نيشت', arabic: 'لا أفهم' },
   { id: 37, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Ich weiß nicht', pronunciation: 'إش فايس نيشت', arabic: 'لا أعرف' },
   { id: 38, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Wie bitte?', pronunciation: 'في بته', arabic: 'عفواً؟ (ماذا قلت؟)' },
   { id: 39, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Können Sie mir helfen?', pronunciation: 'كيونن زي مير هيلفن', arabic: 'هل يمكنك مساعدتي؟' },
-  { id: 40, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Wo ist die Toilette?', pronunciation: 'فو إست دي تواليتها', arabic: 'أين الحمام؟' },
+  { id: 40, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Wo ist die Toilette?', pronunciation: 'فو إست دي تواليته', arabic: 'أين الحمام؟' },
   { id: 41, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Wie viel kostet das?', pronunciation: 'في فيل كوستت داس', arabic: 'كم الثمن؟' },
   { id: 42, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Langsam, bitte', pronunciation: 'لانغسام بته', arabic: 'ببطء لو سمحت' },
   { id: 43, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Moment, bitte', pronunciation: 'مومنت بته', arabic: 'لحظة لو سمحت' },
@@ -60,7 +60,7 @@ const expressionsData = [
   { id: 45, categoryNum: 6, categoryTitle: 'المساعدة والاستفسارات', german: 'Darf ich?', pronunciation: 'دارف إش', arabic: 'هل لي بـ...؟ / هل تسمح لي؟' },
 
   // القسم السابع: التعبيرات والمشاعر اليومية
-  { id: 46, categoryNum: 7, categoryTitle: 'التعبيرات والمشاعر اليومية', german: 'Ich liebe dich', pronunciation: 'إش ليبى ديش', arabic: 'أحبك' },
+  { id: 46, categoryNum: 7, categoryTitle: 'التعبيرات والمشاعر اليومية', german: 'Ich liebe dich', pronunciation: 'إش ليبه ديش', arabic: 'أحبك' },
   { id: 47, categoryNum: 7, categoryTitle: 'التعبيرات والمشاعر اليومية', german: 'Ich bin müde', pronunciation: 'إش بين ميوده', arabic: 'أنا متعب' },
   { id: 48, categoryNum: 7, categoryTitle: 'التعبيرات والمشاعر اليومية', german: 'Ich habe Hunger', pronunciation: 'إش هابه هونغر', arabic: 'أنا جائع' },
   { id: 49, categoryNum: 7, categoryTitle: 'التعبيرات والمشاعر اليومية', german: 'Gesundheit', pronunciation: 'غزوندهايت', arabic: 'يرحمك الله (بعد العطسة)' },
@@ -73,9 +73,9 @@ const expressionsData = [
   { id: 54, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Prost', pronunciation: 'بروست', arabic: 'في صحتك' },
   { id: 55, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Alles Gute!', pronunciation: 'أليس غوته', arabic: 'كل التوفيق / كل عام وأنت بخير' },
   { id: 56, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Herzlichen Glückwunsch', pronunciation: 'هيرتسليشن غليوكفونش', arabic: 'تهانينا الحارة / مبروك' },
-  { id: 57, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Frohes neues Jahr', pronunciation: 'فروهس نوييس يار', arabic: 'سنة جديدة سعيدة' },
-  { id: 58, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Schöne Ferien', pronunciation: 'شينه فيريين', arabic: 'إجازة سعيدة' },
-  { id: 59, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Schlaf gut', pronunciation: 'شلاف غوت', arabic: 'نومأ هادئاً' },
+  { id: 57, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Frohes neues Jahr', pronunciation: 'فروهس نويس يار', arabic: 'سنة جديدة سعيدة' },
+  { id: 58, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Schöne Ferien', pronunciation: 'شونه فيرين', arabic: 'إجازة سعيدة' },
+  { id: 59, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Schlaf gut', pronunciation: 'شلاف غوت', arabic: 'نوماً هادئاً' },
   { id: 60, categoryNum: 8, categoryTitle: 'المناسبات والتهاني', german: 'Einsteigen, bitte', pronunciation: 'أينشتايغن بته', arabic: 'تفضلوا بالركوب' }
 ];
 

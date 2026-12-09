@@ -18,11 +18,11 @@ export default function AllTopic() {
       label: "❓ الضمائر وأدوات الاستفهام",
       isSpecial: true
     },
-    {
-      to: "/AllTopic/GermanVerbsApp",
-      label: "اهم الافعال و تصريفاتها",
-      isSpecial: true
-    },
+    // {
+    //   to: "/AllTopic/GermanVerbsApp",
+    //   label: "اهم الافعال و تصريفاتها",
+    //   isSpecial: true
+    // },
     {
       to: "/AllTopic/Family",
       label: "👨‍👩‍👧‍👦 العائلة",
@@ -38,11 +38,11 @@ export default function AllTopic() {
       label: "الاشكال",
       isSpecial: true
     },
-    {
-      to: "/AllTopic/Haus",
-      label: "المنزل و الاثاث",
-      isSpecial: true
-    },
+    // {
+    //   to: "/AllTopic/Haus",
+    //   label: "المنزل و الاثاث",
+    //   isSpecial: true
+    // },
     {
       to: "/AllTopic/TimeAndDatePage",
       label: "الوقت و التاريخ",
@@ -101,6 +101,11 @@ export default function AllTopic() {
     {
       to: "/AllTopic/ImportWords",
       label: "🔗 أهم كلمات وعبارات الربط",
+      isSpecial: true
+    },
+    {
+      to: "/AllTopic/EtgahWeWazn",
+      label: "الاتجاهات و الاوزان",
       isSpecial: true
     },
   ];

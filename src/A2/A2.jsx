@@ -2,14 +2,14 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import '../style.css';
 
-export default function A2() {
+export default function A1() {
   const a1Sections = [
     {
       title: "الأسئلة والتدريبات الأساسية",
       links: [
         {
-          to: "/A2/A2Sentences",
-          label: "🔥 أهم 150 جمله فى A1 - A2",
+          to: "/A2/SwrA2",
+          label: "❤️😘 ملخص المستوى A2 بالصور 😘❤️",
           isSpecial: true
         },
         // {

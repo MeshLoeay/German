@@ -41,12 +41,64 @@ import M5bozat from './M5bozat/M5bozat';
 import Talagaa from './Talagaa/Talagaa';
 import Matba5 from './Matba5/Matba5';
 import Tawapel from './Tawapel/Tawapel';
+import Hamam from './Hamam/Hamam';
+import Similar from './Similar/Similar';
+import Akkusativ from './Akkusativ/Akkusativ';
+import Dativ from './Dativ/Dativ';
+import GermanVerbsApp from './GermanVerbsApp/GermanVerbsApp';
 
 //
 import Gdwal from './Gdwal/Gdwal';
 
 //
 import Shahd from './Shahd/Shahd';
+
+//
+import SentencesFromLife from './SentencesFromLife/SentencesFromLife';
+// Imports
+import Sentences1 from './SentencesFromLife/Sentences1';
+import Sentences2 from './SentencesFromLife/Sentences2';
+import Sentences3 from './SentencesFromLife/Sentences3';
+import Sentences4 from './SentencesFromLife/Sentences4';
+import Sentences5 from './SentencesFromLife/Sentences5';
+import Sentences6 from './SentencesFromLife/Sentences6';
+import Sentences7 from './SentencesFromLife/Sentences7';
+import Sentences8 from './SentencesFromLife/Sentences8';
+import Sentences9 from './SentencesFromLife/Sentences9';
+import Sentences10 from './SentencesFromLife/Sentences10';
+import Sentences11 from './SentencesFromLife/Sentences11';
+import Sentences12 from './SentencesFromLife/Sentences12';
+import Sentences13 from './SentencesFromLife/Sentences13';
+import Sentences14 from './SentencesFromLife/Sentences14';
+import Sentences15 from './SentencesFromLife/Sentences15';
+import Sentences16 from './SentencesFromLife/Sentences16';
+import Sentences17 from './SentencesFromLife/Sentences17';
+import Sentences18 from './SentencesFromLife/Sentences18';
+import Sentences19 from './SentencesFromLife/Sentences19';
+import Sentences20 from './SentencesFromLife/Sentences20';
+import Sentences21 from './SentencesFromLife/Sentences21';
+import Sentences22 from './SentencesFromLife/Sentences22';
+import Sentences23 from './SentencesFromLife/Sentences23';
+import Sentences24 from './SentencesFromLife/Sentences24';
+
+//
+import DerWords from './DerWords/DerWords';
+import DasWords from './DasWords/DasWords';
+import DieWords from './DieWords/DieWords';
+
+
+
+//
+import WFragen from './WFragen/WFragen';
+
+import WohinInDen from './WFragen/WohinInDen';
+import WohinIns from './WFragen/WohinIns';
+import WohinInDie from './WFragen/WohinInDie';
+import WohinOufDen from './WFragen/WohinOufDen';
+import WohinNach from './WFragen/WohinNach';
+import WohinIn from './WFragen/WohinIn';
+import WohinZu from './WFragen/WohinZu';
+
 
 
 //
@@ -57,7 +109,7 @@ import Dameer from './AllTopic/Dameer';
 import T7eyat from './AllTopic/T7eyat';
 import NumbersAndMath from './AllTopic/NumbersAndMath';
 import CityAndTransport from './AllTopic/CityAndTransport';
-import GermanVerbsApp from './AllTopic/GermanVerbsApp';
+// import GermanVerbsApp from './GermanVerbsApp/GermanVerbsApp';
 import Jops from './AllTopic/Jops';
 import Abrag from './AllTopic/Abrag';
 import Logat from './AllTopic/Logat';
@@ -66,29 +118,56 @@ import TravelPage from './AllTopic/TravelPage';
 import SchoolAndEducationPage from './AllTopic/SchoolAndEducationPage';
 import EssenUndWasser from './AllTopic/EssenUndWasser';
 import Shapes from './AllTopic/Shapes';
-import Haus from './AllTopic/Haus';
 import BodyAndHelthy from './AllTopic/BodyAndHelthy';
 import Clothes from './AllTopic/Clothes';
 import Weather from './AllTopic/Weather';
 import Internet from './AllTopic/Internet';
+import EtgahWeWazn from './AllTopic/EtgahWeWazn';
+
+//
+import NewTopic1 from './NewTopic1/NewTopic1';
+import Haus from './NewTopic1/Haus';
+import HausQuestion from './NewTopic1/HausQuestion';
+
 //
 import './style.css';
 import './style2.css';
 
 // Start A1
 import A1 from './A1/A1';
+import SwrA1 from './A1/SwrA1';
+import SwrVerpA1 from './A1/SwrVerpA1';
 import A1GermanQuestions from './A1/A1GermanQuestions';
 import A1Sentences from './A1/A1Sentences';
 import A1Story from './A1/A1Story';
 // End A1
 
 // Start A2
-// import A2 from './A2/A2';
-// import A2Sentences from './A2/A2Sentences';
+import A2 from './A2/A2';
+import SwrA2 from './A2/SwrA2';
 // End A2
+
+// Start B1
+import B1 from './B1/B1';
+import SwrB1 from './B1/SwrB1';
+// End B1
+
+// Start B2
+import B2 from './B2/B2';
+import SwrB2 from './B2/SwrB2';
+// End B2
+
+// Start C1
+import C1 from './C1/C1';
+import SwrC1 from './C1/SwrC1';
+// End C1
 
 // Start Aus
 import GermanJobsTable from './Aus/GermanJobsTable';
+// End Aus
+
+// Start Aus
+import LoveLife from './LoveLife/LoveLife';
 // End Aus
 
 // Start Tamreed
@@ -510,6 +589,24 @@ function App() {
               width: '90%', maxWidth: '540px', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center'
             }}>
               <nav className="nav-links-container" style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <Link
+                  to="/LoveLife"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(246, 246, 246, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                    marginBottom:"30px"
+                  }}
+                >
+                  🤍 لعبه احسب عمرك 🤍
+                </Link>
                 {[
                   { to: "/alphabet", label: "الحروف" },
                   { to: "/colors", label: "الألوان" },
@@ -521,10 +618,11 @@ function App() {
                   { to: "/FruitAndVegetables", label: "الفاكهه و الخضراوات" },
                   { to: "/Matba5", label: "المطبخ" },
                   // { to: "/Tawapel", label: "البهارات و التوابل و السوائل" },
-                  // { to: "/Talagaa", label: "دلع كرشك - التلاجه" },
-                  // { to: "/M5bozat", label: "المخبوزات" },
+                  { to: "/Talagaa", label: "دلع كرشك - التلاجه" },
+                  { to: "/M5bozat", label: "المخبوزات" },
                   // { to: "/TypeOfMeat", label: "انواع اللحوم" },
                   { to: "/TypeOfFish", label: "انواع الاسماك" },
+                  { to: "/Hamam", label: "الحمام و مستلزماته" },
                   { to: "/Country", label: 'أسماء الدول' },
                   { to: "/Uhr", label: 'الساعه' },
                   { to: "/Music", label: 'التعلم بالاغانى' },
@@ -534,7 +632,159 @@ function App() {
                     {item.label}
                   </Link>
                 ))}
-
+                 <Link
+                  to="/GermanVerbsApp"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  أهم الافعال و تصريفاتها
+                </Link>
+                 <Link
+                  to="/Similar"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  كلمه واحده و المعنى مختلف
+                </Link>
+                 <Link
+                  to="/WFragen"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  W - Fragen
+                </Link>
+                 <Link
+                  to="/DerWords"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  كلمات - جمل <span style={{color:" rgb(0, 213, 255)",}}>Der</span>
+                </Link>
+                 <Link
+                  to="/DasWords"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  كلمات - جمل <span style={{color:" rgb(77, 255, 0)",}}>Das</span>
+                </Link>
+                 <Link
+                  to="/DieWords"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  كلمات - جمل <span style={{color:" rgb(255, 0, 157)",}}>Die</span>
+                </Link>
+                 <Link
+                  to="/Akkusativ"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  كل ما يخص <span style={{color:" rgb(255, 208, 0)",}}>Akkusativ</span>
+                </Link>
+                 <Link
+                  to="/Dativ"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  كل ما يخص <span style={{color:" rgb(255, 115, 0)",}}>Dativ</span>
+                </Link>
+                <Link
+                  to="/SentencesFromLife"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: 'rgba(239, 68, 228, 0.8)',
+                    color: '#ffffff',
+                    borderColor: 'rgba(239, 68, 228, 0.8)',
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgba(239, 68, 228, 0.8)  , 0 0 25px rgba(246, 246, 246, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate'
+                  }}
+                >
+                  تعبيرات من الحياه اليوميه - 24 موضوع
+                </Link>
                 <Link
                   to="/AllTopic"
                   className="nav-link-item glowing-red-btn"
@@ -550,12 +800,29 @@ function App() {
                     animation: 'glowAnimation 1.5s infinite alternate'
                   }}
                 >
-                  بنك الكلمات - 20 موضوع
+                  بنك الكلمات - 19 موضوع
+                </Link>
+                <Link
+                  to="/NewTopic1"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: '#ff8000',
+                    color: '#ffffff',
+                    borderColor: '#ff8000',
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgba(255, 140, 0, 0.8), 0 0 25px rgba(246, 246, 246, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate'
+                  }}
+                >
+                  بنك المواضيع 1 : كلمات - جمل - أسئله
                 </Link>
 
                 {[
                   { to: "/lektion3", label: "الأسئلة التعريفية (Vorstellung)" },
-                  { to: "/life-sentences", label: "الجمل الحياتية" },
+                  // { to: "/life-sentences", label: "الجمل الحياتية" },
                   { to: "/grad4", label: "الصف الرابع الابتدائي" },
                   { to: "/grad5", label: "الصف الخامس الابتدائي" },
                   { to: "/grad6", label: "الصف السادس الابتدائي" },
@@ -692,7 +959,61 @@ function App() {
         <Route path="/Uhr" element={<Uhr />} />
         <Route path="/Music" element={<Music />} />
         <Route path="/Gdwal" element={<Gdwal />} />
+        <Route path="/Hamam" element={<Hamam />} />
+        <Route path="/Similar" element={<Similar />} />
+        <Route path="/Akkusativ" element={<Akkusativ />} />
+        <Route path="/Dativ" element={<Dativ />} />
+        <Route path="/GermanVerbsApp" element={<GermanVerbsApp />} />
 
+        {/*  */}
+        <Route path="/SentencesFromLife" element={<SentencesFromLife />} />
+<Route path="/SentencesFromLife/Sentences1" element={<Sentences1 />} />
+<Route path="/SentencesFromLife/Sentences2" element={<Sentences2 />} />
+<Route path="/SentencesFromLife/Sentences3" element={<Sentences3 />} />
+<Route path="/SentencesFromLife/Sentences4" element={<Sentences4 />} />
+<Route path="/SentencesFromLife/Sentences5" element={<Sentences5 />} />
+<Route path="/SentencesFromLife/Sentences6" element={<Sentences6 />} />
+<Route path="/SentencesFromLife/Sentences7" element={<Sentences7 />} />
+<Route path="/SentencesFromLife/Sentences8" element={<Sentences8 />} />
+<Route path="/SentencesFromLife/Sentences9" element={<Sentences9 />} />
+<Route path="/SentencesFromLife/Sentences10" element={<Sentences10 />} />
+<Route path="/SentencesFromLife/Sentences11" element={<Sentences11 />} />
+<Route path="/SentencesFromLife/Sentences12" element={<Sentences12 />} />
+<Route path="/SentencesFromLife/Sentences13" element={<Sentences13 />} />
+<Route path="/SentencesFromLife/Sentences14" element={<Sentences14 />} />
+<Route path="/SentencesFromLife/Sentences15" element={<Sentences15 />} />
+<Route path="/SentencesFromLife/Sentences16" element={<Sentences16 />} />
+<Route path="/SentencesFromLife/Sentences17" element={<Sentences17 />} />
+<Route path="/SentencesFromLife/Sentences18" element={<Sentences18 />} />
+<Route path="/SentencesFromLife/Sentences19" element={<Sentences19 />} />
+<Route path="/SentencesFromLife/Sentences20" element={<Sentences20 />} />
+<Route path="/SentencesFromLife/Sentences21" element={<Sentences21 />} />
+<Route path="/SentencesFromLife/Sentences22" element={<Sentences22 />} />
+<Route path="/SentencesFromLife/Sentences23" element={<Sentences23 />} />
+<Route path="/SentencesFromLife/Sentences24" element={<Sentences24 />} />
+
+{/*  */}
+<Route path="/DerWords" element={<DerWords />} />
+<Route path="/DasWords" element={<DasWords />} />
+<Route path="/DieWords" element={<DieWords />} />
+
+
+{/*  */}
+<Route path="/Wfragen" element={<WFragen />} />
+
+<Route path="/WFragen/WohinInDen" element={<WohinInDen />} />
+<Route path="/WFragen/WohinIns" element={<WohinIns />} />
+<Route path="/WFragen/WohinInDie" element={<WohinInDie />} />
+<Route path="/WFragen/WohinOufDen" element={<WohinOufDen />} />
+<Route path="/WFragen/WohinNach" element={<WohinNach />} />
+<Route path="/WFragen/WohinIn" element={<WohinIn />} />
+<Route path="/WFragen/WohinZu" element={<WohinZu />} />
+
+
+{/*  */}
+        <Route path="/LoveLife" element={<LoveLife />} />
+
+        {/*  */}
         <Route path="/AllTopic" element={<AllTopic />} />
         <Route path="/AllTopic/ImportWords" element={<ImportWords />} />
         <Route path="/AllTopic/Family" element={<Family />} />
@@ -709,11 +1030,19 @@ function App() {
         <Route path="/AllTopic/SchoolAndEducationPage" element={<SchoolAndEducationPage />} />
         <Route path="/AllTopic/EssenUndWasser" element={<EssenUndWasser />} />
         <Route path="/AllTopic/Shapes" element={<Shapes />} />
-        <Route path="/AllTopic/Haus" element={<Haus />} />
         <Route path="/AllTopic/BodyAndHelthy" element={<BodyAndHelthy />} />
         <Route path="/AllTopic/Clothes" element={<Clothes />} />
         <Route path="/AllTopic/Weather" element={<Weather />} />
         <Route path="/AllTopic/Internet" element={<Internet />} />
+        <Route path="/AllTopic/EtgahWeWazn" element={<EtgahWeWazn />} />
+
+
+        {/*  */}
+        <Route path="/NewTopic1" element={<NewTopic1 />} />
+        <Route path="/NewTopic1/Haus" element={<Haus />} />
+        <Route path="/NewTopic1/HausQuestion" element={<HausQuestion />} />
+
+
         <Route path="/Shahd" element={<Shahd />} />
         <Route path="/TypeOfMeat" element={<TypeOfMeat />} />
         <Route path="/TypeOfFish" element={<TypeOfFish />} />
@@ -747,12 +1076,25 @@ function App() {
         <Route path="/grad4/term2/Term2Lektion4" element={<Term2Lektion4 />} />
 
         <Route path="/A1" element={<A1 />} />
+        <Route path="/A1/SwrA1" element={<SwrA1 />} />
+        <Route path="/A1/SwrVerpA1" element={<SwrVerpA1 />} />
         <Route path="/A1/A1GermanQuestions" element={<A1GermanQuestions />} />
         <Route path="/A1/A1Sentences" element={<A1Sentences />} />
         <Route path="/A1/A1Story" element={<A1Story />} />
 
-        {/* <Route path="/A2" element={<A2 />} /> */}
-        {/* <Route path="/A2/A2Sentences" element={<A2Sentences />} /> */}
+
+        <Route path="/A2" element={<A2 />} />
+        <Route path="/A2/SwrA2" element={<SwrA2 />} />
+
+        <Route path="/B1" element={<B1 />} />
+        <Route path="/B1/SwrB1" element={<SwrB1 />} />
+
+        <Route path="/B2" element={<B2 />} />
+        <Route path="/B2/SwrB2" element={<SwrB2 />} />
+
+        <Route path="/C1" element={<C1 />} />
+        <Route path="/C1/SwrC1" element={<SwrC1 />} />
+
 
         <Route path="/Aus/GermanJobsTable" element={<GermanJobsTable />} />
 

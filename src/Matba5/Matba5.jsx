@@ -466,7 +466,7 @@ export default function KitchenToolsPage() {
         <div className="header-banner">
           <div className="banner-img-wrapper">
             <img
-              src="https://png.pngtree.com/png-vector/20240510/ourlarge/pngtree-cute-cartoon-queen-stock-photo-png-image_12381691.png"
+              src={process.env.PUBLIC_URL + "/13.png"}
               alt="Kitchen Banner"
               className="banner-img"
             />
