@@ -939,10 +939,66 @@ const familyConversationsData = [
       { german: 'Ich liebe meine Familie.', arabic: 'أنا أحب عائلتي.' }
     ]
   },
-
-  // ================= ثانيًا: الجزء الذي أرسلته (أصبح id من 86 إلى 126) =================
+// ================= الجديد أولًا من id: 86 =================
   {
     id: 86,
+    titleAr: 'السيارة عطلانة',
+    titleDe: 'Das Auto ist kaputt',
+    lines: [
+      { german: 'Das Auto ist kaputt!', arabic: 'السيارة عطلانة!' },
+      { german: 'Was ist passiert?', arabic: 'ماذا حدث؟' },
+      { german: 'Es springt nicht an.', arabic: 'لا تدور (لا تشتغل).' },
+      { german: 'Wir rufen lieber einen Mechaniker.', arabic: 'الأفضل أن نتصل بميكانيكي.' }
+    ]
+  },
+  {
+    id: 87,
+    titleAr: 'البنزين قرب يخلص',
+    titleDe: 'Fast kein Benzin mehr',
+    lines: [
+      { german: 'Der Tank ist fast leer.', arabic: 'البنزين قرب يخلص.' },
+      { german: 'Wir müssen gleich tanken.', arabic: 'يجب أن نفوّل الآن.' },
+      { german: 'Gibt es hier eine Tankstelle?', arabic: 'هل توجد محطة بنزين هنا؟' },
+      { german: 'Ja, gleich um die Ecke.', arabic: 'نعم، على الناصية مباشرة.' }
+    ]
+  },
+  {
+    id: 88,
+    titleAr: 'الزحمة في الطريق',
+    titleDe: 'Stau auf der Straße',
+    lines: [
+      { german: 'Hier ist total viel Stau!', arabic: 'الطريق زحمة جدًا هنا!' },
+      { german: 'Wann kommen wir an?', arabic: 'متى سنصل؟' },
+      { german: 'Vielleicht in zwanzig Minuten.', arabic: 'ربما خلال عشرين دقيقة.' },
+      { german: 'Kein Stress, wir haben Zeit.', arabic: 'لا تقلق، معنا وقت.' }
+    ]
+  },
+  {
+    id: 89,
+    titleAr: 'فتح الباب بالراحة',
+    titleDe: 'Tür vorsichtig öffnen',
+    lines: [
+      { german: 'Mach die Tür bitte vorsichtig auf.', arabic: 'افتح الباب بحذر من فضلك.' },
+      { german: 'Warum denn?', arabic: 'لماذا إذًا؟' },
+      { german: 'Hier kommt gleich ein Fahrrad.', arabic: 'هناك دراجة قادمة الآن.' },
+      { german: 'Gut, dass du es gesagt hast.', arabic: 'كويس أنك نبهتني.' }
+    ]
+  },
+  {
+    id: 90,
+    titleAr: 'أين حزام الأمان؟',
+    titleDe: 'Der Sicherheitsgurt',
+    lines: [
+      { german: 'Hast du dich schon angeschnallt?', arabic: 'هل ربطت حزام الأمان؟' },
+      { german: 'Ja, gleich gemacht.', arabic: 'نعم، ربطته حالًا.' },
+      { german: 'Super, jetzt können wir fahren.', arabic: 'ممتاز، الآن يمكننا التحرك.' },
+      { german: 'Los geht’s!', arabic: 'يلا بينا!' }
+    ]
+  },
+
+  // ================= ثانيًا: الجزء الذي أرسلته بالترتيب من id: 91 إلى 131 =================
+  {
+    id: 91,
     titleAr: 'أفراد أسرتي',
     titleDe: 'Meine Familie',
     lines: [
@@ -953,7 +1009,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 87,
+    id: 92,
     titleAr: 'الأم',
     titleDe: 'Die Mutter',
     lines: [
@@ -964,7 +1020,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 88,
+    id: 93,
     titleAr: 'الأب',
     titleDe: 'Der Vater',
     lines: [
@@ -975,7 +1031,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 89,
+    id: 94,
     titleAr: 'الوالدان',
     titleDe: 'Die Eltern',
     lines: [
@@ -986,7 +1042,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 90,
+    id: 95,
     titleAr: 'الأخ',
     titleDe: 'Der Bruder',
     lines: [
@@ -997,7 +1053,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 91,
+    id: 96,
     titleAr: 'الأخت',
     titleDe: 'Die Schwester',
     lines: [
@@ -1008,7 +1064,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 92,
+    id: 97,
     titleAr: 'الابن الوحيد',
     titleDe: 'Einzelkind',
     lines: [
@@ -1019,7 +1075,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 93,
+    id: 98,
     titleAr: 'الجدّان',
     titleDe: 'Die Großeltern',
     lines: [
@@ -1030,7 +1086,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 94,
+    id: 99,
     titleAr: 'الجدة',
     titleDe: 'Die Oma',
     lines: [
@@ -1041,7 +1097,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 95,
+    id: 100,
     titleAr: 'الجد',
     titleDe: 'Der Opa',
     lines: [
@@ -1052,7 +1108,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 96,
+    id: 101,
     titleAr: 'العم والعمة',
     titleDe: 'Onkel und Tante',
     lines: [
@@ -1063,7 +1119,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 97,
+    id: 102,
     titleAr: 'ابن العم',
     titleDe: 'Cousin',
     lines: [
@@ -1074,7 +1130,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 98,
+    id: 103,
     titleAr: 'الابن',
     titleDe: 'Der Sohn',
     lines: [
@@ -1085,7 +1141,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 99,
+    id: 104,
     titleAr: 'الابنة',
     titleDe: 'Die Tochter',
     lines: [
@@ -1096,7 +1152,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 100,
+    id: 105,
     titleAr: 'الرضيع',
     titleDe: 'Das Baby',
     lines: [
@@ -1107,7 +1163,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 101,
+    id: 106,
     titleAr: 'الزوج',
     titleDe: 'Ehemann',
     lines: [
@@ -1118,7 +1174,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 102,
+    id: 107,
     titleAr: 'الزوجة',
     titleDe: 'Ehefrau',
     lines: [
@@ -1129,7 +1185,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 103,
+    id: 108,
     titleAr: 'مخطوبة',
     titleDe: 'Verlobt',
     lines: [
@@ -1140,7 +1196,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 104,
+    id: 109,
     titleAr: 'الزفاف',
     titleDe: 'Hochzeit',
     lines: [
@@ -1151,7 +1207,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 105,
+    id: 110,
     titleAr: 'شجار الإخوة',
     titleDe: 'Geschwister streiten',
     lines: [
@@ -1162,7 +1218,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 106,
+    id: 111,
     titleAr: 'صورة العائلة',
     titleDe: 'Familienfoto',
     lines: [
@@ -1173,7 +1229,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 107,
+    id: 112,
     titleAr: 'وجبة العائلة',
     titleDe: 'Familienessen',
     lines: [
@@ -1184,7 +1240,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 108,
+    id: 113,
     titleAr: 'من يطبخ؟',
     titleDe: 'Wer kocht?',
     lines: [
@@ -1195,7 +1251,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 109,
+    id: 114,
     titleAr: 'تجهيز المائدة',
     titleDe: 'Tisch decken',
     lines: [
@@ -1206,7 +1262,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 110,
+    id: 115,
     titleAr: 'سهرة العائلة',
     titleDe: 'Familienabend',
     lines: [
@@ -1217,7 +1273,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 111,
+    id: 116,
     titleAr: 'الضيوف',
     titleDe: 'Gäste',
     lines: [
@@ -1228,7 +1284,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 112,
+    id: 117,
     titleAr: 'هدية الضيافة',
     titleDe: 'Gastgeschenk',
     lines: [
@@ -1239,7 +1295,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 113,
+    id: 118,
     titleAr: 'المبيت',
     titleDe: 'Übernachten',
     lines: [
@@ -1250,7 +1306,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 114,
+    id: 119,
     titleAr: 'حفل عيد الميلاد',
     titleDe: 'Geburtstagsfeier',
     lines: [
@@ -1261,7 +1317,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 115,
+    id: 120,
     titleAr: 'هدية عيد الميلاد',
     titleDe: 'Geburtstagsgeschenk',
     lines: [
@@ -1272,7 +1328,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 116,
+    id: 121,
     titleAr: 'لعب الأطفال',
     titleDe: 'Kinder spielen',
     lines: [
@@ -1283,7 +1339,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 117,
+    id: 122,
     titleAr: 'الواجبات المنزلية',
     titleDe: 'Hausaufgaben',
     lines: [
@@ -1294,7 +1350,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 118,
+    id: 123,
     titleAr: 'قصة قبل النوم',
     titleDe: 'Gute-Nacht-Geschichte',
     lines: [
@@ -1305,7 +1361,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 119,
+    id: 124,
     titleAr: 'إلى السرير',
     titleDe: 'Ins Bett',
     lines: [
@@ -1316,7 +1372,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 120,
+    id: 125,
     titleAr: 'صباح في المنزل',
     titleDe: 'Morgens im Haus',
     lines: [
@@ -1327,7 +1383,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 121,
+    id: 126,
     titleAr: 'حل الخلاف',
     titleDe: 'Streit schlichten',
     lines: [
@@ -1338,7 +1394,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 122,
+    id: 127,
     titleAr: 'المديح',
     titleDe: 'Lob',
     lines: [
@@ -1349,7 +1405,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 123,
+    id: 128,
     titleAr: 'مصروف الجيب',
     titleDe: 'Taschengeld',
     lines: [
@@ -1360,7 +1416,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 124,
+    id: 129,
     titleAr: 'رحلة عائلية',
     titleDe: 'Familienausflug',
     lines: [
@@ -1371,7 +1427,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 125,
+    id: 130,
     titleAr: 'ألبوم الصور',
     titleDe: 'Fotoalbum',
     lines: [
@@ -1382,7 +1438,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 126,
+    id: 131,
     titleAr: 'احتفال عائلي',
     titleDe: 'Familienfeier',
     lines: [
@@ -1392,7 +1448,7 @@ const familyConversationsData = [
       { german: 'Und eine glückliche.', arabic: 'وسعيدة أيضًا.' }
     ]
   }
-];
+]
 
 export default function FamilieGesprachePage() {
   const [searchTerm, setSearchTerm] = useState('');
