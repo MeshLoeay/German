@@ -8,9 +8,9 @@ const familyConversationsData = [
     titleDe: 'Licht ausmachen',
     lines: [
       { german: 'Hast du das Licht ausgemacht?', arabic: 'هل أطفأت النور؟' },
-      { german: 'Ja.', arabic: 'آه.' },
+      { german: 'Ja.', arabic: 'نعم.' },
       { german: 'Bist du sicher?', arabic: 'متأكد؟' },
-      { german: 'Ich habe doch Ja gesagt!', arabic: 'قلت آه!' }
+      { german: 'Ich habe doch Ja gesagt!', arabic: 'قلت نعم!' }
     ]
   },
   {
