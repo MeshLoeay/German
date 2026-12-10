@@ -104,7 +104,7 @@ import WohinZu from './WFragen/WohinZu';
 //
 import AllTopic from './AllTopic/AllTopic';
 import ImportWords from './AllTopic/ImportWords';
-import Family from './AllTopic/Family';
+// import Family from './AllTopic/Family';
 import Dameer from './AllTopic/Dameer';
 import T7eyat from './AllTopic/T7eyat';
 import NumbersAndMath from './AllTopic/NumbersAndMath';
@@ -128,6 +128,8 @@ import EtgahWeWazn from './AllTopic/EtgahWeWazn';
 import NewTopic1 from './NewTopic1/NewTopic1';
 import Haus from './NewTopic1/Haus';
 import HausQuestion from './NewTopic1/HausQuestion';
+import Family from './NewTopic1/Family';
+import FamilyQuestion from './NewTopic1/FamilyQuestion';
 
 //
 import './style.css';
@@ -800,7 +802,7 @@ function App() {
                     animation: 'glowAnimation 1.5s infinite alternate'
                   }}
                 >
-                  بنك الكلمات - 19 موضوع
+                  بنك الكلمات - 18 موضوع
                 </Link>
                 <Link
                   to="/NewTopic1"
@@ -817,7 +819,7 @@ function App() {
                     animation: 'glowAnimation 1.5s infinite alternate'
                   }}
                 >
-                  بنك المواضيع 1 : كلمات - جمل - أسئله
+                  بنك المواضيع 2 : كلمات - جمل - أسئله
                 </Link>
 
                 {[
@@ -1016,7 +1018,6 @@ function App() {
         {/*  */}
         <Route path="/AllTopic" element={<AllTopic />} />
         <Route path="/AllTopic/ImportWords" element={<ImportWords />} />
-        <Route path="/AllTopic/Family" element={<Family />} />
         <Route path="/AllTopic/Dameer" element={<Dameer />} />
         <Route path="/AllTopic/T7eyat" element={<T7eyat />} />
         <Route path="/AllTopic/NumbersAndMath" element={<NumbersAndMath />} />
@@ -1041,6 +1042,8 @@ function App() {
         <Route path="/NewTopic1" element={<NewTopic1 />} />
         <Route path="/NewTopic1/Haus" element={<Haus />} />
         <Route path="/NewTopic1/HausQuestion" element={<HausQuestion />} />
+        <Route path="/NewTopic1/Family" element={<Family />} />
+        <Route path="/NewTopic1/FamilyQuestion" element={<FamilyQuestion />} />
 
 
         <Route path="/Shahd" element={<Shahd />} />

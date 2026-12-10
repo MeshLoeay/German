@@ -11,6 +11,14 @@ export default function AllTopic() {
       to: "/NewTopic1/HausQuestion",
       label: "أسئله على المنزل",
     },
+    {
+      to: "/NewTopic1/Family",
+      label: "العائله و الاشخاص",
+    },
+    {
+      to: "/NewTopic1/FamilyQuestion",
+      label: "أسئله على العائله",
+    },
     // تقدر تضيف باقي الزراير هنا وهتتلون وتتقسم تلقائياً كل اتنين
   ];
 
