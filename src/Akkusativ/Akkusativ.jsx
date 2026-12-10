@@ -28,7 +28,17 @@ const akkusativVerbenData = [
       { german: 'Sie haben keinen Zweifel.', arabic: 'ليس لديهم شك.' },
       { german: 'Es hat einen Vorteil.', arabic: 'له ميزة.' },
       { german: 'Man hat einen Wunsch.', arabic: 'يكون لدى المرء أمنية.' },
-      { german: 'Sie haben einen Plan.', arabic: 'لدى حضرتك خطة.' }
+      { german: 'Sie haben einen Plan.', arabic: 'لدى حضرتك خطة.' },
+      { german: 'Du hast den Schlüssel.', arabic: 'معك المفتاح.' },
+      { german: 'Er hat einen Freund.', arabic: 'لديه صديق.' },
+      { german: 'Sie hat eine Idee.', arabic: 'لديها فكرة.' },
+      { german: 'Es hat einen Grund.', arabic: 'له سبب.' },
+      { german: 'Wir haben den Vertrag.', arabic: 'لدينا العقد.' },
+      { german: 'Ihr habt den Plan.', arabic: 'لديكم الخطة.' },
+      { german: 'Sie haben eine Aufgabe.', arabic: 'لديهم مهمة.' },
+      { german: 'Man hat den Überblick.', arabic: 'يكون لدى المرء نظرة عامة.' },
+      { german: 'Sie haben den Ausweis.', arabic: 'مع حضرتك البطاقة.' },
+      { german: 'Du hast eine Wahl.', arabic: 'لديك خيار.' }
     ]
   },
   {
@@ -57,7 +67,17 @@ const akkusativVerbenData = [
       { german: 'Sie brauchen einen Rat.', arabic: 'هم يحتاجون نصيحة.' },
       { german: 'Es braucht einen Moment.', arabic: 'يحتاج ذلك إلى لحظة.' },
       { german: 'Man braucht den Ausweis.', arabic: 'يحتاج المرء إلى البطاقة.' },
-      { german: 'Sie brauchen einen Termin.', arabic: 'تحتاج حضرتك إلى موعد.' }
+      { german: 'Sie brauchen einen Termin.', arabic: 'تحتاج حضرتك إلى موعد.' },
+      { german: 'Du brauchst den Schlüssel.', arabic: 'تحتاج إلى المفتاح.' },
+      { german: 'Er braucht einen Tipp.', arabic: 'هو يحتاج نصيحة.' },
+      { german: 'Sie braucht den Wagen.', arabic: 'هي تحتاج السيارة.' },
+      { german: 'Es braucht einen Namen.', arabic: 'يحتاج إلى اسم.' },
+      { german: 'Wir brauchen den Schlüssel.', arabic: 'نحن نحتاج المفتاح.' },
+      { german: 'Ihr braucht den Stift.', arabic: 'أنتم تحتاجون القلم.' },
+      { german: 'Sie brauchen eine Lösung.', arabic: 'هم يحتاجون حلًا.' },
+      { german: 'Man braucht den Platz.', arabic: 'يحتاج المرء إلى المكان.' },
+      { german: 'Sie brauchen den Stift.', arabic: 'يحتاج حضرتك القلم.' },
+      { german: 'Du brauchst eine Pause.', arabic: 'تحتاج إلى استراحة.' }
     ]
   },
   {
@@ -86,7 +106,17 @@ const akkusativVerbenData = [
       { german: 'Sie kaufen die Blumen.', arabic: 'هم يشترون الأزهار.' },
       { german: 'Man kauft den Pass.', arabic: 'يشتري المرء الجواز.' },
       { german: 'Es kauft niemand das Ticket.', arabic: 'لا أحد يشتري التذكرة.' },
-      { german: 'Sie kaufen einen Mantel.', arabic: 'تشتري حضرتك معطفًا.' }
+      { german: 'Sie kaufen einen Mantel.', arabic: 'تشتري حضرتك معطفًا.' },
+      { german: 'Du kaufst den Kuchen.', arabic: 'أنت تشتري الكعكة.' },
+      { german: 'Er kauft einen Apfel.', arabic: 'هو يشتري تفاحة.' },
+      { german: 'Sie kauft das Brot.', arabic: 'هي تشتري الخبز.' },
+      { german: 'Es kauft den Futterbeutel.', arabic: 'يشتري كيس الطعام.' },
+      { german: 'Wir kaufen ein Ticket.', arabic: 'نحن نشتري تذكرة.' },
+      { german: 'Ihr kauft den Kaffee.', arabic: 'أنتم تشترون القهوة.' },
+      { german: 'Sie kaufen das Buch.', arabic: 'هم يشترون الكتاب.' },
+      { german: 'Man kauft den Mantel.', arabic: 'يشتري المرء المعطف.' },
+      { german: 'Sie kaufen das Ticket.', arabic: 'تشتري حضرتك التذكرة.' },
+      { german: 'Du kaufst die Tasche.', arabic: 'أنت تشتري الحقيبة.' }
     ]
   },
   {
@@ -115,7 +145,17 @@ const akkusativVerbenData = [
       { german: 'Sie suchen den Fehler.', arabic: 'هم يبحثون عن الخطأ.' },
       { german: 'Man sucht den Anfang.', arabic: 'يبحث المرء عن البداية.' },
       { german: 'Es sucht den Ausgang.', arabic: 'يبحث عن المخرج.' },
-      { german: 'Sie suchen den Weg.', arabic: 'تبحث حضرتك عن الطريق.' }
+      { german: 'Sie suchen den Weg.', arabic: 'تبحث حضرتك عن الطريق.' },
+      { german: 'Du suchst den Weg.', arabic: 'أنت تبحث عن الطريق.' },
+      { german: 'Er sucht den Schlüssel.', arabic: 'هو يبحث عن المفتاح.' },
+      { german: 'Sie sucht den Platz.', arabic: 'هي تبحث عن المكان.' },
+      { german: 'Es sucht den Weg.', arabic: 'يبحث عن الطريق.' },
+      { german: 'Wir suchen einen Job.', arabic: 'نحن نبحث عن وظيفة.' },
+      { german: 'Ihr sucht das Handy.', arabic: 'أنتم تبحثون عن الهاتف.' },
+      { german: 'Sie suchen den Bahnhof.', arabic: 'هم يبحثون عن المحطة.' },
+      { german: 'Man sucht den Fehler.', arabic: 'يبحث المرء عن الخطأ.' },
+      { german: 'Sie suchen einen Platz.', arabic: 'تبحث حضرتك عن مكان.' },
+      { german: 'Du suchst eine Arbeit.', arabic: 'أنت تبحث عن عمل.' }
     ]
   },
   {
@@ -144,7 +184,17 @@ const akkusativVerbenData = [
       { german: 'Sie finden das Hotel.', arabic: 'هم يجدون الفندق.' },
       { german: 'Man findet den Schlüssel.', arabic: 'يجد المرء المفتاح.' },
       { german: 'Es findet einen Platz.', arabic: 'يجد مكانًا.' },
-      { german: 'Sie finden die Lösung.', arabic: 'تجد حضرتك الحل.' }
+      { german: 'Sie finden die Lösung.', arabic: 'تجد حضرتك الحل.' },
+      { german: 'Du findest den Weg.', arabic: 'أنت تجد الطريق.' },
+      { german: 'Er findet den Schlüssel.', arabic: 'هو يجد المفتاح.' },
+      { german: 'Sie findet den Fehler.', arabic: 'هي تجد الخطأ.' },
+      { german: 'Es findet den Ausgang.', arabic: 'يجد المخرج.' },
+      { german: 'Wir finden die Lösung.', arabic: 'نحن نجد الحل.' },
+      { german: 'Ihr findet den Schlüssel.', arabic: 'أنتم تجدون المفتاح.' },
+      { german: 'Sie finden den Eingang.', arabic: 'هم يجدون المدخل.' },
+      { german: 'Man findet den Weg.', arabic: 'يجد المرء الطريق.' },
+      { german: 'Sie finden den Fehler.', arabic: 'تجد حضرتك الخطأ.' },
+      { german: 'Du findest das Hotel.', arabic: 'أنت تجد الفندق.' }
     ]
   },
   {
@@ -173,7 +223,17 @@ const akkusativVerbenData = [
       { german: 'Sie sehen das Haus.', arabic: 'هم يرون المنزل.' },
       { german: 'Man sieht den Fehler.', arabic: 'يرى المرء الخطأ.' },
       { german: 'Es sieht den Vogel.', arabic: 'يرى الطائر.' },
-      { german: 'Sie sehen den Film.', arabic: 'تشاهد حضرتك الفيلم.' }
+      { german: 'Sie sehen den Film.', arabic: 'تشاهد حضرتك الفيلم.' },
+      { german: 'Du siehst den Zug.', arabic: 'أنت ترى القطار.' },
+      { german: 'Er sieht den Hund.', arabic: 'هو يرى الكلب.' },
+      { german: 'Sie sieht den Film.', arabic: 'هي تشاهد الفيلم.' },
+      { german: 'Es sieht den Mann.', arabic: 'يرى الرجل.' },
+      { german: 'Wir sehen das Auto.', arabic: 'نحن نرى السيارة.' },
+      { german: 'Ihr seht den Zug.', arabic: 'أنتم ترون القطار.' },
+      { german: 'Sie sehen den Lehrer.', arabic: 'هم يرون المعلم.' },
+      { german: 'Man sieht den Bus.', arabic: 'يرى المرء الحافلة.' },
+      { german: 'Sie sehen den Zug.', arabic: 'يرى حضرتك القطار.' },
+      { german: 'Du siehst das Haus.', arabic: 'أنت ترى المنزل.' }
     ]
   },
   {
@@ -202,7 +262,17 @@ const akkusativVerbenData = [
       { german: 'Sie hören den Zug.', arabic: 'هم يسمعون القطار.' },
       { german: 'Man hört den Ton.', arabic: 'يسمع المرء الصوت.' },
       { german: 'Es hört den Wecker.', arabic: 'يسمع المنبه.' },
-      { german: 'Sie hören die Nachricht.', arabic: 'تسمع حضرتك الخبر.' }
+      { german: 'Sie hören die Nachricht.', arabic: 'تسمع حضرتك الخبر.' },
+      { german: 'Du hörst das Lied.', arabic: 'أنت تسمع الأغنية.' },
+      { german: 'Er hört den Wecker.', arabic: 'هو يسمع المنبه.' },
+      { german: 'Sie hört die Musik.', arabic: 'هي تستمع للموسيقى.' },
+      { german: 'Es hört den Ton.', arabic: 'يسمع الصوت.' },
+      { german: 'Wir hören das Lied.', arabic: 'نحن نسمع الأغنية.' },
+      { german: 'Ihr hört den Wecker.', arabic: 'أنتم تسمعون المنبه.' },
+      { german: 'Sie hören den Arzt.', arabic: 'هم يسمعون الطبيب.' },
+      { german: 'Man hört den Zug.', arabic: 'يسمع المرء القطار.' },
+      { german: 'Sie hören die Musik.', arabic: 'تستمع حضرتك للموسيقى.' },
+      { german: 'Du hörst den Vogel.', arabic: 'أنت تسمع الطائر.' }
     ]
   },
   {
@@ -231,7 +301,17 @@ const akkusativVerbenData = [
       { german: 'Sie lesen den Brief.', arabic: 'هم يقرؤون الرسالة.' },
       { german: 'Man liest den Satz.', arabic: 'يقرأ المرء الجملة.' },
       { german: 'Es liest den Namen.', arabic: 'يقرأ الاسم.' },
-      { german: 'Sie lesen den Artikel.', arabic: 'تقرأ حضرتك المقال.' }
+      { german: 'Sie lesen den Artikel.', arabic: 'تقرأ حضرتك المقال.' },
+      { german: 'Du liest den Text.', arabic: 'أنت تقرأ النص.' },
+      { german: 'Er liest den Brief.', arabic: 'هو يقرأ الرسالة.' },
+      { german: 'Sie liest das Buch.', arabic: 'هي تقرأ الكتاب.' },
+      { german: 'Es liest den Text.', arabic: 'يقرأ النص.' },
+      { german: 'Wir lesen die Zeitung.', arabic: 'نحن نقرأ الجريدة.' },
+      { german: 'Ihr lest den Brief.', arabic: 'أنتم تقرؤون الرسالة.' },
+      { german: 'Sie lesen den Text.', arabic: 'هم يقرؤون النص.' },
+      { german: 'Man liest den Bericht.', arabic: 'يقرأ المرء التقرير.' },
+      { german: 'Sie lesen das Buch.', arabic: 'تقرأ حضرتك الكتاب.' },
+      { german: 'Du liest den Satz.', arabic: 'أنت تقرأ الجملة.' }
     ]
   },
   {
@@ -260,7 +340,17 @@ const akkusativVerbenData = [
       { german: 'Sie schreiben die Notiz.', arabic: 'هم يكتبون الملاحظة.' },
       { german: 'Man schreibt den Namen.', arabic: 'يكتب المرء الاسم.' },
       { german: 'Es schreibt den Text.', arabic: 'يكتب النص.' },
-      { german: 'Sie schreiben den Brief.', arabic: 'تكتب حضرتك الرسالة.' }
+      { german: 'Sie schreiben den Brief.', arabic: 'تكتب حضرتك الرسالة.' },
+      { german: 'Du schreibst den Brief.', arabic: 'أنت تكتب الرسالة.' },
+      { german: 'Er schreibt den Satz.', arabic: 'هو يكتب الجملة.' },
+      { german: 'Sie schreibt einen Text.', arabic: 'هي تكتب نصًا.' },
+      { german: 'Es schreibt den Namen.', arabic: 'يكتب الاسم.' },
+      { german: 'Wir schreiben die Notiz.', arabic: 'نحن نكتب الملاحظة.' },
+      { german: 'Ihr schreibt den Bericht.', arabic: 'أنتم تكتبون التقرير.' },
+      { german: 'Sie schreiben einen Brief.', arabic: 'هم يكتبون رسالة.' },
+      { german: 'Man schreibt den Satz.', arabic: 'يكتب المرء الجملة.' },
+      { german: 'Sie schreiben den Text.', arabic: 'يكتب حضرتك النص.' },
+      { german: 'Du schreibst den Namen.', arabic: 'أنت تكتب الاسم.' }
     ]
   },
   {
@@ -289,7 +379,17 @@ const akkusativVerbenData = [
       { german: 'Sie lernen den Beruf.', arabic: 'هم يتعلمون المهنة.' },
       { german: 'Man lernt die Regel.', arabic: 'يتعلم المرء القاعدة.' },
       { german: 'Es lernt den Befehl.', arabic: 'يتعلم الأمر.' },
-      { german: 'Sie lernen die Wörter.', arabic: 'تتعلم حضرتك الكلمات.' }
+      { german: 'Sie lernen die Wörter.', arabic: 'تتعلم حضرتك الكلمات.' },
+      { german: 'Du lernst den Text.', arabic: 'أنت تتعلم النص.' },
+      { german: 'Er lernt die Regel.', arabic: 'هو يتعلم القاعدة.' },
+      { german: 'Sie lernt die Sprache.', arabic: 'هي تتعلم اللغة.' },
+      { german: 'Es lernt den Namen.', arabic: 'يتعلم الاسم.' },
+      { german: 'Wir lernen den Dialog.', arabic: 'نحن نتعلم الحوار.' },
+      { german: 'Ihr lernt die Regel.', arabic: 'أنتم تتعلمون القاعدة.' },
+      { german: 'Sie lernen den Satz.', arabic: 'هم يتعلمون الجملة.' },
+      { german: 'Man lernt die Sprache.', arabic: 'يتعلم المرء اللغة.' },
+      { german: 'Sie lernen die Grammatik.', arabic: 'تتعلم حضرتك القواعد.' },
+      { german: 'Du lernst den Dialog.', arabic: 'أنت تتعلم الحوار.' }
     ]
   },
   {
@@ -318,7 +418,17 @@ const akkusativVerbenData = [
       { german: 'Sie essen den Salat.', arabic: 'هم يأكلون السلطة.' },
       { german: 'Es isst den Fisch.', arabic: 'يأكل السمك.' },
       { german: 'Man isst den Kuchen.', arabic: 'يأكل المرء الكعكة.' },
-      { german: 'Sie essen einen Apfel.', arabic: 'تأكل حضرتك تفاحة.' }
+      { german: 'Sie essen einen Apfel.', arabic: 'تأكل حضرتك تفاحة.' },
+      { german: 'Du isst den Apfel.', arabic: 'أنت تأكل التفاحة.' },
+      { german: 'Er isst den Käse.', arabic: 'هو يأكل الجبن.' },
+      { german: 'Sie isst den Salat.', arabic: 'هي تأكل السلطة.' },
+      { german: 'Es isst das Brot.', arabic: 'يأكل الخبز.' },
+      { german: 'Wir essen den Kuchen.', arabic: 'نحن نأكل الكعكة.' },
+      { german: 'Ihr esst das Brot.', arabic: 'أنتم تأكلون الخبز.' },
+      { german: 'Sie essen den Fisch.', arabic: 'هم يأكلون السمك.' },
+      { german: 'Man isst das Brot.', arabic: 'يأكل المرء الخبز.' },
+      { german: 'Sie essen den Kuchen.', arabic: 'تأكل حضرتك الكعكة.' },
+      { german: 'Du isst eine Banane.', arabic: 'أنت تأكل موزة.' }
     ]
   },
   {
@@ -347,7 +457,17 @@ const akkusativVerbenData = [
       { german: 'Sie trinken den Saft.', arabic: 'هم يشربون العصير.' },
       { german: 'Es trinkt die Milch.', arabic: 'يشرب الحليب.' },
       { german: 'Man trinkt den Kaffee.', arabic: 'يشرب المرء القهوة.' },
-      { german: 'Sie trinken einen Tee.', arabic: 'تشرب حضرتك شايًا.' }
+      { german: 'Sie trinken einen Tee.', arabic: 'تشرب حضرتك شايًا.' },
+      { german: 'Du trinkst den Kaffee.', arabic: 'أنت تشرب القهوة.' },
+      { german: 'Er trinkt einen Saft.', arabic: 'هو يشرب عصيرًا.' },
+      { german: 'Sie trinkt das Wasser.', arabic: 'هي تشرب الماء.' },
+      { german: 'Es trinkt das Wasser.', arabic: 'يشرب الماء.' },
+      { german: 'Wir trinken den Kaffee.', arabic: 'نحن نشرب القهوة.' },
+      { german: 'Ihr trinkt den Tee.', arabic: 'أنتم تشربون الشاي.' },
+      { german: 'Sie trinken das Wasser.', arabic: 'هم يشربون الماء.' },
+      { german: 'Man trinkt das Wasser.', arabic: 'يشرب المرء الماء.' },
+      { german: 'Sie trinken den Kaffee.', arabic: 'تشرب حضرتك القهوة.' },
+      { german: 'Du trinkst einen Tee.', arabic: 'أنت تشرب شايًا.' }
     ]
   },
   {
@@ -376,7 +496,17 @@ const akkusativVerbenData = [
       { german: 'Sie kochen das Gemüse.', arabic: 'هم يطبخون الخضار.' },
       { german: 'Man kocht den Reis.', arabic: 'يطبخ المرء الأرز.' },
       { german: 'Es kocht das Wasser.', arabic: 'يغلي الماء.' },
-      { german: 'Sie kochen eine Suppe.', arabic: 'تطبخ حضرتك حساءً.' }
+      { german: 'Sie kochen eine Suppe.', arabic: 'تطبخ حضرتك حساءً.' },
+      { german: 'Du kochst den Reis.', arabic: 'أنت تطبخ الأرز.' },
+      { german: 'Er kocht die Nudeln.', arabic: 'هو يطبخ المعكرونة.' },
+      { german: 'Sie kocht die Suppe.', arabic: 'هي تطبخ الحساء.' },
+      { german: 'Es kocht den Reis.', arabic: 'يطبخ الأرز.' },
+      { german: 'Wir kochen das Essen.', arabic: 'نحن نطبخ الطعام.' },
+      { german: 'Ihr kocht das Gemüse.', arabic: 'أنتم تطبخون الخضار.' },
+      { german: 'Sie kochen den Reis.', arabic: 'هم يطبخون الأرز.' },
+      { german: 'Man kocht die Suppe.', arabic: 'يطبخ المرء الحساء.' },
+      { german: 'Sie kochen das Essen.', arabic: 'تطبخ حضرتك الطعام.' },
+      { german: 'Du kochst eine Suppe.', arabic: 'أنت تطبخ حساءً.' }
     ]
   },
   {
@@ -405,7 +535,17 @@ const akkusativVerbenData = [
       { german: 'Sie bestellen ein Taxi.', arabic: 'هم يطلبون سيارة أجرة.' },
       { german: 'Man bestellt den Tisch.', arabic: 'يحجز المرء الطاولة.' },
       { german: 'Es bestellt den Artikel.', arabic: 'يطلب المنتج.' },
-      { german: 'Sie bestellen den Kaffee.', arabic: 'تطلب حضرتك قهوة.' }
+      { german: 'Sie bestellen den Kaffee.', arabic: 'تطلب حضرتك قهوة.' },
+      { german: 'Du bestellst eine Pizza.', arabic: 'أنت تطلب بيتزا.' },
+      { german: 'Er bestellt einen Kaffee.', arabic: 'هو يطلب قهوة.' },
+      { german: 'Sie bestellt das Essen.', arabic: 'هي تطلب الطعام.' },
+      { german: 'Es bestellt das Essen.', arabic: 'يطلب الطعام.' },
+      { german: 'Wir bestellen den Kuchen.', arabic: 'نحن نطلب الكعكة.' },
+      { german: 'Ihr bestellt ein Taxi.', arabic: 'أنتم تطلبون سيارة أجرة.' },
+      { german: 'Sie bestellen den Tisch.', arabic: 'هم يحجزون الطاولة.' },
+      { german: 'Man bestellt eine Pizza.', arabic: 'يطلب المرء بيتزا.' },
+      { german: 'Sie bestellen ein Taxi.', arabic: 'تطلب حضرتك سيارة أجرة.' },
+      { german: 'Du bestellst den Tisch.', arabic: 'أنت تحجز الطاولة.' }
     ]
   },
   {
@@ -434,7 +574,17 @@ const akkusativVerbenData = [
       { german: 'Sie bezahlen das Ticket.', arabic: 'هم يدفعون ثمن التذكرة.' },
       { german: 'Man bezahlt den Preis.', arabic: 'يدفع المرء السعر.' },
       { german: 'Es bezahlt den Schaden.', arabic: 'يدفع الضرر.' },
-      { german: 'Sie bezahlen die Rechnung.', arabic: 'تدفع حضرتك الفاتورة.' }
+      { german: 'Sie bezahlen die Rechnung.', arabic: 'تدفع حضرتك الفاتورة.' },
+      { german: 'Du bezahlst den Kaffee.', arabic: 'أنت تدفع ثمن القهوة.' },
+      { german: 'Er bezahlt das Ticket.', arabic: 'هو يدفع ثمن التذكرة.' },
+      { german: 'Sie bezahlt die Rechnung.', arabic: 'هي تدفع الفاتورة.' },
+      { german: 'Es bezahlt den Preis.', arabic: 'يدفع السعر.' },
+      { german: 'Wir bezahlen das Ticket.', arabic: 'نحن ندفع التذكرة.' },
+      { german: 'Ihr bezahlt die Miete.', arabic: 'أنتم تدفعون الإيجار.' },
+      { german: 'Sie bezahlen den Preis.', arabic: 'هم يدفعون السعر.' },
+      { german: 'Man bezahlt die Rechnung.', arabic: 'يدفع المرء الفاتورة.' },
+      { german: 'Sie bezahlen das Ticket.', arabic: 'تدفع حضرتك التذكرة.' },
+      { german: 'Du bezahlst den Preis.', arabic: 'أنت تدفع السعر.' }
     ]
   },
   {
@@ -463,7 +613,17 @@ const akkusativVerbenData = [
       { german: 'Sie besuchen die Großmutter.', arabic: 'هم يزورون الجدة.' },
       { german: 'Man besucht das Museum.', arabic: 'يزور المرء المتحف.' },
       { german: 'Es besucht den Garten.', arabic: 'يزور الحديقة.' },
-      { german: 'Sie besuchen den Kurs.', arabic: 'تحضر حضرتك الدورة.' }
+      { german: 'Sie besuchen den Kurs.', arabic: 'تحضر حضرتك الدورة.' },
+      { german: 'Du besuchst den Freund.', arabic: 'أنت تزور الصديق.' },
+      { german: 'Er besucht den Kurs.', arabic: 'هو يحضر الدورة.' },
+      { german: 'Sie besucht die Stadt.', arabic: 'هي تزور المدينة.' },
+      { german: 'Es besucht den Platz.', arabic: 'يزور المكان.' },
+      { german: 'Wir besuchen den Freund.', arabic: 'نحن نزور الصديق.' },
+      { german: 'Ihr besucht die Stadt.', arabic: 'أنتم تزورون المدينة.' },
+      { german: 'Sie besuchen das Museum.', arabic: 'هم يزورون المتحف.' },
+      { german: 'Man besucht den Freund.', arabic: 'يزور المرء الصديق.' },
+      { german: 'Sie besuchen das Museum.', arabic: 'تزور حضرتك المتحف.' },
+      { german: 'Du besuchst das Museum.', arabic: 'أنت تزور المتحف.' }
     ]
   },
   {
@@ -492,7 +652,17 @@ const akkusativVerbenData = [
       { german: 'Sie treffen den Kunden.', arabic: 'هم يلتقون بالزبون.' },
       { german: 'Man trifft den Freund.', arabic: 'يلتقي المرء بالصديق.' },
       { german: 'Es trifft den Ball.', arabic: 'يصيب الكرة.' },
-      { german: 'Sie treffen den Chef.', arabic: 'يلتقي حضرتك بالمدير.' }
+      { german: 'Sie treffen den Chef.', arabic: 'يلتقي حضرتك بالمدير.' },
+      { german: 'Du triffst den Freund.', arabic: 'أنت تلتقي بالصديق.' },
+      { german: 'Er trifft den Lehrer.', arabic: 'هو يلتقي بالمعلم.' },
+      { german: 'Sie trifft den Arzt.', arabic: 'هي تقابل الطبيب.' },
+      { german: 'Es trifft den Punkt.', arabic: 'يصيب النقطة.' },
+      { german: 'Wir treffen den Freund.', arabic: 'نحن نلتقي بالصديق.' },
+      { german: 'Ihr trefft den Chef.', arabic: 'أنتم تلتقون بالمدير.' },
+      { german: 'Sie treffen den Lehrer.', arabic: 'هم يلتقون بالمعلم.' },
+      { german: 'Man trifft den Chef.', arabic: 'يلتقي المرء بالمدير.' },
+      { german: 'Sie treffen den Lehrer.', arabic: 'يلتقي حضرتك بالمعلم.' },
+      { german: 'Du triffst den Chef.', arabic: 'أنت تلتقي بالمدير.' }
     ]
   },
   {
@@ -521,7 +691,17 @@ const akkusativVerbenData = [
       { german: 'Sie kennen das Problem.', arabic: 'هم يعرفون المشكلة.' },
       { german: 'Man kennt den Weg.', arabic: 'يعرف المرء الطريق.' },
       { german: 'Es kennt den Namen.', arabic: 'يعرف الاسم.' },
-      { german: 'Sie kennen die Antwort.', arabic: 'تعرف حضرتك الإجابة.' }
+      { german: 'Sie kennen die Antwort.', arabic: 'تعرف حضرتك الإجابة.' },
+      { german: 'Du kennst den Weg.', arabic: 'أنت تعرف الطريق.' },
+      { german: 'Er kennt den Lehrer.', arabic: 'هو يعرف المعلم.' },
+      { german: 'Sie kennt den Weg.', arabic: 'هي تعرف الطريق.' },
+      { german: 'Es kennt den Ort.', arabic: 'يعرف المكان.' },
+      { german: 'Wir kennen den Weg.', arabic: 'نحن نعرف الطريق.' },
+      { german: 'Ihr kennt die Stadt.', arabic: 'أنتم تعرفون المدينة.' },
+      { german: 'Sie kennen den Weg.', arabic: 'هم يعرفون الطريق.' },
+      { german: 'Man kennt den Lehrer.', arabic: 'يعرف المرء المعلم.' },
+      { german: 'Sie kennen den Weg.', arabic: 'يعرف حضرتك الطريق.' },
+      { german: 'Du kennst die Antwort.', arabic: 'أنت تعرف الإجابة.' }
     ]
   },
   {
@@ -550,7 +730,17 @@ const akkusativVerbenData = [
       { german: 'Sie lieben den Sport.', arabic: 'هم يحبون الرياضة.' },
       { german: 'Man liebt die Freiheit.', arabic: 'يحب المرء الحرية.' },
       { german: 'Es liebt den Garten.', arabic: 'يحب الحديقة.' },
-      { german: 'Sie lieben diesen Ort.', arabic: 'يحب حضرتك هذا المكان.' }
+      { german: 'Sie lieben diesen Ort.', arabic: 'يحب حضرتك هذا المكان.' },
+      { german: 'Du liebst den Sommer.', arabic: 'أنت تحب الصيف.' },
+      { german: 'Er liebt den Sport.', arabic: 'هو يحب الرياضة.' },
+      { german: 'Sie liebt den Sommer.', arabic: 'هي تحب الصيف.' },
+      { german: 'Es liebt den Platz.', arabic: 'يحب المكان.' },
+      { german: 'Wir lieben die Musik.', arabic: 'نحن نحب الموسيقى.' },
+      { german: 'Ihr liebt den Sport.', arabic: 'أنتم تحبون الرياضة.' },
+      { german: 'Sie lieben den Sommer.', arabic: 'هم يحبون الصيف.' },
+      { german: 'Man liebt den Sommer.', arabic: 'يحب المرء الصيف.' },
+      { german: 'Sie lieben den Sport.', arabic: 'يحب حضرتك الرياضة.' },
+      { german: 'Du liebst die Musik.', arabic: 'أنت تحب الموسيقى.' }
     ]
   },
   {
@@ -579,7 +769,17 @@ const akkusativVerbenData = [
       { german: 'Sie mögen das Wetter.', arabic: 'هم يحبون الطقس.' },
       { german: 'Man mag den Kuchen.', arabic: 'يحب المرء الكعكة.' },
       { german: 'Es mag den Ball.', arabic: 'يحب الكرة.' },
-      { german: 'Sie mögen diesen Film.', arabic: 'يحب حضرتك هذا الفيلم.' }
+      { german: 'Sie mögen diesen Film.', arabic: 'يحب حضرتك هذا الفيلم.' },
+      { german: 'Du magst den Kaffee.', arabic: 'أنت تحب القهوة.' },
+      { german: 'Er mag den Film.', arabic: 'هو يحب الفيلم.' },
+      { german: 'Sie mag den Kaffee.', arabic: 'هي تحب القهوة.' },
+      { german: 'Es mag den Ton.', arabic: 'يحب الصوت.' },
+      { german: 'Wir mögen den Film.', arabic: 'نحن نحب الفيلم.' },
+      { german: 'Ihr mögt die Musik.', arabic: 'أنتم تحبون الموسيقى.' },
+      { german: 'Sie mögen den Kaffee.', arabic: 'هم يحبون القهوة.' },
+      { german: 'Man mag den Film.', arabic: 'يحب المرء الفيلم.' },
+      { german: 'Sie mögen den Kaffee.', arabic: 'يحب حضرتك القهوة.' },
+      { german: 'Du magst den Film.', arabic: 'أنت تحب الفيلم.' }
     ]
   },
   {
@@ -608,7 +808,17 @@ const akkusativVerbenData = [
       { german: 'Sie fragen den Nachbarn.', arabic: 'هم يسألون الجار.' },
       { german: 'Man fragt den Lehrer.', arabic: 'يسأل المرء المعلم.' },
       { german: 'Es fragt den Besitzer.', arabic: 'يسأل المالك.' },
-      { german: 'Sie fragen den Arzt.', arabic: 'يسأل حضرتك الطبيب.' }
+      { german: 'Sie fragen den Arzt.', arabic: 'يسأل حضرتك الطبيب.' },
+      { german: 'Du fragst den Lehrer.', arabic: 'أنت تسأل المعلم.' },
+      { german: 'Er fragt den Arzt.', arabic: 'هو يسأل الطبيب.' },
+      { german: 'Sie fragt den Lehrer.', arabic: 'هي تسأل المعلم.' },
+      { german: 'Es fragt den Weg.', arabic: 'يسأل عن الطريق.' },
+      { german: 'Wir fragen den Chef.', arabic: 'نحن نسأل المدير.' },
+      { german: 'Ihr fragt den Arzt.', arabic: 'أنتم تسألون الطبيب.' },
+      { german: 'Sie fragen den Lehrer.', arabic: 'هم يسألون المعلم.' },
+      { german: 'Man fragt den Arzt.', arabic: 'يسأل المرء الطبيب.' },
+      { german: 'Sie fragen den Lehrer.', arabic: 'يسأل حضرتك المعلم.' },
+      { german: 'Du fragst den Chef.', arabic: 'أنت تسأل المدير.' }
     ]
   },
   {
@@ -637,7 +847,17 @@ const akkusativVerbenData = [
       { german: 'Sie rufen den Techniker an.', arabic: 'هم يتصلون بالفني.' },
       { german: 'Man ruft den Arzt an.', arabic: 'يتصل المرء بالطبيب.' },
       { german: 'Es ruft den Besitzer an.', arabic: 'يتصل بالمالك.' },
-      { german: 'Sie rufen den Kunden an.', arabic: 'يتصل حضرتك بالزبون.' }
+      { german: 'Sie rufen den Kunden an.', arabic: 'يتصل حضرتك بالزبون.' },
+      { german: 'Du rufst den Arzt an.', arabic: 'أنت تتصل بالطبيب.' },
+      { german: 'Er ruft den Kunden an.', arabic: 'هو يتصل بالزبون.' },
+      { german: 'Sie ruft den Chef an.', arabic: 'هي تتصل بالمدير.' },
+      { german: 'Es ruft den Dienst an.', arabic: 'يتصل بالخدمة.' },
+      { german: 'Wir rufen den Arzt an.', arabic: 'نحن نتصل بالطبيب.' },
+      { german: 'Ihr ruft den Chef an.', arabic: 'أنتم تتصلون بالمدير.' },
+      { german: 'Sie rufen den Arzt an.', arabic: 'هم يتصلون بالطبيب.' },
+      { german: 'Man ruft den Chef an.', arabic: 'يتصل المرء بالمدير.' },
+      { german: 'Sie rufen den Arzt an.', arabic: 'يتصل حضرتك بالطبيب.' },
+      { german: 'Du rufst den Chef an.', arabic: 'أنت تتصل بالمدير.' }
     ]
   },
   {
@@ -666,7 +886,17 @@ const akkusativVerbenData = [
       { german: 'Sie informieren die Eltern.', arabic: 'هم يُخبرون الوالدين.' },
       { german: 'Man informiert den Leiter.', arabic: 'يُخبر المرء المسؤول.' },
       { german: 'Es informiert den Nutzer.', arabic: 'يُخبر المستخدم.' },
-      { german: 'Sie informieren das Team.', arabic: 'يُخبر حضرتك الفريق.' }
+      { german: 'Sie informieren das Team.', arabic: 'يُخبر حضرتك الفريق.' },
+      { german: 'Du informierst den Kunden.', arabic: 'أنت تُخبر العميل.' },
+      { german: 'Er informiert den Gast.', arabic: 'هو يُخبر الضيف.' },
+      { german: 'Sie informiert das Team.', arabic: 'هي تُخبر الفريق.' },
+      { german: 'Es informiert den Leiter.', arabic: 'يُخبر المسؤول.' },
+      { german: 'Wir informieren den Kunden.', arabic: 'نحن نُخبر العميل.' },
+      { german: 'Ihr informiert den Leiter.', arabic: 'أنتم تُخبرون المسؤول.' },
+      { german: 'Sie informieren das Team.', arabic: 'هم يُخبرون الفريق.' },
+      { german: 'Man informiert den Kunden.', arabic: 'يُخبر المرء العميل.' },
+      { german: 'Sie informieren den Kunden.', arabic: 'يُخبر حضرتك العميل.' },
+      { german: 'Du informierst das Team.', arabic: 'أنت تُخبر الفريق.' }
     ]
   },
   {
@@ -695,7 +925,17 @@ const akkusativVerbenData = [
       { german: 'Sie laden den Nachbarn ein.', arabic: 'هم يدعون الجار.' },
       { german: 'Man lädt den Freund ein.', arabic: 'يدعو المرء الصديق.' },
       { german: 'Es lädt den Gast ein.', arabic: 'يدعو الضيف.' },
-      { german: 'Sie laden die Kollegen ein.', arabic: 'يدعو حضرتك الزملاء.' }
+      { german: 'Sie laden die Kollegen ein.', arabic: 'يدعو حضرتك الزملاء.' },
+      { german: 'Du lädst den Gast ein.', arabic: 'أنت تدعو الضيف.' },
+      { german: 'Er lädt den Freund ein.', arabic: 'هو يدعو الصديق.' },
+      { german: 'Sie lädt die Freunde ein.', arabic: 'هي تدعو الأصدقاء.' },
+      { german: 'Es lädt den Freund ein.', arabic: 'يدعو الصديق.' },
+      { german: 'Wir laden den Gast ein.', arabic: 'نحن ندعو الضيف.' },
+      { german: 'Ihr ladet den Nachbarn ein.', arabic: 'أنتم تدعون الجار.' },
+      { german: 'Sie laden den Gast ein.', arabic: 'هم يدعون الضيف.' },
+      { german: 'Man lädt den Nachbarn ein.', arabic: 'يدعو المرء الجار.' },
+      { german: 'Sie laden den Gast ein.', arabic: 'يدعو حضرتك الضيف.' },
+      { german: 'Du lädst den Nachbarn ein.', arabic: 'أنت تدعو الجار.' }
     ]
   },
   {
@@ -724,7 +964,17 @@ const akkusativVerbenData = [
       { german: 'Sie begrüßen den Kunden.', arabic: 'هم يرحّبون بالزبون.' },
       { german: 'Man begrüßt den Gast.', arabic: 'يرحّب المرء بالضيف.' },
       { german: 'Es begrüßt den Besucher.', arabic: 'يرحّب بالزائر.' },
-      { german: 'Sie begrüßen den Gast.', arabic: 'يرحّب حضرتك بالضيف.' }
+      { german: 'Sie begrüßen den Gast.', arabic: 'يرحّب حضرتك بالضيف.' },
+      { german: 'Du begrüßt den Gast.', arabic: 'أنت ترحّب بالضيف.' },
+      { german: 'Er begrüßt den Besucher.', arabic: 'هو يرحّب بالزائر.' },
+      { german: 'Sie begrüßt den Kunden.', arabic: 'هي ترحّب بالزبون.' },
+      { german: 'Es begrüßt den Gast.', arabic: 'يرحّب بالضيف.' },
+      { german: 'Wir begrüßen den Besucher.', arabic: 'نحن نرحّب بالزائر.' },
+      { german: 'Ihr begrüßt den Kunden.', arabic: 'أنتم ترحّبون بالزبون.' },
+      { german: 'Sie begrüßen den Gast.', arabic: 'هم يرحّبون بالضيف.' },
+      { german: 'Man begrüßt den Besucher.', arabic: 'يرحّب المرء بالزائر.' },
+      { german: 'Sie begrüßen den Besucher.', arabic: 'يرحّب حضرتك بالزائر.' },
+      { german: 'Du begrüßt den Besucher.', arabic: 'أنت ترحّب بالزائر.' }
     ]
   },
 
@@ -755,7 +1005,17 @@ const akkusativVerbenData = [
       { german: 'Sie öffnen das Paket.', arabic: 'هم يفتحون الطرد.' },
       { german: 'Man öffnet die Tür.', arabic: 'يفتح المرء الباب.' },
       { german: 'Es öffnet das Fenster.', arabic: 'يفتح النافذة.' },
-      { german: 'Sie öffnen die Tür.', arabic: 'تفتح حضرتك الباب.' }
+      { german: 'Sie öffnen die Tür.', arabic: 'تفتح حضرتك الباب.' },
+      { german: 'Du öffnest das Fenster.', arabic: 'أنت تفتح النافذة.' },
+      { german: 'Er öffnet den Brief.', arabic: 'هو يفتح الرسالة.' },
+      { german: 'Sie öffnet das Fenster.', arabic: 'هي تفتح النافذة.' },
+      { german: 'Es öffnet die Tür.', arabic: 'يفتح الباب.' },
+      { german: 'Wir öffnen die Tür.', arabic: 'نحن نفتح الباب.' },
+      { german: 'Ihr öffnet den Brief.', arabic: 'أنتم تفتحون الرسالة.' },
+      { german: 'Sie öffnen das Fenster.', arabic: 'هم يفتحون النافذة.' },
+      { german: 'Man öffnet das Fenster.', arabic: 'يفتح المرء النافذة.' },
+      { german: 'Sie öffnen das Fenster.', arabic: 'تفتح حضرتك النافذة.' },
+      { german: 'Du öffnest den Brief.', arabic: 'أنت تفتح الرسالة.' }
     ]
   },
   {
@@ -784,7 +1044,17 @@ const akkusativVerbenData = [
       { german: 'Sie schließen den Vertrag.', arabic: 'هم يبرمون العقد.' },
       { german: 'Man schließt die Tür.', arabic: 'يغلق المرء الباب.' },
       { german: 'Es schließt das Fenster.', arabic: 'يغلق النافذة.' },
-      { german: 'Sie schließen das Fenster.', arabic: 'تغلق حضرتك النافذة.' }
+      { german: 'Sie schließen das Fenster.', arabic: 'تغلق حضرتك النافذة.' },
+      { german: 'Du schließt die Tür.', arabic: 'أنت تغلق الباب.' },
+      { german: 'Er schließt das Fenster.', arabic: 'هو يغلق النافذة.' },
+      { german: 'Sie schließt das Fenster.', arabic: 'هي تغلق النافذة.' },
+      { german: 'Es schließt die Tür.', arabic: 'يغلق الباب.' },
+      { german: 'Wir schließen das Fenster.', arabic: 'نحن نغلق النافذة.' },
+      { german: 'Ihr schließt das Geschäft.', arabic: 'أنتم تغلقون المحل.' },
+      { german: 'Sie schließen die Tür.', arabic: 'هم يغلقون الباب.' },
+      { german: 'Man schließt das Fenster.', arabic: 'يغلق المرء النافذة.' },
+      { german: 'Sie schließen die Tür.', arabic: 'تغلق حضرتك الباب.' },
+      { german: 'Du schließt den Schrank.', arabic: 'أنت تغلق الخزانة.' }
     ]
   },
   {
@@ -813,7 +1083,17 @@ const akkusativVerbenData = [
       { german: 'Sie reparieren das Gerät.', arabic: 'هم يصلحون الجهاز.' },
       { german: 'Man repariert den Fehler.', arabic: 'يصلح المرء الخطأ.' },
       { german: 'Es repariert das System.', arabic: 'يصلح النظام.' },
-      { german: 'Sie reparieren den Computer.', arabic: 'يُصلح حضرتك الحاسوب.' }
+      { german: 'Sie reparieren den Computer.', arabic: 'يُصلح حضرتك الحاسوب.' },
+      { german: 'Du reparierst das Auto.', arabic: 'أنت تصلح السيارة.' },
+      { german: 'Er repariert den Drucker.', arabic: 'هو يصلح الطابعة.' },
+      { german: 'Sie repariert das Auto.', arabic: 'هي تصلح السيارة.' },
+      { german: 'Es repariert den Fehler.', arabic: 'يصلح الخطأ.' },
+      { german: 'Wir reparieren das Auto.', arabic: 'نحن نصلح السيارة.' },
+      { german: 'Ihr repariert das Handy.', arabic: 'أنتم تصلحون الهاتف.' },
+      { german: 'Sie reparieren das Auto.', arabic: 'هم يصلحون السيارة.' },
+      { german: 'Man repariert das Gerät.', arabic: 'يصلح المرء الجهاز.' },
+      { german: 'Sie reparieren das Auto.', arabic: 'يُصلح حضرتك السيارة.' },
+      { german: 'Du reparierst das Handy.', arabic: 'أنت تصلح الهاتف.' }
     ]
   },
   {
@@ -842,7 +1122,17 @@ const akkusativVerbenData = [
       { german: 'Sie benutzen den Drucker.', arabic: 'هم يستخدمون الطابعة.' },
       { german: 'Man benutzt den Stift.', arabic: 'يستخدم المرء القلم.' },
       { german: 'Es benutzt den Speicher.', arabic: 'يستخدم الذاكرة.' },
-      { german: 'Sie benutzen das Wörterbuch.', arabic: 'يستخدم حضرتك القاموس.' }
+      { german: 'Sie benutzen das Wörterbuch.', arabic: 'يستخدم حضرتك القاموس.' },
+      { german: 'Du benutzt den Computer.', arabic: 'أنت تستخدم الحاسوب.' },
+      { german: 'Er benutzt den Bus.', arabic: 'هو يستخدم الحافلة.' },
+      { german: 'Sie benutzt das Handy.', arabic: 'هي تستخدم الهاتف.' },
+      { german: 'Es benutzt den Raum.', arabic: 'يستخدم الغرفة.' },
+      { german: 'Wir benutzen den Drucker.', arabic: 'نحن نستخدم الطابعة.' },
+      { german: 'Ihr benutzt den Bus.', arabic: 'أنتم تستخدمون الحافلة.' },
+      { german: 'Sie benutzen das Handy.', arabic: 'هم يستخدمون الهاتف.' },
+      { german: 'Man benutzt den Computer.', arabic: 'يستخدم المرء الحاسوب.' },
+      { german: 'Sie benutzen den Computer.', arabic: 'يستخدم حضرتك الحاسوب.' },
+      { german: 'Du benutzt den Bus.', arabic: 'أنت تستخدم الحافلة.' }
     ]
   },
   {
@@ -871,7 +1161,17 @@ const akkusativVerbenData = [
       { german: 'Sie reinigen den Boden.', arabic: 'هم ينظفون الأرضية.' },
       { german: 'Man reinigt das Fenster.', arabic: 'ينظف المرء النافذة.' },
       { german: 'Es reinigt die Luft.', arabic: 'ينظف الهواء.' },
-      { german: 'Sie reinigen den Raum.', arabic: 'ينظف حضرتك الغرفة.' }
+      { german: 'Sie reinigen den Raum.', arabic: 'ينظف حضرتك الغرفة.' },
+      { german: 'Du reinigst den Tisch.', arabic: 'أنت تنظف الطاولة.' },
+      { german: 'Er reinigt den Boden.', arabic: 'هو ينظف الأرضية.' },
+      { german: 'Sie reinigt das Fenster.', arabic: 'هي تنظف النافذة.' },
+      { german: 'Es reinigt den Boden.', arabic: 'ينظف الأرضية.' },
+      { german: 'Wir reinigen den Tisch.', arabic: 'نحن ننظف الطاولة.' },
+      { german: 'Ihr reinigt den Boden.', arabic: 'أنتم تنظفون الأرضية.' },
+      { german: 'Sie reinigen das Fenster.', arabic: 'هم ينظفون النافذة.' },
+      { german: 'Man reinigt den Boden.', arabic: 'ينظف المرء الأرضية.' },
+      { german: 'Sie reinigen den Tisch.', arabic: 'ينظف حضرتك الطاولة.' },
+      { german: 'Du reinigst das Fenster.', arabic: 'أنت تنظف النافذة.' }
     ]
   },
   {
@@ -900,7 +1200,17 @@ const akkusativVerbenData = [
       { german: 'Sie nehmen den Bus.', arabic: 'هم يأخذون الحافلة.' },
       { german: 'Man nimmt den Bus.', arabic: 'يأخذ المرء الحافلة.' },
       { german: 'Es nimmt den Platz.', arabic: 'يأخذ المكان.' },
-      { german: 'Sie nehmen den Zug.', arabic: 'يأخذ حضرتك القطار.' }
+      { german: 'Sie nehmen den Zug.', arabic: 'يأخذ حضرتك القطار.' },
+      { german: 'Du nimmst den Bus.', arabic: 'أنت تأخذ الحافلة.' },
+      { german: 'Er nimmt den Kuchen.', arabic: 'هو يأخذ الكعكة.' },
+      { german: 'Sie nimmt den Bus.', arabic: 'هي تأخذ الحافلة.' },
+      { german: 'Es nimmt den Weg.', arabic: 'يسلك الطريق.' },
+      { german: 'Wir nehmen den Bus.', arabic: 'نحن نأخذ الحافلة.' },
+      { german: 'Ihr nehmt den Kuchen.', arabic: 'أنتم تأخذون الكعكة.' },
+      { german: 'Sie nehmen den Zug.', arabic: 'هم يأخذون القطار.' },
+      { german: 'Man nimmt den Zug.', arabic: 'يأخذ المرء القطار.' },
+      { german: 'Sie nehmen den Bus.', arabic: 'يأخذ حضرتك الحافلة.' },
+      { german: 'Du nimmst den Zug.', arabic: 'أنت تأخذ القطار.' }
     ]
   },
   {
@@ -929,7 +1239,17 @@ const akkusativVerbenData = [
       { german: 'Sie bringen das Buch.', arabic: 'هم يحضرون الكتاب.' },
       { german: 'Man bringt ein Geschenk.', arabic: 'يحضر المرء هدية.' },
       { german: 'Es bringt den Erfolg.', arabic: 'يجلب النجاح.' },
-      { german: 'Sie bringen die Unterlagen.', arabic: 'يُحضر حضرتك الوثائق.' }
+      { german: 'Sie bringen die Unterlagen.', arabic: 'يُحضر حضرتك الوثائق.' },
+      { german: 'Du bringst den Kaffee.', arabic: 'أنت تحضر القهوة.' },
+      { german: 'Er bringt den Kuchen.', arabic: 'هو يحضر الكعكة.' },
+      { german: 'Sie bringt das Buch.', arabic: 'هي تحضر الكتاب.' },
+      { german: 'Es bringt den Brief.', arabic: 'يجلب الرسالة.' },
+      { german: 'Wir bringen den Kaffee.', arabic: 'نحن نحضر القهوة.' },
+      { german: 'Ihr bringt den Kuchen.', arabic: 'أنتم تحضرون الكعكة.' },
+      { german: 'Sie bringen ein Geschenk.', arabic: 'هم يحضرون هدية.' },
+      { german: 'Man bringt den Kaffee.', arabic: 'يحضر المرء القهوة.' },
+      { german: 'Sie bringen den Kaffee.', arabic: 'يُحضر حضرتك القهوة.' },
+      { german: 'Du bringst das Buch.', arabic: 'أنت تحضر الكتاب.' }
     ]
   },
   {
@@ -958,7 +1278,17 @@ const akkusativVerbenData = [
       { german: 'Sie holen den Gast.', arabic: 'هم يحضرون الضيف.' },
       { german: 'Man holt den Arzt.', arabic: 'يحضر المرء الطبيب.' },
       { german: 'Es holt den Ball.', arabic: 'يحضر الكرة.' },
-      { german: 'Sie holen das Paket.', arabic: 'يُحضر حضرتك الطرد.' }
+      { german: 'Sie holen das Paket.', arabic: 'يُحضر حضرتك الطرد.' },
+      { german: 'Du holst den Schlüssel.', arabic: 'أنت تحضر المفتاح.' },
+      { german: 'Er holt das Paket.', arabic: 'هو يحضر الطرد.' },
+      { german: 'Sie holt den Kaffee.', arabic: 'هي تحضر القهوة.' },
+      { german: 'Es holt den Wagen.', arabic: 'يحضر العربة.' },
+      { german: 'Wir holen den Schlüssel.', arabic: 'نحن نحضر المفتاح.' },
+      { german: 'Ihr holt das Buch.', arabic: 'أنتم تحضرون الكتاب.' },
+      { german: 'Sie holen das Paket.', arabic: 'هم يحضرون الطرد.' },
+      { german: 'Man holt den Schlüssel.', arabic: 'يحضر المرء المفتاح.' },
+      { german: 'Sie holen den Schlüssel.', arabic: 'يُحضر حضرتك المفتاح.' },
+      { german: 'Du holst das Paket.', arabic: 'أنت تحضر الطرد.' }
     ]
   },
   {
@@ -987,7 +1317,17 @@ const akkusativVerbenData = [
       { german: 'Sie tragen den Koffer.', arabic: 'هم يحملون الحقيبة.' },
       { german: 'Man trägt den Rucksack.', arabic: 'يحمل المرء حقيبة الظهر.' },
       { german: 'Es trägt den Namen.', arabic: 'يحمل الاسم.' },
-      { german: 'Sie tragen den Koffer.', arabic: 'يحمل حضرتك الحقيبة.' }
+      { german: 'Sie tragen den Koffer.', arabic: 'يحمل حضرتك الحقيبة.' },
+      { german: 'Du trägst die Tasche.', arabic: 'أنت تحمل الحقيبة.' },
+      { german: 'Er trägt den Koffer.', arabic: 'هو يحمل الحقيبة.' },
+      { german: 'Sie trägt den Mantel.', arabic: 'هي ترتدي المعطف.' },
+      { german: 'Es trägt das Paket.', arabic: 'يحمل الطرد.' },
+      { german: 'Wir tragen die Tasche.', arabic: 'نحن نحمل الحقيبة.' },
+      { german: 'Ihr tragt den Koffer.', arabic: 'أنتم تحملون الحقيبة.' },
+      { german: 'Sie tragen den Karton.', arabic: 'هم يحملون الصندوق.' },
+      { german: 'Man trägt die Tasche.', arabic: 'يحمل المرء الحقيبة.' },
+      { german: 'Sie tragen die Tasche.', arabic: 'يحمل حضرتك الحقيبة.' },
+      { german: 'Du trägst den Karton.', arabic: 'أنت تحمل الصندوق.' }
     ]
   },
   {
@@ -1016,7 +1356,17 @@ const akkusativVerbenData = [
       { german: 'Sie verlieren das Spiel.', arabic: 'هم يخسرون المباراة.' },
       { german: 'Man verliert den Überblick.', arabic: 'يفقد المرء التركيز.' },
       { german: 'Es verliert den Kontakt.', arabic: 'يفقد الاتصال.' },
-      { german: 'Sie verlieren Ihren Pass.', arabic: 'يفقد حضرتك جواز سفرك.' }
+      { german: 'Sie verlieren Ihren Pass.', arabic: 'يفقد حضرتك جواز سفرك.' },
+      { german: 'Du verlierst den Schlüssel.', arabic: 'أنت تفقد المفتاح.' },
+      { german: 'Er verliert den Ball.', arabic: 'هو يفقد الكرة.' },
+      { german: 'Sie verliert den Weg.', arabic: 'هي تفقد الطريق.' },
+      { german: 'Es verliert den Halt.', arabic: 'يفقد التماسك.' },
+      { german: 'Wir verlieren den Schlüssel.', arabic: 'نحن نفقد المفتاح.' },
+      { german: 'Ihr verliert den Weg.', arabic: 'أنتم تفقدون الطريق.' },
+      { german: 'Sie verlieren das Geld.', arabic: 'هم يفقدون النقود.' },
+      { german: 'Man verliert den Schlüssel.', arabic: 'يفقد المرء المفتاح.' },
+      { german: 'Sie verlieren den Schlüssel.', arabic: 'يفقد حضرتك المفتاح.' },
+      { german: 'Du verlierst den Weg.', arabic: 'أنت تفقد الطريق.' }
     ]
   },
   {
@@ -1045,7 +1395,17 @@ const akkusativVerbenData = [
       { german: 'Sie verstehen das Problem.', arabic: 'هم يفهمون المشكلة.' },
       { german: 'Man versteht den Satz.', arabic: 'يفهم المرء الجملة.' },
       { german: 'Es versteht den Befehl.', arabic: 'يفهم الأمر.' },
-      { german: 'Sie verstehen die Frage.', arabic: 'يفهم حضرتك السؤال.' }
+      { german: 'Sie verstehen die Frage.', arabic: 'يفهم حضرتك السؤال.' },
+      { german: 'Du verstehst den Text.', arabic: 'أنت تفهم النص.' },
+      { german: 'Er versteht die Frage.', arabic: 'هو يفهم السؤال.' },
+      { german: 'Sie versteht den Text.', arabic: 'هي تفهم النص.' },
+      { german: 'Es versteht den Sinn.', arabic: 'يفهم المعنى.' },
+      { german: 'Wir verstehen die Frage.', arabic: 'نحن نفهم السؤال.' },
+      { german: 'Ihr versteht die Regel.', arabic: 'أنتم تفهمون القاعدة.' },
+      { german: 'Sie verstehen den Text.', arabic: 'هم يفهمون النص.' },
+      { german: 'Man versteht den Text.', arabic: 'يفهم المرء النص.' },
+      { german: 'Sie verstehen den Text.', arabic: 'يفهم حضرتك النص.' },
+      { german: 'Du verstehst die Regel.', arabic: 'أنت تفهم القاعدة.' }
     ]
   },
   {
@@ -1074,7 +1434,17 @@ const akkusativVerbenData = [
       { german: 'Sie erklären die Regel.', arabic: 'هم يشرحون القاعدة.' },
       { german: 'Sie erklären den Weg.', arabic: 'هم يشرحون الطريق.' },
       { german: 'Man erklärt den Begriff.', arabic: 'يشرح المرء المصطلح.' },
-      { german: 'Sie erklären das Problem.', arabic: 'يشرح حضرتك المشكلة.' }
+      { german: 'Sie erklären das Problem.', arabic: 'يشرح حضرتك المشكلة.' },
+      { german: 'Du erklärst den Weg.', arabic: 'أنت تشرح الطريق.' },
+      { german: 'Er erklärt den Weg.', arabic: 'هو يشرح الطريق.' },
+      { german: 'Sie erklärt die Regel.', arabic: 'هي تشرح القاعدة.' },
+      { german: 'Es erklärt den Grund.', arabic: 'يشرح السبب.' },
+      { german: 'Wir erklären die Regel.', arabic: 'نحن نشرح القاعدة.' },
+      { german: 'Ihr erklärt den Weg.', arabic: 'أنتم تشرحون الطريق.' },
+      { german: 'Sie erklären den Plan.', arabic: 'هم يشرحون الخطة.' },
+      { german: 'Man erklärt die Regel.', arabic: 'يشرح المرء القاعدة.' },
+      { german: 'Sie erklären die Regel.', arabic: 'تشرح حضرتك القاعدة.' },
+      { german: 'Du erklärst den Plan.', arabic: 'أنت تشرح الخطة.' }
     ]
   },
   {
@@ -1103,7 +1473,17 @@ const akkusativVerbenData = [
       { german: 'Sie vergessen die Adresse.', arabic: 'هم ينسون العنوان.' },
       { german: 'Man vergisst den Fehler.', arabic: 'ينسى المرء الخطأ.' },
       { german: 'Es vergisst den Befehl.', arabic: 'ينسى الأمر.' },
-      { german: 'Sie vergessen den Termin.', arabic: 'ينسى حضرتك الموعد.' }
+      { german: 'Sie vergessen den Termin.', arabic: 'ينسى حضرتك الموعد.' },
+      { german: 'Du vergisst den Namen.', arabic: 'أنت تنسى الاسم.' },
+      { german: 'Er vergisst den Termin.', arabic: 'هو ينسى الموعد.' },
+      { german: 'Sie vergisst den Termin.', arabic: 'هي تنسى الموعد.' },
+      { german: 'Es vergisst den Namen.', arabic: 'ينسى الاسم.' },
+      { german: 'Wir vergessen den Termin.', arabic: 'نحن ننسى الموعد.' },
+      { german: 'Ihr vergesst den Namen.', arabic: 'أنتم تنسون الاسم.' },
+      { german: 'Sie vergessen den Termin.', arabic: 'هم ينسون الموعد.' },
+      { german: 'Man vergisst den Termin.', arabic: 'ينسى المرء الموعد.' },
+      { german: 'Sie vergessen den Namen.', arabic: 'ينسى حضرتك الاسم.' },
+      { german: 'Du vergisst den Schlüssel.', arabic: 'أنت تنسى المفتاح.' }
     ]
   },
   {
@@ -1132,7 +1512,17 @@ const akkusativVerbenData = [
       { german: 'Sie wiederholen die Übung.', arabic: 'هم يكررون التمرين.' },
       { german: 'Man wiederholt den Satz.', arabic: 'يكرر المرء الجملة.' },
       { german: 'Es wiederholt den Ton.', arabic: 'يكرر الصوت.' },
-      { german: 'Sie wiederholen das Wort.', arabic: 'يكرر حضرتك الكلمة.' }
+      { german: 'Sie wiederholen das Wort.', arabic: 'يكرر حضرتك الكلمة.' },
+      { german: 'Du wiederholst den Satz.', arabic: 'أنت تكرر الجملة.' },
+      { german: 'Er wiederholt den Satz.', arabic: 'هو يكرر الجملة.' },
+      { german: 'Sie wiederholt die Frage.', arabic: 'هي تكرر السؤال.' },
+      { german: 'Es wiederholt den Schritt.', arabic: 'يكرر الخطوة.' },
+      { german: 'Wir wiederholen den Satz.', arabic: 'نحن نكرر الجملة.' },
+      { german: 'Ihr wiederholt die Frage.', arabic: 'أنتم تكررون السؤال.' },
+      { german: 'Sie wiederholen den Satz.', arabic: 'هم يكررون الجملة.' },
+      { german: 'Man wiederholt die Frage.', arabic: 'يكرر المرء السؤال.' },
+      { german: 'Sie wiederholen den Satz.', arabic: 'يكرر حضرتك الجملة.' },
+      { german: 'Du wiederholst die Frage.', arabic: 'أنت تكرر السؤال.' }
     ]
   },
   {
@@ -1161,7 +1551,17 @@ const akkusativVerbenData = [
       { german: 'Sie üben die Grammatik.', arabic: 'هم يتدربون على القواعد.' },
       { german: 'Man übt den Satz.', arabic: 'يتدرب المرء على الجملة.' },
       { german: 'Es übt den Sprung.', arabic: 'يتدرب على القفز.' },
-      { german: 'Sie üben den Dialog.', arabic: 'يتدرب حضرتك على الحوار.' }
+      { german: 'Sie üben den Dialog.', arabic: 'يتدرب حضرتك على الحوار.' },
+      { german: 'Du übst den Dialog.', arabic: 'أنت تتدرب على الحوار.' },
+      { german: 'Er übt den Dialog.', arabic: 'هو يتدرب على الحوار.' },
+      { german: 'Sie übt den Dialog.', arabic: 'هي تتدرب على الحوار.' },
+      { german: 'Es übt den Lauf.', arabic: 'يتدرب على الجري.' },
+      { german: 'Wir üben die Aussprache.', arabic: 'نحن نتدرب على النطق.' },
+      { german: 'Ihr übt den Dialog.', arabic: 'أنتم تتدربون على الحوار.' },
+      { german: 'Sie üben den Dialog.', arabic: 'هم يتدربون على الحوار.' },
+      { german: 'Man übt die Aussprache.', arabic: 'يتدرب المرء على النطق.' },
+      { german: 'Sie üben die Aussprache.', arabic: 'يتدرب حضرتك على النطق.' },
+      { german: 'Du übst die Aussprache.', arabic: 'أنت تتدرب على النطق.' }
     ]
   },
   {
@@ -1190,7 +1590,17 @@ const akkusativVerbenData = [
       { german: 'Sie wählen den Weg.', arabic: 'هم يختارون الطريق.' },
       { german: 'Man wählt den Weg.', arabic: 'يختار المرء الطريق.' },
       { german: 'Es wählt den Kanal.', arabic: 'يختار القناة.' },
-      { german: 'Sie wählen den Platz.', arabic: 'يختار حضرتك المكان.' }
+      { german: 'Sie wählen den Platz.', arabic: 'يختار حضرتك المكان.' },
+      { german: 'Du wählst den Platz.', arabic: 'أنت تختار المكان.' },
+      { german: 'Er wählt den Film.', arabic: 'هو يختار الفيلم.' },
+      { german: 'Sie wählt den Platz.', arabic: 'هي تختار المكان.' },
+      { german: 'Es wählt den Weg.', arabic: 'يختار الطريق.' },
+      { german: 'Wir wählen den Platz.', arabic: 'نحن نختار المكان.' },
+      { german: 'Ihr wählt den Weg.', arabic: 'أنتم تختارون الطريق.' },
+      { german: 'Sie wählen den Platz.', arabic: 'هم يختارون المكان.' },
+      { german: 'Man wählt den Platz.', arabic: 'يختار المرء المكان.' },
+      { german: 'Sie wählen den Weg.', arabic: 'يختار حضرتك الطريق.' },
+      { german: 'Du wählst den Film.', arabic: 'أنت تختار الفيلم.' }
     ]
   },
   {
@@ -1219,7 +1629,17 @@ const akkusativVerbenData = [
       { german: 'Sie wechseln den Job.', arabic: 'هم يغيّرون الوظيفة.' },
       { german: 'Man wechselt den Platz.', arabic: 'يغيّر المرء المكان.' },
       { german: 'Es wechselt die Richtung.', arabic: 'يغيّر الاتجاه.' },
-      { german: 'Sie wechseln das Geld.', arabic: 'يبدّل حضرتك النقود.' }
+      { german: 'Sie wechseln das Geld.', arabic: 'يبدّل حضرتك النقود.' },
+      { german: 'Du wechselst das Geld.', arabic: 'أنت تبدّل النقود.' },
+      { german: 'Er wechselt den Platz.', arabic: 'هو يغيّر المكان.' },
+      { german: 'Sie wechselt das Geld.', arabic: 'هي تبدّل النقود.' },
+      { german: 'Es wechselt den Modus.', arabic: 'يغيّر الوضع.' },
+      { german: 'Wir wechseln den Platz.', arabic: 'نحن نغيّر المكان.' },
+      { german: 'Ihr wechselt das Geld.', arabic: 'أنتم تبدّلون النقود.' },
+      { german: 'Sie wechseln den Platz.', arabic: 'هم يغيّرون المكان.' },
+      { german: 'Man wechselt das Geld.', arabic: 'يبدّل المرء النقود.' },
+      { german: 'Sie wechseln den Platz.', arabic: 'يغيّر حضرتك المكان.' },
+      { german: 'Du wechselst den Platz.', arabic: 'أنت تغيّر المكان.' }
     ]
   },
   {
@@ -1248,7 +1668,17 @@ const akkusativVerbenData = [
       { german: 'Sie ändern die Adresse.', arabic: 'هم يغيّرون العنوان.' },
       { german: 'Man ändert den Plan.', arabic: 'يغيّر المرء الخطة.' },
       { german: 'Es ändert den Wert.', arabic: 'يغيّر القيمة.' },
-      { german: 'Sie ändern das Passwort.', arabic: 'يغيّر حضرتك كلمة المرور.' }
+      { german: 'Sie ändern das Passwort.', arabic: 'يغيّر حضرتك كلمة المرور.' },
+      { german: 'Du änderst den Plan.', arabic: 'أنت تغيّر الخطة.' },
+      { german: 'Er ändert den Text.', arabic: 'هو يغيّر النص.' },
+      { german: 'Sie ändert den Termin.', arabic: 'هي تغيّر الموعد.' },
+      { german: 'Es ändert den Zustand.', arabic: 'يغيّر الحالة.' },
+      { german: 'Wir ändern den Termin.', arabic: 'نحن نغيّر الموعد.' },
+      { german: 'Ihr ändert den Plan.', arabic: 'أنتم تغيّرون الخطة.' },
+      { german: 'Sie ändern den Text.', arabic: 'هم يغيّرون النص.' },
+      { german: 'Man ändert den Termin.', arabic: 'يغيّر المرء الموعد.' },
+      { german: 'Sie ändern den Plan.', arabic: 'يغيّر حضرتك الخطة.' },
+      { german: 'Du änderst den Text.', arabic: 'أنت تغيّر النص.' }
     ]
   },
   {
@@ -1277,7 +1707,17 @@ const akkusativVerbenData = [
       { german: 'Sie verbessern die Note.', arabic: 'هم يحسّنون الدرجة.' },
       { german: 'Man verbessert den Text.', arabic: 'يحسّن المرء النص.' },
       { german: 'Es verbessert die Lage.', arabic: 'يحسّن الوضع.' },
-      { german: 'Sie verbessern das Ergebnis.', arabic: 'يحسّن حضرتك النتيجة.' }
+      { german: 'Sie verbessern das Ergebnis.', arabic: 'يحسّن حضرتك النتيجة.' },
+      { german: 'Du verbesserst den Text.', arabic: 'أنت تحسّن النص.' },
+      { german: 'Er verbessert den Plan.', arabic: 'هو يحسّن الخطة.' },
+      { german: 'Sie verbessert den Plan.', arabic: 'هي تحسّن الخطة.' },
+      { german: 'Es verbessert den Ablauf.', arabic: 'يحسّن التسلسل.' },
+      { german: 'Wir verbessern den Text.', arabic: 'نحن نحسّن النص.' },
+      { german: 'Ihr verbessert den Fehler.', arabic: 'أنتم تصححون الخطأ.' },
+      { german: 'Sie verbessern den Plan.', arabic: 'هم يحسّنون الخطة.' },
+      { german: 'Man verbessert den Plan.', arabic: 'يحسّن المرء الخطة.' },
+      { german: 'Sie verbessern den Text.', arabic: 'يحسّن حضرتك النص.' },
+      { german: 'Du verbesserst den Fehler.', arabic: 'أنت تصحح الخطأ.' }
     ]
   },
   {
@@ -1306,7 +1746,17 @@ const akkusativVerbenData = [
       { german: 'Sie prüfen die Rechnung.', arabic: 'هم يفحصون الفاتورة.' },
       { german: 'Man prüft den Ausweis.', arabic: 'يفحص المرء البطاقة.' },
       { german: 'Es prüft den Zustand.', arabic: 'يفحص الحالة.' },
-      { german: 'Sie prüfen den Bericht.', arabic: 'يفحص حضرتك التقرير.' }
+      { german: 'Sie prüfen den Bericht.', arabic: 'يفحص حضرتك التقرير.' },
+      { german: 'Du prüfst den Vertrag.', arabic: 'أنت تفحص العقد.' },
+      { german: 'Er prüft den Bericht.', arabic: 'هو يفحص التقرير.' },
+      { german: 'Sie prüft das Gerät.', arabic: 'هي تفحص الجهاز.' },
+      { german: 'Es prüft den Wert.', arabic: 'يفحص القيمة.' },
+      { german: 'Wir prüfen den Vertrag.', arabic: 'نحن نفحص العقد.' },
+      { german: 'Ihr prüft den Bericht.', arabic: 'أنتم تفحصون التقرير.' },
+      { german: 'Sie prüfen das Gerät.', arabic: 'هم يفحصون الجهاز.' },
+      { german: 'Man prüft den Vertrag.', arabic: 'يفحص المرء العقد.' },
+      { german: 'Sie prüfen den Vertrag.', arabic: 'يفحص حضرتك العقد.' },
+      { german: 'Du prüfst den Bericht.', arabic: 'أنت تفحص التقرير.' }
     ]
   },
   {
@@ -1335,7 +1785,17 @@ const akkusativVerbenData = [
       { german: 'Sie beantragen einen Kredit.', arabic: 'هم يقدّمون طلب قرض.' },
       { german: 'Man beantragt ein Visum.', arabic: 'يقدّم المرء طلب تأشيرة.' },
       { german: 'Es beantragt den Zugang.', arabic: 'يطلب الوصول.' },
-      { german: 'Sie beantragen das Visum.', arabic: 'يقدّم حضرتك طلب التأشيرة.' }
+      { german: 'Sie beantragen das Visum.', arabic: 'يقدّم حضرتك طلب التأشيرة.' },
+      { german: 'Du beantragst einen Pass.', arabic: 'أنت تقدّم طلب جواز سفر.' },
+      { german: 'Er beantragt das Visum.', arabic: 'هو يقدّم طلب التأشيرة.' },
+      { german: 'Sie beantragt ein Visum.', arabic: 'هي تقدّم طلب تأشيرة.' },
+      { german: 'Es beantragt den Zugriff.', arabic: 'يطلب الوصول.' },
+      { german: 'Wir beantragen ein Visum.', arabic: 'نحن نقدّم طلب تأشيرة.' },
+      { german: 'Ihr beantragt das Visum.', arabic: 'أنتم تقدّمون طلب التأشيرة.' },
+      { german: 'Sie beantragen einen Pass.', arabic: 'هم يقدّمون طلب جواز سفر.' },
+      { german: 'Man beantragt einen Pass.', arabic: 'يقدّم المرء طلب جواز سفر.' },
+      { german: 'Sie beantragen einen Pass.', arabic: 'يقدّم حضرتك طلب جواز سفر.' },
+      { german: 'Du beantragst das Visum.', arabic: 'أنت تقدّم طلب التأشيرة.' }
     ]
   },
   {
@@ -1354,8 +1814,8 @@ const akkusativVerbenData = [
       { german: 'Sie unterschreibt die Rechnung.', arabic: 'هي توقّع الفاتورة.' },
       { german: 'Er unterschreibt den Brief.', arabic: 'هو يوقّع الرسالة.' },
       { german: 'Er unterschreibt den Antrag.', arabic: 'هو يوقّع الطلب.' },
-      { german: 'Wir unterschreibe den Bericht.', arabic: 'نحن نوقّع التقرير.' },
-      { german: 'Wir unterschreibe den Plan.', arabic: 'نحن نوقّع الخطة.' },
+      { german: 'Wir unterschreiben den Bericht.', arabic: 'نحن نوقّع التقرير.' },
+      { german: 'Wir unterschreiben den Plan.', arabic: 'نحن نوقّع الخطة.' },
       { german: 'Unterschreibst du den Vertrag?', arabic: 'هل توقّع العقد؟' },
       { german: 'Unterschreibst du den Brief?', arabic: 'هل توقّع الرسالة؟' },
       { german: 'Unterschreibt ihr das Formular?', arabic: 'هل توقّعون الاستمارة؟' },
@@ -1364,7 +1824,17 @@ const akkusativVerbenData = [
       { german: 'Sie unterschreiben den Antrag.', arabic: 'هم يوقّعون الطلب.' },
       { german: 'Man unterschreibt den Vertrag.', arabic: 'يوقّع المرء العقد.' },
       { german: 'Es unterschreibt den Bericht.', arabic: 'يوقّع التقرير.' },
-      { german: 'Sie unterschreiben den Vertrag.', arabic: 'يوقّع حضرتك العقد.' }
+      { german: 'Sie unterschreiben den Vertrag.', arabic: 'يوقّع حضرتك العقد.' },
+      { german: 'Du unterschreibst den Brief.', arabic: 'أنت توقّع الرسالة.' },
+      { german: 'Er unterschreibt den Vertrag.', arabic: 'هو يوقّع العقد.' },
+      { german: 'Sie unterschreibt den Vertrag.', arabic: 'هي توقّع العقد.' },
+      { german: 'Es unterschreibt das Dokument.', arabic: 'يوقّع الوثيقة.' },
+      { german: 'Wir unterschreiben den Vertrag.', arabic: 'نحن نوقّع العقد.' },
+      { german: 'Ihr unterschreibt den Brief.', arabic: 'أنتم توقّعون الرسالة.' },
+      { german: 'Sie unterschreiben den Brief.', arabic: 'هم يوقّعون الرسالة.' },
+      { german: 'Man unterschreibt den Brief.', arabic: 'يوقّع المرء الرسالة.' },
+      { german: 'Sie unterschreiben den Brief.', arabic: 'يوقّع حضرتك الرسالة.' },
+      { german: 'Du unterschreibst den Antrag.', arabic: 'أنت توقّع الطلب.' }
     ]
   },
   {
@@ -1393,7 +1863,17 @@ const akkusativVerbenData = [
       { german: 'Sie kündigen die Stelle.', arabic: 'هم ينهون الوظيفة.' },
       { german: 'Man kündigt den Vertrag.', arabic: 'ينهي المرء العقد.' },
       { german: 'Es kündigt den Dienst.', arabic: 'ينهي الخدمة.' },
-      { german: 'Sie kündigen den Vertrag.', arabic: 'ينهي حضرتك العقد.' }
+      { german: 'Sie kündigen den Vertrag.', arabic: 'ينهي حضرتك العقد.' },
+      { german: 'Du kündigst das Abo.', arabic: 'أنت تلغي الاشتراك.' },
+      { german: 'Er kündigt den Mietvertrag.', arabic: 'هو ينهي عقد الإيجار.' },
+      { german: 'Sie kündigt den Vertrag.', arabic: 'هي تنهي العقد.' },
+      { german: 'Es kündigt den Vertrag.', arabic: 'ينهي العقد.' },
+      { german: 'Wir kündigen das Abo.', arabic: 'نحن نلغي الاشتراك.' },
+      { german: 'Ihr kündigt den Mietvertrag.', arabic: 'أنتم تنهون عقد الإيجار.' },
+      { german: 'Sie kündigen das Abo.', arabic: 'هم يلغون الاشتراك.' },
+      { german: 'Man kündigt das Abo.', arabic: 'يلغي المرء الاشتراك.' },
+      { german: 'Sie kündigen das Abo.', arabic: 'يلغي حضرتك الاشتراك.' },
+      { german: 'Du kündigst den Mietvertrag.', arabic: 'أنت تنهي عقد الإيجار.' }
     ]
   },
   {
@@ -1422,7 +1902,17 @@ const akkusativVerbenData = [
       { german: 'Sie akzeptieren die Entscheidung.', arabic: 'هم يقبلون القرار.' },
       { german: 'Man akzeptiert die Regel.', arabic: 'يقبل المرء القاعدة.' },
       { german: 'Es akzeptiert die Anfrage.', arabic: 'يقبل الطلب.' },
-      { german: 'Sie akzeptieren das Angebot.', arabic: 'يقبل حضرتك العرض.' }
+      { german: 'Sie akzeptieren das Angebot.', arabic: 'يقبل حضرتك العرض.' },
+      { german: 'Du akzeptierst den Preis.', arabic: 'أنت تقبل السعر.' },
+      { german: 'Er akzeptiert den Plan.', arabic: 'هو يقبل الخطة.' },
+      { german: 'Sie akzeptiert den Vorschlag.', arabic: 'هي تقبل الاقتراح.' },
+      { german: 'Es akzeptiert den Vorschlag.', arabic: 'يقبل الاقتراح.' },
+      { german: 'Wir akzeptieren den Preis.', arabic: 'نحن نقبل السعر.' },
+      { german: 'Ihr akzeptiert den Plan.', arabic: 'أنتم تقبلون الخطة.' },
+      { german: 'Sie akzeptieren den Preis.', arabic: 'هم يقبلون السعر.' },
+      { german: 'Man akzeptiert den Vorschlag.', arabic: 'يقبل المرء الاقتراح.' },
+      { german: 'Sie akzeptieren den Preis.', arabic: 'يقبل حضرتك السعر.' },
+      { german: 'Du akzeptierst den Plan.', arabic: 'أنت تقبل الخطة.' }
     ]
   },
   {
@@ -1451,7 +1941,17 @@ const akkusativVerbenData = [
       { german: 'Sie lehnen den Antrag ab.', arabic: 'هم يرفضون الطلب.' },
       { german: 'Man lehnt den Vorschlag ab.', arabic: 'يرفض المرء الاقتراح.' },
       { german: 'Es lehnt den Antrag ab.', arabic: 'يرفض الطلب.' },
-      { german: 'Sie lehnen das Angebot ab.', arabic: 'يرفض حضرتك العرض.' }
+      { german: 'Sie lehnen das Angebot ab.', arabic: 'يرفض حضرتك العرض.' },
+      { german: 'Du lehnst den Plan ab.', arabic: 'أنت ترفض الخطة.' },
+      { german: 'Er lehnt den Antrag ab.', arabic: 'هو يرفض الطلب.' },
+      { german: 'Sie lehnt den Plan ab.', arabic: 'هي ترفض الخطة.' },
+      { german: 'Es lehnt den Vorschlag ab.', arabic: 'يرفض الاقتراح.' },
+      { german: 'Wir lehnen den Plan ab.', arabic: 'نحن نرفض الخطة.' },
+      { german: 'Ihr lehnt den Antrag ab.', arabic: 'أنتم ترفضون الطلب.' },
+      { german: 'Sie lehnen den Plan ab.', arabic: 'هم يرفضون الخطة.' },
+      { german: 'Man lehnt den Antrag ab.', arabic: 'يرفض المرء الطلب.' },
+      { german: 'Sie lehnen den Plan ab.', arabic: 'يرفض حضرتك الخطة.' },
+      { german: 'Du lehnst den Antrag ab.', arabic: 'أنت ترفض الطلب.' }
     ]
   },
 
@@ -1482,7 +1982,17 @@ const akkusativVerbenData = [
       { german: 'Sie machen den Plan.', arabic: 'هم يضعون الخطة.' },
       { german: 'Man macht den Fehler.', arabic: 'يرتكب المرء الخطأ.' },
       { german: 'Es macht den Lärm.', arabic: 'يحدث الضجيج.' },
-      { german: 'Sie machen die Aufgabe.', arabic: 'ينجز حضرتك المهمة.' }
+      { german: 'Sie machen die Aufgabe.', arabic: 'ينجز حضرتك المهمة.' },
+      { german: 'Du machst den Kaffee.', arabic: 'أنت تحضّر القهوة.' },
+      { german: 'Er macht den Test.', arabic: 'هو يؤدي الاختبار.' },
+      { german: 'Sie macht einen Kurs.', arabic: 'هي تأخذ دورة.' },
+      { german: 'Es macht den Plan.', arabic: 'ينفذ الخطة.' },
+      { german: 'Wir machen den Kaffee.', arabic: 'نحن نحضّر القهوة.' },
+      { german: 'Ihr macht den Plan.', arabic: 'أنتم تضعون الخطة.' },
+      { german: 'Sie machen den Test.', arabic: 'هم يؤدون الاختبار.' },
+      { german: 'Man macht den Test.', arabic: 'يؤدي المرء الاختبار.' },
+      { german: 'Sie machen den Kaffee.', arabic: 'يحضّر حضرتك القهوة.' },
+      { german: 'Du machst den Test.', arabic: 'أنت تؤدي الاختبار.' }
     ]
   },
   {
@@ -1511,7 +2021,17 @@ const akkusativVerbenData = [
       { german: 'Sie verkaufen die Wohnung.', arabic: 'هم يبيعون الشقة.' },
       { german: 'Man verkauft das Haus.', arabic: 'يبيع المرء المنزل.' },
       { german: 'Es verkauft den Artikel.', arabic: 'يبيع المنتج.' },
-      { german: 'Sie verkaufen das Auto.', arabic: 'يبيع حضرتك السيارة.' }
+      { german: 'Sie verkaufen das Auto.', arabic: 'يبيع حضرتك السيارة.' },
+      { german: 'Du verkaufst das Auto.', arabic: 'أنت تبيع السيارة.' },
+      { german: 'Er verkauft den Tisch.', arabic: 'هو يبيع الطاولة.' },
+      { german: 'Sie verkauft das Auto.', arabic: 'هي تبيع السيارة.' },
+      { german: 'Es verkauft den Platz.', arabic: 'يبيع المكان.' },
+      { german: 'Wir verkaufen den Tisch.', arabic: 'نحن نبيع الطاولة.' },
+      { german: 'Ihr verkauft das Buch.', arabic: 'أنتم تبيعون الكتاب.' },
+      { german: 'Sie verkaufen den Tisch.', arabic: 'هم يبيعون الطاولة.' },
+      { german: 'Man verkauft das Buch.', arabic: 'يبيع المرء الكتاب.' },
+      { german: 'Sie verkaufen den Tisch.', arabic: 'يبيع حضرتك الطاولة.' },
+      { german: 'Du verkaufst den Tisch.', arabic: 'أنت تبيع الطاولة.' }
     ]
   },
   {
@@ -1540,7 +2060,17 @@ const akkusativVerbenData = [
       { german: 'Sie bekommen das Visum.', arabic: 'هم يحصلون على التأشيرة.' },
       { german: 'Man bekommt eine Antwort.', arabic: 'يحصل المرء على إجابة.' },
       { german: 'Es bekommt den Platz.', arabic: 'يحصل على المكان.' },
-      { german: 'Sie bekommen den Brief.', arabic: 'يتلقى حضرتك رسالة.' }
+      { german: 'Sie bekommen den Brief.', arabic: 'يتلقى حضرتك رسالة.' },
+      { german: 'Du bekommst einen Brief.', arabic: 'أنت تتلقى رسالة.' },
+      { german: 'Er bekommt einen Kaffee.', arabic: 'هو يحصل على قهوة.' },
+      { german: 'Sie bekommt einen Brief.', arabic: 'هي تتلقى رسالة.' },
+      { german: 'Es bekommt den Namen.', arabic: 'يحصل على الاسم.' },
+      { german: 'Wir bekommen den Brief.', arabic: 'نحن نتلقى رسالة.' },
+      { german: 'Ihr bekommt einen Kaffee.', arabic: 'أنتم تحصلون على قهوة.' },
+      { german: 'Sie bekommen einen Brief.', arabic: 'هم يتلقون رسالة.' },
+      { german: 'Man bekommt einen Kaffee.', arabic: 'يحصل المرء على قهوة.' },
+      { german: 'Sie bekommen einen Kaffee.', arabic: 'يحصل حضرتك على قهوة.' },
+      { german: 'Du bekommst einen Kaffee.', arabic: 'أنت تحصل على قهوة.' }
     ]
   },
   {
@@ -1569,7 +2099,17 @@ const akkusativVerbenData = [
       { german: 'Sie lernen die Nachbarn kennen.', arabic: 'هم يتعرّفون على الجيران.' },
       { german: 'Man lernt die Kultur kennen.', arabic: 'يتعرّف المرء على الثقافة.' },
       { german: 'Es lernt die Umgebung kennen.', arabic: 'يتعرّف على المحيط.' },
-      { german: 'Sie lernen den Kollegen kennen.', arabic: 'يتعرّف حضرتك على الزميل.' }
+      { german: 'Sie lernen den Kollegen kennen.', arabic: 'يتعرّف حضرتك على الزميل.' },
+      { german: 'Du lernst den Chef kennen.', arabic: 'أنت تتعرّف على المدير.' },
+      { german: 'Er lernt den Lehrer kennen.', arabic: 'هو يتعرّف على المعلم.' },
+      { german: 'Sie lernt den Chef kennen.', arabic: 'هي تتعرّف على المدير.' },
+      { german: 'Es lernt den Weg kennen.', arabic: 'يتعرّف على الطريق.' },
+      { german: 'Wir lernen den Chef kennen.', arabic: 'نحن نتعرّف على المدير.' },
+      { german: 'Ihr lernt den Lehrer kennen.', arabic: 'أنتم تتعرّفون على المعلم.' },
+      { german: 'Sie lernen den Lehrer kennen.', arabic: 'هم يتعرّفون على المعلم.' },
+      { german: 'Man lernt den Chef kennen.', arabic: 'يتعرّف المرء على المدير.' },
+      { german: 'Sie lernen den Chef kennen.', arabic: 'يتعرّف حضرتك على المدير.' },
+      { german: 'Du lernst den Lehrer kennen.', arabic: 'أنت تتعرّف على المعلم.' }
     ]
   },
   {
@@ -1598,7 +2138,17 @@ const akkusativVerbenData = [
       { german: 'Sie buchen die Reise.', arabic: 'هم يحجزون الرحلة.' },
       { german: 'Man bucht ein Zimmer.', arabic: 'يحجز المرء غرفة.' },
       { german: 'Es bucht den Platz.', arabic: 'يحجز المقعد.' },
-      { german: 'Sie buchen ein Zimmer.', arabic: 'يحجز حضرتك غرفة.' }
+      { german: 'Sie buchen ein Zimmer.', arabic: 'يحجز حضرتك غرفة.' },
+      { german: 'Du buchst ein Zimmer.', arabic: 'أنت تحجز غرفة.' },
+      { german: 'Er bucht ein Ticket.', arabic: 'هو يحجز تذكرة.' },
+      { german: 'Sie bucht ein Zimmer.', arabic: 'هي تحجز غرفة.' },
+      { german: 'Es bucht den Tisch.', arabic: 'يحجز الطاولة.' },
+      { german: 'Wir buchen ein Zimmer.', arabic: 'نحن نحجز غرفة.' },
+      { german: 'Ihr bucht ein Ticket.', arabic: 'أنتم تحجزون تذكرة.' },
+      { german: 'Sie buchen ein Ticket.', arabic: 'هم يحجزون تذكرة.' },
+      { german: 'Man bucht ein Ticket.', arabic: 'يحجز المرء تذكرة.' },
+      { german: 'Sie buchen ein Ticket.', arabic: 'يحجز حضرتك تذكرة.' },
+      { german: 'Du buchst ein Ticket.', arabic: 'أنت تحجز تذكرة.' }
     ]
   },
   {
@@ -1627,7 +2177,17 @@ const akkusativVerbenData = [
       { german: 'Sie packen die Bücher.', arabic: 'هم يوضّبون الكتب.' },
       { german: 'Man packt den Koffer.', arabic: 'يوضّب المرء الحقيبة.' },
       { german: 'Es packt den Gegenstand.', arabic: 'يغلف الغرض.' },
-      { german: 'Sie packen den Koffer.', arabic: 'يوضّب حضرتك الحقيبة.' }
+      { german: 'Sie packen den Koffer.', arabic: 'يوضّب حضرتك الحقيبة.' },
+      { german: 'Du packst den Koffer.', arabic: 'أنت توضّب الحقيبة.' },
+      { german: 'Er packt den Koffer.', arabic: 'هو يوضّب الحقيبة.' },
+      { german: 'Sie packt den Koffer.', arabic: 'هي توضّب الحقيبة.' },
+      { german: 'Es packt den Karton.', arabic: 'يوضّب الصندوق.' },
+      { german: 'Wir packen den Koffer.', arabic: 'نحن نوضّب الحقيبة.' },
+      { german: 'Ihr packt die Tasche.', arabic: 'أنتم توضّبون الحقيبة.' },
+      { german: 'Sie packen das Paket.', arabic: 'هم يوضّبون الطرد.' },
+      { german: 'Man packt das Paket.', arabic: 'يوضّب المرء الطرد.' },
+      { german: 'Sie packen das Paket.', arabic: 'يوضّب حضرتك الطرد.' },
+      { german: 'Du packst das Paket.', arabic: 'أنت توضّب الطرد.' }
     ]
   },
   {
@@ -1656,7 +2216,17 @@ const akkusativVerbenData = [
       { german: 'Sie beantworten die E-Mail.', arabic: 'هم يجيبون على البريد الإلكتروني.' },
       { german: 'Man beantwortet die Frage.', arabic: 'يجيب المرء على السؤال.' },
       { german: 'Es beantwortet den Punkt.', arabic: 'يجيب على النقطة.' },
-      { german: 'Sie beantworten die Frage.', arabic: 'يجيب حضرتك على السؤال.' }
+      { german: 'Sie beantworten die Frage.', arabic: 'يجيب حضرتك على السؤال.' },
+      { german: 'Du beantwortest die Frage.', arabic: 'أنت تجيب على السؤال.' },
+      { german: 'Er beantwortet die Frage.', arabic: 'هو يجيب على السؤال.' },
+      { german: 'Sie beantwortet die Frage.', arabic: 'هي تجيب على السؤال.' },
+      { german: 'Es beantwortet die Frage.', arabic: 'يجيب على السؤال.' },
+      { german: 'Wir beantworten die Nachricht.', arabic: 'نردّ على الرسالة.' },
+      { german: 'Ihr beantwortet den Brief.', arabic: 'أنتم تجيبون على الرسالة.' },
+      { german: 'Sie beantworten den Brief.', arabic: 'هم يجيبون على الرسالة.' },
+      { german: 'Man beantwortet den Brief.', arabic: 'يجيب المرء على الرسالة.' },
+      { german: 'Sie beantwortet den Brief.', arabic: 'يجيب حضرتك على الرسالة.' },
+      { german: 'Du beantwortest den Brief.', arabic: 'أنت تجيب على الرسالة.' }
     ]
   },
   {
@@ -1685,7 +2255,17 @@ const akkusativVerbenData = [
       { german: 'Sie besprechen den Vertrag.', arabic: 'هم يناقشون العقد.' },
       { german: 'Man bespricht das Problem.', arabic: 'يناقش المرء المشكلة.' },
       { german: 'Es bespricht den Punkt.', arabic: 'يناقش النقطة.' },
-      { german: 'Sie besprechen den Plan.', arabic: 'يناقش حضرتك الخطة.' }
+      { german: 'Sie besprechen den Plan.', arabic: 'يناقش حضرتك الخطة.' },
+      { german: 'Du besprichst das Problem.', arabic: 'أنت تناقش المشكلة.' },
+      { german: 'Er bespricht den Plan.', arabic: 'هو يناقش الخطة.' },
+      { german: 'Sie bespricht den Plan.', arabic: 'هي تناقش الخطة.' },
+      { german: 'Es bespricht den Fall.', arabic: 'يناقش الحالة.' },
+      { german: 'Wir besprechen das Problem.', arabic: 'نحن نناقش المشكلة.' },
+      { german: 'Ihr besprecht den Vertrag.', arabic: 'أنتم تناقشون العقد.' },
+      { german: 'Sie besprechen den Plan.', arabic: 'هم يناقشون الخطة.' },
+      { german: 'Man bespricht den Vertrag.', arabic: 'يناقش المرء العقد.' },
+      { german: 'Sie besprechen das Problem.', arabic: 'يناقش حضرتك المشكلة.' },
+      { german: 'Du besprichst den Plan.', arabic: 'أنت تناقش الخطة.' }
     ]
   },
   {
@@ -1714,7 +2294,17 @@ const akkusativVerbenData = [
       { german: 'Sie planen die Feier.', arabic: 'هم يخططون للحفل.' },
       { german: 'Man plant den Tag.', arabic: 'يخطط المرء لليوم.' },
       { german: 'Es plant den Ablauf.', arabic: 'يخطط للتسلسل.' },
-      { german: 'Sie planen den Urlaub.', arabic: 'يخطط حضرتك للإجازة.' }
+      { german: 'Sie planen den Urlaub.', arabic: 'يخطط حضرتك للإجازة.' },
+      { german: 'Du planst den Urlaub.', arabic: 'أنت تخطط للإجازة.' },
+      { german: 'Er plant den Tag.', arabic: 'هو يخطط لليوم.' },
+      { german: 'Sie plant den Urlaub.', arabic: 'هي تخطط للإجازة.' },
+      { german: 'Es plant den Weg.', arabic: 'يخطط للطريق.' },
+      { german: 'Wir planen den Urlaub.', arabic: 'نحن نخطط للإجازة.' },
+      { german: 'Ihr plant den Tag.', arabic: 'أنتم تخططون لليوم.' },
+      { german: 'Sie planen den Urlaub.', arabic: 'هم يخططون للإجازة.' },
+      { german: 'Man plant den Urlaub.', arabic: 'يخطط المرء للإجازة.' },
+      { german: 'Sie planen den Tag.', arabic: 'يخطط حضرتك لليوم.' },
+      { german: 'Du planst den Tag.', arabic: 'أنت تخطط لليوم.' }
     ]
   },
   {
@@ -1743,7 +2333,17 @@ const akkusativVerbenData = [
       { german: 'Sie organisieren den Transport.', arabic: 'هم ينظّمون النقل.' },
       { german: 'Man organisiert das Treffen.', arabic: 'ينظّم المرء اللقاء.' },
       { german: 'Es organisiert den Ablauf.', arabic: 'ينظّم التسلسل.' },
-      { german: 'Sie organisieren das Treffen.', arabic: 'ينظّم حضرتك اللقاء.' }
+      { german: 'Sie organisieren das Treffen.', arabic: 'ينظّم حضرتك اللقاء.' },
+      { german: 'Du organisierst das Treffen.', arabic: 'أنت تنظّم اللقاء.' },
+      { german: 'Er organisiert die Reise.', arabic: 'هو ينظّم الرحلة.' },
+      { german: 'Sie organisiert das Treffen.', arabic: 'هي تنظّم اللقاء.' },
+      { german: 'Es organisiert den Plan.', arabic: 'ينظّم الخطة.' },
+      { german: 'Wir organisieren das Treffen.', arabic: 'نحن ننظّم اللقاء.' },
+      { german: 'Ihr organisiert die Feier.', arabic: 'أنتم تنظّمون الحفل.' },
+      { german: 'Sie organisieren das Treffen.', arabic: 'هم ينظّمون اللقاء.' },
+      { german: 'Man organisiert die Reise.', arabic: 'ينظّم المرء الرحلة.' },
+      { german: 'Sie organisieren die Reise.', arabic: 'ينظّم حضرتك الرحلة.' },
+      { german: 'Du organisierst die Reise.', arabic: 'أنت تنظّم الرحلة.' }
     ]
   }
 ];
@@ -2180,10 +2780,12 @@ export default function AkkusativVerbenPage() {
           border: 1px solid rgba(0, 191, 255, 0.45);
           background: transparent;
           display: flex;
+          flex-direction: row-reverse;
           align-items: center;
           justify-content: space-between;
           gap: 10px;
           box-sizing: border-box;
+          direction: ltr;
         }
         .sentence-row.is-stacked {
           flex-direction: column;
@@ -2209,10 +2811,12 @@ export default function AkkusativVerbenPage() {
           flex: 1;
         }
         .sentence-row.is-stacked .sentence-arabic {
+          order: 1;
           width: 100%;
           text-align: right;
         }
         .sentence-row.is-stacked .sentence-german {
+          order: 2;
           width: 100%;
           text-align: left;
         }

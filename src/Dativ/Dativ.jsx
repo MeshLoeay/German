@@ -68,7 +68,16 @@ const dativVerbenData = [
       { german: 'Ich helfe dir gern mit dem Deutsch.', arabic: 'أساعدك بسرور في الألمانية.' },
       { german: 'Ich helfe dem Gast mit der Tasche.', arabic: 'أساعد الضيف في الحقيبة.' },
       { german: 'Ich helfe dem Nachbarn bei der Arbeit.', arabic: 'أساعد الجار في العمل.' },
-      { german: 'Ich helfe dem Kind nach der Schule.', arabic: 'أساعد الطفل بعد المدرسة.' }
+      { german: 'Ich helfe dem Kind nach der Schule.', arabic: 'أساعد الطفل بعد المدرسة.' },
+      { german: 'Du hilfst mir immer bei dem Lernen.', arabic: 'أنت تساعدني دائمًا في التعلم.' },
+      { german: 'Er hilft ihr mit dem schweren Koffer.', arabic: 'هو يساعدها في الحقيبة الثقيلة.' },
+      { german: 'Sie hilft ihm bei der Prüfung.', arabic: 'هي تساعده في الامتحان.' },
+      { german: 'Wir helfen Ihnen gern bei dem Problem.', arabic: 'نحن نساعدكم بسرور في المشكلة.' },
+      { german: 'Helft ihr uns heute mit dem Tisch?', arabic: 'هل تساعدوننا اليوم في الطاولة؟' },
+      { german: 'Sie helfen den Gästen mit dem Gepäck.', arabic: 'هم يساعدون الضيوف في الأمتعة.' },
+      { german: 'Helfen Sie mir bitte mit dem Antrag?', arabic: 'هل تساعدونني من فضلك في الطلب؟' },
+      { german: 'Er hilft uns nach der Arbeit.', arabic: 'هو يساعدنا بعد العمل.' },
+      { german: 'Sie hilft euch bei den Hausaufgaben.', arabic: 'هي تساعدكم في الواجبات المنزلية.' }
     ]
   },
   {
@@ -97,7 +106,17 @@ const dativVerbenData = [
       { german: 'Ich danke dem Team mit großem Respekt.', arabic: 'أشكر الفريق باحترام كبير.' },
       { german: 'Ich danke meinem Bruder für den Rat.', arabic: 'أشكر أخي على النصيحة.' },
       { german: 'Ich danke den Nachbarn für die Ruhe.', arabic: 'أشكر الجيران على الهدوء.' },
-      { german: 'Ich danke ihr für die Hilfe bei dem Problem.', arabic: 'أشكرها على المساعدة في المشكلة.' }
+      { german: 'Ich danke ihr für die Hilfe bei dem Problem.', arabic: 'أشكرها على المساعدة في المشكلة.' },
+      { german: 'Du dankst mir für die Unterstützung.', arabic: 'أنت تشكرك على الدعم.' },
+      { german: 'Er dankt ihr mit einem Blumenstrauß.', arabic: 'هو يشكرها بباقة ورد.' },
+      { german: 'Sie dankt ihm für die schnelle Hilfe.', arabic: 'هي تشكره على المساعدة السريعة.' },
+      { german: 'Wir danken euch für die Mitarbeit.', arabic: 'نحن نشكركم على التعاون.' },
+      { german: 'Dankt ihr dem Lehrer für den Unterricht?', arabic: 'هل تشكرون المعلم على الدرس؟' },
+      { german: 'Sie danken mir für den guten Tipp.', arabic: 'هم يشكرونني على النصيحة الجيدة.' },
+      { german: 'Danken Sie dem Team für den Erfolg?', arabic: 'هل تشكرون الفريق على النجاح؟' },
+      { german: 'Er dankt uns nach dem Meeting.', arabic: 'هو يشكرنا بعد الاجتماع.' },
+      { german: 'Sie dankt ihnen für die Einladung.', arabic: 'هي تشكرهم على الدعوة.' },
+      { german: 'Du dankst dem Arzt nach der Untersuchung.', arabic: 'أنت تشكر الطبيب بعد الفحص.' }
     ]
   },
   {
@@ -126,7 +145,17 @@ const dativVerbenData = [
       { german: 'Ich antworte dem Lehrer mit Freude.', arabic: 'أجيب المعلم بسرور.' },
       { german: 'Ich antworte meiner Schwester sofort.', arabic: 'أجيب أختي فورًا.' },
       { german: 'Ich antworte dem Kollegen nach dem Meeting.', arabic: 'أجيب الزميل بعد الاجتماع.' },
-      { german: 'Ich antworte den Gästen bei dem Gespräch.', arabic: 'أجيب الضيوف أثناء الحديث.' }
+      { german: 'Ich antworte den Gästen bei dem Gespräch.', arabic: 'أجيب الضيوف أثناء الحديث.' },
+      { german: 'Du antwortest ihm immer sehr schnell.', arabic: 'أنت تجيبه دائمًا بسرعة كبيرة.' },
+      { german: 'Er antwortet ihr mit einer E-Mail.', arabic: 'هو يجيبها عبر بريد إلكتروني.' },
+      { german: 'Sie antwortet mir auf die Frage.', arabic: 'هي تجيبني على السؤال.' },
+      { german: 'Wir antworten euch morgen früh.', arabic: 'نحن نجيبكم غدًا صباحًا.' },
+      { german: 'Antwortet ihr den Schülern?', arabic: 'هل تجيبون التلاميذ؟' },
+      { german: 'Sie antworten uns mit einem Lächeln.', arabic: 'هم يجيبوننا بابتسامة.' },
+      { german: 'Antworten Sie mir bitte kurz?', arabic: 'هل تجيبونني باختصار من فضلكم؟' },
+      { german: 'Er antwortet ihnen nach der Pause.', arabic: 'هو يجيبهم بعد الاستراحة.' },
+      { german: 'Du antwortest deiner Freundin.', arabic: 'أنت تجيب صديقتك.' },
+      { german: 'Sie antwortet dem Gast freundlich.', arabic: 'هي تجيب الضيف بلطف.' }
     ]
   },
   {
@@ -155,7 +184,17 @@ const dativVerbenData = [
       { german: 'Ich höre dem Freund mit Geduld zu.', arabic: 'أستمع للصديق بصبر.' },
       { german: 'Ich höre meiner Mutter jeden Abend zu.', arabic: 'أستمع لأمي كل مساء.' },
       { german: 'Ich höre den Musikern bei dem Konzert zu.', arabic: 'أستمع للموسيقيين في الحفل.' },
-      { german: 'Ich höre dem Arzt nach der Untersuchung zu.', arabic: 'أستمع للطبيب بعد الفحص.' }
+      { german: 'Ich höre dem Arzt nach der Untersuchung zu.', arabic: 'أستمع للطبيب بعد الفحص.' },
+      { german: 'Du hörst ihm immer aufmerksam zu.', arabic: 'أنت تستمع إليه دائمًا بانتباه.' },
+      { german: 'Er hört ihr mit Ruhe zu.', arabic: 'هو يستمع إليها بهدوء.' },
+      { german: 'Sie hört uns gern zu.', arabic: 'هي تستمع إلينا بسرور.' },
+      { german: 'Wir hören euch bei dem Gespräch zu.', arabic: 'نحن نستمع إليكم أثناء الحديث.' },
+      { german: 'Hört ihr dem Lehrer zu?', arabic: 'هل تستمعون للمعلم؟' },
+      { german: 'Sie hören mir geduldig zu.', arabic: 'هم يستمعون إليّ بصبر.' },
+      { german: 'Hören Sie dem Gast zu?', arabic: 'هل تستمعون للضيف؟' },
+      { german: 'Er hört ihnen nach dem Unterricht zu.', arabic: 'هو يستمع إليهم بعد الدرس.' },
+      { german: 'Du hörst der Musik gern zu.', arabic: 'أنت تستمع للموسيقى بسرور.' },
+      { german: 'Sie hört dem Kind ruhig zu.', arabic: 'هي تستمع للطفل بهدوء.' }
     ]
   },
   {
@@ -184,7 +223,17 @@ const dativVerbenData = [
       { german: 'Ich folge dir mit dem Auto.', arabic: 'أتبعك بالسيارة.' },
       { german: 'Ich folge dem Rat meines Lehrers.', arabic: 'أتبع نصيحة معلمي.' },
       { german: 'Ich folge den Gästen aus dem Zimmer.', arabic: 'أتبع الضيوف من الغرفة.' },
-      { german: 'Ich folge dem Plan bei dem Projekt.', arabic: 'أتبع الخطة في المشروع.' }
+      { german: 'Ich folge dem Plan bei dem Projekt.', arabic: 'أتبع الخطة في المشروع.' },
+      { german: 'Du folgst mir durch den Park.', arabic: 'أنت تتبعني عبر الحديقة.' },
+      { german: 'Er folgt ihr in die Küche.', arabic: 'هو يتبعها إلى المطبخ.' },
+      { german: 'Sie folgt uns auf dem Weg.', arabic: 'هي تتبعنا في الطريق.' },
+      { german: 'Wir folgen euch mit dem Wagen.', arabic: 'نحن نتبعكم بالعربة.' },
+      { german: 'Folgt ihr dem Guide?', arabic: 'هل تتبعون المرشد؟' },
+      { german: 'Sie folgen dem Lehrer.', arabic: 'هم يتبعون المعلم.' },
+      { german: 'Folgen Sie dem Weg?', arabic: 'هل تتبعون الطريق؟' },
+      { german: 'Er folgt ihnen nach dem Spiel.', arabic: 'هو يتبعهم بعد المباراة.' },
+      { german: 'Du folgst dem Rat.', arabic: 'أنت تتبع النصيحة.' },
+      { german: 'Sie folgt der Gruppe.', arabic: 'هي تتبع المجموعة.' }
     ]
   },
 
@@ -215,7 +264,17 @@ const dativVerbenData = [
       { german: 'Ich sage: Mir gefällt das Zimmer mit dem Licht.', arabic: 'أقول: تعجبني الغرفة مع الإضاءة.' },
       { german: 'Mir gefällt der Kurs mit dem Lehrer.', arabic: 'تعجبني الدورة مع المعلم.' },
       { german: 'Mir gefällt der Tag mit dir.', arabic: 'يعجبني اليوم معك.' },
-      { german: 'Mir gefällt das Buch von dem Autor.', arabic: 'يعجبني الكتاب من هذا المؤلف.' }
+      { german: 'Mir gefällt das Buch von dem Autor.', arabic: 'يعجبني الكتاب من هذا المؤلف.' },
+      { german: 'Dir gefällt das neue Handy.', arabic: 'يعجبك الهاتف الجديد.' },
+      { german: 'Ihm gefällt das Geschenk.', arabic: 'تعجبه الهدية.' },
+      { german: 'Uns gefällt der Ausflug.', arabic: 'تعجبنا الرحلة.' },
+      { german: 'Euch gefällt das Essen.', arabic: 'يعجبكم الطعام.' },
+      { german: 'Ihnen gefällt der Vorschlag.', arabic: 'يعجبكم الاقتراح.' },
+      { german: 'Ihnen gefällt das Konzert.', arabic: 'يعجبهم الحفل.' },
+      { german: 'Mir gefällt der Film.', arabic: 'يعجبني الفيلم.' },
+      { german: 'Dir gefällt die Wohnung.', arabic: 'تعجبك الشقة.' },
+      { german: 'Ihm gefällt die Stadt.', arabic: 'تعجبه المدينة.' },
+      { german: 'Ihr gefällt der Park.', arabic: 'تعجبها الحديقة.' }
     ]
   },
   {
@@ -244,7 +303,17 @@ const dativVerbenData = [
       { german: 'Ich kaufe ein Heft, das mir gehört.', arabic: 'أشتري دفترًا يخصني.' },
       { german: 'Der Schlüssel gehört mir mit dem Anhänger.', arabic: 'المفتاح يخصني مع الميدالية.' },
       { german: 'Die Tasche gehört dir mit dem Buch.', arabic: 'الحقيبة تخصك مع الكتاب.' },
-      { german: 'Das Fahrrad gehört meinem Bruder.', arabic: 'الدراجة تخص أخي.' }
+      { german: 'Das Fahrrad gehört meinem Bruder.', arabic: 'الدراجة تخص أخي.' },
+      { german: 'Dir gehört das neue Buch.', arabic: 'الكتاب الجديد يخصك.' },
+      { german: 'Ihm gehört der Schlüssel.', arabic: 'المفتاح يخصه.' },
+      { german: 'Ihr gehört die Tasche.', arabic: 'الحقيبة تخصها.' },
+      { german: 'Uns gehört das Haus.', arabic: 'المنزل يخصنا.' },
+      { german: 'Euch gehört der Garten.', arabic: 'الحديقة تخصكم.' },
+      { german: 'Ihnen gehört das Büro.', arabic: 'المكتب يخصهم.' },
+      { german: 'Ihnen gehört das Auto.', arabic: 'السيارة تخصكم.' },
+      { german: 'Mir gehört der Stift.', arabic: 'القلم يخصني.' },
+      { german: 'Dir gehört die Jacke.', arabic: 'السترة تخصك.' },
+      { german: 'Ihm gehört der Ball.', arabic: 'الكرة تخصه.' }
     ]
   },
   {
@@ -273,7 +342,17 @@ const dativVerbenData = [
       { german: 'Ich esse Suppe, und sie schmeckt mir mit Brot.', arabic: 'آكل الحساء، ومذاقه يعجبني مع الخبز.' },
       { german: 'Mir schmeckt der Kaffee mit Milch.', arabic: 'يعجبني مذاق القهوة مع الحليب.' },
       { german: 'Mir schmeckt der Kuchen mit dir.', arabic: 'تعجبني الكعكة معك.' },
-      { german: 'Mir schmeckt das Essen bei der Familie.', arabic: 'يعجبني مذاق الطعام عند العائلة.' }
+      { german: 'Mir schmeckt das Essen bei der Familie.', arabic: 'يعجبني مذاق الطعام عند العائلة.' },
+      { german: 'Dir schmeckt die Suppe.', arabic: 'يعجبك مذاق الحساء.' },
+      { german: 'Ihm schmeckt der Fisch.', arabic: 'يعجبه مذاق السمك.' },
+      { german: 'Ihr schmeckt der Saft.', arabic: 'يعجبها مذاق العصير.' },
+      { german: 'Uns schmeckt die Pizza.', arabic: 'يعجبنا مذاق البيتزا.' },
+      { german: 'Euch schmeckt der Kuchen.', arabic: 'يعجبكم مذاق الكعكة.' },
+      { german: 'Ihnen schmeckt das Brot.', arabic: 'يعجبهم مذاق الخبز.' },
+      { german: 'Ihnen schmeckt der Tee.', arabic: 'يعجبكم مذاق الشاي.' },
+      { german: 'Mir schmeckt das Obst.', arabic: 'يعجبني مذاق الفاكهة.' },
+      { german: 'Dir schmeckt die Milch.', arabic: 'يعجبك مذاق الحليب.' },
+      { german: 'Ihm schmeckt das Eis.', arabic: 'يعجبه مذاق المثلجات.' }
     ]
   },
   {
@@ -302,7 +381,17 @@ const dativVerbenData = [
       { german: 'Ich gehe mit dir, wenn die Zeit mir passt.', arabic: 'أذهب معك إذا كان الوقت يناسبني.' },
       { german: 'Mir passt der Termin mit dem Arzt.', arabic: 'يناسبني الموعد مع الطبيب.' },
       { german: 'Mir passt die Jacke mit dem Pullover.', arabic: 'تناسبني السترة مع الكنزة.' },
-      { german: 'Mir passt der Vorschlag von dem Freund.', arabic: 'يناسبني الاقتراح من الصديق.' }
+      { german: 'Mir passt der Vorschlag von dem Freund.', arabic: 'يناسبني الاقتراح من الصديق.' },
+      { german: 'Dir passt der Montag.', arabic: 'يناسبك يوم الاثنين.' },
+      { german: 'Ihm passt der Termin.', arabic: 'يناسبه الموعد.' },
+      { german: 'Ihr passt die Zeit.', arabic: 'يناسبها الوقت.' },
+      { german: 'Uns passt der Vorschlag.', arabic: 'يناسبنا الاقتراح.' },
+      { german: 'Euch passt der Termin.', arabic: 'يناسبكم الموعد.' },
+      { german: 'Ihnen passt die Zeit.', arabic: 'يناسبهم الوقت.' },
+      { german: 'Ihnen passt der Plan.', arabic: 'يناسبكم الخطة.' },
+      { german: 'Mir passt der Sonntag.', arabic: 'يناسبني يوم الأحد.' },
+      { german: 'Dir passt die Jacke.', arabic: 'تناسبك السترة.' },
+      { german: 'Ihm passt der Schuh.', arabic: 'يناسبه الحذاء.' }
     ]
   },
   {
@@ -331,7 +420,17 @@ const dativVerbenData = [
       { german: 'Ich kaufe das Hemd, weil es mir mit der Hose steht.', arabic: 'أشتري القميص لأنه يليق بي مع البنطال.' },
       { german: 'Mir steht der Pullover mit dem Hemd.', arabic: 'تليق بي الكنزة مع القميص.' },
       { german: 'Mir steht die Farbe mit dem Licht.', arabic: 'يليق بي اللون مع الضوء.' },
-      { german: 'Mir steht der Anzug bei dem Fest.', arabic: 'تليق بي البدلة في الحفل.' }
+      { german: 'Mir steht der Anzug bei dem Fest.', arabic: 'تليق بي البدلة في الحفل.' },
+      { german: 'Dir steht das Hemd gut.', arabic: 'يfast القميص يليق بك جيدًا.' },
+      { german: 'Ihm steht die Jacke.', arabic: 'تليق به السترة.' },
+      { german: 'Ihr steht die Farbe.', arabic: 'يليق بها اللون.' },
+      { german: 'Uns stehen die Hüte.', arabic: 'تليق بنا القبعات.' },
+      { german: 'Euch steht der Mantel.', arabic: 'يليق بكم المعطف.' },
+      { german: 'Ihnen steht der Anzug.', arabic: 'تليق بهم البدلة.' },
+      { german: 'Ihnen steht die Brille.', arabic: 'تليق بكم النظارة.' },
+      { german: 'Mir steht der Hut.', arabic: 'تليق بي القبعة.' },
+      { german: 'Dir steht der Pullover.', arabic: 'تليق بك الكنزة.' },
+      { german: 'Ihm steht der Mantel.', arabic: 'يليق به المعطف.' }
     ]
   },
 
@@ -362,7 +461,17 @@ const dativVerbenData = [
       { german: 'Ich vertraue dir mit dem Geheimnis.', arabic: 'أثق بك في السر.' },
       { german: 'Ich vertraue meiner Schwester.', arabic: 'أثق بأختي.' },
       { german: 'Ich vertraue dem Arzt bei der Behandlung.', arabic: 'أثق بالطبيب أثناء العلاج.' },
-      { german: 'Ich vertraue den Kollegen im Büro.', arabic: 'أثق بالزملاء في المكتب.' }
+      { german: 'Ich vertraue den Kollegen im Büro.', arabic: 'أثق بالزملاء في المكتب.' },
+      { german: 'Du vertraust deinem Freund.', arabic: 'أنت تثق بصديقك.' },
+      { german: 'Er vertraut der Lehrerin.', arabic: 'هو يثق بالمعلمة.' },
+      { german: 'Sie vertraut dem Arzt.', arabic: 'هي تثق بالطبيب.' },
+      { german: 'Wir vertrauen unseren Eltern.', arabic: 'نحن نثق بوالدينا.' },
+      { german: 'Vertraut ihr mir?', arabic: 'هل تثقون بي؟' },
+      { german: 'Sie vertrauen dem Leiter.', arabic: 'هم يثقون بالمسؤول.' },
+      { german: 'Vertrauen Sie dem Team?', arabic: 'هل تثقون بالفريق؟' },
+      { german: 'Er vertraut ihr.', arabic: 'هو يثق بها.' },
+      { german: 'Du vertraust mir.', arabic: 'أنت تثق بي.' },
+      { german: 'Sie vertraut ihm.', arabic: 'هي تثق به.' }
     ]
   },
   {
@@ -391,7 +500,17 @@ const dativVerbenData = [
       { german: 'Ich glaube dem Freund mit der Geschichte.', arabic: 'أصدق الصديق في القصة.' },
       { german: 'Ich glaube meiner Mutter.', arabic: 'أصدق أمي.' },
       { german: 'Ich glaube dem Arzt nach dem Gespräch.', arabic: 'أصدق الطبيب بعد الحديث.' },
-      { german: 'Ich glaube dir von ganzem Herzen.', arabic: 'أصدقك من كل قلبي.' }
+      { german: 'Ich glaube dir von ganzem Herzen.', arabic: 'أصدقك من كل قلبي.' },
+      { german: 'Du glaubst dem Freund.', arabic: 'أنت تصدق الصديق.' },
+      { german: 'Er glaubt der Geschichte.', arabic: 'هو يصدق القصة.' },
+      { german: 'Sie glaubt ihm.', arabic: 'هي تصدقه.' },
+      { german: 'Wir glauben dir.', arabic: 'نحن نصدقك.' },
+      { german: 'Glaubt ihr uns?', arabic: 'هل تصدقوننا؟' },
+      { german: 'Sie glauben dem Bericht.', arabic: 'هم يصدقون التقرير.' },
+      { german: 'Glauben Sie mir?', arabic: 'هل تصدقونني؟' },
+      { german: 'Er glaubt uns.', arabic: 'هو يصدقنا.' },
+      { german: 'Du glaubst ihr.', arabic: 'أنت تصدقها.' },
+      { german: 'Sie glaubt dem Kind.', arabic: 'هي تصدق الطفل.' }
     ]
   },
   {
@@ -420,7 +539,17 @@ const dativVerbenData = [
       { german: 'Ich gratuliere dir mit großer Freude.', arabic: 'أهنئك بفرح كبير.' },
       { german: 'Ich gratuliere meiner Mutter zum Geburtstag.', arabic: 'أهنئ أمي بعيد ميلادها.' },
       { german: 'Ich gratuliere dem Kollegen nach dem Erfolg.', arabic: 'أهنئ الزميل بعد النجاح.' },
-      { german: 'Ich gratuliere den Freunden bei dem Fest.', arabic: 'أهنئ الأصدقاء في الحفل.' }
+      { german: 'Ich gratuliere den Freunden bei dem Fest.', arabic: 'أهنئ الأصدقاء في الحفل.' },
+      { german: 'Du gratulierst mir zum Geburtstag.', arabic: 'أنت تهنئني بعيد ميلادي.' },
+      { german: 'Er gratuliert ihr zum Erfolg.', arabic: 'هو يهنئها بالنجاح.' },
+      { german: 'Sie gratuliert ihm.', arabic: 'هي تهنئه.' },
+      { german: 'Wir gratulieren euch.', arabic: 'نحن نهنئكم.' },
+      { german: 'Gratuliert ihr dem Gewinner?', arabic: 'هل تهنئون الفائز؟' },
+      { german: 'Sie gratulieren uns.', arabic: 'هم يهنئوننا.' },
+      { german: 'Gratulieren Sie dem Kollegen?', arabic: 'هل تهنئون الزميل؟' },
+      { german: 'Er gratuliert ihnen.', arabic: 'هو يهنئهم.' },
+      { german: 'Du gratulierst deiner Schwester.', arabic: 'أنت تهنئ أختك.' },
+      { german: 'Sie gratuliert dem Freund.', arabic: 'هي تهنئ الصديق.' }
     ]
   },
   {
@@ -449,7 +578,17 @@ const dativVerbenData = [
       { german: 'Ich verzeihe dem Freund mit Geduld.', arabic: 'أسامح الصديق بصبر.' },
       { german: 'Ich verzeihe meinem Bruder den Fehler.', arabic: 'أسامح أخي على الخطأ.' },
       { german: 'Ich verzeihe ihr nach dem Gespräch.', arabic: 'أسامحها بعد الحديث.' },
-      { german: 'Ich verzeihe dem Kind.', arabic: 'أسامح الطفل.' }
+      { german: 'Ich verzeihe dem Kind.', arabic: 'أسامح الطفل.' },
+      { german: 'Du verzeihst mir den Fehler.', arabic: 'أنت تسامحني على الخطأ.' },
+      { german: 'Er verzeiht ihr.', arabic: 'هو يسامحها.' },
+      { german: 'Sie verzeiht ihm.', arabic: 'هي تسامحه.' },
+      { german: 'Wir verzeihen euch.', arabic: 'نحن نسامحكم.' },
+      { german: 'Verzeiht ihr mir?', arabic: 'هل تسامحونني؟' },
+      { german: 'Sie verzeihen dem Kind.', arabic: 'هم يسامحون الطفل.' },
+      { german: 'Verzeihen Sie mir bitte.', arabic: 'سامحوني من فضلكم.' },
+      { german: 'Er verzeiht ihnen.', arabic: 'هو يسامحهم.' },
+      { german: 'Du verzeihst dem Freund.', arabic: 'أنت تسامح الصديق.' },
+      { german: 'Sie verzeiht uns.', arabic: 'هي تسامحنا.' }
     ]
   },
   {
@@ -478,7 +617,17 @@ const dativVerbenData = [
       { german: 'Ich stimme dir mit voller Überzeugung zu.', arabic: 'أوافقك بقناعة تامة.' },
       { german: 'Ich stimme der Idee zu.', arabic: 'أوافق على الفكرة.' },
       { german: 'Ich stimme dem Kollegen nach der Besprechung zu.', arabic: 'أوافق الزميل بعد الاجتماع.' },
-      { german: 'Ich stimme den Freunden bei dem Projekt zu.', arabic: 'أوافق الأصدقاء في المشروع.' }
+      { german: 'Ich stimme den Freunden bei dem Projekt zu.', arabic: 'أوافق الأصدقاء في المشروع.' },
+      { german: 'Du stimmst mir zu.', arabic: 'أنت توافقني.' },
+      { german: 'Er stimmt ihr zu.', arabic: 'هو يوافقها.' },
+      { german: 'Sie stimmt ihm zu.', arabic: 'هي توافقه.' },
+      { german: 'Wir stimmen euch zu.', arabic: 'نحن نوافقكم.' },
+      { german: 'Stimmt ihr dem Plan zu?', arabic: 'هل توافقون على الخطة؟' },
+      { german: 'Sie stimmen uns zu.', arabic: 'هم يوافقوننا.' },
+      { german: 'Stimmen Sie dem Vorschlag zu?', arabic: 'هل توافقون على الاقتراح؟' },
+      { german: 'Er stimmt ihnen zu.', arabic: 'هو يوافقهم.' },
+      { german: 'Du stimmst dem Freund zu.', arabic: 'أنت توافق الصديق.' },
+      { german: 'Sie stimmt dem Team zu.', arabic: 'هي توافق الفريق.' }
     ]
   },
 
@@ -509,7 +658,17 @@ const dativVerbenData = [
       { german: 'Ich begegne dir mit einem Gruß.', arabic: 'ألتقي بك مع تحية.' },
       { german: 'Ich begegne meinem Bruder auf dem Weg.', arabic: 'ألتقي بأخي في الطريق.' },
       { german: 'Ich begegne dem Nachbarn nach der Arbeit.', arabic: 'ألتقي بالجار بعد العمل.' },
-      { german: 'Ich begegne den Gästen bei dem Empfang.', arabic: 'ألتقي بالضيوف في الاستقبال.' }
+      { german: 'Ich begegne den Gästen bei dem Empfang.', arabic: 'ألتقي بالضيوف في الاستقبال.' },
+      { german: 'Du begegnest mir im Park.', arabic: 'أنت تلتقي بي في الحديقة.' },
+      { german: 'Er begegnet ihr auf der Straße.', arabic: 'هو يلتقي بها في الشارع.' },
+      { german: 'Sie begegnet ihm im Büro.', arabic: 'هي تلتقي به في المكتب.' },
+      { german: 'Wir begegnen euch in der Stadt.', arabic: 'نحن نلتقي بكم في المدينة.' },
+      { german: 'Begegnet ihr den Freunden?', arabic: 'هل تلتقون بالأصدقاء؟' },
+      { german: 'Sie begegnen uns am Bahnhof.', arabic: 'هم يلتقون بنا في المحطة.' },
+      { german: 'Begegnen Sie dem Kollegen?', arabic: 'هل تلتقون بالزميل؟' },
+      { german: 'Er begegnet ihnen im Zug.', arabic: 'هو يلتقي بهم في القطار.' },
+      { german: 'Du begegnest dem Lehrer.', arabic: 'أنت تلتقي بالمعلم.' },
+      { german: 'Sie begegnet der Freundin.', arabic: 'هي تلتقي بالصديقة.' }
     ]
   },
   {
@@ -538,7 +697,17 @@ const dativVerbenData = [
       { german: 'Ich merke, dass mir ein Fehler passiert ist.', arabic: 'ألاحظ أن خطأً قد حدث لي.' },
       { german: 'Mir ist der Fehler mit dem Wort passiert.', arabic: 'حدث لي الخطأ مع الكلمة.' },
       { german: 'Mir ist das mit dem Freund passiert.', arabic: 'حدث لي ذلك مع الصديق.' },
-      { german: 'Mir ist das nach dem Unterricht passiert.', arabic: 'حدث لي ذلك بعد الدرس.' }
+      { german: 'Mir ist das nach dem Unterricht passiert.', arabic: 'حدث لي ذلك بعد الدرس.' },
+      { german: 'Dir ist heute nichts passiert.', arabic: 'لم يحدث لك شيء اليوم.' },
+      { german: 'Ihm ist ein Fehler passiert.', arabic: 'حدث له خطأ.' },
+      { german: 'Ihr ist das oft passiert.', arabic: 'حدث لها ذلك كثيرًا.' },
+      { german: 'Uns ist das gestern passiert.', arabic: 'حدث لنا ذلك أمس.' },
+      { german: 'Euch ist nichts passiert.', arabic: 'لم يحدث لكم شيء.' },
+      { german: 'Ihnen ist ein Missgeschick passiert.', arabic: 'حدث لهم سوء حظ بسيط.' },
+      { german: 'Ihnen ist das selten passiert.', arabic: 'نادراً ما حدث لكم ذلك.' },
+      { german: 'Mir ist das im Zug passiert.', arabic: 'حدث لي ذلك في القطار.' },
+      { german: 'Dir ist das im Büro passiert.', arabic: 'حدث لك ذلك في المكتب.' },
+      { german: 'Ihm ist das auf der Straße passiert.', arabic: 'حدث له ذلك في الشارع.' }
     ]
   },
   {
@@ -567,7 +736,17 @@ const dativVerbenData = [
       { german: 'Ich vermeide Lärm, weil er mir schadet.', arabic: 'أتجنب الضجيج لأنه يضرني.' },
       { german: 'Zu viel Kaffee mit Zucker schadet mir.', arabic: 'كثرة القهوة مع السكر تضرني.' },
       { german: 'Zu viel Stress mit der Arbeit schadet mir.', arabic: 'كثرة التوتر مع العمل تضرني.' },
-      { german: 'Zu wenig Schlaf bei dem Lernen schadet mir.', arabic: 'قلة النوم أثناء الدراسة تضرني.' }
+      { german: 'Zu wenig Schlaf bei dem Lernen schadet mir.', arabic: 'قلة النوم أثناء الدراسة تضرني.' },
+      { german: 'Das schadet dir sehr.', arabic: 'هذا يضرك كثيرًا.' },
+      { german: 'Das schadet ihm nicht.', arabic: 'هذا لا يضره.' },
+      { german: 'Das schadet ihr.', arabic: 'هذا يضرها.' },
+      { german: 'Das schadet uns allen.', arabic: 'هذا يضرنا جميعًا.' },
+      { german: 'Das schadet euch.', arabic: 'هذا يضركم.' },
+      { german: 'Das schadet ihnen.', arabic: 'هذا يضرهم.' },
+      { german: 'Das schadet Ihnen nicht.', arabic: 'هذا لا يضركم.' },
+      { german: 'Zu viel Lärm schadet mir.', arabic: 'كثرة الضجيج تضرني.' },
+      { german: 'Zu viel Zucker schadet dir.', arabic: 'كثرة السكر تضرك.' },
+      { german: 'Zu viel Stress schadet ihm.', arabic: 'كثرة التوتر تضره.' }
     ]
   },
   {
@@ -596,7 +775,17 @@ const dativVerbenData = [
       { german: 'Ich helfe dir mit dem Gepäck.', arabic: 'أساعدك في الأمتعة.' },
       { german: 'Ich helfe meiner Schwester bei den Hausaufgaben.', arabic: 'أساعد أختي في الواجبات المنزلية.' },
       { german: 'Ich helfe dem Schüler nach dem Unterricht.', arabic: 'أساعد التلميذ بعد الدرس.' },
-      { german: 'Ich helfe den Kindern aus der Schwierigkeit.', arabic: 'أساعد الأطفال للخروج من الصعوبة.' }
+      { german: 'Ich helfe den Kindern aus der Schwierigkeit.', arabic: 'أساعد الأطفال للخروج من الصعوبة.' },
+      { german: 'Du hilfst ihm beim Lernen.', arabic: 'أنت تساعده في التعلم.' },
+      { german: 'Er hilft ihr mit der Tasche.', arabic: 'هو يساعدها في الحقيبة.' },
+      { german: 'Sie hilft uns bei dem Projekt.', arabic: 'هي تساعدنا في المشروع.' },
+      { german: 'Wir helfen euch gern.', arabic: 'نحن نساعدكم بسرور.' },
+      { german: 'Helft ihr den Kindern?', arabic: 'هل تساعدون الأطفال؟' },
+      { german: 'Sie helfen mir bei der Arbeit.', arabic: 'هم يساعدونني في العمل.' },
+      { german: 'Helfen Sie dem Gast?', arabic: 'هل تساعدون الضيف؟' },
+      { german: 'Er hilft ihnen.', arabic: 'هو يساعدهم.' },
+      { german: 'Du hilfst deiner Mutter.', arabic: 'أنت تساعد أمك.' },
+      { german: 'Sie hilft dem Freund.', arabic: 'هي تساعد الصديق.' }
     ]
   },
   {
@@ -625,7 +814,17 @@ const dativVerbenData = [
       { german: 'Ich rate dir mit gutem Rat.', arabic: 'أنصحك بنصيحة جيدة.' },
       { german: 'Ich rate meiner Schwester zu mehr Schlaf.', arabic: 'أنصح أختي بمزيد من النوم.' },
       { german: 'Ich rate dem Schüler nach der Prüfung.', arabic: 'أنصح التلميذ بعد الامتحان.' },
-      { german: 'Ich rate den Gästen zu einem Spaziergang.', arabic: 'أنصح الضيوف بنزهة.' }
+      { german: 'Ich rate den Gästen zu einem Spaziergang.', arabic: 'أنصح الضيوف بنزهة.' },
+      { german: 'Du rätst ihm zu einer Pause.', arabic: 'أنت تنصحه بأخذ استراحة.' },
+      { german: 'Er rät ihr zur Ruhe.', arabic: 'هو ينصحها بالهدوء.' },
+      { german: 'Sie rät uns zu dem Kurs.', arabic: 'هي تنصحنا بالدورة.' },
+      { german: 'Wir raten euch zu mehr Übung.', arabic: 'ننصحكم بمزيد من التدريب.' },
+      { german: 'Ratet ihr dem Freund?', arabic: 'هل تنصحون الصديق؟' },
+      { german: 'Sie raten mir zu einer Reise.', arabic: 'هم ينصحونني برحلة.' },
+      { german: 'Raten Sie dem Schüler?', arabic: 'هل تنصحون التلميذ؟' },
+      { german: 'Er rät ihnen zur Vorsicht.', arabic: 'هو ينصحهم بالحذر.' },
+      { german: 'Du rätst mir gut.', arabic: 'أنت تنصحني جيدًا.' },
+      { german: 'Sie rät dem Kind.', arabic: 'هي تنصح الطفل.' }
     ]
   },
 
@@ -656,7 +855,17 @@ const dativVerbenData = [
       { german: 'Ich weiß, das schadet mir.', arabic: 'أعلم أن هذا يضرني.' },
       { german: 'Zu viel Kaffee mit Milch schadet mir.', arabic: 'كثرة القهوة مع الحليب تضرني.' },
       { german: 'Zu viel Arbeit mit dem Computer schadet mir.', arabic: 'كثرة العمل مع الحاسوب تضرني.' },
-      { german: 'Zu viel Sonne am Nachmittag schadet mir.', arabic: 'كثرة الشمس بعد الظهر تضرني.' }
+      { german: 'Zu viel Sonne am Nachmittag schadet mir.', arabic: 'كثرة الشمس بعد الظهر تضرني.' },
+      { german: 'Das schadet dir.', arabic: 'هذا يضرك.' },
+      { german: 'Das schadet ihm.', arabic: 'هذا يضره.' },
+      { german: 'Das schadet ihr.', arabic: 'هذا يضرها.' },
+      { german: 'Das schadet uns.', arabic: 'هذا يضرنا.' },
+      { german: 'Das schadet euch.', arabic: 'هذا يضركم.' },
+      { german: 'Das schadet ihnen.', arabic: 'هذا يضرهم.' },
+      { german: 'Das schadet Ihnen.', arabic: 'هذا يضركم.' },
+      { german: 'Zu viel Salz schadet mir.', arabic: 'كثرة الملح تضرني.' },
+      { german: 'Zu viel Lärm schadet dir.', arabic: 'كثرة الضجيج تضرك.' },
+      { german: 'Zu viel Arbeit schadet ihm.', arabic: 'كثرة العمل تضره.' }
     ]
   },
   {
@@ -685,7 +894,17 @@ const dativVerbenData = [
       { german: 'Ich nutze den Tipp, denn er nützt mir.', arabic: 'أستفيد من النصيحة لأنها تنفعني.' },
       { german: 'Der Kurs nützt mir mit dem Lehrer.', arabic: 'الدورة تنفعني مع المعلم.' },
       { german: 'Die Übung nützt mir mit der Erklärung.', arabic: 'التمرين ينفعني مع الشرح.' },
-      { german: 'Der Rat von dem Freund nützt mir.', arabic: 'النصيحة من الصديق تنفعني.' }
+      { german: 'Der Rat von dem Freund nützt mir.', arabic: 'النصيحة من الصديق تنفعني.' },
+      { german: 'Das nützt dir sehr.', arabic: 'هذا ينفعك كثيرًا.' },
+      { german: 'Das nützt ihm.', arabic: 'هذا ينفعه.' },
+      { german: 'Das nützt ihr.', arabic: 'هذا ينفعها.' },
+      { german: 'Das nützt uns.', arabic: 'هذا ينفعنا.' },
+      { german: 'Das nützt euch.', arabic: 'هذا ينفعكم.' },
+      { german: 'Das nützt ihnen.', arabic: 'هذا ينفعهم.' },
+      { german: 'Das nützt Ihnen.', arabic: 'هذا ينفعكم.' },
+      { german: 'Der Tipp nützt mir.', arabic: 'النصيحة تنفعني.' },
+      { german: 'Der Kurs nützt dir.', arabic: 'الدورة تنفعك.' },
+      { german: 'Die Hilfe nützt ihm.', arabic: 'المساعدة تنفعه.' }
     ]
   },
   {
@@ -714,7 +933,17 @@ const dativVerbenData = [
       { german: 'Ich sehe, dass der Plan dem Projekt dient.', arabic: 'أرى أن الخطة تخدم المشروع.' },
       { german: 'Das Werkzeug dient mir mit dem Gerät.', arabic: 'الأداة تخدمني مع الجهاز.' },
       { german: 'Die App dient mir bei der Arbeit.', arabic: 'التطبيق يخدمني في العمل.' },
-      { german: 'Die Regel dient uns nach dem Plan.', arabic: 'القاعدة تخدمنا بعد الخطة.' }
+      { german: 'Die Regel dient uns nach dem Plan.', arabic: 'القاعدة تخدمنا بعد الخطة.' },
+      { german: 'Das dient dir gut.', arabic: 'هذا يخدمك جيدًا.' },
+      { german: 'Das dient ihm.', arabic: 'هذا يخدمه.' },
+      { german: 'Das dient ihr.', arabic: 'هذا يخدمها.' },
+      { german: 'Das dient uns.', arabic: 'هذا يخدمنا.' },
+      { german: 'Das dient euch.', arabic: 'هذا يخدمكم.' },
+      { german: 'Das dient ihnen.', arabic: 'هذا يخدمهم.' },
+      { german: 'Das dient Ihnen.', arabic: 'هذا يخدمكم.' },
+      { german: 'Die App dient mir.', arabic: 'التطبيق يخدمني.' },
+      { german: 'Der Plan dient dir.', arabic: 'الخطة تخدمك.' },
+      { german: 'Das Gerät dient ihm.', arabic: 'الجهاز يخدمه.' }
     ]
   },
   {
@@ -743,7 +972,17 @@ const dativVerbenData = [
       { german: 'Ich sehe, dass das Gewitter den Reisenden droht.', arabic: 'أرى أن العاصفة تهدد المسافرين.' },
       { german: 'Sie droht dem Kind mit einem Verbot.', arabic: 'هي تهدد الطفل بالمنع.' },
       { german: 'Das Risiko droht dem Team mit dem Problem.', arabic: 'الخطر يهدد الفريق مع المشكلة.' },
-      { german: 'Das Gewitter droht uns nach der Reise.', arabic: 'العاصفة تهددنا بعد الرحلة.' }
+      { german: 'Das Gewitter droht uns nach der Reise.', arabic: 'العاصفة تهددنا بعد الرحلة.' },
+      { german: 'Du drohst ihm nicht.', arabic: 'أنت لا تهدده.' },
+      { german: 'Er droht ihr.', arabic: 'هو يهددها.' },
+      { german: 'Sie droht uns.', arabic: 'هي تهددنا.' },
+      { german: 'Wir drohen euch nicht.', arabic: 'نحن لا نهددكم.' },
+      { german: 'Droht ihr dem Gegner?', arabic: 'هل تهددون الخصم؟' },
+      { german: 'Sie drohen mir.', arabic: 'هم يهددونني.' },
+      { german: 'Drohen Sie dem Team?', arabic: 'هل تهددون الفريق؟' },
+      { german: 'Er droht ihnen.', arabic: 'هو يهددهم.' },
+      { german: 'Du drohst dem Kind.', arabic: 'أنت تهدد الطفل.' },
+      { german: 'Sie droht dem Gegner.', arabic: 'هي تهدد الخصم.' }
     ]
   },
   {
@@ -772,7 +1011,17 @@ const dativVerbenData = [
       { german: 'Ich sage: Mir tut der Rücken weh.', arabic: 'أقول: ظهري يؤلمني.' },
       { german: 'Mir tut der Arm mit der Tasche weh.', arabic: 'ذراعي يؤلمني مع الحقيبة.' },
       { german: 'Mir tut der Fuß nach dem Lauf weh.', arabic: 'قدمي تؤلمني بعد الجري.' },
-      { german: 'Mir tun die Augen bei dem Licht weh.', arabic: 'عيناي تؤلمانني عند الضوء.' }
+      { german: 'Mir tun die Augen bei dem Licht weh.', arabic: 'عيناي تؤلمانني عند الضوء.' },
+      { german: 'Dir tut der Kopf weh.', arabic: 'رأسك يؤلمك.' },
+      { german: 'Ihm tut der Zahn weh.', arabic: 'السن يؤلمه.' },
+      { german: 'Ihr tut der Hals weh.', arabic: 'الحلق يؤلمها.' },
+      { german: 'Uns tun die Beine weh.', arabic: 'ساقانا تؤلماننا.' },
+      { german: 'Euch tut der Rücken weh.', arabic: 'ظهركم يؤلمكم.' },
+      { german: 'Ihnen tut der Fuß weh.', arabic: 'القدم تؤلمهم.' },
+      { german: 'Ihnen tut der Arm weh.', arabic: 'الذراع يؤلمكم.' },
+      { german: 'Mir tut der Bauch weh.', arabic: 'بطني يؤلمني.' },
+      { german: 'Dir tut das Knie weh.', arabic: 'الركبة تؤلمك.' },
+      { german: 'Ihm tut die Schulter weh.', arabic: 'كتفه يؤلمه.' }
     ]
   },
 
@@ -803,7 +1052,17 @@ const dativVerbenData = [
       { german: 'Ich gehorche dem Trainer mit Freude.', arabic: 'أطيع المدرب بسرور.' },
       { german: 'Ich gehorche meinen Eltern.', arabic: 'أطيع والديّ.' },
       { german: 'Ich gehorche dem Lehrer im Unterricht.', arabic: 'أطيع المعلم في الدرس.' },
-      { german: 'Ich gehorche dem Gesetz.', arabic: 'أطيع القانون.' }
+      { german: 'Ich gehorche dem Gesetz.', arabic: 'أطيع القانون.' },
+      { german: 'Du gehorchst dem Lehrer.', arabic: 'أنت تطيع المعلم.' },
+      { german: 'Er gehorcht dem Chef.', arabic: 'هو يطيع المدير.' },
+      { german: 'Sie gehorcht den Eltern.', arabic: 'هي تطيع الوالدين.' },
+      { german: 'Wir gehorchen den Regeln.', arabic: 'نحن نطيع القواعد.' },
+      { german: 'Gehorcht ihr dem Trainer?', arabic: 'هل تطيعون المدرب؟' },
+      { german: 'Sie gehorchen dem Kapitän.', arabic: 'هم يطيعون القبطان.' },
+      { german: 'Gehorchen Sie den Regeln?', arabic: 'هل تطيعون القواعد؟' },
+      { german: 'Er gehorcht ihnen.', arabic: 'هو يطيعهم.' },
+      { german: 'Du gehorchst dem Vater.', arabic: 'أنت تطيع الأب.' },
+      { german: 'Sie gehorcht der Mutter.', arabic: 'هي تطيع الأم.' }
     ]
   },
   {
@@ -832,7 +1091,17 @@ const dativVerbenData = [
       { german: 'Ich winke dem Freund mit einem Lächeln.', arabic: 'ألوّح للصديق بابتسامة.' },
       { german: 'Ich winke den Kindern.', arabic: 'ألوّح للأطفال.' },
       { german: 'Ich winke meiner Schwester aus dem Zug.', arabic: 'ألوّح لأختي من القطار.' },
-      { german: 'Ich winke dem Nachbarn nach dem Gespräch.', arabic: 'ألوّح للجار بعد الحديث.' }
+      { german: 'Ich winke dem Nachbarn nach dem Gespräch.', arabic: 'ألوّح للجار بعد الحديث.' },
+      { german: 'Du winkst mir vom Fenster.', arabic: 'أنت تلوّح لي من النافذة.' },
+      { german: 'Er winkt ihr zum Abschied.', arabic: 'هو يلوّح لها للوداع.' },
+      { german: 'Sie winkt ihm.', arabic: 'هي تلوّح له.' },
+      { german: 'Wir winken euch zu.', arabic: 'نحن نلوّح لكم.' },
+      { german: 'Winkt ihr den Freunden?', arabic: 'هل تلوّحون للأصدقاء؟' },
+      { german: 'Sie winken uns.', arabic: 'هم يلوّحون لنا.' },
+      { german: 'Winken Sie den Gästen?', arabic: 'هل تلوّحون للضيوف؟' },
+      { german: 'Er winkt ihnen.', arabic: 'هو يلوّح لهم.' },
+      { german: 'Du winkst dem Kind.', arabic: 'أنت تلوّح للطفل.' },
+      { german: 'Sie winkt der Mutter.', arabic: 'هي تلوّح للأم.' }
     ]
   },
   {
@@ -861,7 +1130,17 @@ const dativVerbenData = [
       { german: 'Ich applaudiere den Musikern mit Freude.', arabic: 'أصفّق للموسيقيين بسرور.' },
       { german: 'Ich applaudiere dem Gewinner.', arabic: 'أصفّق للفائز.' },
       { german: 'Ich applaudiere dem Redner nach dem Vortrag.', arabic: 'أصفّق للمتحدث بعد المحاضرة.' },
-      { german: 'Ich applaudiere dem Team bei dem Spiel.', arabic: 'أصفّق للفريق في المباراة.' }
+      { german: 'Ich applaudiere dem Team bei dem Spiel.', arabic: 'أصفّق للفريق في المباراة.' },
+      { german: 'Du applaudierst dem Sänger.', arabic: 'أنت تصفّق للمغني.' },
+      { german: 'Er applaudiert ihr.', arabic: 'هو يصفّق لها.' },
+      { german: 'Sie applaudiert ihm.', arabic: 'هي تصفّق له.' },
+      { german: 'Wir applaudieren euch.', arabic: 'نحن نصفّق لكم.' },
+      { german: 'Applaudiert ihr den Musikern?', arabic: 'هل تصفّقون للموسيقيين؟' },
+      { german: 'Sie applaudieren mir.', arabic: 'هم يصفّقون لي.' },
+      { german: 'Applaudieren Sie dem Künstler?', arabic: 'هل تصفّقون للفنان؟' },
+      { german: 'Er applaudiert ihnen.', arabic: 'هو يصفّق لهم.' },
+      { german: 'Du applaudierst dem Team.', arabic: 'أنت تصفّق للفريق.' },
+      { german: 'Sie applaudiert der Mannschaft.', arabic: 'هي تصفّق للفريق.' }
     ]
   },
   {
@@ -890,7 +1169,17 @@ const dativVerbenData = [
       { german: 'Ich stehe dir mit Rat und Tat bei.', arabic: 'أساندك بالرأي والعمل.' },
       { german: 'Ich stehe meiner Schwester bei.', arabic: 'أساند أختي.' },
       { german: 'Ich stehe den Kollegen bei dem Projekt bei.', arabic: 'أساند الزملاء في المشروع.' },
-      { german: 'Ich stehe der Familie nach dem Problem bei.', arabic: 'أساند العائلة بعد المشكلة.' }
+      { german: 'Ich stehe der Familie nach dem Problem bei.', arabic: 'أساند العائلة بعد المشكلة.' },
+      { german: 'Du stehst mir immer bei.', arabic: 'أنت تساندني دائمًا.' },
+      { german: 'Er steht ihr bei.', arabic: 'هو يساندها.' },
+      { german: 'Sie steht ihm bei.', arabic: 'هي تسانده.' },
+      { german: 'Wir stehen euch bei.', arabic: 'نحن نساندكم.' },
+      { german: 'Steht ihr dem Freund bei?', arabic: 'هل تساندون الصديق؟' },
+      { german: 'Sie stehen uns bei.', arabic: 'هم يساندوننا.' },
+      { german: 'Stehen Sie dem Team bei?', arabic: 'هل تساندون الفريق؟' },
+      { german: 'Er steht ihnen bei.', arabic: 'هو يساندهم.' },
+      { german: 'Du stehst deinem Bruder bei.', arabic: 'أنت تساند أخاك.' },
+      { german: 'Sie steht der Freundin bei.', arabic: 'هي تساند الصديقة.' }
     ]
   },
   {
@@ -919,7 +1208,17 @@ const dativVerbenData = [
       { german: 'Ich assistiere dem Leiter mit Freude.', arabic: 'أعاون المسؤول بسرور.' },
       { german: 'Ich assistiere dem Ingenieur.', arabic: 'أعاون المهندس.' },
       { german: 'Ich assistiere dem Chef bei der Arbeit.', arabic: 'أعاون المدير في العمل.' },
-      { german: 'Ich assistiere dem Team nach der Pause.', arabic: 'أعاون الفريق بعد الاستراحة.' }
+      { german: 'Ich assistiere dem Team nach der Pause.', arabic: 'أعاون الفريق بعد الاستراحة.' },
+      { german: 'Du assistierst dem Arzt.', arabic: 'أنت تعاون الطبيب.' },
+      { german: 'Er assistiert ihr.', arabic: 'هو يعاونها.' },
+      { german: 'Sie assistiert ihm.', arabic: 'هي تعاونه.' },
+      { german: 'Wir assistieren euch.', arabic: 'نحن نعاونكم.' },
+      { german: 'Assistiert ihr dem Team?', arabic: 'هل تعاونون الفريق؟' },
+      { german: 'Sie assistieren uns.', arabic: 'هم يعاونوننا.' },
+      { german: 'Assistieren Sie dem Leiter?', arabic: 'هل تعاونون المسؤول؟' },
+      { german: 'Er assistiert ihnen.', arabic: 'هو يعاونهم.' },
+      { german: 'Du assistierst dem Techniker.', arabic: 'أنت تعاون الفني.' },
+      { german: 'Sie assistiert der Ärztin.', arabic: 'هي تعاون الطبيبة.' }
     ]
   },
 
@@ -950,7 +1249,17 @@ const dativVerbenData = [
       { german: 'Ich fahre früh und entkomme dem Stau.', arabic: 'أسير مبكرًا وأفلت من الزحام.' },
       { german: 'Ich entkomme dem Lärm mit dem Kopfhörer.', arabic: 'أفلت من الضجيج بالسماعة.' },
       { german: 'Ich entkomme der Hitze mit einem Schirm.', arabic: 'أفلت من الحرارة بمظلة.' },
-      { german: 'Ich entkomme dem Problem nach dem Plan.', arabic: 'أنجو من المشكلة بعد الخطة.' }
+      { german: 'Ich entkomme dem Problem nach dem Plan.', arabic: 'أنجو من المشكلة بعد الخطة.' },
+      { german: 'Du entkommst dem Stau.', arabic: 'أنت تفلت من الزحام.' },
+      { german: 'Er entkommt der Gefahr.', arabic: 'هو ينجو من الخطر.' },
+      { german: 'Sie entkommt dem Regen.', arabic: 'هي تفلت من المطر.' },
+      { german: 'Wir entkommen dem Sturm.', arabic: 'نحن ننجو من العاصفة.' },
+      { german: 'Entkommt ihr dem Lärm?', arabic: 'هل تفلتون من الضجيج؟' },
+      { german: 'Sie entkommen der Hitze.', arabic: 'هم يفلتون من الحرارة.' },
+      { german: 'Entkommen Sie dem Stau?', arabic: 'هل تفلتون من الزحام؟' },
+      { german: 'Er entkommt dem Problem.', arabic: 'هو ينجو من المشكلة.' },
+      { german: 'Du entkommst dem Lärm.', arabic: 'أنت تفلت من الضجيج.' },
+      { german: 'Sie entkommt der Gefahr.', arabic: 'هي تنجو من الخطر.' }
     ]
   },
   {
@@ -979,7 +1288,17 @@ const dativVerbenData = [
       { german: 'Ich merke, dass mir das Detail entgangen ist.', arabic: 'ألاحظ أن التفصيل قد فاتني.' },
       { german: 'Mir ist die Nachricht mit dem Termin entgangen.', arabic: 'فاتني الخبر مع الموعد.' },
       { german: 'Mir ist der Satz mit dem Wort entgangen.', arabic: 'فاتتني الجملة مع الكلمة.' },
-      { german: 'Mir ist der Beginn nach der Pause entgangen.', arabic: 'فاتتني البداية بعد الاستراحة.' }
+      { german: 'Mir ist der Beginn nach der Pause entgangen.', arabic: 'فاتتني البداية بعد الاستراحة.' },
+      { german: 'Dir ist der Termin entgangen.', arabic: 'فاتك الموعد.' },
+      { german: 'Ihm ist der Fehler entgangen.', arabic: 'فاته الخطأ.' },
+      { german: 'Ihr ist die Frage entgangen.', arabic: 'فاتها السؤال.' },
+      { german: 'Uns ist der Name entgangen.', arabic: 'فاتنا الاسم.' },
+      { german: 'Euch ist das Wort entgangen.', arabic: 'فاتتكم الكلمة.' },
+      { german: 'Ihnen ist die Nachricht entgangen.', arabic: 'فاتهم الخبر.' },
+      { german: 'Ihnen ist kein Detail entgangen.', arabic: 'لم يفتكم أي تفصيل.' },
+      { german: 'Mir ist das Ereignis entgangen.', arabic: 'فاتني الحدث.' },
+      { german: 'Dir ist die Einladung entgangen.', arabic: 'فاتتك الدعوة.' },
+      { german: 'Ihm ist der Beginn entgangen.', arabic: 'فاتته البداية.' }
     ]
   },
   {
@@ -1008,7 +1327,17 @@ const dativVerbenData = [
       { german: 'Ich weiche dem Problem mit dem Plan aus.', arabic: 'أتفادى المشكلة بالخطة.' },
       { german: 'Ich weiche dem Stau aus.', arabic: 'أتفادى الازدحام.' },
       { german: 'Ich weiche den Fragen nach dem Vortrag aus.', arabic: 'أتفادى الأسئلة بعد المحاضرة.' },
-      { german: 'Ich weiche dem Regen unter dem Dach aus.', arabic: 'أتفادى المطر تحت السقف.' }
+      { german: 'Ich weiche dem Regen unter dem Dach aus.', arabic: 'أتفادى المطر تحت السقف.' },
+      { german: 'Du weichst dem Problem aus.', arabic: 'أنت تتفادى المشكلة.' },
+      { german: 'Er weicht dem Hindernis aus.', arabic: 'هو يتفادى العائق.' },
+      { german: 'Sie weicht dem Streit aus.', arabic: 'هي تتفادى الجدال.' },
+      { german: 'Wir weichen dem Stau aus.', arabic: 'نحن نتفادى الازدحام.' },
+      { german: 'Weicht ihr den Fragen aus?', arabic: 'هل تتفادون الأسئلة؟' },
+      { german: 'Sie weichen dem Regen aus.', arabic: 'هم يتفادون المطر.' },
+      { german: 'Weichen Sie dem Problem aus?', arabic: 'هل تتفادون المشكلة؟' },
+      { german: 'Er weicht mir aus.', arabic: 'هو يتفاداني.' },
+      { german: 'Du weichst dem Ball aus.', arabic: 'أنت تتفادى الكرة.' },
+      { german: 'Sie weicht dem Gegner aus.', arabic: 'هي تتفادى الخصم.' }
     ]
   },
   {
@@ -1037,7 +1366,17 @@ const dativVerbenData = [
       { german: 'Ich widerstehe dem Stress mit Ruhe.', arabic: 'أقاوم التوتر بهدوء.' },
       { german: 'Ich widerstehe dem Angebot.', arabic: 'أقاوم العرض.' },
       { german: 'Ich widerstehe dem Schlaf bei der Arbeit.', arabic: 'أقاوم النوم أثناء العمل.' },
-      { german: 'Ich widerstehe dem Druck nach dem Gespräch.', arabic: 'أقاوم الضغط بعد الحديث.' }
+      { german: 'Ich widerstehe dem Druck nach dem Gespräch.', arabic: 'أقاوم الضغط بعد الحديث.' },
+      { german: 'Du widerstehst dem Druck.', arabic: 'أنت تقاوم الضغط.' },
+      { german: 'Er widersteht der Versuchung.', arabic: 'هو يقاوم الإغراء.' },
+      { german: 'Sie widersteht dem Stress.', arabic: 'هي تقاوم التوتر.' },
+      { german: 'Wir widerstehen dem Angebot.', arabic: 'نحن نقاوم العرض.' },
+      { german: 'Widersteht ihr dem Lärm?', arabic: 'هل تقاومون الضجيج؟' },
+      { german: 'Sie widerstehen dem Schlaf.', arabic: 'هم يقاومون النوم.' },
+      { german: 'Widerstehen Sie dem Druck?', arabic: 'هل تقاومون الضغط؟' },
+      { german: 'Er widersteht ihr.', arabic: 'هو يقاومها.' },
+      { german: 'Du widerstehst der Einladung.', arabic: 'أنت تقاوم الدعوة.' },
+      { german: 'Sie widersteht dem Wind.', arabic: 'هي تقاوم الرياح.' }
     ]
   },
   {
@@ -1066,7 +1405,17 @@ const dativVerbenData = [
       { german: 'Ich halte den Schwierigkeiten mit dem Team stand.', arabic: 'أصمد أمام الصعوبات مع الفريق.' },
       { german: 'Ich halte dem Wind stand.', arabic: 'أصمد أمام الرياح.' },
       { german: 'Ich halte der Kritik bei dem Projekt stand.', arabic: 'أصمد أمام النقد في المشروع.' },
-      { german: 'Ich halte der Belastung nach dem Training stand.', arabic: 'أصمد أمام الحمل بعد التدريب.' }
+      { german: 'Ich halte der Belastung nach dem Training stand.', arabic: 'أصمد أمام الحمل بعد التدريب.' },
+      { german: 'Du hältst dem Sturm stand.', arabic: 'أنت تصمد أمام العاصفة.' },
+      { german: 'Er hält dem Druck stand.', arabic: 'هو يصمد أمام الضغط.' },
+      { german: 'Sie hält der Hitze stand.', arabic: 'هي تصمد أمام الحرارة.' },
+      { german: 'Wir halten der Kritik stand.', arabic: 'نحن نصمد أمام النقد.' },
+      { german: 'Haltet ihr dem Wind stand?', arabic: 'هل تصمدون أمام الرياح؟' },
+      { german: 'Sie halten der Belastung stand.', arabic: 'هم يصمدون أمام الحمل.' },
+      { german: 'Halten Sie dem Sturm stand?', arabic: 'هل تصمدون أمام العاصفة؟' },
+      { german: 'Er hält den Schwierigkeiten stand.', arabic: 'هو يصمد أمام الصعوبات.' },
+      { german: 'Du hältst der Kälte stand.', arabic: 'أنت تصمد أمام البرد.' },
+      { german: 'Sie hält dem Wasser stand.', arabic: 'هي تصمد أمام الماء.' }
     ]
   },
 
@@ -1097,7 +1446,17 @@ const dativVerbenData = [
       { german: 'Ich sehe das Bild, und es fällt mir mit der Farbe auf.', arabic: 'أرى الصورة، وتلفت انتباهي مع اللون.' },
       { german: 'Mir fällt der Fehler mit dem Artikel auf.', arabic: 'يلفت انتباهي الخطأ مع الأداة.' },
       { german: 'Mir fällt das Detail bei dem Lesen auf.', arabic: 'يلفت انتباهي التفصيل أثناء القراءة.' },
-      { german: 'Mir fällt die Änderung nach dem Update auf.', arabic: 'يلفت انتباهي التغيير بعد التحديث.' }
+      { german: 'Mir fällt die Änderung nach dem Update auf.', arabic: 'يلفت انتباهي التغيير بعد التحديث.' },
+      { german: 'Dir fällt das neue Wort auf.', arabic: 'تلفت انتباهك الكلمة الجديدة.' },
+      { german: 'Ihm fällt der Unterschied auf.', arabic: 'يلفت انتباهه الاختلاف.' },
+      { german: 'Ihr fällt die Farbe auf.', arabic: 'يلفت انتباهها اللون.' },
+      { german: 'Uns fällt der Lärm auf.', arabic: 'يلفت انتباهنا الضجيج.' },
+      { german: 'Euch fällt die Änderung auf.', arabic: 'يلفت انتباهكم التغيير.' },
+      { german: 'Ihnen fällt das Bild auf.', arabic: 'تلفت انتباههم الصورة.' },
+      { german: 'Ihnen fällt die Qualität auf.', arabic: 'تلفت انتباهكم الجودة.' },
+      { german: 'Mir fällt der Satz auf.', arabic: 'تلفت الجملة انتباهي.' },
+      { german: 'Dir fällt das Detail auf.', arabic: 'يلفت انتباهك التفصيل.' },
+      { german: 'Ihm fällt der Gast auf.', arabic: 'يلفت انتباهه الضيف.' }
     ]
   },
   {
@@ -1126,7 +1485,17 @@ const dativVerbenData = [
       { german: 'Ich schreibe, was mir mit dem Freund einfällt.', arabic: 'أكتب ما يخطر على بالي مع الصديق.' },
       { german: 'Mir fällt die Idee mit dem Plan ein.', arabic: 'تخطر على بالي الفكرة مع الخطة.' },
       { german: 'Mir fällt das Wort bei dem Gespräch ein.', arabic: 'تخطر على بالي الكلمة أثناء الحديث.' },
-      { german: 'Mir fällt die Antwort nach der Frage ein.', arabic: 'تخطر على بالي الإجابة بعد السؤال.' }
+      { german: 'Mir fällt die Antwort nach der Frage ein.', arabic: 'تخطر على بالي الإجابة بعد السؤال.' },
+      { german: 'Dir fällt eine Idee ein.', arabic: 'تخطر على بالك فكرة.' },
+      { german: 'Ihm fällt der Name ein.', arabic: 'يخطر على باله الاسم.' },
+      { german: 'Ihr fällt eine Lösung ein.', arabic: 'تخطر على بالها حل.' },
+      { german: 'Uns fällt ein Beispiel ein.', arabic: 'يخطر على بالنا مثال.' },
+      { german: 'Euch fällt ein Plan ein.', arabic: 'تخطر على بالكم خطة.' },
+      { german: 'Ihnen fällt die Antwort ein.', arabic: 'تخطر على بالهم الإجابة.' },
+      { german: 'Ihnen fällt ein Tipp ein.', arabic: 'تخطر على بالكم نصيحة.' },
+      { german: 'Mir fällt das Datum ein.', arabic: 'يخطر على بالي التاريخ.' },
+      { german: 'Dir fällt der Weg ein.', arabic: 'يخطر على بالك الطريق.' },
+      { german: 'Ihm fällt ein Lied ein.', arabic: 'تخطر على باله أغنية.' }
     ]
   },
   {
@@ -1155,7 +1524,17 @@ const dativVerbenData = [
       { german: 'Ich entschuldige mich, weil es mir leidtut.', arabic: 'أعتذر لأن ذلك يؤسفني.' },
       { german: 'Mir tut die Verspätung mit dem Zug leid.', arabic: 'يؤسفني التأخير مع القطار.' },
       { german: 'Mir tut das Wort bei dem Gespräch leid.', arabic: 'يؤسفني الكلام أثناء الحديث.' },
-      { german: 'Mir tut die Absage nach dem Plan leid.', arabic: 'يؤسفني الاعتذار بعد الخطة.' }
+      { german: 'Mir tut die Absage nach dem Plan leid.', arabic: 'يؤسفني الاعتذار بعد الخطة.' },
+      { german: 'Dir tut der Fehler leid.', arabic: 'يؤسفك الخطأ.' },
+      { german: 'Ihm tut die Verspätung leid.', arabic: 'يؤسفه التأخير.' },
+      { german: 'Ihr tut die Situation leid.', arabic: 'يؤسفها الموقف.' },
+      { german: 'Uns tut der Verlust leid.', arabic: 'يؤسفنا الفقدان.' },
+      { german: 'Euch tut die Absage leid.', arabic: 'يؤسفكم الاعتذار.' },
+      { german: 'Ihnen tut der Vorfall leid.', arabic: 'يؤسفهم الحادث.' },
+      { german: 'Ihnen tut das leid.', arabic: 'يؤسفكم ذلك.' },
+      { german: 'Mir tut die Verspätung leid.', arabic: 'يؤسفني التأخير.' },
+      { german: 'Dir tut das Wort leid.', arabic: 'يؤسفك الكلام.' },
+      { german: 'Ihm tut der Fehler leid.', arabic: 'يؤسفه الخطأ.' }
     ]
   },
   {
@@ -1184,7 +1563,17 @@ const dativVerbenData = [
       { german: 'Ich mache eine Pause, weil sie mir guttut.', arabic: 'آخذ استراحة لأنها تفيدني.' },
       { german: 'Mir tut der Tee mit Zitrone gut.', arabic: 'يفيدني الشاي مع الليمون.' },
       { german: 'Mir tut der Spaziergang mit dem Freund gut.', arabic: 'يفيدني التنزه مع الصديق.' },
-      { german: 'Mir tut der Schlaf nach der Arbeit gut.', arabic: 'يفيدني النوم بعد العمل.' }
+      { german: 'Mir tut der Schlaf nach der Arbeit gut.', arabic: 'يفيدني النوم بعد العمل.' },
+      { german: 'Dir tut der Tee gut.', arabic: 'يفيدك الشاي.' },
+      { german: 'Ihm tut die Pause gut.', arabic: 'تفيده الاستراحة.' },
+      { german: 'Ihr tut die Ruhe gut.', arabic: 'يفيدها الهدوء.' },
+      { german: 'Uns tut der Spaziergang gut.', arabic: 'يفيدنا التنزه.' },
+      { german: 'Euch tut der Urlaub gut.', arabic: 'تفيدكم الإجازة.' },
+      { german: 'Ihnen tut die Erholung gut.', arabic: 'تفيدهم الراحة.' },
+      { german: 'Ihnen tut der Schlaf gut.', arabic: 'يفيدكم النوم.' },
+      { german: 'Mir tut der Sport gut.', arabic: 'تفيدني الرياضة.' },
+      { german: 'Dir tut die frische Luft gut.', arabic: 'يفيدك الهواء النقي.' },
+      { german: 'Ihm tut die Wärme gut.', arabic: 'يفيده الدفء.' }
     ]
   },
   {
@@ -1213,7 +1602,17 @@ const dativVerbenData = [
       { german: 'Ich freue mich, wenn der Plan mir gelingt.', arabic: 'أفرح عندما تنجح معي الخطة.' },
       { german: 'Mir gelingt die Aufgabe mit dem Freund.', arabic: 'تنجح معي المهمة مع الصديق.' },
       { german: 'Mir gelingt der Text mit der Hilfe.', arabic: 'ينجح معي النص مع المساعدة.' },
-      { german: 'Mir gelingt die Übung nach dem Lernen.', arabic: 'ينجح معي التمرين بعد الدراسة.' }
+      { german: 'Mir gelingt die Übung nach dem Lernen.', arabic: 'ينجح معي التمرين بعد الدراسة.' },
+      { german: 'Dir gelingt die Übung gut.', arabic: 'ينجح معك التمرين جيدًا.' },
+      { german: 'Ihm gelingt der Plan.', arabic: 'تنجح معه الخطة.' },
+      { german: 'Ihr gelingt das Rezept.', arabic: 'تنجح معها الوصفة.' },
+      { german: 'Uns gelingt das Projekt.', arabic: 'ينجح معنا المشروع.' },
+      { german: 'Euch gelingt die Lösung.', arabic: 'ينجح معكم الحل.' },
+      { german: 'Ihnen gelingt die Aufgabe.', arabic: 'تنجح معهم المهمة.' },
+      { german: 'Ihnen gelingt der Text.', arabic: 'ينجح معكم النص.' },
+      { german: 'Mir gelingt der Versuch.', arabic: 'تنجح معي المحاولة.' },
+      { german: 'Dir gelingt der Test.', arabic: 'ينجح معك الاختبار.' },
+      { german: 'Ihm gelingt das Foto.', arabic: 'تنجح معه الصورة.' }
     ]
   },
 
@@ -1244,7 +1643,17 @@ const dativVerbenData = [
       { german: 'Ich sehe, dass der Plan mir misslungen ist.', arabic: 'أرى أن الخطة فشلت معي.' },
       { german: 'Mir ist der Satz mit dem Wort misslungen.', arabic: 'لم تنجح معي الجملة مع الكلمة.' },
       { german: 'Mir ist die Zeichnung mit dem Stift misslungen.', arabic: 'فشل معي الرسم بالقلم.' },
-      { german: 'Mir ist der Start nach der Pause misslungen.', arabic: 'فشلت معي البداية بعد الاستراحة.' }
+      { german: 'Mir ist der Start nach der Pause misslungen.', arabic: 'فشلت معي البداية بعد الاستراحة.' },
+      { german: 'Dir ist der Versuch misslungen.', arabic: 'فشلت معك المحاولة.' },
+      { german: 'Ihm ist der Plan misslungen.', arabic: 'فشلت معه الخطة.' },
+      { german: 'Ihr ist die Übung misslungen.', arabic: 'فشل معها التمرين.' },
+      { german: 'Uns ist der Start misslungen.', arabic: 'فشلت معنا البداية.' },
+      { german: 'Euch ist die Aufgabe misslungen.', arabic: 'فشلت معكم المهمة.' },
+      { german: 'Ihnen ist der Versuch misslungen.', arabic: 'فشلت معهم المحاولة.' },
+      { german: 'Ihnen ist der Plan misslungen.', arabic: 'فشلت معكم الخطة.' },
+      { german: 'Mir ist das Experiment misslungen.', arabic: 'فشلت معي التجربة.' },
+      { german: 'Dir ist der Kuchen misslungen.', arabic: 'فشلت معك الكعكة.' },
+      { german: 'Ihm ist die Zeichnung misslungen.', arabic: 'فشل معه الرسم.' }
     ]
   },
   {
@@ -1273,7 +1682,17 @@ const dativVerbenData = [
       { german: 'Ich sage: Eine Stunde genügt mir.', arabic: 'أقول: ساعة واحدة تكفيني.' },
       { german: 'Mir genügt der Tee mit Zucker.', arabic: 'يكفيني الشاي مع السكر.' },
       { german: 'Mir genügt die Zeit mit dem Freund.', arabic: 'يكفيني الوقت مع الصديق.' },
-      { german: 'Mir genügt die Pause nach dem Lernen.', arabic: 'تكفيني الاستراحة بعد الدراسة.' }
+      { german: 'Mir genügt die Pause nach dem Lernen.', arabic: 'تكفيني الاستراحة بعد الدراسة.' },
+      { german: 'Dir genügt eine Stunde.', arabic: 'تكفيك ساعة واحدة.' },
+      { german: 'Ihm genügt das Geld.', arabic: 'يكفيه المال.' },
+      { german: 'Ihr genügt der Kaffee.', arabic: 'تكفيها القهوة.' },
+      { german: 'Uns genügt der Platz.', arabic: 'يكفينا المكان.' },
+      { german: 'Euch genügt die Pause.', arabic: 'تكفيكم الاستراحة.' },
+      { german: 'Ihnen genügt die Zeit.', arabic: 'يكفيهم الوقت.' },
+      { german: 'Ihnen genügt das Geld.', arabic: 'يكفيكم المال.' },
+      { german: 'Mir genügt die Erklärung.', arabic: 'يكفيني الشرح.' },
+      { german: 'Dir genügt der Tee.', arabic: 'يكفيك الشاي.' },
+      { german: 'Ihm genügt die Antwort.', arabic: 'تكفيه الإجابة.' }
     ]
   },
   {
@@ -1302,7 +1721,17 @@ const dativVerbenData = [
       { german: 'Ich sage: Das Geld reicht mir.', arabic: 'أقول: المال يكفيني.' },
       { german: 'Mir reicht der Kaffee mit Milch.', arabic: 'تكفيني القهوة مع الحليب.' },
       { german: 'Mir reicht die Zeit mit dir.', arabic: 'يكفيني الوقت معك.' },
-      { german: 'Mir reicht der Tag nach der Arbeit.', arabic: 'يكفيني اليوم بعد العمل.' }
+      { german: 'Mir reicht der Tag nach der Arbeit.', arabic: 'يكفيني اليوم بعد العمل.' },
+      { german: 'Dir reicht das Geld.', arabic: 'يكفيك المال.' },
+      { german: 'Ihm reicht die Zeit.', arabic: 'يكفيه الوقت.' },
+      { german: 'Ihr reicht das Wasser.', arabic: 'يكفيها الماء.' },
+      { german: 'Uns reicht der Tag.', arabic: 'يكفينا اليوم.' },
+      { german: 'Euch reicht der Platz.', arabic: 'يكفيكم المكان.' },
+      { german: 'Ihnen reicht die Hilfe.', arabic: 'تكفيهم المساعدة.' },
+      { german: 'Ihnen reicht die Zeit.', arabic: 'يكفيكم الوقت.' },
+      { german: 'Mir reicht das Essen.', arabic: 'يكفيني الطعام.' },
+      { german: 'Dir reicht die Nachricht.', arabic: 'تكفيك الرسالة.' },
+      { german: 'Ihm reicht das Buch.', arabic: 'يكفيه الكتاب.' }
     ]
   },
   {
@@ -1331,7 +1760,17 @@ const dativVerbenData = [
       { german: 'Ich sage: Das entspricht den Regeln.', arabic: 'أقول: هذا يتوافق مع القواعد.' },
       { german: 'Das Angebot entspricht mir mit dem Preis.', arabic: 'العرض يناسبني مع السعر.' },
       { german: 'Der Plan entspricht mir mit den Zielen.', arabic: 'الخطة تناسبني مع الأهداف.' },
-      { german: 'Das Ergebnis entspricht dem Plan nach der Arbeit.', arabic: 'النتيجة تطابق الخطة بعد العمل.' }
+      { german: 'Das Ergebnis entspricht dem Plan nach der Arbeit.', arabic: 'النتيجة تطابق الخطة بعد العمل.' },
+      { german: 'Das entspricht dir.', arabic: 'هذا يناسبك.' },
+      { german: 'Das entspricht ihm.', arabic: 'هذا يناسبه.' },
+      { german: 'Das entspricht ihr.', arabic: 'هذا يناسبها.' },
+      { german: 'Das entspricht uns.', arabic: 'هذا يناسبنا.' },
+      { german: 'Das entspricht euch.', arabic: 'هذا يناسبكم.' },
+      { german: 'Das entspricht ihnen.', arabic: 'هذا يناسبهم.' },
+      { german: 'Das entspricht Ihnen.', arabic: 'هذا يناسبكم.' },
+      { german: 'Der Plan entspricht mir.', arabic: 'الخطة تناسبني.' },
+      { german: 'Das Angebot entspricht dir.', arabic: 'العرض يناسبك.' },
+      { german: 'Das Ergebnis entspricht ihm.', arabic: 'النتيجة تناسبه.' }
     ]
   },
   {
@@ -1360,7 +1799,17 @@ const dativVerbenData = [
       { german: 'Ich sage: Es mangelt mir an Schlaf.', arabic: 'أقول: ينقصني النوم.' },
       { german: 'Es mangelt mir mit der Arbeit an Zeit.', arabic: 'ينقصني الوقت مع العمل.' },
       { german: 'Es mangelt dem Team mit dem Plan an Hilfe.', arabic: 'تنقص الفريق المساعدة مع الخطة.' },
-      { german: 'Es mangelt mir nach dem Lernen an Ruhe.', arabic: 'ينقصني الهدوء بعد الدراسة.' }
+      { german: 'Es mangelt mir nach dem Lernen an Ruhe.', arabic: 'ينقصني الهدوء بعد الدراسة.' },
+      { german: 'Es mangelt dir an Zeit.', arabic: 'ينقصك الوقت.' },
+      { german: 'Es mangelt ihm an Geduld.', arabic: 'ينقصه الصبر.' },
+      { german: 'Es mangelt ihr an Geld.', arabic: 'ينقصها المال.' },
+      { german: 'Es mangelt uns an Ruhe.', arabic: 'ينقصنا الهدوء.' },
+      { german: 'Es mangelt euch an Übung.', arabic: 'ينقصكم التدريب.' },
+      { german: 'Es mangelt ihnen an Erfahrung.', arabic: 'تنقصهم الخبرة.' },
+      { german: 'Es mangelt Ihnen an Zeit.', arabic: 'ينقصكم الوقت.' },
+      { german: 'Es mangelt mir an Geduld.', arabic: 'ينقصني الصبر.' },
+      { german: 'Es mangelt dir an Schlaf.', arabic: 'ينقصك النوم.' },
+      { german: 'Es mangelt ihm an Wasser.', arabic: 'ينقصه الماء.' }
     ]
   },
 
@@ -1391,7 +1840,17 @@ const dativVerbenData = [
       { german: 'Ich gebe dir mit Freude nach.', arabic: 'أتنازل لك بسرور.' },
       { german: 'Ich gebe der Bitte nach.', arabic: 'أستجيب للطلب.' },
       { german: 'Ich gebe dem Vorschlag nach dem Gespräch nach.', arabic: 'أرضخ للاقتراح بعد الحديث.' },
-      { german: 'Ich gebe dem Wunsch bei dem Projekt nach.', arabic: 'أستجيب للرغبة في المشروع.' }
+      { german: 'Ich gebe dem Wunsch bei dem Projekt nach.', arabic: 'أستجيب للرغبة في المشروع.' },
+      { german: 'Du gibst dem Freund nach.', arabic: 'أنت تتنازل للصديق.' },
+      { german: 'Er gibt ihr nach.', arabic: 'هو يتنازل لها.' },
+      { german: 'Sie gibt ihm nach.', arabic: 'هي تتنازل له.' },
+      { german: 'Wir geben euch nach.', arabic: 'نحن نتنازل لكم.' },
+      { german: 'Gebt ihr dem Kind nach?', arabic: 'هل تتنازلون للطفل؟' },
+      { german: 'Sie geben mir nach.', arabic: 'هم يتنازلون لي.' },
+      { german: 'Geben Sie dem Wunsch nach?', arabic: 'هل تستجيبون للرغبة؟' },
+      { german: 'Er gibt ihnen nach.', arabic: 'هو يتنازل لهم.' },
+      { german: 'Du gibst mir nach.', arabic: 'أنت تتنازل لي.' },
+      { german: 'Sie gibt der Bitte nach.', arabic: 'هي تستجيب للطلب.' }
     ]
   },
   {
@@ -1420,7 +1879,17 @@ const dativVerbenData = [
       { german: 'Ich trete der Gruppe mit Freude bei.', arabic: 'أنضمّ إلى المجموعة بسرور.' },
       { german: 'Ich trete dem Kurs bei.', arabic: 'أنضمّ إلى الدورة.' },
       { german: 'Ich trete dem Team nach dem Gespräch bei.', arabic: 'أنضمّ إلى الفريق بعد الحديث.' },
-      { german: 'Ich trete dem Club bei dem Treffen bei.', arabic: 'أنضمّ إلى النادي في اللقاء.' }
+      { german: 'Ich trete dem Club bei dem Treffen bei.', arabic: 'أنضمّ إلى النادي في اللقاء.' },
+      { german: 'Du trittst dem Club bei.', arabic: 'أنت تنضمّ إلى النادي.' },
+      { german: 'Er tritt dem Verein bei.', arabic: 'هو ينضمّ إلى الجمعية.' },
+      { german: 'Sie tritt der Gruppe bei.', arabic: 'هي تنضمّ إلى المجموعة.' },
+      { german: 'Wir treten dem Projekt bei.', arabic: 'نحن ننضمّ إلى المشروع.' },
+      { german: 'Tretet ihr dem Team bei?', arabic: 'هل تنضمّون إلى الفريق؟' },
+      { german: 'Sie treten dem Verband bei.', arabic: 'هم ينضمّون إلى الاتحاد.' },
+      { german: 'Treten Sie dem Club bei?', arabic: 'هل تنضمّون إلى النادي؟' },
+      { german: 'Er tritt uns bei.', arabic: 'هو ينضمّ إلينا.' },
+      { german: 'Du trittst dem Kurs bei.', arabic: 'أنت تنضمّ إلى الدورة.' },
+      { german: 'Sie tritt der Gemeinschaft bei.', arabic: 'هي تنضمّ إلى المجتمع.' }
     ]
   },
   {
@@ -1449,7 +1918,17 @@ const dativVerbenData = [
       { german: 'Ich gehöre der Gruppe mit Stolz an.', arabic: 'أنتمي إلى المجموعة بفخر.' },
       { german: 'Ich gehöre dem Verein an.', arabic: 'أنتمي إلى الجمعية.' },
       { german: 'Ich gehöre der Abteilung bei der Firma an.', arabic: 'أنتمي إلى القسم في الشركة.' },
-      { german: 'Ich gehöre dem Club nach der Anmeldung an.', arabic: 'أنتمي إلى النادي بعد التسجيل.' }
+      { german: 'Ich gehöre dem Club nach der Anmeldung an.', arabic: 'أنتمي إلى النادي بعد التسجيل.' },
+      { german: 'Du gehörst dem Team an.', arabic: 'أنت تنتمي إلى الفريق.' },
+      { german: 'Er gehört der Gruppe an.', arabic: 'هو ينتمي إلى المجموعة.' },
+      { german: 'Sie gehört dem Verein an.', arabic: 'هي تنتمي إلى الجمعية.' },
+      { german: 'Wir gehören der Abteilung an.', arabic: 'نحن ننتمي إلى القسم.' },
+      { german: 'Gehört ihr dem Club an?', arabic: 'هل تنتمون إلى النادي؟' },
+      { german: 'Sie gehören dem Verband an.', arabic: 'هم ينتمون إلى الاتحاد.' },
+      { german: 'Gehören Sie dem Team an?', arabic: 'هل تنتمون إلى الفريق؟' },
+      { german: 'Er gehört uns an.', arabic: 'هو ينتمي إلينا.' },
+      { german: 'Du gehörst der Gruppe an.', arabic: 'أنت تنتمي إلى المجموعة.' },
+      { german: 'Sie gehört dem Ausschuss an.', arabic: 'هي تنتمي إلى اللجنة.' }
     ]
   },
   {
@@ -1478,7 +1957,17 @@ const dativVerbenData = [
       { german: 'Ich laufe dir mit schnellen Schritten nach.', arabic: 'أركض خلفك بخطوات سريعة.' },
       { german: 'Ich laufe dem Freund nach.', arabic: 'أركض خلف الصديق.' },
       { german: 'Ich laufe dem Zug aus dem Bahnhof nach.', arabic: 'أركض خلف القطار من المحطة.' },
-      { german: 'Ich laufe der Gruppe nach der Pause nach.', arabic: 'أركض خلف المجموعة بعد الاستراحة.' }
+      { german: 'Ich laufe der Gruppe nach der Pause nach.', arabic: 'أركض خلف المجموعة بعد الاستراحة.' },
+      { german: 'Du läufst dem Bus nach.', arabic: 'أنت تركض خلف الحافلة.' },
+      { german: 'Er läuft dem Freund nach.', arabic: 'هو يركض خلف الصديق.' },
+      { german: 'Sie läuft dem Kind nach.', arabic: 'هي تركض خلف الطفل.' },
+      { german: 'Wir laufen der Gruppe nach.', arabic: 'نحن نركض خلف المجموعة.' },
+      { german: 'Lauft ihr dem Ball nach?', arabic: 'هل تركضون خلف الكرة؟' },
+      { german: 'Sie laufen dem Zug nach.', arabic: 'هم يركضون خلف القطار.' },
+      { german: 'Laufen Sie dem Bus nach?', arabic: 'هل تركضون خلف الحافلة؟' },
+      { german: 'Er läuft ihr nach.', arabic: 'هو يركض خلفها.' },
+      { german: 'Du läufst dem Freund nach.', arabic: 'أنت تركض خلف الصديق.' },
+      { german: 'Sie läuft dem Hund nach.', arabic: 'هي تركض خلف الكلب.' }
     ]
   },
   {
@@ -1507,7 +1996,17 @@ const dativVerbenData = [
       { german: 'Ich sehe das Projekt, und es imponiert mir mit der Idee.', arabic: 'أرى المشروع، وهو يثير إعجابي مع الفكرة.' },
       { german: 'Mir imponiert der Erfolg mit dem Team.', arabic: 'يثير إعجابي النجاح مع الفريق.' },
       { german: 'Mir imponiert die Lösung bei dem Problem.', arabic: 'يثير إعجابي الحل في المشكلة.' },
-      { german: 'Mir imponiert die Arbeit nach dem Kurs.', arabic: 'يثير إعجابي العمل بعد الدورة.' }
+      { german: 'Mir imponiert die Arbeit nach dem Kurs.', arabic: 'يثير إعجابي العمل بعد الدورة.' },
+      { german: 'Dir imponiert die Idee.', arabic: 'تثير إعجابك الفكرة.' },
+      { german: 'Ihm imponiert der Erfolg.', arabic: 'يثير إعجابه النجاح.' },
+      { german: 'Ihr imponiert die Arbeit.', arabic: 'يثير إعجابها العمل.' },
+      { german: 'Uns imponiert das Projekt.', arabic: 'يثير إعجابنا المشروع.' },
+      { german: 'Euch imponiert die Lösung.', arabic: 'يثير إعجابكم الحل.' },
+      { german: 'Ihnen imponiert die Leistung.', arabic: 'يثير إعجابهم الأداء.' },
+      { german: 'Ihnen imponiert die Idee.', arabic: 'تثير إعجابكم الفكرة.' },
+      { german: 'Mir imponiert der Mut.', arabic: 'يثير إعجابي الشجاعة.' },
+      { german: 'Dir imponiert der Fleiß.', arabic: 'يثير إعجابك الاجتهاد.' },
+      { german: 'Ihm imponiert die Ruhe.', arabic: 'يثير إعجابه الهدوء.' }
     ]
   }
 ];
