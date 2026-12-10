@@ -4,6 +4,40 @@ const familyQuestionsData = [
   {
     id: 1,
     categoryNum: 1,
+    categoryTitle: 'الخصوصية والأسئلة الشخصية',
+    questionAr: 'ما اسم والدتك؟',
+    questionDe: 'Wie heißt deine Mutter?',
+    answers: [
+      {
+        arabic: 'هذا أمر شخصي.',
+        german: 'Das ist privat.'
+      },
+      {
+        arabic: 'أفضّل ألا أذكر ذلك، فهذا أمر شخصي.',
+        german: 'Das möchte ich nicht sagen, das ist privat.'
+      }
+    ]
+  },
+  {
+    id: 2,
+    categoryNum: 1,
+    categoryTitle: 'الخصوصية والأسئلة الشخصية',
+    questionAr: 'ما اسم أختك؟',
+    questionDe: 'Wie heißt deine Schwester?',
+    answers: [
+      {
+        arabic: 'هذا أمر شخصي.',
+        german: 'Das ist privat.'
+      },
+      {
+        arabic: 'هذا أمر شخصي ولا أحب مشاركته.',
+        german: 'Das ist privat und ich teile das nicht gern.'
+      }
+    ]
+  },
+  {
+    id: 3,
+    categoryNum: 2,
     categoryTitle: 'العائلة والوالدان والأشقاء',
     questionAr: 'هل لديك أشقاء؟',
     questionDe: 'Hast du Geschwister?',
@@ -19,8 +53,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 2,
-    categoryNum: 1,
+    id: 4,
+    categoryNum: 2,
     categoryTitle: 'العائلة والوالدان والأشقاء',
     questionAr: 'كم عدد أفراد عائلتك؟',
     questionDe: 'Wie viele Personen sind in deiner Familie?',
@@ -36,8 +70,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 3,
-    categoryNum: 1,
+    id: 5,
+    categoryNum: 2,
     categoryTitle: 'العائلة والوالدان والأشقاء',
     questionAr: 'ماذا يعمل أبوك وماذا تعمل أمك؟',
     questionDe: 'Was macht dein Vater beruflich und was macht deine Mutter?',
@@ -53,8 +87,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 4,
-    categoryNum: 1,
+    id: 6,
+    categoryNum: 2,
     categoryTitle: 'العائلة والوالدان والأشقاء',
     questionAr: 'أين تسكن عائلتك؟',
     questionDe: 'Wo wohnt deine Familie?',
@@ -70,8 +104,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 5,
-    categoryNum: 1,
+    id: 7,
+    categoryNum: 2,
     categoryTitle: 'العائلة والوالدان والأشقاء',
     questionAr: 'هل لديك أبناء؟',
     questionDe: 'Hast du Kinder?',
@@ -87,8 +121,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 6,
-    categoryNum: 1,
+    id: 8,
+    categoryNum: 2,
     categoryTitle: 'العائلة والوالدان والأشقاء',
     questionAr: 'ماذا تحب أن تفعل مع عائلتك في عطلة نهاية الأسبوع؟',
     questionDe: 'Was machst du am Wochenende gern mit deiner Familie?',
@@ -104,8 +138,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 7,
-    categoryNum: 1,
+    id: 9,
+    categoryNum: 2,
     categoryTitle: 'العائلة والوالدان والأشقاء',
     questionAr: 'من يساعدك أكثر عندما تواجه مشكلة؟',
     questionDe: 'Wer hilft dir am meisten, wenn du ein Problem hast?',
@@ -121,8 +155,110 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 8,
+    id: 10,
     categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'لمن تشبه أكثر في عائلتك من حيث الشكل أو الطباع؟',
+    questionDe: 'Wem siehst du in deiner Familie am ähnlichsten?',
+    answers: [
+      {
+        arabic: 'أشبه والدي كثيرًا في الشكل، وأشبه والدتي في الهدوء.',
+        german: 'Ich sehe meinem Vater äußerlich sehr ähnlich und meiner Mutter in der Ruhe.'
+      },
+      {
+        arabic: 'يقول كثيرون إنني أشبه أخي في الابتسامة والطباع.',
+        german: 'Viele sagen, dass ich meinem Bruder beim Lachen und im Charakter ähnele.'
+      }
+    ]
+  },
+  {
+    id: 11,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'من يطبخ في المنزل عادةً ومن يعتني بالمنزل أو التسوق؟',
+    questionDe: 'Wer kocht meistens zu Hause und wer kümmert sich um den Haushalt oder das Einkaufen?',
+    answers: [
+      {
+        arabic: 'أمي تطبخ غالبًا، ونتقاسم جميعًا التسوق وترتيب المنزل.',
+        german: 'Meine Mutter kocht meistens und wir teilen uns alle das Einkaufen und Aufräumen.'
+      },
+      {
+        arabic: 'أحيانًا أطبخ بنفسي في المساء ونشتري المستلزمات معًا في نهاية الأسبوع.',
+        german: 'Manchmal koche ich abends selbst und wir kaufen am Wochenende zusammen ein.'
+      }
+    ]
+  },
+  {
+    id: 12,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'هل لديكم عادة معينة تفعلونها كل أسبوع أو في الأعياد؟',
+    questionDe: 'Habt ihr eine bestimmte Tradition oder Gewohnheit jede Woche oder an Feiertagen?',
+    answers: [
+      {
+        arabic: 'نعم، نجتمع كل جمعة على غداء عائلي ونطمئن على بعضنا.',
+        german: 'Ja, wir treffen uns jeden Freitag zum Familienessen und fragen, wie es allen geht.'
+      },
+      {
+        arabic: 'في الأعياد نزور الأقارب ونحتفل معًا في أجواء دافئة.',
+        german: 'An Feiertagen besuchen wir Verwandte und feiern zusammen in gemütlicher Runde.'
+      }
+    ]
+  },
+  {
+    id: 13,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'هل تفضل السكن قريبًا من عائلتك أم في مدينة أخرى، وكيف تتواصلون؟',
+    questionDe: 'Wohnst du lieber in der Nähe deiner Familie oder in einer anderen Stadt, und wie bleibt ihr in Kontakt?',
+    answers: [
+      {
+        arabic: 'أفضل السكن قريبًا من عائلتي لسهولة الزيارة، ونتواصل يوميًا بالرسائل والمكالمات.',
+        german: 'Ich wohne gern in der Nähe meiner Familie, weil Besuche leicht sind, und wir schreiben und telefonieren täglich.'
+      },
+      {
+        arabic: 'حتى إذا كنت في مدينة أخرى، نبقى على تواصل دائم عبر الهاتف والرسائل.',
+        german: 'Auch wenn ich in einer anderen Stadt bin, bleiben wir über Telefon und Nachrichten in Kontakt.'
+      }
+    ]
+  },
+  {
+    id: 14,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'ما أهم قيمة تربّيت عليها في عائلتك وتراها مهمة؟',
+    questionDe: 'Welcher Wert aus deiner Familie ist dir besonders wichtig?',
+    answers: [
+      {
+        arabic: 'الاحترام والصدق ومساعدة الآخرين من أهم القيم التي تعلمتها في عائلتي.',
+        german: 'Respekt, Ehrlichkeit und anderen zu helfen gehören zu den wichtigsten Werten aus meiner Familie.'
+      },
+      {
+        arabic: 'الصبر والتعاون والوفاء تجعل العلاقات الأسرية قوية دائمًا.',
+        german: 'Geduld, Zusammenhalt und Treue machen familiäre Beziehungen immer stark.'
+      }
+    ]
+  },
+  {
+    id: 15,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'ما الكلمة أو العبارة التي تحب قولها كثيرًا لعائلتك؟',
+    questionDe: 'Welches Wort oder welchen Satz sagst du deiner Familie besonders gern?',
+    answers: [
+      {
+        arabic: 'أقول لهم دائمًا: شكرًا لكم على كل شيء، أنا أحبكم.',
+        german: 'Ich sage ihnen oft: Danke für alles, ich habe euch lieb.'
+      },
+      {
+        arabic: 'وأقول لهم: أنا سعيد جدًا بوجودكم معي دائمًا.',
+        german: 'Und ich sage: Ich bin sehr froh, dass ihr immer für mich da seid.'
+      }
+    ]
+  },
+  {
+    id: 16,
+    categoryNum: 3,
     categoryTitle: 'الأجداد والأحفاد والأجيال',
     questionAr: 'هل لا يزال أجدادك على قيد الحياة؟',
     questionDe: 'Leben deine Großeltern noch?',
@@ -138,8 +274,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 9,
-    categoryNum: 2,
+    id: 17,
+    categoryNum: 3,
     categoryTitle: 'الأجداد والأحفاد والأجيال',
     questionAr: 'ماذا يحب جدك وجدتك أن يفعلا في وقت الفراغ؟',
     questionDe: 'Was machen dein Großvater und deine Großmutter gern in ihrer Freizeit?',
@@ -155,8 +291,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 10,
-    categoryNum: 2,
+    id: 18,
+    categoryNum: 3,
     categoryTitle: 'الأجداد والأحفاد والأجيال',
     questionAr: 'متى تزور أجدادك عادةً؟',
     questionDe: 'Wann besuchst du normalerweise deine Großeltern?',
@@ -172,8 +308,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 11,
-    categoryNum: 2,
+    id: 19,
+    categoryNum: 3,
     categoryTitle: 'الأجداد والأحفاد والأجيال',
     questionAr: 'ما أجمل ذكرى لديك من مرحلة الطفولة مع عائلتك؟',
     questionDe: 'Was ist deine schönste Erinnerung aus der Kindheit mit deiner Familie?',
@@ -189,8 +325,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 12,
-    categoryNum: 2,
+    id: 20,
+    categoryNum: 3,
     categoryTitle: 'الأجداد والأحفاد والأجيال',
     questionAr: 'هل تتعلم شيئًا من جيل الأجداد؟',
     questionDe: 'Lernst du etwas von der Generation der Großeltern?',
@@ -206,8 +342,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 13,
-    categoryNum: 3,
+    id: 21,
+    categoryNum: 4,
     categoryTitle: 'الأعمام والأخوال والأقارب',
     questionAr: 'هل لديك أعمام أو أخوال أو عمات أو خالات قريبون منك؟',
     questionDe: 'Hast du Onkel, Tanten, Cousins oder Cousinen, die dir nahestehen?',
@@ -223,8 +359,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 14,
-    categoryNum: 3,
+    id: 22,
+    categoryNum: 4,
     categoryTitle: 'الأعمام والأخوال والأقارب',
     questionAr: 'أين يجتمع أقاربكم في المناسبات الكبيرة؟',
     questionDe: 'Wo treffen sich eure Verwandten bei großen Anlässen?',
@@ -240,8 +376,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 15,
-    categoryNum: 3,
+    id: 23,
+    categoryNum: 4,
     categoryTitle: 'الأعمام والأخوال والأقارب',
     questionAr: 'هل تبقون على تواصل مع الأقارب الذين يسكنون بعيدًا؟',
     questionDe: 'Bleibt ihr in Kontakt mit Verwandten, die weit weg wohnen?',
@@ -257,8 +393,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 16,
-    categoryNum: 3,
+    id: 24,
+    categoryNum: 4,
     categoryTitle: 'الأعمام والأخوال والأقارب',
     questionAr: 'من أين أصل عائلتك؟',
     questionDe: 'Woher stammt deine Familie?',
@@ -274,8 +410,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 17,
-    categoryNum: 3,
+    id: 25,
+    categoryNum: 4,
     categoryTitle: 'الأعمام والأخوال والأقارب',
     questionAr: 'ماذا يعني لك كلمة الوطن أو البيت؟',
     questionDe: 'Was bedeutet Heimat oder Zuhause für dich?',
@@ -291,8 +427,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 18,
-    categoryNum: 4,
+    id: 26,
+    categoryNum: 5,
     categoryTitle: 'الزواج والخطوبة والحالة الاجتماعية',
     questionAr: 'ما حالتك الاجتماعية؟ هل أنت أعزب أم متزوج أم مخطوب؟',
     questionDe: 'Wie ist dein Familienstand? Bist du ledig, verheiratet oder verlobt?',
@@ -308,8 +444,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 19,
-    categoryNum: 4,
+    id: 27,
+    categoryNum: 5,
     categoryTitle: 'الزواج والخطوبة والحالة الاجتماعية',
     questionAr: 'متى يكون موعد الزفاف أو الخطوبة؟',
     questionDe: 'Wann findet die Hochzeit oder die Verlobung statt?',
@@ -325,8 +461,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 20,
-    categoryNum: 4,
+    id: 28,
+    categoryNum: 5,
     categoryTitle: 'الزواج والخطوبة والحالة الاجتماعية',
     questionAr: 'من ستحضرون إلى حفل الزفاف؟',
     questionDe: 'Wen ladet ihr zur Hochzeit ein?',
@@ -342,8 +478,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 21,
-    categoryNum: 4,
+    id: 29,
+    categoryNum: 5,
     categoryTitle: 'الزواج والخطوبة والحالة الاجتماعية',
     questionAr: 'ما الذي يجعل الزواج أو العلاقة ناجحة ومستقرة برأيك؟',
     questionDe: 'Was macht eine Ehe oder Beziehung deiner Meinung nach glücklich und stabil?',
@@ -359,8 +495,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 22,
-    categoryNum: 4,
+    id: 30,
+    categoryNum: 5,
     categoryTitle: 'الزواج والخطوبة والحالة الاجتماعية',
     questionAr: 'كيف تستعدون عندما يرزق الزوجان بمولود جديد؟',
     questionDe: 'Wie bereitet ihr euch vor, wenn ein Baby kommt?',
@@ -376,8 +512,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 23,
-    categoryNum: 4,
+    id: 31,
+    categoryNum: 5,
     categoryTitle: 'الزواج والخطوبة والحالة الاجتماعية',
     questionAr: 'متى تحتفلون بأعياد الميلاد في العائلة؟',
     questionDe: 'Wie feiert ihr Geburtstage in der Familie?',
@@ -393,8 +529,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 24,
-    categoryNum: 4,
+    id: 32,
+    categoryNum: 5,
     categoryTitle: 'الزواج والخطوبة والحالة الاجتماعية',
     questionAr: 'كيف تهنيء صديقك أو قريبك بمناسبة سعيدة؟',
     questionDe: 'Wie gratulierst du einem Freund oder Verwandten zu einem schönen Anlass?',
@@ -410,8 +546,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 25,
-    categoryNum: 5,
+    id: 33,
+    categoryNum: 6,
     categoryTitle: 'الناس والأصدقاء والجيران والزملاء',
     questionAr: 'أين تعرفت على أفضل أصدقائك؟',
     questionDe: 'Wo hast du deine besten Freunde kennengelernt?',
@@ -427,8 +563,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 26,
-    categoryNum: 5,
+    id: 34,
+    categoryNum: 6,
     categoryTitle: 'الناس والأصدقاء والجيران والزملاء',
     questionAr: 'هل تسكن وحدك أم مع شريك سكن؟',
     questionDe: 'Wohnst du allein oder mit einem Mitbewohner?',
@@ -444,8 +580,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 27,
-    categoryNum: 5,
+    id: 35,
+    categoryNum: 6,
     categoryTitle: 'الناس والأصدقاء والجيران والزملاء',
     questionAr: 'كيف هي علاقتك بجيرانك؟',
     questionDe: 'Wie ist dein Verhältnis zu deinen Nachbarn?',
@@ -461,8 +597,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 28,
-    categoryNum: 5,
+    id: 36,
+    categoryNum: 6,
     categoryTitle: 'الناس والأصدقاء والجيران والزملاء',
     questionAr: 'ماذا تفعل عندما يزورك ضيف في المنزل؟',
     questionDe: 'Was machst du, wenn ein Gast zu Besuch kommt?',
@@ -478,8 +614,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 29,
-    categoryNum: 5,
+    id: 37,
+    categoryNum: 6,
     categoryTitle: 'الناس والأصدقاء والجيران والزملاء',
     questionAr: 'كيف تتعامل مع زملائك ومديرك في العمل؟',
     questionDe: 'Wie gehst du mit Kollegen und dem Chef bei der Arbeit um?',
@@ -495,8 +631,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 30,
-    categoryNum: 5,
+    id: 38,
+    categoryNum: 6,
     categoryTitle: 'الناس والأصدقاء والجيران والزملاء',
     questionAr: 'ماذا تقول عندما يسألك شخص غريب عن الطريق؟',
     questionDe: 'Was sagst du, wenn dich ein Fremder nach dem Weg fragt?',
@@ -512,8 +648,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 31,
-    categoryNum: 5,
+    id: 39,
+    categoryNum: 6,
     categoryTitle: 'الناس والأصدقاء والجيران والزملاء',
     questionAr: 'ماذا يسألك الموظف أو المسؤول عند تسجيل بياناتك؟',
     questionDe: 'Wonach fragt man dich bei der Anmeldung oder auf einem Formular?',
@@ -529,8 +665,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 32,
-    categoryNum: 6,
+    id: 40,
+    categoryNum: 7,
     categoryTitle: 'المشاعر والحالة الصحية والتواصل اليومي',
     questionAr: 'كيف حالك اليوم؟ هل تشعر بالراحة أم بالتعب؟',
     questionDe: 'Wie geht es dir heute? Fühlst du dich fit oder müde?',
@@ -546,8 +682,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 33,
-    categoryNum: 6,
+    id: 41,
+    categoryNum: 7,
     categoryTitle: 'المشاعر والحالة الصحية والتواصل اليومي',
     questionAr: 'ماذا تفعل عندما يكون أحد أفراد عائلتك مريضًا؟',
     questionDe: 'Was machst du, wenn jemand in deiner Familie krank ist?',
@@ -563,8 +699,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 34,
-    categoryNum: 6,
+    id: 42,
+    categoryNum: 7,
     categoryTitle: 'المشاعر والحالة الصحية والتواصل اليومي',
     questionAr: 'كيف تتصرف عندما تكون متوترًا أو منفعلًا قبل امتحان أو لقاء مهم؟',
     questionDe: 'Wie verhältst du dich, wenn du vor einer Prüfung oder einem Gespräch nervös oder aufgeregt bist?',
@@ -580,8 +716,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 35,
-    categoryNum: 6,
+    id: 43,
+    categoryNum: 7,
     categoryTitle: 'المشاعر والحالة الصحية والتواصل اليومي',
     questionAr: 'ماذا تقول عندما تلاحظ أن صديقك حزين أو قلق؟',
     questionDe: 'Was sagst du, wenn du merkst, dass dein Freund traurig ist oder sich Sorgen macht?',
@@ -597,8 +733,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 36,
-    categoryNum: 6,
+    id: 44,
+    categoryNum: 7,
     categoryTitle: 'المشاعر والحالة الصحية والتواصل اليومي',
     questionAr: 'كيف تعتذر بلطف إذا تأخرت أو أخطأت في حق أحد؟',
     questionDe: 'Wie entschuldigst du dich höflich, wenn du zu spät kommst oder einen Fehler machst?',
@@ -614,8 +750,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 37,
-    categoryNum: 6,
+    id: 45,
+    categoryNum: 7,
     categoryTitle: 'المشاعر والحالة الصحية والتواصل اليومي',
     questionAr: 'متى تشعر بالفخر بنفسك أو بعائلتك؟',
     questionDe: 'Wann bist du stolz auf dich oder auf deine Familie?',
@@ -631,8 +767,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 38,
-    categoryNum: 6,
+    id: 46,
+    categoryNum: 7,
     categoryTitle: 'المشاعر والحالة الصحية والتواصل اليومي',
     questionAr: 'لماذا نحتاج إلى الصبر في تعلم اللغة أو في التعامل مع الناس؟',
     questionDe: 'Warum brauchen wir Geduld beim Sprachenlernen und im Umgang mit Menschen?',
@@ -648,8 +784,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 39,
-    categoryNum: 7,
+    id: 47,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'كيف تقدم أختك أو أخوك لصديقك؟',
     questionDe: 'Wie stellst du deinen Bruder oder deine Schwester einem Freund vor?',
@@ -665,8 +801,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 40,
-    categoryNum: 7,
+    id: 48,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'ماذا تقول عندما يهديك أحد هدية جميلة؟',
     questionDe: 'Was sagst du, wenn dir jemand ein schönes Geschenk macht?',
@@ -682,8 +818,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 41,
-    categoryNum: 7,
+    id: 49,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'كيف تطلب المساعدة من زميل أو صديق عندما تحتاج إليها؟',
     questionDe: 'Wie bittest du einen Kollegen oder Freund um Hilfe, wenn du sie brauchst?',
@@ -699,8 +835,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 42,
-    categoryNum: 7,
+    id: 50,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'كيف ترفض دعوة أو طلبًا بلطف دون أن تكون غير مهذب؟',
     questionDe: 'Wie lehnst du eine Einladung oder Bitte höflich ab, ohne unhöflich zu sein?',
@@ -716,8 +852,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 43,
-    categoryNum: 7,
+    id: 51,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'ماذا تفعل عندما يعتذر لك شخص عن خطأ أو تأخير؟',
     questionDe: 'Was machst du, wenn sich jemand für einen Fehler oder eine Verspätung entschuldigt?',
@@ -733,8 +869,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 44,
-    categoryNum: 7,
+    id: 52,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'كيف تشارك في مجموعة دراسية أو فريق عمل بنجاح؟',
     questionDe: 'Wie arbeitest du erfolgreich in einer Lerngruppe oder einem Team?',
@@ -750,8 +886,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 45,
-    categoryNum: 7,
+    id: 53,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'من الشخص الذي تعتبره قدوة لك في حياتك؟',
     questionDe: 'Wer ist für dich ein Vorbild in deinem Leben?',
@@ -767,8 +903,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 46,
-    categoryNum: 7,
+    id: 54,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'هل تفضل قضاء الوقت في مجموعة كبيرة أم مع عدد قليل من المقربين؟',
     questionDe: 'Verbringst du lieber Zeit in einer großen Gruppe oder mit wenigen engen Menschen?',
@@ -784,8 +920,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 47,
-    categoryNum: 7,
+    id: 55,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'كيف ترحب بشخص جديد جاء إلى مدينتكم أو حيكم؟',
     questionDe: 'Wie begrüßt du eine neue Person in eurer Stadt oder Nachbarschaft?',
@@ -801,8 +937,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 48,
-    categoryNum: 7,
+    id: 56,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'ماذا تفعل عندما يطلب منك طفل أو شخص مسن مساعدة بسيطة؟',
     questionDe: 'Was machst du, wenn ein Kind oder ein älterer Mensch um kleine Hilfe bittet?',
@@ -818,8 +954,8 @@ const familyQuestionsData = [
     ]
   },
   {
-    id: 49,
-    categoryNum: 7,
+    id: 57,
+    categoryNum: 8,
     categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
     questionAr: 'كيف تكتب رسالة أو دعوة قصيرة لصديق أو قريب؟',
     questionDe: 'Wie schreibst du eine kurze Nachricht oder Einladung an einen Freund oder Verwandten?',
@@ -833,26 +969,8 @@ const familyQuestionsData = [
         german: 'Ich schreibe eine klare, einfache Nachricht und frage auch, wie es geht.'
       }
     ]
-  },
-  {
-    id: 50,
-    categoryNum: 7,
-    categoryTitle: 'مواقف يومية وأسئلة محادثة متنوعة',
-    questionAr: 'ما الكلمة أو العبارة التي تحب قولها كثيرًا لعائلتك؟',
-    questionDe: 'Welches Wort oder welchen Satz sagst du deiner Familie besonders gern?',
-    answers: [
-      {
-        arabic: 'أقول لهم دائمًا: شكرًا لكم على كل شيء، أنا أحبكم.',
-        german: 'Ich sage ihnen oft: Danke für alles, ich habe euch lieb.'
-      },
-      {
-        arabic: 'وأقول لهم: أنا سعيد جدًا بوجودكم معي دائمًا.',
-        german: 'Und ich sage: Ich bin sehr froh, dass ihr immer für mich da seid.'
-      }
-    ]
   }
 ];
-
 export default function FamilieFragenPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [openCards, setOpenCards] = useState({ 1: true });
