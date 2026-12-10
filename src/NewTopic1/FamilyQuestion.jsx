@@ -969,8 +969,181 @@ const familyQuestionsData = [
         german: 'Ich schreibe eine klare, einfache Nachricht und frage auch, wie es geht.'
       }
     ]
+  },
+
+  // أسئلة وأجوبة إضافية واقعية مأخوذة ومعدلة من جمل العائلة السابقة
+  {
+    id: 58,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'ماذا يقرأ والدك وماذا تفعل أنت لمساعدة والدتك في المنزل؟',
+    questionDe: 'Was liest dein Vater morgens und wie hilfst du deiner Mutter im Haushalt?',
+    answers: [
+      {
+        arabic: 'أبي يقرأ الجريدة كل صباح، وأنا أساعد أمي في أعمال المنزل.',
+        german: 'Mein Vater liest jeden Morgen die Zeitung und ich helfe meiner Mutter im Haushalt.'
+      },
+      {
+        arabic: 'أبي يقرأ الصحيفة مع القهوة، وأساعد أمي في ترتيب البيت أو المطبخ.',
+        german: 'Mein Vater liest beim Kaffee die Zeitung und ich helfe meiner Mutter beim Aufräumen oder in der Küche.'
+      }
+    ]
+  },
+  {
+    id: 59,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'هل تطبخ والدتك جيدًا وهل تتصل بها باستمرار؟',
+    questionDe: 'Kocht deine Mutter gut und rufst du sie regelmäßig an?',
+    answers: [
+      {
+        arabic: 'نعم، أمي تطبخ جيدًا جدًا وأتصل بها كل يوم.',
+        german: 'Ja, meine Mutter kocht sehr gut und ich rufe sie jeden Tag an.'
+      },
+      {
+        arabic: 'أكل أمي لذيذ جدًا، وإذا كنت بعيدًا أتصل بها يوميًا لأطمئن عليها.',
+        german: 'Das Essen meiner Mutter schmeckt super, und wenn ich weg bin, rufe ich sie täglich an.'
+      }
+    ]
+  },
+  {
+    id: 60,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'كم يكبرك أخوك وماذا يدرس أو يحب؟',
+    questionDe: 'Wie alt ist dein Bruder und was macht er gern oder studiert er?',
+    answers: [
+      {
+        arabic: 'أخي أكبر مني بسنتين، يدرس الطب ويحب لعب كرة القدم.',
+        german: 'Mein Bruder ist zwei Jahre älter als ich, studiert Medizin und spielt gern Fußball.'
+      },
+      {
+        arabic: 'نحن نتفاهم جيدًا جدًا، وهو يساعدني كثيرًا عندما أحتاج إليه.',
+        german: 'Wir verstehen uns sehr gut und er hilft mir oft, wenn ich Hilfe brauche.'
+      }
+    ]
+  },
+  {
+    id: 61,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'ماذا تفعل أختك وماذا تحب في يومها؟',
+    questionDe: 'Was macht deine Schwester und was mag sie gern?',
+    answers: [
+      {
+        arabic: 'أختي تذهب إلى المدرسة، وهي ذكية جدًا وتحب الاستماع إلى الموسيقى.',
+        german: 'Meine Schwester geht noch zur Schule, ist sehr klug und hört gern Musik.'
+      },
+      {
+        arabic: 'أحيانًا نتشاجر قليلًا، لكننا نلعب ونتحدث معًا كثيرًا.',
+        german: 'Manchmal streiten wir ein wenig, aber wir spielen und reden viel zusammen.'
+      }
+    ]
+  },
+  {
+    id: 62,
+    categoryNum: 3,
+    categoryTitle: 'الأجداد والأحفاد والأجيال',
+    questionAr: 'أين تسكن جدتك وماذا يحب جدك أن يفعل؟',
+    questionDe: 'Wo wohnt deine Großmutter und was macht dein Großvater gern?',
+    answers: [
+      {
+        arabic: 'جدتي تعيش في الريف وتحضّر كعكًا لذيذًا، وجدي يحب رواية القصص.',
+        german: 'Meine Oma wohnt auf dem Land und bäckt leckeren Kuchen, und mein Opa erzählt gern Geschichten.'
+      },
+      {
+        arabic: 'أزور جدتي كل يوم جمعة، وجدي دائمًا ما يعطينا نصائح مفيدة.',
+        german: 'Ich besuche meine Oma jeden Freitag und mein Großvater gibt uns oft gute Ratschläge.'
+      }
+    ]
+  },
+  {
+    id: 63,
+    categoryNum: 4,
+    categoryTitle: 'الأعمام والأخوال والأقارب',
+    questionAr: 'أين يعيش عمك أو خالك وماذا يعمل؟',
+    questionDe: 'Wo wohnt dein Onkel und was arbeitet er?',
+    answers: [
+      {
+        arabic: 'عمي يعيش في برلين ويعمل طبيبًا.',
+        german: 'Mein Onkel wohnt in Berlin und arbeitet als Arzt.'
+      },
+      {
+        arabic: 'لدي خال يعمل في شركة كبيرة، وعمتي تسكن في مدينة أخرى ولديها طفلان.',
+        german: 'Ich habe einen Onkel, der bei einer großen Firma arbeitet, und meine Tante wohnt in einer anderen Stadt und hat zwei Kinder.'
+      }
+    ]
+  },
+  {
+    id: 64,
+    categoryNum: 4,
+    categoryTitle: 'الأعمام والأخوال والأقارب',
+    questionAr: 'ماذا يدرس ابن عمك أو ابنة عمك وهل تزورون أقاربكم؟',
+    questionDe: 'Was studiert dein Cousin oder deine Cousine und besucht ihr eure Verwandten?',
+    answers: [
+      {
+        arabic: 'ابنة عمي تدرس الطب في الجامعة وهي لطيفة جدًا، ونزور أقاربنا في عطلة نهاية الأسبوع.',
+        german: 'Meine Cousine studiert Medizin an der Universität und ist sehr nett, und wir besuchen unsere Verwandten am Wochenende.'
+      },
+      {
+        arabic: 'لدي أقارب في الخارج أيضًا، وفي الإجازات نلتقي بالأسرة والأقارب.',
+        german: 'Ich habe auch Verwandte im Ausland, und in den Ferien treffen wir Familie und Verwandte.'
+      }
+    ]
+  },
+  {
+    id: 65,
+    categoryNum: 5,
+    categoryTitle: 'الزواج والخطوبة والحالة الاجتماعية',
+    questionAr: 'ماذا يعمل زوجك أو زوجتك وهل لديكم أطفال؟',
+    questionDe: 'Was arbeitet dein Partner und habt ihr Kinder?',
+    answers: [
+      {
+        arabic: 'زوجي يعمل مهندسًا ولدينا ابن وابنة.',
+        german: 'Mein Mann arbeitet als Ingenieur und wir haben einen Sohn und eine Tochter.'
+      },
+      {
+        arabic: 'زوجتي صبورة جدًا، وابنتي تذهب إلى الروضة بينما ابني ما زال صغيرًا.',
+        german: 'Meine Frau ist sehr geduldig, unsere Tochter geht in den Kindergarten und unser Sohn ist noch klein.'
+      }
+    ]
+  },
+  {
+    id: 66,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'كيف تقضون أوقاتكم معًا في العائلة؟',
+    questionDe: 'Wie verbringt ihr eure Zeit zusammen in der Familie?',
+    answers: [
+      {
+        arabic: 'نتناول الطعام معًا كل مساء، ونحتفل بالأعياد وأعياد الميلاد جميعًا.',
+        german: 'Wir essen jeden Abend zusammen und feiern Feste und Geburtstage immer alle zusammen.'
+      },
+      {
+        arabic: 'يوم الأحد نقوم برحلة عائلية، ونشرب القهوة معًا بعد الظهر.',
+        german: 'Am Sonntag machen wir einen Familienausflug und trinken nachmittags oft zusammen Kaffee.'
+      }
+    ]
+  },
+  {
+    id: 67,
+    categoryNum: 2,
+    categoryTitle: 'العائلة والوالدان والأشقاء',
+    questionAr: 'ما الذي يميز علاقتكم داخل العائلة؟',
+    questionDe: 'Was zeichnet den Zusammenhalt in eurer Familie aus?',
+    answers: [
+      {
+        arabic: 'عائلتنا متماسكة دائمًا وتمنحني القوة والدعم في تحقيق أهدافي.',
+        german: 'Unsere Familie hält immer zusammen und gibt mir Kraft und Unterstützung für meine Ziele.'
+      },
+      {
+        arabic: 'نساعد بعضنا البعض في الأوقات الصعبة، وفي المنزل أشعر بالراحة أكثر من أي مكان.',
+        german: 'Wir helfen uns in schwierigen Zeiten, und zu Hause fühle ich mich am wohlsten.'
+      }
+    ]
   }
 ];
+
 export default function FamilieFragenPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [openCards, setOpenCards] = useState({ 1: true });

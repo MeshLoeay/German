@@ -128,8 +128,12 @@ import EtgahWeWazn from './AllTopic/EtgahWeWazn';
 import NewTopic1 from './NewTopic1/NewTopic1';
 import Haus from './NewTopic1/Haus';
 import HausQuestion from './NewTopic1/HausQuestion';
+
 import Family from './NewTopic1/Family';
 import FamilyQuestion from './NewTopic1/FamilyQuestion';
+import FamilySentences from './NewTopic1/FamilySentences';
+import FamilyConversation from './NewTopic1/FamilyConversation';
+import FamilyStory from './NewTopic1/FamilyStory';
 
 //
 import './style.css';
@@ -1040,12 +1044,18 @@ function App() {
 
         {/*  */}
         <Route path="/NewTopic1" element={<NewTopic1 />} />
+
         <Route path="/NewTopic1/Haus" element={<Haus />} />
         <Route path="/NewTopic1/HausQuestion" element={<HausQuestion />} />
+
         <Route path="/NewTopic1/Family" element={<Family />} />
         <Route path="/NewTopic1/FamilyQuestion" element={<FamilyQuestion />} />
+        <Route path="/NewTopic1/FamilySentences" element={<FamilySentences />} />
+        <Route path="/NewTopic1/FamilyConversation" element={<FamilyConversation />} />
+        <Route path="/NewTopic1/FamilyStory" element={<FamilyStory />} />
 
 
+{/*  */}
         <Route path="/Shahd" element={<Shahd />} />
         <Route path="/TypeOfMeat" element={<TypeOfMeat />} />
         <Route path="/TypeOfFish" element={<TypeOfFish />} />

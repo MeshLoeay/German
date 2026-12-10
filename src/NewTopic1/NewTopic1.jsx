@@ -2,34 +2,60 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 export default function AllTopic() {
-  const topics = [
-    {
-      to: "/NewTopic1/Haus",
-      label: "المنزل و السكن ومستلزماته : كلمات - جمل",
-    },
-    {
-      to: "/NewTopic1/HausQuestion",
-      label: "أسئله على المنزل",
-    },
-    {
-      to: "/NewTopic1/Family",
-      label: "العائله و الاشخاص",
-    },
-    {
-      to: "/NewTopic1/FamilyQuestion",
-      label: "أسئله على العائله",
-    },
-    // تقدر تضيف باقي الزراير هنا وهتتلون وتتقسم تلقائياً كل اتنين
+  // كل Array يمثل مجموعة مستقلة بعدد الأزرار واللون الذي تريده
+  const topicGroups = [
+    // مجموعة المنزل لوحدها
+    [
+      {
+        to: "/NewTopic1/Haus",
+        label: "المنزل و السكن ومستلزماته : كلمات - جمل",
+      },
+      {
+        to: "/NewTopic1/HausQuestion",
+        label: "أسئله على المنزل",
+      },
+    ],
+
+    // مجموعة العائلة لوحدها
+    [
+      {
+        to: "/NewTopic1/Family",
+        label: "العائله و الاشخاص",
+      },
+      {
+        to: "/NewTopic1/FamilyQuestion",
+        label: "أسئله على العائله",
+      },
+      {
+        to: "/NewTopic1/FamilySentences",
+        label: "جمل عشوائيه على العائله",
+      },
+      {
+        to: "/NewTopic1/FamilyConversation",
+        label: "محادثات مع العائله",
+      },
+      {
+        to: "/NewTopic1/FamilyStory",
+        label: "قصه عن العائله",
+      },
+    ],
+
+    // مثال: أضف أي مجموعة جديدة بنفس الشكل (2 أو 3 أو 5 أزرار...)
+    // [
+    //   { to: "/NewTopic1/Essen", label: "الطعام والشراب" },
+    //   { to: "/NewTopic1/EssenQuestion", label: "أسئلة على الطعام" },
+    //   { to: "/NewTopic1/EssenVocab", label: "كلمات الطعام" },
+    // ],
   ];
 
-  // ألوان متناسقة مع Dark & Light Mode لكل زوج من الزراير
-  const pairThemes = [
+  // ألوان متناسقة مع Dark & Light Mode لكل مجموعة
+  const groupThemes = [
     {
-      bg: 'rgba(255, 0, 0, 0.3)',     // سماوي
+      bg: 'rgba(255, 0, 0, 0.3)',        // أحمر شفاف
       border: '1px solid rgba(56, 189, 248, 0.5)',
     },
     {
-      bg: 'rgba(34, 197, 94, 0.3)',      // أخضر
+      bg: 'rgba(34, 197, 94, 0.3)',       // أخضر
       border: '1px solid rgba(34, 197, 94, 0.5)',
     },
     {
@@ -87,58 +113,67 @@ export default function AllTopic() {
             gap: '16px',
           }}
         >
-          {topics.map((item, idx) => {
-            const currentNum = `${idx + 1}`;
-            const theme = pairThemes[Math.floor(idx / 2) % pairThemes.length];
-            const isEndOfPair = idx % 2 === 1 && idx !== topics.length - 1;
+          {topicGroups.map((group, groupIdx) => {
+            const theme = groupThemes[groupIdx % groupThemes.length];
+            const isLastGroup = groupIdx === topicGroups.length - 1;
 
-            return (
-              <Link
-                key={idx}
-                to={item.to}
-                className="nav-link-item"
-                style={{
-                  position: 'relative',
-                  overflow: 'visible',
-                  display: 'block',
-                  padding: '14px 18px',
-                  backgroundColor: theme.bg,
-                  color: 'inherit',
-                  textDecoration: 'none',
-                  borderRadius: '30px 6px',
-                  border: theme.border,
-                  marginBottom: isEndOfPair ? '22px' : '0px',
-                  fontWeight: 'bold',
-                  textAlign: 'center',
-                  transition: 'all 0.3s ease',
-                  fontFamily: "'Cairo', 'Courgette', sans-serif",
-                }}
-              >
-                <span
+            // حساب عدد الأزرار في المجموعات السابقة لضمان ترقيم صحيح ودائم
+            const previousCount = topicGroups
+              .slice(0, groupIdx)
+              .reduce((sum, prevGroup) => sum + prevGroup.length, 0);
+
+            return group.map((item, itemIdx) => {
+              const currentNum = `${previousCount + itemIdx + 1}`;
+              const isEndOfGroup = itemIdx === group.length - 1 && !isLastGroup;
+
+              return (
+                <Link
+                  key={`${groupIdx}-${itemIdx}`}
+                  to={item.to}
+                  className="nav-link-item"
                   style={{
-                    position: 'absolute',
-                    top: '-10px',
-                    right: '8px',
-                    width: '26px',
-                    height: '26px',
-                    backgroundColor: '#ef4444',
-                    color: '#ffffff',
-                    fontSize: '17px',
+                    position: 'relative',
+                    overflow: 'visible',
+                    display: 'block',
+                    padding: '14px 18px',
+                    backgroundColor: theme.bg,
+                    color: 'inherit',
+                    textDecoration: 'none',
+                    borderRadius: '30px 6px',
+                    border: theme.border,
+                    marginBottom: isEndOfGroup ? '22px' : '0px',
                     fontWeight: 'bold',
-                    borderRadius: '50%',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    boxShadow: '0 2px 6px rgba(0, 0, 0, 0.2)',
-                    zIndex: 10,
+                    textAlign: 'center',
+                    transition: 'all 0.3s ease',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
                   }}
                 >
-                  {currentNum}
-                </span>
+                  <span
+                    style={{
+                      position: 'absolute',
+                      top: '-10px',
+                      right: '8px',
+                      width: '26px',
+                      height: '26px',
+                      backgroundColor: '#ef4444',
+                      color: '#ffffff',
+                      fontSize: '17px',
+                      fontWeight: 'bold',
+                      borderRadius: '50%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      boxShadow: '0 2px 6px rgba(0, 0, 0, 0.2)',
+                      zIndex: 10,
+                    }}
+                  >
+                    {currentNum}
+                  </span>
 
-                {item.label}
-              </Link>
-            );
+                  {item.label}
+                </Link>
+              );
+            });
           })}
         </nav>
       </div>
