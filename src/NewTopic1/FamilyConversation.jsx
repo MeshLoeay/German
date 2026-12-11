@@ -1292,7 +1292,7 @@ const familyConversationsData = [
       { german: 'Kunst wäscht sich nicht von allein!', arabic: 'الفن مش بيغسل نفسه لوحده!' },
       { german: 'Dann nennen wir es „moderne Kunst“!', arabic: 'خلاص نسميه «فن حديث»!' }
     ]
-  }
+  },
 
   // ================= ثانيًا: الجزء الذي أرسلته بالترتيب من id: 91 إلى 131 =================
   {
