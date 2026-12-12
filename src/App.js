@@ -148,15 +148,52 @@ import A1Sentences from './A1/A1Sentences';
 import A1Story from './A1/A1Story';
 // End A1
 
+import A1SentencesNew from './A1Sentences/A1SentencesNew';
+import A1Und from './A1Sentences/A1Und';
+import A1Aber from './A1Sentences/A1Aber';
+import A1Oder from './A1Sentences/A1Oder';
+import A1Sondern from './A1Sentences/A1Sondern';
+
+
+
 // Start A2
 import A2 from './A2/A2';
 import SwrA2 from './A2/SwrA2';
 // End A2
 
+import A2SentencesNew from './A2Sentences/A2SentencesNew';
+import A2Weil from './A2Sentences/A2Weil';
+import A2Deshalb from './A2Sentences/A2Deshalb';
+import A2Trotzdem from './A2Sentences/A2Trotzdem';
+
+
 // Start B1
 import B1 from './B1/B1';
 import SwrB1 from './B1/SwrB1';
 // End B1
+
+import B1SentencesNew from './B1Sentences/B1SentencesNew';
+import B1Da from './B1Sentences/B1Da';
+import B1Also  from './B1Sentences/B1Also';
+import B1Doch  from './B1Sentences/B1Doch';
+import B1Obwohl  from './B1Sentences/B1Obwohl';
+import B1Während  from './B1Sentences/B1Während';
+import B1Wegen  from './B1Sentences/B1Wegen';
+import B1Trotz from './B1Sentences/B1Trotz';
+import B1Nämlich from './B1Sentences/B1Nämlich';
+import B1Sodass from './B1Sentences/B1Sodass';
+import B1AuchWenn from './B1Sentences/B1AuchWenn';
+import B1ZwarAber from './B1Sentences/B1ZwarAber';
+import B1Jedoch from './B1Sentences/B1Jedoch';
+import B1Dagegen from './B1Sentences/B1Dagegen';
+import B1Allerdings from './B1Sentences/B1Allerdings';
+import B1ImGegensatzZu from './B1Sentences/B1ImGegensatzZu';
+import B1Dank from './B1Sentences/B1Dank';
+import B1Daher from './B1Sentences/B1Daher';
+import B1Deswegen from './B1Sentences/B1Deswegen';
+import B1Darum from './B1Sentences/B1Darum';
+import B1Aber from './B1Sentences/B1Aber';
+
 
 // Start B2
 import B2 from './B2/B2';
@@ -774,6 +811,110 @@ function App() {
                 >
                   كل ما يخص <span style={{color:" rgb(255, 115, 0)",}}>Dativ</span>
                 </Link>
+
+                 <Link
+                  to="/A1Sentences"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: 'rgb(198, 198, 198)',
+                    color: '#2a2a2a',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                   جمل ادوات ربط <span style={{color:" rgb(255, 115, 0)",}}>A1</span>
+                </Link>
+                 <Link
+                  to="/A2Sentences"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: 'rgb(198, 198, 198)',
+                    color: '#2a2a2a',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                 جمل ادوات ربط <span style={{color:" rgb(255, 115, 0)",}}>A2</span>
+                </Link>
+                 <Link
+                  to="/B1Sentences"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: 'rgb(198, 198, 198)',
+                    color: '#2a2a2a',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  جمل ادوات ربط <span style={{color:" rgb(255, 115, 0)",}}>B1</span>
+                </Link>
+                 {/* <Link
+                  to="/B2Sentences"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: 'rgb(198, 198, 198)',
+                    color: '#2a2a2a',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                 جمل ادوات ربط <span style={{color:" rgb(255, 115, 0)",}}>B2</span>
+                </Link> */}
+                 {/* <Link
+                  to="/C1Sentences"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: 'rgb(198, 198, 198)',
+                    color: '#2a2a2a',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  جمل ادوات ربط <span style={{color:" rgb(255, 115, 0)",}}>C1</span>
+                </Link> */}
+                 {/* <Link
+                  to="/C2Sentences"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: 'rgb(198, 198, 198)',
+                    color: '#2a2a2a',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  جمل ادوات ربط <span style={{color:" rgb(255, 115, 0)",}}>C2</span>
+                </Link> */}
+
                 <Link
                   to="/SentencesFromLife"
                   className="nav-link-item glowing-red-btn"
@@ -1096,11 +1237,46 @@ function App() {
         <Route path="/A1/A1Story" element={<A1Story />} />
 
 
+        <Route path="/A1Sentences" element={<A1SentencesNew />} />
+        <Route path="/A1Sentences/A1Und" element={<A1Und />} />
+        <Route path="/A1Sentences/A1Aber" element={<A1Aber />} />
+        <Route path="/A1Sentences/A1Oder" element={<A1Oder />} />
+        <Route path="/A1Sentences/A1Sondern" element={<A1Sondern />} />
+
+
         <Route path="/A2" element={<A2 />} />
         <Route path="/A2/SwrA2" element={<SwrA2 />} />
 
+        <Route path="/A2Sentences" element={<A2SentencesNew />} />
+        <Route path="/A2Sentences/A2Weil" element={<A2Weil />} />
+        <Route path="/A2Sentences/A2Deshalb" element={<A2Deshalb />} />
+        <Route path="/A2Sentences/A2Trotzdem" element={<A2Trotzdem />} />
+
         <Route path="/B1" element={<B1 />} />
         <Route path="/B1/SwrB1" element={<SwrB1 />} />
+
+        <Route path="/B1Sentences" element={<B1SentencesNew />} />
+        <Route path="/B1Sentences/B1Da" element={<B1Da />} />
+        <Route path="/B1Sentences/B1Also" element={<B1Also />} />
+        <Route path="/B1Sentences/B1Doch" element={<B1Doch />} />
+        <Route path="/B1Sentences/B1Obwohl" element={<B1Obwohl />} />
+        <Route path="/B1Sentences/B1Während" element={<B1Während />} />
+        <Route path="/B1Sentences/B1Wegen" element={<B1Wegen />} />
+        <Route path="/B1Sentences/B1Trotz" element={<B1Trotz />} />
+        <Route path="/B1Sentences/B1Nämlich" element={<B1Nämlich />} />
+        <Route path="/B1Sentences/B1Sodass" element={<B1Sodass />} />
+        <Route path="/B1Sentences/B1AuchWenn" element={<B1AuchWenn />} />
+        <Route path="/B1Sentences/B1ZwarAber" element={<B1ZwarAber />} />
+        <Route path="/B1Sentences/B1Jedoch" element={<B1Jedoch />} />
+        <Route path="/B1Sentences/B1Dagegen" element={<B1Dagegen />} />
+        <Route path="/B1Sentences/B1Allerdings" element={<B1Allerdings />} />
+        <Route path="/B1Sentences/B1ImGegensatzZu" element={<B1ImGegensatzZu />} />
+        <Route path="/B1Sentences/B1Dank" element={<B1Dank />} />
+        <Route path="/B1Sentences/B1Daher" element={<B1Daher />} />
+        <Route path="/B1Sentences/B1Deswegen" element={<B1Deswegen />} />
+        <Route path="/B1Sentences/B1Darum" element={<B1Darum />} />
+        <Route path="/B1Sentences/B1Aber" element={<B1Aber />} />
+
 
         <Route path="/B2" element={<B2 />} />
         <Route path="/B2/SwrB2" element={<SwrB2 />} />
