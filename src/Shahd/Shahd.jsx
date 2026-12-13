@@ -33,29 +33,44 @@ const vocabularyData = [
   // الكلمات الجديدة المضافة بناءً على طلبك (مثير للاهتمام وغيرها من القطعة)
   { id: 29, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'interessant', pronunciation: 'إنترسَنت', arabic: 'مثير للاهتمام' },
   { id: 30, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'lesen', pronunciation: 'ليزن', arabic: 'يقرأ' },
-  { id: 31, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'manchmal', pronunciation: 'مانشمال', arabic: 'أحياناً' },
-  { id: 32, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'zusammen', pronunciation: 'تسوسامن', arabic: 'معاً' },
-  { id: 33, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'neu', pronunciation: 'نوي', arabic: 'جديد' }
+  { id: 31, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'weil', pronunciation: 'فايل', arabic: 'لأن' },
+  { id: 32, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'manchmal', pronunciation: 'مانشمال', arabic: 'أحياناً' },
+  { id: 33, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'zusammen', pronunciation: 'تسوسامن', arabic: 'معاً' },
+  { id: 34, categoryNum: 1, categoryTitle: 'مفردات النص (Wortschatz)', german: 'neu', pronunciation: 'نوي', arabic: 'جديد' }
 ];
 
-// 2. جمل القطعة الطبيعية والمتصلة
+// 2. جمل القطعة مقسّمة إلى جمل صغيرة لسهولة النطق والترجمة الفورية
 const textSentences = [
-  { id: 1, german: "Ich heiße Maria und bin 22 Jahre alt.", arabic: "أنا أُدعى ماريا وعمري 22 عاماً." },
-  { id: 2, german: "Ich komme aus Ägypten und wohne in Alexandria.", arabic: "أنا قادمة من مصر وأسكن في الإسكندرية." },
-  { id: 3, german: "Ich bin Studentin und studiere an der Universität.", arabic: "أنا طالبة وأدرس في الجامعة." },
-  { id: 4, german: "Ich lerne Deutsch, weil ich die deutsche Sprache sehr interessant finde.", arabic: "أتعلم الألمانية لأني أجد اللغة الألمانية ممتعة للغاية." },
-  { id: 5, german: "Jeden Morgen stehe ich um sieben Uhr auf.", arabic: "كل صباح أستيقظ في تمام الساعة السابعة." },
-  { id: 6, german: "Zuerst wasche ich mich und frühstücke mit meiner Familie.", arabic: "أولاً أغسل وجهي وأتفطر مع عائلتي." },
-  { id: 7, german: "Zum Frühstück esse ich Brot, Käse und Eier und trinke eine Tasse Tee.", arabic: "على الفطور آكل الخبز والجبن والبيض وأشرب كوباً من الشاي." },
-  { id: 8, german: "Danach gehe ich zur Universität.", arabic: "بعد ذلك أذهب إلى الجامعة." },
-  { id: 9, german: "Ich fahre mit dem Bus, weil die Universität nicht in der Nähe von meinem Haus ist.", arabic: "أذهب بالحافلة لأن الجامعة ليست بالقرب من منزلي." },
-  { id: 10, german: "Dort treffe ich meine Freunde und wir lernen zusammen.", arabic: "هناك أتقابل مع أصدقائي ونذاكر معاً." },
-  { id: 11, german: "Am Nachmittag komme ich nach Hause und esse mit meiner Familie zu Mittag.", arabic: "بعد الظهر أعود إلى المنزل وأتغدى مع عائلتي." },
-  { id: 12, german: "Danach mache ich meine Hausaufgaben und lerne neue Wörter.", arabic: "بعد ذلك أقوم بواجباتي المنزلية وأتعلم كلمات جديدة." },
-  { id: 13, german: "Am Abend höre ich Musik, sehe einen Film oder lese ein Buch.", arabic: "في المساء أستمع إلى الموسيقى أو أشاهد فيلماً أو أقرأ كتاباً." },
-  { id: 14, german: "Manchmal gehe ich mit meinen Freunden spazieren oder trinke einen Kaffee.", arabic: "أحياناً أخرج للتمشي مع أصدقائي أو أشرب قهوة." },
-  { id: 15, german: "Um zehn Uhr gehe ich ins Bett, weil ich am nächsten Tag früh aufstehen muss.", arabic: "في الساعة العاشرة أذهب إلى السرير لأني يجب أن أستيقظ مبكراً في اليوم التالي." },
-  { id: 16, german: "Ich finde meinen Alltag manchmal anstrengend, aber ich bin glücklich.", arabic: "أجد روتيني اليومي شاقاً أحياناً، لكني سعيدة." }
+  { id: 1, german: "Ich heiße Maria", arabic: "أنا أُدعى ماريا" },
+  { id: 2, german: "und bin 22 Jahre alt.", arabic: "وعمري 22 عاماً." },
+  { id: 3, german: "Ich komme aus Ägypten", arabic: "أنا قادمة من مصر" },
+  { id: 4, german: "und wohne in Alexandria.", arabic: "وأسكن في الإسكندرية." },
+  { id: 5, german: "Ich bin Studentin", arabic: "أنا طالبة" },
+  { id: 6, german: "und studiere an der Universität.", arabic: "وأدرس في الجامعة." },
+  { id: 7, german: "Ich lerne Deutsch,", arabic: "أتعلم الألمانية،" },
+  { id: 8, german: "weil ich die deutsche Sprache sehr interessant finde.", arabic: "لأني أجد اللغة الألمانية ممتعة للغاية." },
+  { id: 9, german: "Jeden Morgen stehe ich um sieben Uhr auf.", arabic: "كل صباح أستيقظ في تمام الساعة السابعة." },
+  { id: 10, german: "Zuerst wasche ich mich", arabic: "أولاً أغسل وجهي" },
+  { id: 11, german: "und frühstücke mit meiner Familie.", arabic: "وأتفطر مع عائلتي." },
+  { id: 12, german: "Zum Frühstück esse ich Brot, Käse und Eier", arabic: "على الفطور آكل الخبز والجبن والبيض" },
+  { id: 13, german: "und trinke eine Tasse Tee.", arabic: "وأشرب كوباً من الشاي." },
+  { id: 14, german: "Danach gehe ich zur Universität.", arabic: "بعد ذلك أذهب إلى الجامعة." },
+  { id: 15, german: "Ich fahre mit dem Bus,", arabic: "أذهب بالحافلة،" },
+  { id: 16, german: "weil die Universität nicht in der Nähe von meinem Haus ist.", arabic: "لأن الجامعة ليست بالقرب من منزلي." },
+  { id: 17, german: "Dort treffe ich meine Freunde", arabic: "هناك أتقابل مع أصدقائي" },
+  { id: 18, german: "und wir lernen zusammen.", arabic: "ونذاكر معاً." },
+  { id: 19, german: "Am Nachmittag komme ich nach Hause", arabic: "بعد الظهر أعود إلى المنزل" },
+  { id: 20, german: "und esse mit meiner Familie zu Mittag.", arabic: "وأتغدى مع عائلتي." },
+  { id: 21, german: "Danach mache ich meine Hausaufgaben", arabic: "بعد ذلك أقوم بواجباتي المنزلية" },
+  { id: 22, german: "und lerne neue Wörter.", arabic: "وأتعلم كلمات جديدة." },
+  { id: 23, german: "Am Abend höre ich Musik,", arabic: "في المساء أستمع إلى الموسيقى،" },
+  { id: 24, german: "sehe einen Film oder lese ein Buch.", arabic: "أو أشاهد فيلماً أو أقرأ كتاباً." },
+  { id: 25, german: "Manchmal gehe ich mit meinen Freunden spazieren", arabic: "أحياناً أخرج للتمشي مع أصدقائي" },
+  { id: 26, german: "oder trinke einen Kaffee.", arabic: "أو أشرب قهوة." },
+  { id: 27, german: "Um zehn Uhr gehe ich ins Bett,", arabic: "في الساعة العاشرة أذهب إلى السرير،" },
+  { id: 28, german: "weil ich am nächsten Tag früh aufstehen muss.", arabic: "لأني يجب أن أستيقظ مبكراً في اليوم التالي." },
+  { id: 29, german: "Ich finde meinen Alltag manchmal anstrengend,", arabic: "أجد روتيني اليومي شاقاً أحياناً،" },
+  { id: 30, german: "aber ich bin glücklich.", arabic: "لكني سعيدة." }
 ];
 
 // 3. أسئلة اختيار من متعدد
@@ -429,9 +444,9 @@ export default function GermanTextReadingPage() {
           border-radius: 30px 6px;
           padding: 16px 20px;
           display: flex;
-          flex-direction: column;
+          flex-direction: column-reverse;
           justify-content: center;
-          align-items: flex-start;
+          align-items: stretch;
           color: inherit;
           background: transparent;
           box-sizing: border-box;
@@ -440,9 +455,20 @@ export default function GermanTextReadingPage() {
           transition: border-color 0.2s ease;
           min-height: 75px;
           gap: 8px;
+          direction: ltr;
         }
         .sentence-card:hover {
           border-color: #00bfff;
+        }
+        .sentence-card .german-word {
+          align-self: flex-start;
+          text-align: left;
+          direction: ltr;
+        }
+        .sentence-card .arabic-word {
+          align-self: flex-end;
+          text-align: right;
+          direction: rtl;
         }
         .item-number {
           position: absolute;
