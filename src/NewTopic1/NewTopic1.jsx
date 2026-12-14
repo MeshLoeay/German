@@ -14,6 +14,10 @@ export default function AllTopic() {
         to: "/NewTopic1/HausQuestion",
         label: "أسئله على المنزل",
       },
+      {
+        to: "/NewTopic1/FamilyConversation",
+        label: "محادثات داخل المنزل",
+      },
     ],
 
     // مجموعة العائلة لوحدها
