@@ -153,6 +153,19 @@ import A1Und from './A1Sentences/A1Und';
 import A1Aber from './A1Sentences/A1Aber';
 import A1Oder from './A1Sentences/A1Oder';
 import A1Sondern from './A1Sentences/A1Sondern';
+import A1Dass from './A1Sentences/A1Dass';
+import A1Weil from './A1Sentences/A1Weil';
+import A1Denn from './A1Sentences/A1Denn';
+import A1Wenn from './A1Sentences/A1Wenn';
+import A1Deshalb from './A1Sentences/A1Deshalb';
+import A1Darum from './A1Sentences/A1Darum';
+import A1Dann from './A1Sentences/A1Dann';
+import A1Danach from './A1Sentences/A1Danach';
+import A1Zuerst from './A1Sentences/A1Zuerst';
+import A1Auch from './A1Sentences/A1Auch';
+import A1Nur from './A1Sentences/A1Nur';
+import A1Sogar from './A1Sentences/A1Sogar';
+import A1Trotzdem from './A1Sentences/A1Trotzdem';
 
 
 
@@ -1242,6 +1255,19 @@ function App() {
         <Route path="/A1Sentences/A1Aber" element={<A1Aber />} />
         <Route path="/A1Sentences/A1Oder" element={<A1Oder />} />
         <Route path="/A1Sentences/A1Sondern" element={<A1Sondern />} />
+        <Route path="/A1Sentences/A1Dass" element={<A1Dass />} />
+        <Route path="/A1Sentences/A1Weil" element={<A1Weil />} />
+        <Route path="/A1Sentences/A1Denn" element={<A1Denn />} />
+        <Route path="/A1Sentences/A1Wenn" element={<A1Wenn />} />
+        <Route path="/A1Sentences/A1Deshalb" element={<A1Deshalb />} />
+        <Route path="/A1Sentences/A1Darum" element={<A1Darum />} />
+        <Route path="/A1Sentences/A1Dann" element={<A1Dann />} />
+        <Route path="/A1Sentences/A1Danach" element={<A1Danach />} />
+        <Route path="/A1Sentences/A1Zuerst" element={<A1Zuerst />} />
+        <Route path="/A1Sentences/A1Auch" element={<A1Auch />} />
+        <Route path="/A1Sentences/A1Nur" element={<A1Nur />} />
+        <Route path="/A1Sentences/A1Sogar" element={<A1Sogar />} />
+        <Route path="/A1Sentences/A1Trotzdem" element={<A1Trotzdem />} />
 
 
         <Route path="/A2" element={<A2 />} />

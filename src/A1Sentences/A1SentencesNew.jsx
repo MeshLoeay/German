@@ -35,6 +35,97 @@ export default function A1SentencesNew() {
           enColor: "#bfff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
           isSpecial: true
         },
+        {
+          to: "/A1Sentences/A1Dass",
+          ar: "جمل على",
+          en: "Dass",
+          enColor: "#ff0000", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Weil",
+          ar: "جمل على",
+          en: "Weil",
+          enColor: "#ff9100", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Denn",
+          ar: "جمل على",
+          en: "Denn",
+          enColor: "#e1ff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Wenn",
+          ar: "جمل على",
+          en: "Wenn",
+          enColor: "#3cff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Deshalb",
+          ar: "جمل على",
+          en: "Deshalb",
+          enColor: "#00ffbb", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Darum",
+          ar: "جمل على",
+          en: "Darum",
+          enColor: "#00ddff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Dann",
+          ar: "جمل على",
+          en: "Dann",
+          enColor: "#0015ff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Danach",
+          ar: "جمل على",
+          en: "Danach",
+          enColor: "#b700ff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Zuerst",
+          ar: "جمل على",
+          en: "Zuerst",
+          enColor: "#ff008c", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Auch",
+          ar: "جمل على",
+          en: "Auch",
+          enColor: "#ff0000", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Nur",
+          ar: "جمل على",
+          en: "Nur",
+          enColor: "#ff6600", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Sogar",
+          ar: "جمل على",
+          en: "Sogar",
+          enColor: "#e1ff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A1Sentences/A1Trotzdem",
+          ar: "جمل على",
+          en: "Trotzdem",
+          enColor: "#37ff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
         // {
         //   to: "/A1/important-words",
         //   ar: "📚 أهم الكلمات والمفردات",
