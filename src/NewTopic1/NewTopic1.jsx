@@ -31,8 +31,16 @@ export default function AllTopic() {
         label: "جمل عشوائيه على العائله",
       },
       {
+        to: "/NewTopic1/FamilyWifeConversation",
+        label: "محادثات مضحكه مع الزوجه",
+      },
+      {
         to: "/NewTopic1/FamilyConversation",
-        label: "محادثات مع و عن العائله",
+        label: "محادثات مع العائله",
+      },
+      {
+        to: "/NewTopic1/FamilyAboutConversation",
+        label: "محادثات عن العائله",
       },
       {
         to: "/NewTopic1/FamilyStory",

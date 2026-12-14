@@ -134,6 +134,8 @@ import FamilyQuestion from './NewTopic1/FamilyQuestion';
 import FamilySentences from './NewTopic1/FamilySentences';
 import FamilyConversation from './NewTopic1/FamilyConversation';
 import FamilyStory from './NewTopic1/FamilyStory';
+import FamilyWifeConversation from './NewTopic1/FamilyWifeConversation';
+import FamilyAboutConversation from './NewTopic1/FamilyAboutConversation';
 
 //
 import './style.css';
@@ -1206,7 +1208,9 @@ function App() {
         <Route path="/NewTopic1/FamilyQuestion" element={<FamilyQuestion />} />
         <Route path="/NewTopic1/FamilySentences" element={<FamilySentences />} />
         <Route path="/NewTopic1/FamilyConversation" element={<FamilyConversation />} />
+        <Route path="/NewTopic1/FamilyWifeConversation" element={<FamilyWifeConversation />} />
         <Route path="/NewTopic1/FamilyStory" element={<FamilyStory />} />
+        <Route path="/NewTopic1/FamilyAboutConversation" element={<FamilyAboutConversation />} />
 
 
 {/*  */}

@@ -2,195 +2,6 @@ import React, { useState } from 'react';
 
 const familyConversationsData = [
   {
-    id: 132,
-    titleAr: 'من أنتِ؟',
-    titleDe: 'Wer bist du?',
-    lines: [
-      { german: 'Loeay, mein Schatz, ich liebe dich!', arabic: 'لؤي حبيبي أنا أحبك!' },
-      { german: 'Weg von meinem Geld!', arabic: 'ابتعدي عن نقودي!' },
-      { german: 'Du bist mein Mann, also ist es mein Geld!', arabic: 'أنت زوجي، إذًا هي نقودي!' },
-      { german: 'Nein, ich kenne dich nicht! Wer bist du?', arabic: 'لا، أنا لا أعرفك! من أنتِ؟' }
-    ]
-  },
-  {
-    id: 133,
-    titleAr: 'السيارة والخطر',
-    titleDe: 'Das Auto und die Gefahr',
-    lines: [
-      { german: 'Mein lieber Mann, ich will dein Auto.', arabic: 'زوجي العزيز، أريد سيارتك.' },
-      { german: 'Nein.', arabic: 'لا.' },
-      { german: 'Hast du Angst um mich, dass ich einen Unfall mache?', arabic: 'هل تخاف عليّ من أن أتسبب في حادث؟' },
-      { german: 'Nein, ich habe Angst um die Menschen und das Auto zusammen!', arabic: 'لا، أنا خائف على الأشخاص والسيارة الاثنين معًا!' }
-    ]
-  },
-   {
-    id: 147,
-    titleAr: 'طلب النقود من الأخ',
-    titleDe: 'Nach Geld fragen',
-    lines: [
-     { german: 'Mein schöner Bruder Loeay, ich bin deine Schwester.', arabic: 'أخي لؤي الجميل، أنا أختك.' },
-      { german: 'Was willst du?', arabic: 'ماذا تريدين؟' },
-      { german: 'Ich will Geld.', arabic: 'أريد نقودًا.' },
-      { german: 'Nein.', arabic: 'لا.' }
-    ]
-  },
-  {
-    id: 148,
-    titleAr: 'طلب الملابس الجديدة',
-    titleDe: 'Nach neuen Klamotten fragen',
-    lines: [
-      { german: 'Meine liebe Schwester, ich bin deine Schwester.', arabic: 'أختي العزيزة، أنا أختك.' },
-      { german: 'Was willst du?', arabic: 'ماذا تريدين؟' },
-      { german: 'Ich will deine neuen Kleider.', arabic: 'أريد ملابسك الجديدة.' },
-      { german: 'Nein, du Bettlerin!', arabic: 'لا أيتها المتسولة!' }
-    ]
-  },
-  {
-    id: 134,
-    titleAr: 'بطاقة البنك',
-    titleDe: 'Die Bankkarte',
-    lines: [
-      { german: 'Gib mir mal kurz deine Bankkarte.', arabic: 'هات كارت البنك بتاعك ثانية.' },
-      { german: 'Wofür denn schon wieder?', arabic: 'عشان إيه تاني؟' },
-      { german: 'Nur ein kleines Kleid kaufen.', arabic: 'أشتري فستان صغير بس.' },
-      { german: 'Klein?! Letztes Mal war es ein halbes Gehalt!', arabic: 'صغير؟! المرة اللي فاتت كان نص المرتب!' }
-    ]
-  },
-  {
-    id: 135,
-    titleAr: 'على الحساب',
-    titleDe: 'Auf meine Kosten',
-    lines: [
-      { german: 'Ich habe heute etwas für uns bestellt.', arabic: 'أنا طلبت حاجة لينا النهاردة.' },
-      { german: 'Sehr lieb von dir! Was gibt es?', arabic: 'يا سلام على الذوق! أكل إيه؟' },
-      { german: 'Pizza, und du zahlst.', arabic: 'بيتزا، وأنت اللي هتدفع.' },
-      { german: 'Aha! Das ist also „für uns“!', arabic: 'آها! ده اسمه «لينا» بقى!' }
-    ]
-  },
-  {
-    id: 136,
-    titleAr: 'الحمية الغذائية',
-    titleDe: 'Die Diät',
-    lines: [
-      { german: 'Ab heute mache ich Diät.', arabic: 'من النهاردة هعمل دايت.' },
-      { german: 'Wirklich? Schon wieder?', arabic: 'بجد؟ تاني؟' },
-      { german: 'Ja, nur Salat und Wasser.', arabic: 'آه، سلطة ومية بس.' },
-      { german: 'Und was ist das Stück Kuchen in deiner Hand?', arabic: 'وإيه حتة الكيك اللي في إيدك دي؟' }
-    ]
-  },
-  {
-    id: 137,
-    titleAr: 'تأخير الرد',
-    titleDe: 'Späte Antwort',
-    lines: [
-      { german: 'Warum hast du zwei Stunden nicht geantwortet?', arabic: 'مردتش ليه بقى لك ساعتين؟' },
-      { german: 'Ich habe geschlafen!', arabic: 'كنت نايم!' },
-      { german: 'Und warum bist du online?', arabic: 'وأونلاين ليه طيب؟' },
-      { german: 'Das ist ein Bug im System!', arabic: 'ده عيب تقني في السيستم!' }
-    ]
-  },
-  {
-    id: 138,
-    titleAr: 'مفاتيح البيت',
-    titleDe: 'Die Hausschlüssel',
-    lines: [
-      { german: 'Hast du deinen Schlüssel dabei?', arabic: 'مفتاحك معاك؟' },
-      { german: 'Nein, ich habe ihn vergessen.', arabic: 'لأ، نسيته.' },
-      { german: 'Und wer macht mir auf, wenn ich später komme?', arabic: 'ومين هيفتح لي لما أرجع متأخر؟' },
-      { german: 'Die Geister machen dir bestimmt auf!', arabic: 'أكيد العفاريت هيفتحوا لك!' }
-    ]
-  },
-  {
-    id: 139,
-    titleAr: 'دور التنظيف',
-    titleDe: 'Putztag',
-    lines: [
-      { german: 'Heute ist dein Tag zum Aufräumen.', arabic: 'النهاردة دورك تروّق.' },
-      { german: 'Warum immer ich?', arabic: 'اشمعنى أنا دايمًا؟' },
-      { german: 'Weil ich gestern gekocht habe.', arabic: 'عشان أنا طبخت امبارح.' },
-      { german: 'Ein Stück Brot ist kein Kochen!', arabic: 'لقمة عيش مش طبخ!' }
-    ]
-  },
-  {
-    id: 140,
-    titleAr: 'في المطبخ',
-    titleDe: 'In der Küche',
-    lines: [
-      { german: 'Riechst du das? Es brennt!', arabic: 'شامم الريحة؟ الأكل بيتحرق!' },
-      { german: 'Ich habe doch nur kurz aufs Handy geschaut!', arabic: 'ما أنا بصيت في الموبايل ثانية بس!' },
-      { german: 'Die Pfanne ist schwarz!', arabic: 'الطاسة بقت فحمة!' },
-      { german: 'Das ist jetzt „Grillgeschmack“!', arabic: 'ده بقى اسمه «طعم المشوي»!' }
-    ]
-  },
-  {
-    id: 141,
-    titleAr: 'الاستعداد للخروج',
-    titleDe: 'Fertig in fünf Minuten',
-    lines: [
-      { german: 'Bist du fertig? Wir müssen los!', arabic: 'جاهز؟ لازم نمشي!' },
-      { german: 'Noch fünf Minuten!', arabic: 'خمس دقايق بس!' },
-      { german: 'Das hast du vor einer halben Stunde gesagt.', arabic: 'أنت قايل كده من نص ساعة.' },
-      { german: 'Die Zeit vergeht halt schnell!', arabic: 'الوقت بيجري بقى!' }
-    ]
-  },
-  {
-    id: 142,
-    titleAr: 'البطانية في الشتاء',
-    titleDe: 'Die Decke im Winter',
-    lines: [
-      { german: 'Warum hast du die ganze Decke genommen?', arabic: 'واخد البطانية كلها لوحدك ليه؟' },
-      { german: 'Mir war kalt!', arabic: 'كنت بردان!' },
-      { german: 'Und ich bin hier zu Eis geworden!', arabic: 'وأنا هنا بقيت تلجة!' },
-      { german: 'Komm näher, dann wird dir warm.', arabic: 'قرب شوية وهتدفي.' }
-    ]
-  },
-  {
-    id: 143,
-    titleAr: 'مشكلة في التلفزيون',
-    titleDe: 'Kein Bild am Fernseher',
-    lines: [
-      { german: 'Der Fernseher geht nicht an!', arabic: 'التلفزيون مش بيشتغل!' },
-      { german: 'Hast du den Stecker reingesteckt?', arabic: 'حطيت الفيشة في الكهرباء؟' },
-      { german: 'Ach... ich dachte, er läuft mit WLAN!', arabic: 'آه... أنا فكرته شغال بالواي فاي!' },
-      { german: 'Manchmal frage ich mich echt, warum ich dich geheiratet habe!', arabic: 'أحيانًا بسأل نفسي بجد ليه اتجوزتك!' }
-    ]
-  },
-  {
-    id: 144,
-    titleAr: 'تأخير الغداء',
-    titleDe: 'Das Essen dauert',
-    lines: [
-      { german: 'Wie lange dauert das Essen noch?', arabic: 'الأكل فاضل له قد إيه؟' },
-      { german: 'Gleich, nur noch zehn Minuten.', arabic: 'شوية، عشر دقايق بس.' },
-      { german: 'Das hast du vor einer Stunde gesagt!', arabic: 'أنت قايل كده من ساعة!' },
-      { german: 'Die Zeit ist schnell in der Küche!', arabic: 'الوقت سريع في المطبخ!' }
-    ]
-  },
-  {
-    id: 145,
-    titleAr: 'نسيان طلب مهم',
-    titleDe: 'Etwas Wichtiges vergessen',
-    lines: [
-      { german: 'Hast du das Brot gekauft?', arabic: 'اشتريت العيش؟' },
-      { german: 'Ähm... ich habe Schokolade gekauft.', arabic: 'إمم... أنا اشتريت شوكولاتة.' },
-      { german: 'Wie soll ich ohne Brot frühstücken?!', arabic: 'هفطر إزاي من غير عيش؟!' },
-      { german: 'Mit Schokolade natürlich!', arabic: 'بالشوكولاتة طبعًا!' }
-    ]
-  },
-  {
-    id: 146,
-    titleAr: 'الترتيب قبل الضيوف',
-    titleDe: 'Aufräumen vor Gästen',
-    lines: [
-      { german: 'In zehn Minuten kommen Gäste!', arabic: 'الضيوف جايين كمان عشر دقايق!' },
-      { german: 'Wohin mit all diesen Sachen?!', arabic: 'نودي الحاجات دي كلها فين؟!' },
-      { german: 'Schnell in den Schrank damit!', arabic: 'بسرعة في الدولاب!' },
-      { german: 'Perfekt, wie neu!', arabic: 'ممتاز، كأنه جديد!' }
-    ]
-  },
-
-  // ================= أولًا: من 42 إلى 121 (أصبحت id من 1 إلى 80) =================
-  {
     id: 1,
     titleAr: 'إطفاء النور',
     titleDe: 'Licht ausmachen',
@@ -1070,8 +881,6 @@ const familyConversationsData = [
       { german: 'Und wir uns.', arabic: 'ونحن أيضًا بوجودك.' }
     ]
   },
-
- // ================= الـ 5 محادثات الجديدة أولًا (أصبحت id من 81 إلى 85) =================
   {
     id: 81,
     titleAr: 'الذهاب للعمل',
@@ -1127,7 +936,6 @@ const familyConversationsData = [
       { german: 'Ich liebe meine Familie.', arabic: 'أنا أحب عائلتي.' }
     ]
   },
-// ================= الجديد أولًا من id: 86 =================
   {
     id: 86,
     titleAr: 'السيارة عطلانة',
@@ -1184,7 +992,7 @@ const familyConversationsData = [
     ]
   },
   {
-    id: 149,
+    id: 91,
     titleAr: 'الواي فاي فصل',
     titleDe: 'Das WLAN ist weg',
     lines: [
@@ -1194,560 +1002,64 @@ const familyConversationsData = [
       { german: 'Das ist ein Staatsverbrechen im Haus!', arabic: 'دي جريمة عظمى في البيت!' }
     ]
   },
-  {
-    id: 150,
-    titleAr: 'أين حذائي الثاني؟',
-    titleDe: 'Wo ist der zweite Schuh?',
-    lines: [
-      { german: 'Ich habe nur einen Schuh!', arabic: 'معايا فردة حذاء واحدة بس!' },
-      { german: 'Wo ist der andere?', arabic: 'الفردة التانية فين؟' },
-      { german: 'Vielleicht ist er ausgewandert!', arabic: 'يمكن هاجرت!' },
-      { german: 'Schau mal unter dem Tisch, du Genie!', arabic: 'بص تحت الترابيزة يا عبقري!' }
-    ]
-  },
-  {
-    id: 151,
-    titleAr: 'مشكلة الملح في الأكل',
-    titleDe: 'Zu viel Salz im Essen',
-    lines: [
-      { german: 'Wer hat das Salzfass ins Essen geworfen?!', arabic: 'مين اللي وقع الملاحة في الأكل؟!' },
-      { german: 'Ich habe nur ein bisschen gestreut!', arabic: 'أنا رشيت شوية صغيرين بس!' },
-      { german: 'Das ist kein Essen, das ist das Tote Meer!', arabic: 'ده مش أكل، ده البحر الميت!' },
-      { german: 'Dann trink viel Wasser dazu!', arabic: 'اشرب معاه مية كتير بقى!' }
-    ]
-  },
-  {
-    id: 152,
-    titleAr: 'خناقة الريموت',
-    titleDe: 'Streit um die Fernbedienung',
-    lines: [
-      { german: 'Gib mir die Fernbedienung zurück!', arabic: 'هات الريموت تاني!' },
-      { german: 'Nein, ich schaue gerade!', arabic: 'لأ، أنا بتفرج دلوقتي!' },
-      { german: 'Du schläfst doch mit offenen Augen!', arabic: 'ده أنت نايم وعينيك مفتوحة!' },
-      { german: 'Ich kontrolliere nur die Qualität!', arabic: 'أنا براجع الجودة بس!' }
-    ]
-  },
-  {
-    id: 153,
-    titleAr: 'نسيان قفل الشباك',
-    titleDe: 'Fenster offen gelassen',
-    lines: [
-      { german: 'Warum ist das Fenster offen und es regnet?!', arabic: 'الشباك مفتوح ليه والدنيا بتمطر؟!' },
-      { german: 'Ich wollte frische Luft für die Gardinen!', arabic: 'كنت عايز أدي الستارة هوا نضيف!' },
-      { german: 'Jetzt sind sie nass bis auf die Knochen!', arabic: 'ده اتبلت لحد العظم!' },
-      { german: 'Sie sparen jetzt das Waschen!', arabic: 'كده وفرنا الغسيل!' }
-    ]
-  },
-  {
-    id: 154,
-    titleAr: 'من خلّص الحليب؟',
-    titleDe: 'Wer hat die Milch leer gemacht?',
-    lines: [
-      { german: 'Die Milchpackung ist leer, aber im Kühlschrank!', arabic: 'علبة اللبن فاضية بس محطوطة في التلاجة!' },
-      { german: 'Wer macht so was?!', arabic: 'مين بيعمل كده؟!' },
-      { german: 'Ich wollte ihr Hoffnung geben!', arabic: 'كنت بديها أمل!' },
-      { german: 'Hoffnung macht keinen Kaffee!', arabic: 'الأمل مش بيعمل قهوة!' }
-    ]
-  },
-  {
-    id: 155,
-    titleAr: 'تأخير الاستحمام',
-    titleDe: 'Zu lange im Bad',
-    lines: [
-      { german: 'Du bist im Bad! Worüber denkst du nach?', arabic: 'أنت في الحمام! بتفكر في إيه؟' },
-      { german: 'Ich denke über das Leben nach!', arabic: 'بفكر في الحياة!' },
-      { german: 'Denk draußen, ich muss dringend rein!', arabic: 'فكر بره، أنا محتاج أدخل ضروري!' },
-      { german: 'Große Gedanken brauchen Zeit!', arabic: 'الأفكار العظيمة محتاجة وقت!' }
-    ]
-  },
-  {
-    id: 156,
-    titleAr: 'مشكلة المنبه في الصباح',
-    titleDe: 'Der Wecker am Morgen',
-    lines: [
-      { german: 'Dein Wecker klingelt seit einer Stunde!', arabic: 'المنبه بتاعك بيرن من ساعة!' },
-      { german: 'Er singt mir ein schönes Morgenlied!', arabic: 'بيغني لي أغنية صباحية حلوة!' },
-      { german: 'Die Nachbarn singen gleich mit!', arabic: 'الجيران هيغنوا معاه كمان شوية!' },
-      { german: 'Dann wird es ein Radio für die Straße!', arabic: 'يبقى كده بقينا راديو للشارع!' }
-    ]
-  },
-  {
-    id: 157,
-    titleAr: 'اتهام كاذب على الكيك',
-    titleDe: 'Wer war es?',
-    lines: [
-      { german: 'Wo ist das letzte Stück Schokokuchen?', arabic: 'فين آخر حتة كيك شوكولاتة؟' },
-      { german: 'Ich habe sie nicht gesehen!', arabic: 'أنا مشفتهاش!' },
-      { german: 'Warum hast du Schokolade an der Nase?!', arabic: 'طب ليه في شوكولاتة على مناخيرك؟!' },
-      { german: 'Das ist... ein Schatten!', arabic: 'ده... ظل!' }
-    ]
-  },
-  {
-    id: 158,
-    titleAr: 'خناقة المواعين',
-    titleDe: 'Wer spült das Geschirr?',
-    lines: [
-      { german: 'Der Berg Geschirr wird immer größer!', arabic: 'جبل المواعين بيكبر أكتر وأكتر!' },
-      { german: 'Ich sehe keinen Berg, nur Kunst!', arabic: 'أنا مش شايف جبل، أنا شايف فن!' },
-      { german: 'Kunst wäscht sich nicht von allein!', arabic: 'الفن مش بيغسل نفسه لوحده!' },
-      { german: 'Dann nennen wir es „moderne Kunst“!', arabic: 'خلاص نسميه «فن حديث»!' }
-    ]
-  },
 
-  // ================= ثانيًا: الجزء الذي أرسلته بالترتيب من id: 91 إلى 131 =================
-  {
-    id: 91,
-    titleAr: 'أفراد أسرتي',
-    titleDe: 'Meine Familie',
-    lines: [
-      { german: 'Wie viele Personen sind in deiner Familie?', arabic: 'كم فردًا في أسرتك؟' },
-      { german: 'Wir sind vier.', arabic: 'نحن أربعة.' },
-      { german: 'Wer ist das?', arabic: 'من هم؟' },
-      { german: 'Meine Eltern, mein Bruder und ich.', arabic: 'والداي وأخي وأنا.' }
-    ]
-  },
+  // ================= محادثات إضافية جديدة (92 - 96) =================
   {
     id: 92,
-    titleAr: 'الأم',
-    titleDe: 'Die Mutter',
+    titleAr: 'مفيش مية سخنة',
+    titleDe: 'Kein warmes Wasser',
     lines: [
-      { german: 'Wie heißt deine Mutter?', arabic: 'ما اسم والدتك؟' },
-      { german: 'Sie heißt Fatima.', arabic: 'اسمها فاطمة.' },
-      { german: 'Was macht sie?', arabic: 'ماذا تعمل؟' },
-      { german: 'Sie ist Ärztin.', arabic: 'هي طبيبة.' }
+      { german: 'Warum ist das Wasser eiskalt?!', arabic: 'المية تلجة ليه؟!' },
+      { german: 'Ich habe vor dir geduscht!', arabic: 'ده أنا استحميت قبلك!' },
+      { german: 'Und warum ist das warme Wasser weg?!', arabic: 'والمية السخنة راحت فين؟!' },
+      { german: 'Sie hat wohl Urlaub genommen!', arabic: 'شكلها طلعت إجازة!' }
     ]
   },
   {
     id: 93,
-    titleAr: 'الأب',
-    titleDe: 'Der Vater',
+    titleAr: 'نسيان التلفون على الصامت',
+    titleDe: 'Handy auf stumm',
     lines: [
-      { german: 'Was macht dein Vater?', arabic: 'ماذا يعمل والدك؟' },
-      { german: 'Er arbeitet als Ingenieur.', arabic: 'يعمل مهندسًا.' },
-      { german: 'Gefällt ihm die Arbeit?', arabic: 'هل يعجبه عمله؟' },
-      { german: 'Ja, sehr.', arabic: 'نعم، كثيرًا.' }
+      { german: 'Ich rufe dich seit einer Stunde an!', arabic: 'برن عليك من ساعة!' },
+      { german: 'Sorry, mein Handy war auf stumm.', arabic: 'سوري، التلفون كان صامت.' },
+      { german: 'Wozu hast du ein Handy dann?!', arabic: 'طب عامل تلفون ليه بقى؟!' },
+      { german: 'Für die Uhrzeit!', arabic: 'عشان أعرف الساعة!' }
     ]
   },
   {
     id: 94,
-    titleAr: 'الوالدان',
-    titleDe: 'Die Eltern',
+    titleAr: 'خناقة على التكييف',
+    titleDe: 'Streit um die Klimaanlage',
     lines: [
-      { german: 'Wo wohnen deine Eltern?', arabic: 'أين يسكن والداك؟' },
-      { german: 'In Alexandria.', arabic: 'في الإسكندرية.' },
-      { german: 'Besuchst du sie oft?', arabic: 'هل تزورهما كثيرًا؟' },
-      { german: 'Zweimal im Jahr.', arabic: 'مرتين في السنة.' }
+      { german: 'Mach die Klimaanlage bitte höher!', arabic: 'علي التكييف شوية من فضلك!' },
+      { german: 'Es ist doch schon angenehm hier!', arabic: 'ما الجو حلو أهو هنا!' },
+      { german: 'Ich sitze hier im Kühlschrank!', arabic: 'ده أنا قاعد جوه تلاجة!' },
+      { german: 'Zieh dir eine Jacke an, dann passt es!', arabic: 'البس جاكيت وهيبقى تمام!' }
     ]
   },
   {
     id: 95,
-    titleAr: 'الأخ',
-    titleDe: 'Der Bruder',
+    titleAr: 'أين المفك أو الشاكوش؟',
+    titleDe: 'Wo ist der Hammer?',
     lines: [
-      { german: 'Hast du Geschwister?', arabic: 'هل لديك إخوة؟' },
-      { german: 'Ja, einen Bruder.', arabic: 'نعم، أخ واحد.' },
-      { german: 'Wie alt ist er?', arabic: 'كم عمره؟' },
-      { german: 'Er ist zweiundzwanzig.', arabic: 'عمره اثنان وعشرون عامًا.' }
+      { german: 'Hast du den Hammer gesehen?', arabic: 'شفت الشاكوش؟' },
+      { german: 'Ja, er liegt in der Küche.', arabic: 'آه، محطوط في المطبخ.' },
+      { german: 'Was macht ein Hammer in der Küche?!', arabic: 'إيه اللي جاب الشاكوش في المطبخ؟!' },
+      { german: 'Er hilft beim Fleischklopfen!', arabic: 'بيساعد في دق اللحمة!' }
     ]
   },
   {
     id: 96,
-    titleAr: 'الأخت',
-    titleDe: 'Die Schwester',
+    titleAr: 'أكل باقي من امبارح',
+    titleDe: 'Essen von gestern',
     lines: [
-      { german: 'Hast du eine Schwester?', arabic: 'هل لديك أخت؟' },
-      { german: 'Ja, sie heißt Nada.', arabic: 'نعم، اسمها ندى.' },
-      { german: 'Ist sie älter als du?', arabic: 'هل هي أكبر منك؟' },
-      { german: 'Nein, sie ist jünger.', arabic: 'لا، هي أصغر.' }
+      { german: 'Ist noch etwas von gestern übrig?', arabic: 'في حاجة فاضلة من أكل امبارح؟' },
+      { german: 'Ja, im Kühlschrank.', arabic: 'آه، في التلاجة.' },
+      { german: 'Ist es noch gut?', arabic: 'لسه كويس؟' },
+      { german: 'Probier es einfach, du mutiger Held!', arabic: 'جرب أنت يا بطل شجاع!' }
     ]
-  },
-  {
-    id: 97,
-    titleAr: 'الابن الوحيد',
-    titleDe: 'Einzelkind',
-    lines: [
-      { german: 'Hast du Geschwister?', arabic: 'هل لديك إخوة؟' },
-      { german: 'Nein, ich bin Einzelkind.', arabic: 'لا، أنا الابن الوحيد.' },
-      { german: 'Ist das langweilig?', arabic: 'هل هذا ممل؟' },
-      { german: 'Manchmal, ja.', arabic: 'أحيانًا نعم.' }
-    ]
-  },
-  {
-    id: 98,
-    titleAr: 'الجدّان',
-    titleDe: 'Die Großeltern',
-    lines: [
-      { german: 'Wo wohnen deine Großeltern?', arabic: 'أين يسكن جداك؟' },
-      { german: 'Auf dem Land.', arabic: 'في الريف.' },
-      { german: 'Besuchst du sie gern?', arabic: 'هل تحب زيارتهما؟' },
-      { german: 'Ja, sehr gern.', arabic: 'نعم، كثيرًا.' }
-    ]
-  },
-  {
-    id: 99,
-    titleAr: 'الجدة',
-    titleDe: 'Die Oma',
-    lines: [
-      { german: 'Meine Oma backt sehr gut.', arabic: 'جدتي تخبز بشكل رائع.' },
-      { german: 'Was backt sie?', arabic: 'ماذا تخبز؟' },
-      { german: 'Kuchen und Brot.', arabic: 'كعكًا وخبزًا.' },
-      { german: 'Lecker!', arabic: 'لذيذ!' }
-    ]
-  },
-  {
-    id: 100,
-    titleAr: 'الجد',
-    titleDe: 'Der Opa',
-    lines: [
-      { german: 'Mein Opa erzählt gern Geschichten.', arabic: 'جدي يحب سرد القصص.' },
-      { german: 'Hörst du ihm zu?', arabic: 'هل تستمع إليه؟' },
-      { german: 'Ja, ich liebe seine Geschichten.', arabic: 'نعم، أحب قصصه.' },
-      { german: 'Das ist schön.', arabic: 'هذا جميل.' }
-    ]
-  },
-  {
-    id: 101,
-    titleAr: 'العم والعمة',
-    titleDe: 'Onkel und Tante',
-    lines: [
-      { german: 'Hast du einen Onkel?', arabic: 'هل لديك عم؟' },
-      { german: 'Ja, und eine Tante.', arabic: 'نعم، وعمة أيضًا.' },
-      { german: 'Wo wohnen sie?', arabic: 'أين يسكنان؟' },
-      { german: 'In Hamburg.', arabic: 'في هامبورغ.' }
-    ]
-  },
-  {
-    id: 102,
-    titleAr: 'ابن العم',
-    titleDe: 'Cousin',
-    lines: [
-      { german: 'Ich habe viele Cousins.', arabic: 'لدي كثير من أبناء العم.' },
-      { german: 'Seht ihr euch oft?', arabic: 'هل ترونهم كثيرًا؟' },
-      { german: 'Nur an Feiertagen.', arabic: 'في الأعياد فقط.' },
-      { german: 'Das ist schön.', arabic: 'هذا جميل.' }
-    ]
-  },
-  {
-    id: 103,
-    titleAr: 'الابن',
-    titleDe: 'Der Sohn',
-    lines: [
-      { german: 'Das ist mein Sohn.', arabic: 'هذا ابني.' },
-      { german: 'Wie heißt er?', arabic: 'ما اسمه؟' },
-      { german: 'Er heißt Omar.', arabic: 'اسمه عمر.' },
-      { german: 'Ein schöner Name.', arabic: 'اسم جميل.' }
-    ]
-  },
-  {
-    id: 104,
-    titleAr: 'الابنة',
-    titleDe: 'Die Tochter',
-    lines: [
-      { german: 'Meine Tochter geht in die Schule.', arabic: 'ابنتي تذهب إلى المدرسة.' },
-      { german: 'Welche Klasse?', arabic: 'أي صف؟' },
-      { german: 'Die dritte Klasse.', arabic: 'الصف الثالث.' },
-      { german: 'Sie lernt gern.', arabic: 'إنها تحب التعلم.' }
-    ]
-  },
-  {
-    id: 105,
-    titleAr: 'الرضيع',
-    titleDe: 'Das Baby',
-    lines: [
-      { german: 'Wir bekommen ein Baby!', arabic: 'سيأتينا مولود!' },
-      { german: 'Herzlichen Glückwunsch!', arabic: 'تهانينا القلبية!' },
-      { german: 'Im Mai ist es soweit.', arabic: 'سيحدث ذلك في مايو.' },
-      { german: 'Wie aufregend!', arabic: 'كم هذا مثير!' }
-    ]
-  },
-  {
-    id: 106,
-    titleAr: 'الزوج',
-    titleDe: 'Ehemann',
-    lines: [
-      { german: 'Das ist mein Mann.', arabic: 'هذا زوجي.' },
-      { german: 'Freut mich!', arabic: 'تشرفت!' },
-      { german: 'Er kocht sehr gern.', arabic: 'يحب الطبخ كثيرًا.' },
-      { german: 'Wirklich? Toll!', arabic: 'حقًا؟ رائع!' }
-    ]
-  },
-  {
-    id: 107,
-    titleAr: 'الزوجة',
-    titleDe: 'Ehefrau',
-    lines: [
-      { german: 'Meine Frau arbeitet im Krankenhaus.', arabic: 'زوجتي تعمل في المستشفى.' },
-      { german: 'Ist sie Krankenschwester?', arabic: 'هل هي ممرضة؟' },
-      { german: 'Ja, seit zehn Jahren.', arabic: 'نعم، منذ عشر سنوات.' },
-      { german: 'Das ist ein wichtiger Beruf.', arabic: 'هذه مهنة مهمة.' }
-    ]
-  },
-  {
-    id: 108,
-    titleAr: 'مخطوبة',
-    titleDe: 'Verlobt',
-    lines: [
-      { german: 'Bist du verlobt?', arabic: 'هل أنت مخطوبة؟' },
-      { german: 'Ja, seit einem Monat.', arabic: 'نعم، منذ شهر.' },
-      { german: 'Wann ist die Hochzeit?', arabic: 'متى الزفاف؟' },
-      { german: 'Im Sommer.', arabic: 'في الصيف.' }
-    ]
-  },
-  {
-    id: 109,
-    titleAr: 'الزفاف',
-    titleDe: 'Hochzeit',
-    lines: [
-      { german: 'Kommst du zur Hochzeit?', arabic: 'هل ستحضر الزفاف؟' },
-      { german: 'Ja, natürlich.', arabic: 'نعم، بالطبع.' },
-      { german: 'Es gibt viel Essen und Musik.', arabic: 'سيكون هناك طعام كثير وموسيقى.' },
-      { german: 'Ich freue mich schon.', arabic: 'أنا متحمس بالفعل.' }
-    ]
-  },
-  {
-    id: 110,
-    titleAr: 'شجار الإخوة',
-    titleDe: 'Geschwister streiten',
-    lines: [
-      { german: 'Ihr streitet schon wieder!', arabic: 'أنتما تتشاجران مرة أخرى!' },
-      { german: 'Er hat mein Spielzeug genommen.', arabic: 'لقد أخذ لعبتي.' },
-      { german: 'Gebt euch die Hand.', arabic: 'تصافحا.' },
-      { german: 'Na gut.', arabic: 'حسنًا.' }
-    ]
-  },
-  {
-    id: 111,
-    titleAr: 'صورة العائلة',
-    titleDe: 'Familienfoto',
-    lines: [
-      { german: 'Zeigst du mir ein Foto?', arabic: 'هل تريني صورة؟' },
-      { german: 'Hier ist meine Familie.', arabic: 'هذه عائلتي.' },
-      { german: 'Wer ist der Mann links?', arabic: 'من الرجل على اليسار؟' },
-      { german: 'Das ist mein Onkel.', arabic: 'هذا عمي.' }
-    ]
-  },
-  {
-    id: 112,
-    titleAr: 'وجبة العائلة',
-    titleDe: 'Familienessen',
-    lines: [
-      { german: 'Das Essen ist fertig!', arabic: 'الطعام جاهز!' },
-      { german: 'Alle zum Tisch, bitte.', arabic: 'الجميع إلى المائدة من فضلك.' },
-      { german: 'Wir kommen.', arabic: 'نحن قادمون.' },
-      { german: 'Guten Appetit!', arabic: 'بالهناء والعافية!' }
-    ]
-  },
-  {
-    id: 113,
-    titleAr: 'من يطبخ؟',
-    titleDe: 'Wer kocht?',
-    lines: [
-      { german: 'Wer kocht heute?', arabic: 'من يطبخ اليوم؟' },
-      { german: 'Meine Mutter.', arabic: 'أمي.' },
-      { german: 'Was gibt es?', arabic: 'ماذا سنأكل؟' },
-      { german: 'Reis mit Hähnchen.', arabic: 'أرزًا مع الدجاج.' }
-    ]
-  },
-  {
-    id: 114,
-    titleAr: 'تجهيز المائدة',
-    titleDe: 'Tisch decken',
-    lines: [
-      { german: 'Deckst du bitte den Tisch?', arabic: 'هل تجهز المائدة من فضلك؟' },
-      { german: 'Gern. Wie viele Teller?', arabic: 'بكل سرور. كم طبقًا؟' },
-      { german: 'Sechs.', arabic: 'ستة.' },
-      { german: 'Und Gläser.', arabic: 'وكؤوسًا.' }
-    ]
-  },
-  {
-    id: 115,
-    titleAr: 'سهرة العائلة',
-    titleDe: 'Familienabend',
-    lines: [
-      { german: 'Am Freitag essen wir zusammen.', arabic: 'يوم الجمعة نأكل معًا.' },
-      { german: 'Kommen alle?', arabic: 'هل سيأتي الجميع؟' },
-      { german: 'Ja, auch die Oma.', arabic: 'نعم، وحتى الجدة.' },
-      { german: 'Das wird schön.', arabic: 'سيكون ذلك جميلًا.' }
-    ]
-  },
-  {
-    id: 116,
-    titleAr: 'الضيوف',
-    titleDe: 'Gäste',
-    lines: [
-      { german: 'Wir bekommen Gäste.', arabic: 'سيأتينا ضيوف.' },
-      { german: 'Wann kommen sie?', arabic: 'متى يأتون؟' },
-      { german: 'Um sieben Uhr.', arabic: 'في السابعة.' },
-      { german: 'Ich räume schnell auf.', arabic: 'سأرتب بسرعة.' }
-    ]
-  },
-  {
-    id: 117,
-    titleAr: 'هدية الضيافة',
-    titleDe: 'Gastgeschenk',
-    lines: [
-      { german: 'Das ist für dich.', arabic: 'هذه لك.' },
-      { german: 'Oh, danke! Das wäre nicht nötig gewesen.', arabic: 'أوه، شكرًا! لم يكن ذلك ضروريًا.' },
-      { german: 'Es ist nur eine Kleinigkeit.', arabic: 'إنها شيء بسيط فقط.' },
-      { german: 'Sehr lieb von dir.', arabic: 'هذا لطف كبير منك.' }
-    ]
-  },
-  {
-    id: 118,
-    titleAr: 'المبيت',
-    titleDe: 'Übernachten',
-    lines: [
-      { german: 'Kannst du bei uns übernachten?', arabic: 'هل يمكنك المبيت عندنا؟' },
-      { german: 'Gern, wenn es keine Mühe macht.', arabic: 'بكل سرور، إن لم يكن في ذلك عناء.' },
-      { german: 'Gar keine.', arabic: 'أبدًا.' },
-      { german: 'Danke dir.', arabic: 'شكرًا لك.' }
-    ]
-  },
-  {
-    id: 119,
-    titleAr: 'حفل عيد الميلاد',
-    titleDe: 'Geburtstagsfeier',
-    lines: [
-      { german: 'Heute feiern wir Omas Geburtstag.', arabic: 'اليوم نحتفل بعيد ميلاد الجدة.' },
-      { german: 'Wie alt wird sie?', arabic: 'كم سيصبح عمرها؟' },
-      { german: 'Siebzig.', arabic: 'سبعين عامًا.' },
-      { german: 'Das ist ein großer Tag.', arabic: 'إنه يوم عظيم.' }
-    ]
-  },
-  {
-    id: 120,
-    titleAr: 'هدية عيد الميلاد',
-    titleDe: 'Geburtstagsgeschenk',
-    lines: [
-      { german: 'Was schenkst du ihr?', arabic: 'ماذا ستهديها؟' },
-      { german: 'Ein Buch und Blumen.', arabic: 'كتابًا وزهورًا.' },
-      { german: 'Das gefällt ihr bestimmt.', arabic: 'سيعجبها ذلك بالتأكيد.' },
-      { german: 'Ich hoffe es.', arabic: 'آمل ذلك.' }
-    ]
-  },
-  {
-    id: 121,
-    titleAr: 'لعب الأطفال',
-    titleDe: 'Kinder spielen',
-    lines: [
-      { german: 'Die Kinder spielen im Garten.', arabic: 'الأطفال يلعبون في الحديقة.' },
-      { german: 'Sie haben viel Spaß.', arabic: 'يستمتعون كثيرًا.' },
-      { german: 'Das Wetter ist schön.', arabic: 'الطقس جميل.' },
-      { german: 'Ja, perfekt zum Spielen.', arabic: 'نعم، مثالي للعب.' }
-    ]
-  },
-  {
-    id: 122,
-    titleAr: 'الواجبات المنزلية',
-    titleDe: 'Hausaufgaben',
-    lines: [
-      { german: 'Hast du deine Hausaufgaben gemacht?', arabic: 'هل أنجزت واجباتك؟' },
-      { german: 'Fast fertig.', arabic: 'تقريبًا انتهيت.' },
-      { german: 'Dann darfst du spielen.', arabic: 'إذًا يمكنك اللعب.' },
-      { german: 'Super!', arabic: 'رائع!' }
-    ]
-  },
-  {
-    id: 123,
-    titleAr: 'قصة قبل النوم',
-    titleDe: 'Gute-Nacht-Geschichte',
-    lines: [
-      { german: 'Erzählst du mir eine Geschichte?', arabic: 'هل تحكي لي قصة؟' },
-      { german: 'Ja, aber danach schläfst du.', arabic: 'نعم، لكن بعدها تنام.' },
-      { german: 'Versprochen.', arabic: 'أعدك.' },
-      { german: 'Es war einmal...', arabic: 'كان يا ما كان...' }
-    ]
-  },
-  {
-    id: 124,
-    titleAr: 'إلى السرير',
-    titleDe: 'Ins Bett',
-    lines: [
-      { german: 'Es ist spät, ab ins Bett!', arabic: 'الوقت متأخر، إلى السرير!' },
-      { german: 'Noch fünf Minuten, bitte.', arabic: 'خمس دقائق أخرى من فضلك.' },
-      { german: 'Nein, morgen ist Schule.', arabic: 'لا، غدًا مدرسة.' },
-      { german: 'Na gut. Gute Nacht.', arabic: 'حسنًا. تصبح على خير.' }
-    ]
-  },
-  {
-    id: 125,
-    titleAr: 'صباح في المنزل',
-    titleDe: 'Morgens im Haus',
-    lines: [
-      { german: 'Guten Morgen, habt ihr gut geschlafen?', arabic: 'صباح الخير، هل نمتم جيدًا؟' },
-      { german: 'Ja, danke.', arabic: 'نعم، شكرًا.' },
-      { german: 'Das Frühstück ist fertig.', arabic: 'الفطور جاهز.' },
-      { german: 'Wir kommen sofort.', arabic: 'سنأتي حالًا.' }
-    ]
-  },
-  {
-    id: 126,
-    titleAr: 'حل الخلاف',
-    titleDe: 'Streit schlichten',
-    lines: [
-      { german: 'Warum seid ihr so laut?', arabic: 'لماذا أنتم عاليو الصوت؟' },
-      { german: 'Er will nicht teilen.', arabic: 'إنه لا يريد المشاركة.' },
-      { german: 'Teilen ist wichtig.', arabic: 'المشاركة مهمة.' },
-      { german: 'Es tut mir leid.', arabic: 'أنا آسف.' }
-    ]
-  },
-  {
-    id: 127,
-    titleAr: 'المديح',
-    titleDe: 'Lob',
-    lines: [
-      { german: 'Du hast das Zimmer sauber gemacht!', arabic: 'لقد نظفت الغرفة!' },
-      { german: 'Ja, ganz allein.', arabic: 'نعم، وحدي تمامًا.' },
-      { german: 'Das hast du toll gemacht.', arabic: 'لقد أحسنت صنعًا.' },
-      { german: 'Danke, Mama!', arabic: 'شكرًا يا أمي!' }
-    ]
-  },
-  {
-    id: 128,
-    titleAr: 'مصروف الجيب',
-    titleDe: 'Taschengeld',
-    lines: [
-      { german: 'Bekommt du Taschengeld?', arabic: 'هل تحصل على مصروف؟' },
-      { german: 'Ja, fünf Euro pro Woche.', arabic: 'نعم، خمسة يورو في الأسبوع.' },
-      { german: 'Was kaufst du davon?', arabic: 'ماذا تشتري به؟' },
-      { german: 'Süßigkeiten und Comics.', arabic: 'حلوى ومجلات مصورة.' }
-    ]
-  },
-  {
-    id: 129,
-    titleAr: 'رحلة عائلية',
-    titleDe: 'Familienausflug',
-    lines: [
-      { german: 'Am Sonntag machen wir einen Ausflug.', arabic: 'يوم الأحد نقوم برحلة.' },
-      { german: 'Wohin fahren wir?', arabic: 'إلى أين نذهب؟' },
-      { german: 'Zum See.', arabic: 'إلى البحيرة.' },
-      { german: 'Juhu!', arabic: 'رائع!' }
-    ]
-  },
-  {
-    id: 130,
-    titleAr: 'ألبوم الصور',
-    titleDe: 'Fotoalbum',
-    lines: [
-      { german: 'Schau, ein altes Fotoalbum!', arabic: 'انظر، ألبوم صور قديم!' },
-      { german: 'Das bin ich als Kind.', arabic: 'هذا أنا وأنا طفل.' },
-      { german: 'Du siehst süß aus.', arabic: 'تبدو لطيفًا.' },
-      { german: 'Damals war ich fünf.', arabic: 'كنت حينها في الخامسة.' }
-    ]
-  },
-  {
-    id: 131,
-    titleAr: 'احتفال عائلي',
-    titleDe: 'Familienfeier',
-    lines: [
-      { german: 'Alle sind gekommen!', arabic: 'الجميع جاؤوا!' },
-      { german: 'Das freut mich sehr.', arabic: 'هذا يسعدني جدًا.' },
-      { german: 'Wir sind eine große Familie.', arabic: 'نحن عائلة كبيرة.' },
-      { german: 'Und eine glückliche.', arabic: 'وسعيدة أيضًا.' }
-    ]
-  },
-
-]
+  }
+];
 
 export default function FamilieGesprachePage() {
   const [searchTerm, setSearchTerm] = useState('');
