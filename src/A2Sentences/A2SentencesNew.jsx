@@ -28,6 +28,83 @@ export default function A1SentencesNew() {
           enColor: "#0bf5f5", // لون الكتابة الإنجليزي (برتقالي ذهبي)
           isSpecial: true
         },
+        {
+          to: "/A2Sentences/A2Bevor",
+          ar: "جمل على",
+          en: "Bevor",
+          enColor: "#f58c0b", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Falls",
+          ar: "جمل على",
+          en: "Falls",
+          enColor: "#d6f50b", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Ob",
+          ar: "جمل على",
+          en: "Ob",
+          enColor: "#0b22f5", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Nachdem",
+          ar: "جمل على",
+          en: "Nachdem",
+          enColor: "#ce0bf5", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Seitdem",
+          ar: "جمل على",
+          en: "Seitdem",
+          enColor: "#f50b94", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Sobald",
+          ar: "جمل على",
+          en: "Sobald",
+          enColor: "#f50b0b", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Bis",
+          ar: "جمل على",
+          en: "Bis",
+          enColor: "#f59f0b", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Solange",
+          ar: "جمل على",
+          en: "Solange",
+          enColor: "#cef50b", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Als",
+          ar: "جمل على",
+          en: "Als",
+          enColor: "#46f50b", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Damit",
+          ar: "جمل على",
+          en: "Damit",
+          enColor: "#0bdaf5", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/A2Sentences/A2Während",
+          ar: "جمل على",
+          en: "Während",
+          enColor: "#3a0bf5", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
 
         // {
         //   to: "/A1/important-words",

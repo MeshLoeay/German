@@ -180,6 +180,18 @@ import A2SentencesNew from './A2Sentences/A2SentencesNew';
 import A2Weil from './A2Sentences/A2Weil';
 import A2Deshalb from './A2Sentences/A2Deshalb';
 import A2Trotzdem from './A2Sentences/A2Trotzdem';
+import A2Bevor from './A2Sentences/A2Bevor';
+import A2Falls from './A2Sentences/A2Falls';
+import A2Ob from './A2Sentences/A2Ob';
+import A2Nachdem from './A2Sentences/A2Nachdem';
+import A2Seitdem from './A2Sentences/A2Seitdem';
+import A2Sobald from './A2Sentences/A2Sobald';
+import A2Bis from './A2Sentences/A2Bis';
+import A2Solange from './A2Sentences/A2Solange';
+import A2Als from './A2Sentences/A2Als';
+import A2Damit from './A2Sentences/A2Damit';
+import A2Während from './A2Sentences/A2Während';
+
 
 
 // Start B1
@@ -1281,6 +1293,17 @@ function App() {
         <Route path="/A2Sentences/A2Weil" element={<A2Weil />} />
         <Route path="/A2Sentences/A2Deshalb" element={<A2Deshalb />} />
         <Route path="/A2Sentences/A2Trotzdem" element={<A2Trotzdem />} />
+        <Route path="/A2Sentences/A2Bevor" element={<A2Bevor />} />
+        <Route path="/A2Sentences/A2Falls" element={<A2Falls />} />
+        <Route path="/A2Sentences/A2Ob" element={<A2Ob />} />
+        <Route path="/A2Sentences/A2Nachdem" element={<A2Nachdem />} />
+        <Route path="/A2Sentences/A2Seitdem" element={<A2Seitdem />} />
+        <Route path="/A2Sentences/A2Sobald" element={<A2Sobald />} />
+        <Route path="/A2Sentences/A2Bis" element={<A2Bis />} />
+        <Route path="/A2Sentences/A2Solange" element={<A2Solange />} />
+        <Route path="/A2Sentences/A2Als" element={<A2Als />} />
+        <Route path="/A2Sentences/A2Damit" element={<A2Damit />} />
+        <Route path="/A2Sentences/A2Während" element={<A2Während />} />
 
         <Route path="/B1" element={<B1 />} />
         <Route path="/B1/SwrB1" element={<SwrB1 />} />
