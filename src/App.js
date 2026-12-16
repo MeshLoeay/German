@@ -46,6 +46,7 @@ import Similar from './Similar/Similar';
 import Akkusativ from './Akkusativ/Akkusativ';
 import Dativ from './Dativ/Dativ';
 import GermanVerbsApp from './GermanVerbsApp/GermanVerbsApp';
+import Mdrassa from './Mdrassa/Mdrassa';
 
 //
 import Gdwal from './Gdwal/Gdwal';
@@ -693,6 +694,7 @@ function App() {
                   // { to: "/TypeOfMeat", label: "انواع اللحوم" },
                   { to: "/TypeOfFish", label: "انواع الاسماك" },
                   { to: "/Hamam", label: "الحمام و مستلزماته" },
+                  { to: "/Mdrassa", label: "المدرسه و شنطه المدرسه و الانشطه" },
                   { to: "/Country", label: 'أسماء الدول' },
                   { to: "/Uhr", label: 'الساعه' },
                   { to: "/Music", label: 'التعلم بالاغانى' },
@@ -1138,6 +1140,7 @@ function App() {
         <Route path="/Akkusativ" element={<Akkusativ />} />
         <Route path="/Dativ" element={<Dativ />} />
         <Route path="/GermanVerbsApp" element={<GermanVerbsApp />} />
+        <Route path="/Mdrassa" element={<Mdrassa />} />
 
         {/*  */}
         <Route path="/SentencesFromLife" element={<SentencesFromLife />} />
