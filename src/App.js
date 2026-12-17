@@ -267,7 +267,7 @@ function EmptyPage() {
     <div style={{
       display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
       textAlign: 'center', padding: '40px 20px', gap: '15px', color: 'var(--text-color, inherit)',
-      fontFamily: "'Cairo', 'Courgette', sans-serif", WebkitTextSizeAdjust: '100%'
+      fontFamily: "var(--app-font, 'Cairo', 'Courgette', sans-serif)", WebkitTextSizeAdjust: '100%'
     }}>
       <h2 style={{ fontSize: '18px', fontWeight: 'bold' }}>الصفحة فاضية، اذهب إلى صفحة أخرى</h2>
       <button
@@ -275,7 +275,7 @@ function EmptyPage() {
         style={{
           cursor: 'pointer', padding: '8px 16px', border: '1px solid var(--card-border, rgba(128,128,128,0.4))',
           background: 'var(--card-bg, transparent)', color: 'var(--text-color, inherit)', fontSize: '14px',
-          fontWeight: 'bold', borderRadius: '8px', fontFamily: "'Cairo', 'Courgette', sans-serif"
+          fontWeight: 'bold', borderRadius: '8px', fontFamily: "var(--app-font, 'Cairo', 'Courgette', sans-serif)"
         }}
       >
         العودة للرئيسية 🏠
@@ -293,7 +293,7 @@ function BackButton() {
   return (
     <button onClick={() => navigate(-1)} className="nav-link-item" title="الرجوع للوراء" style={{
       cursor: 'pointer', padding: '8px 16px', height: '38px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', border: '1px solid var(--card-border, rgba(128,128,128,0.4))', background: 'var(--card-bg, transparent)', color: 'var(--text-color, inherit)', fontSize: '14px', fontWeight: 'bold', width: 'auto', margin: 0,
-      fontFamily: "'Cairo', 'Courgette', sans-serif"
+      fontFamily: "var(--app-font, 'Cairo', 'Courgette', sans-serif)"
     }}>
       <span>رجوع</span>
       <span>⬅️</span>
@@ -310,7 +310,7 @@ function HomeButton() {
   return (
     <button onClick={() => navigate('/')} className="nav-link-item" title="القائمة الرئيسية" style={{
       cursor: 'pointer', padding: '8px 16px', height: '38px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', border: '1px solid var(--card-border, rgba(128,128,128,0.4))', background: 'var(--card-bg, transparent)', color: 'var(--text-color, inherit)', fontSize: '14px', fontWeight: 'bold', width: 'auto', margin: 0,
-      fontFamily: "'Cairo', 'Courgette', sans-serif"
+      fontFamily: "var(--app-font, 'Cairo', 'Courgette', sans-serif)"
     }}>
       <span>الرئيسية</span>
       <span>🏠</span>
@@ -319,9 +319,29 @@ function HomeButton() {
 }
 
 function App() {
+  const location = useLocation();
   const [showSplash, setShowSplash] = useState(true);
   const [isSpecialTime, setIsSpecialTime] = useState(false);
   const videoRef = useRef(null);
+
+  const [fontMode, setFontMode] = useState(() => {
+    const savedFont = localStorage.getItem('appFont');
+    return savedFont === 'current' ? 'current' : 'cairo';
+  });
+
+  const activeFontFamily = fontMode === 'cairo'
+    ? "'Cairo', sans-serif"
+    : "'Courgette', cursive, sans-serif";
+
+  useEffect(() => {
+    localStorage.setItem('appFont', fontMode);
+    document.documentElement.style.setProperty('--app-font', activeFontFamily);
+    document.body.style.fontFamily = activeFontFamily;
+  }, [fontMode, activeFontFamily]);
+
+  const toggleFontMode = () => {
+    setFontMode((prev) => (prev === 'cairo' ? 'current' : 'cairo'));
+  };
 
   // تشغيل آخر ثانية فقط (من الثانية 4 إلى 5)
   const playLastOneSecond = () => {
@@ -443,7 +463,7 @@ function App() {
     <div className={`app-container ${isChildMode ? 'child-mode-active' : ''}`} style={{
       display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'flex-start',
       minHeight: '100vh', width: '100%', boxSizing: 'border-box', padding: '12px 10px 16px 10px',
-      fontFamily: "'Cairo', 'Courgette', sans-serif", WebkitTextSizeAdjust: '100%', textSizeAdjust: '100%'
+      fontFamily: activeFontFamily, WebkitTextSizeAdjust: '100%', textSizeAdjust: '100%'
     }}>
 
       {/* عنصر الفيديو (يتم إيقافه فوراً بمجرد وصوله إلى الثانية الخامسة ليعمل آخر ثانية واحدة فقط) */}
@@ -498,20 +518,49 @@ function App() {
         justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px', zIndex: 10
       }}>
         <div style={{ display: 'flex', alignItems: 'center', direction: 'rtl' }}>
-          <BackButton />
+          {location.pathname === '/' ? (
+            <button
+              id="fontToggle"
+              onClick={toggleFontMode}
+              className="nav-link-item"
+              title={fontMode === 'cairo' ? 'تغيير إلى الخط الحالي' : 'تغيير إلى خط كايرو'}
+              style={{
+                cursor: 'pointer',
+                padding: '8px 14px',
+                height: '38px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '6px',
+                border: '1px solid var(--card-border, rgba(128,128,128,0.4))',
+                background: 'var(--card-bg, transparent)',
+                color: 'var(--text-color, inherit)',
+                fontSize: '13px',
+                fontWeight: 'bold',
+                width: 'auto',
+                margin: 0,
+                fontFamily: activeFontFamily
+              }}
+            >
+              <span>{fontMode === 'cairo' ? 'خط: كايرو' : 'الخط الحالي'}</span>
+              <span>🔤</span>
+            </button>
+          ) : (
+            <BackButton />
+          )}
         </div>
 
         <div style={{ display: 'flex', gap: '8px', alignItems: 'center', direction: 'rtl' }}>
           <HomeButton />
           <button id="themeToggle" onClick={cycleTheme} className="tool-icon-btn" title={themeTitles[themeLevel]} style={{
             cursor: 'pointer', width: '38px', height: '38px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', border: '1px solid rgba(128,128,128,0.4)', background: 'transparent', fontSize: '16px',
-            fontFamily: "'Cairo', 'Courgette', sans-serif"
+            fontFamily: activeFontFamily
           }}>
             {themeIcons[themeLevel]}
           </button>
           <button id="childModeToggle" onClick={toggleChildMode} className="tool-icon-btn" title="وضع الأطفال" style={{
             cursor: 'pointer', width: '38px', height: '38px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', border: '1px solid rgba(128,128,128,0.4)', background: 'transparent', fontSize: '16px',
-            fontFamily: "'Cairo', 'Courgette', sans-serif"
+            fontFamily: activeFontFamily
           }}>
             <span id="modeEmoji">{isChildMode ? '🧔🏻' : '👶🏻'}</span>
           </button>
@@ -541,7 +590,7 @@ function App() {
                   background: 'linear-gradient(135deg, #f838c8 0%, #818cf8 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
-                  fontFamily: "'Cairo', sans-serif"
+                  fontFamily: activeFontFamily
                 }}>
                   الرايق
                 </h1>
@@ -553,13 +602,13 @@ function App() {
                 fontWeight: '600',
                 color: 'var(--text-color, inherit)',
                 opacity: 0.85,
-                fontFamily: "'Cairo', sans-serif"
+                fontFamily: activeFontFamily
               }}>
                 الموقع الرايق للناس الرايقه
               </h2>
 
               <div style={{ marginTop: '20px', width: '90%', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-                <h3 style={{ margin: '0 0 12px 0', fontSize: '18px', fontWeight: 'bold', color: 'var(--text-color, inherit)', fontFamily: "'Cairo', sans-serif" }}>
+                <h3 style={{ margin: '0 0 12px 0', fontSize: '18px', fontWeight: 'bold', color: 'var(--text-color, inherit)', fontFamily: activeFontFamily }}>
                   للتواصل معي
                 </h3>
                 <div style={{ display: 'flex', width: '100%', gap: '12px', justifyContent: 'center', boxSizing: 'border-box' }}>
@@ -582,7 +631,7 @@ function App() {
                       fontSize: '18px',
                       textDecoration: 'none',
                       boxShadow: '0 4px 10px rgba(34, 197, 94, 0.3)',
-                      fontFamily: "'Cairo', sans-serif"
+                      fontFamily: activeFontFamily
                     }}
                   >
                     <span style={{ width: '100%', textAlign: 'center', marginLeft: '10%' }}>واتساب</span>
@@ -612,7 +661,7 @@ function App() {
                       fontSize: '18px',
                       textDecoration: 'none',
                       boxShadow: '0 4px 10px rgba(56, 189, 248, 0.3)',
-                      fontFamily: "'Cairo', sans-serif"
+                      fontFamily: activeFontFamily
                     }}
                   >
                     <img
@@ -626,7 +675,7 @@ function App() {
               </div>
 
               <div style={{ marginTop: '20px', width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
-                <h4 style={{ margin: '0 0 10px 0', fontSize: '18px', fontWeight: 'bold', color: 'var(--text-color, inherit)', lineHeight: '1.6', fontFamily: "'Cairo', sans-serif" }}>
+                <h4 style={{ margin: '0 0 10px 0', fontSize: '18px', fontWeight: 'bold', color: 'var(--text-color, inherit)', lineHeight: '1.6', fontFamily: activeFontFamily }}>
                 قناه الواتس معموله عشان لو ضفنا حاجه فى الموقع انت تعرف
                 <br/>
                 اشترك بالقناه
@@ -641,7 +690,7 @@ function App() {
                   style={{
                     width: "50%",
                     textAlign: "center",
-                    fontFamily: "Cairo, Courgette, sans-serif",
+                    fontFamily: activeFontFamily,
                     textDecoration: "none",
                     display: "block",
                     boxSizing: "border-box",
@@ -671,7 +720,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(246, 246, 246, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                     marginBottom:"30px"
@@ -702,7 +751,7 @@ function App() {
                   { to: "/Music", label: 'التعلم بالاغانى' },
                   { to: "/Shahd", label: 'تعلم من خلال قطعه' },
                 ].map((item, index) => (
-                  <Link key={index} to={item.to} className="nav-link-item" style={{ fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
+                  <Link key={index} to={item.to} className="nav-link-item" style={{ fontFamily: activeFontFamily }}>
                     {item.label}
                   </Link>
                 ))}
@@ -716,7 +765,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -733,7 +782,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -750,7 +799,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -767,7 +816,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -784,7 +833,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -801,7 +850,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -818,7 +867,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -835,7 +884,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -853,7 +902,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -870,7 +919,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -887,7 +936,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -956,7 +1005,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgba(239, 68, 228, 0.8)  , 0 0 25px rgba(246, 246, 246, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate'
                   }}
@@ -973,7 +1022,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgba(105, 239, 68, 0.8), 0 0 25px rgba(246, 246, 246, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate'
                   }}
@@ -990,7 +1039,7 @@ function App() {
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
-                    fontFamily: "'Cairo', 'Courgette', sans-serif",
+                    fontFamily: activeFontFamily,
                     boxShadow: '0 0 15px rgba(255, 140, 0, 0.8), 0 0 25px rgba(246, 246, 246, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate'
                   }}
@@ -1013,7 +1062,7 @@ function App() {
                   { to: "/c1", label: "المستوى C1" },
                   { to: "/c2", label: "المستوى C2" }
                 ].map((item, index) => (
-                  <Link key={index} to={item.to} className="nav-link-item" style={{ fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
+                  <Link key={index} to={item.to} className="nav-link-item" style={{ fontFamily: activeFontFamily }}>
                     {item.label}
                   </Link>
                 ))}
@@ -1027,7 +1076,7 @@ function App() {
                 display: 'flex', alignItems: 'center', gap: '10px', width: "175px", marginTop: '20px',
                 background: 'rgba(0, 0, 0, 0.4)', padding: '10px 16px', borderRadius: '20px 6px 20px 6px', backdropFilter: 'blur(5px)'
               }}>
-                <div className="contact-title" style={{ color: '#fff', fontSize: '11px', textAlign: 'right', width: '100%', fontWeight: 'bold', fontFamily: "'Cairo', 'Courgette', sans-serif" }}>للتواصل معي</div>
+                <div className="contact-title" style={{ color: '#fff', fontSize: '11px', textAlign: 'right', width: '100%', fontWeight: 'bold', fontFamily: activeFontFamily }}>للتواصل معي</div>
                 <div className="social-row" style={{ display: 'flex', gap: '6px', justifyContent: 'center', width: '100%', scale: 1.3 }}>
                   <a href="https://wa.me/201003412932" className="social-link whatsapp-bg" target="_blank" rel="noreferrer" style={{ width: '24px', height: '24px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%' }}>
                     <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" style={{ width: '14px', height: '14px' }} />
@@ -1043,26 +1092,26 @@ function App() {
               marginTop: '20px', width: '90%', maxWidth: '540px', display: 'flex',
               flexDirection: 'column', alignItems: 'center', gap: '15px', textAlign: 'center'
             }}>
-              <h1 style={{ margin: "20px 0 0 0", fontSize: '30px', fontWeight: 'bold', color: 'var(--text-color, inherit)' }}>
+              <h1 style={{ margin: "20px 0 0 0", fontSize: '30px', fontWeight: 'bold', color: 'var(--text-color, inherit)', fontFamily: activeFontFamily }}>
                 ألمانيا - Deutschland
               </h1>
 
-              <h3 style={{ margin: 0, fontSize: '16px', fontWeight: '600', opacity: 0.85, color: 'var(--text-color, inherit)' }}>
+              <h3 style={{ margin: 0, fontSize: '16px', fontWeight: '600', opacity: 0.85, color: 'var(--text-color, inherit)', fontFamily: activeFontFamily }}>
                 كل ما يخص ألمانيا - Alles über Deutschland
               </h3>
 
-              <Link to="/Aus/GermanJobsTable" className="nav-link-item" style={{ width: '100%', marginTop: '20px', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
+              <Link to="/Aus/GermanJobsTable" className="nav-link-item" style={{ width: '100%', marginTop: '20px', textAlign: 'center', fontFamily: activeFontFamily }}>
                 مجالات الأوسبيلدونغ - Ausbildung-Bereiche
               </Link>
 
-              <h2 style={{ marginTop: '30px', marginBottom: 0, fontSize: '25px', fontWeight: 'bold', color: 'var(--text-color, inherit)' }}>
+              <h2 style={{ marginTop: '30px', marginBottom: 0, fontSize: '25px', fontWeight: 'bold', color: 'var(--text-color, inherit)', fontFamily: activeFontFamily }}>
                 تمريض - Krankenpflege
               </h2>
 
-              <h3 style={{ margin: 0, fontSize: '16px', fontWeight: '600', opacity: 0.85, color: 'var(--text-color, inherit)' }}>
+              <h3 style={{ margin: 0, fontSize: '16px', fontWeight: '600', opacity: 0.85, color: 'var(--text-color, inherit)', fontFamily: activeFontFamily }}>
                 كل ما يخص التمريض - Alles über Krankenpflege
               </h3>
-              <h3 style={{ margin: 0, fontSize: '16px', textAlign: "center", fontWeight: '600', lineHeight: '1.8', opacity: 0.85, color: 'var(--text-color, inherit)' }}>
+              <h3 style={{ margin: 0, fontSize: '16px', textAlign: "center", fontWeight: '600', lineHeight: '1.8', opacity: 0.85, color: 'var(--text-color, inherit)', fontFamily: activeFontFamily }}>
                 بقا انا بطلب منكو اسئله تمريض
                 <br />
                 تقلولى المريض مريض
@@ -1096,28 +1145,28 @@ function App() {
                 />
               </div>
 
-              <Link to="/tamreed" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
+              <Link to="/tamreed" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily }}>
                 أعضاء الجسم الخارجية - Äußere Körperteile
               </Link>
 
-              <Link to="/tamreed2" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
+              <Link to="/tamreed2" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily }}>
                 الأعضاء الداخلية - Die inneren Organe
               </Link>
 
-              <Link to="/AllTopic/BodyAndHelthy" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
+              <Link to="/AllTopic/BodyAndHelthy" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily }}>
                 بنك كلمات الصحه و الجسم
               </Link>
 
-              <Link to="/tamreed3" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
+              <Link to="/tamreed3" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily }}>
                 اسئله - اوجاع الجسم
               </Link>
 
-              <Link to="/tamreed4" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" }}>
+              <Link to="/tamreed4" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily }}>
                 جمل - انا مش كويس خالث 🥺
                 <br/>
               </Link>
 
-              <Link to="/Gdwal" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: "'Cairo', 'Courgette', sans-serif" ,visibility:'hidden'}}>
+              <Link to="/Gdwal" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily ,visibility:'hidden'}}>
               جدول
                 <br/>
               </Link>
@@ -1368,7 +1417,7 @@ function App() {
             padding: '10px 16px', borderRadius: '20px', backgroundColor: 'var(--card-bg)',
             color: 'var(--text-color)', border: '1px solid var(--card-border)',
             fontWeight: 'bold', cursor: 'pointer', boxShadow: '0 4px 6px rgba(0,0,0,0.2)',
-            transition: 'all 0.3s ease', fontFamily: "'Cairo', 'Courgette', sans-serif",
+            transition: 'all 0.3s ease', fontFamily: activeFontFamily,
             userSelect: 'none', WebkitUserSelect: 'none'
           }}
         >
@@ -1377,7 +1426,7 @@ function App() {
       )}
 
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Courgette&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Courgette&display=swap');
 
         @keyframes glowAnimation {
           0% {
