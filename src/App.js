@@ -326,7 +326,11 @@ function App() {
 
   const [fontMode, setFontMode] = useState(() => {
     const savedFont = localStorage.getItem('appFont');
-    return savedFont === 'current' ? 'current' : 'cairo';
+    if (savedFont === 'current' || savedFont === 'cairo') {
+      return savedFont;
+    }
+    localStorage.setItem('appFont', 'cairo');
+    return 'cairo';
   });
 
   const activeFontFamily = fontMode === 'cairo'
@@ -523,7 +527,7 @@ function App() {
               id="fontToggle"
               onClick={toggleFontMode}
               className="nav-link-item"
-              title={fontMode === 'cairo' ? 'تغيير إلى الخط الحالي' : 'تغيير إلى خط كايرو'}
+              title={fontMode === 'cairo' ? 'خط : رايق' : 'خط : مدلع'}
               style={{
                 cursor: 'pointer',
                 padding: '8px 14px',
@@ -542,8 +546,7 @@ function App() {
                 fontFamily: activeFontFamily
               }}
             >
-              <span>{fontMode === 'cairo' ? 'خط: كايرو' : 'الخط الحالي'}</span>
-              <span>🔤</span>
+              <span>{fontMode === 'cairo' ? 'خط : رايق' : 'خط : مدلع'}</span>
             </button>
           ) : (
             <BackButton />
