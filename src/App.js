@@ -47,6 +47,7 @@ import Akkusativ from './Akkusativ/Akkusativ';
 import Dativ from './Dativ/Dativ';
 import GermanVerbsApp from './GermanVerbsApp/GermanVerbsApp';
 import Mdrassa from './Mdrassa/Mdrassa';
+import Malapes from './Malapes/Malapes';
 
 //
 import Gdwal from './Gdwal/Gdwal';
@@ -695,6 +696,7 @@ function App() {
                   { to: "/TypeOfFish", label: "انواع الاسماك" },
                   { to: "/Hamam", label: "الحمام و مستلزماته" },
                   { to: "/Mdrassa", label: "المدرسه و شنطه المدرسه و الانشطه" },
+                  { to: "/Malapes", label: "الملابس" },
                   { to: "/Country", label: 'أسماء الدول' },
                   { to: "/Uhr", label: 'الساعه' },
                   { to: "/Music", label: 'التعلم بالاغانى' },
@@ -1141,6 +1143,7 @@ function App() {
         <Route path="/Dativ" element={<Dativ />} />
         <Route path="/GermanVerbsApp" element={<GermanVerbsApp />} />
         <Route path="/Mdrassa" element={<Mdrassa />} />
+        <Route path="/Malapes" element={<Malapes />} />
 
         {/*  */}
         <Route path="/SentencesFromLife" element={<SentencesFromLife />} />
