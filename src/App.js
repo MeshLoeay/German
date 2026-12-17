@@ -546,7 +546,7 @@ function App() {
                 fontFamily: activeFontFamily
               }}
             >
-              <span>{fontMode === 'cairo' ? 'خط : رايق' : 'خط : مدلع'}</span>
+              <span>{fontMode === 'cairo' ? 'خط : رايق اوى' : 'خط : ياى مدلع'}</span>
             </button>
           ) : (
             <BackButton />
