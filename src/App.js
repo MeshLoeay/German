@@ -247,6 +247,13 @@ import Tamreed from './Tamreed/Tamreed';
 import Tamreed2 from './Tamreed/Tamreed2';
 import Tamreed3 from './Tamreed/Tamreed3';
 import Tamreed4 from './Tamreed/Tamreed4';
+import Tamreed5 from './Tamreed/Tamreed5';
+import Tamreed6 from './Tamreed/Tamreed6';
+import Tamreed7 from './Tamreed/Tamreed7';
+import Tamreed8 from './Tamreed/Tamreed8';
+import Tamreed9 from './Tamreed/Tamreed9';
+import Tamreed10 from './Tamreed/Tamreed10';
+import Tamreed11 from './Tamreed/Tamreed11';
 // End Tamreed
 
 export const safeSpeak = (text, lang = 'de-DE') => {
@@ -781,11 +788,11 @@ function App() {
                   style={{
                     // backgroundColor: 'rgb(255, 40, 147)',
                     color: '#ffffff',
-                    borderColor: "rgb(255, 40, 147)",
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
                     fontFamily: activeFontFamily,
+                    borderColor: "rgb(255, 40, 147)",
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -815,11 +822,11 @@ function App() {
                   style={{
                     // backgroundColor: 'rgb(255, 40, 147)',
                     color: '#ffffff',
-                    borderColor: "rgb(255, 40, 147)",
                     textAlign: 'center',
                     padding: '10px',
                     fontWeight: 'bold',
                     fontFamily: activeFontFamily,
+                    borderColor: "rgb(255, 40, 147)",
                     boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
@@ -1168,6 +1175,49 @@ function App() {
                 جمل - انا مش كويس خالث 🥺
                 <br/>
               </Link>
+              <Link to="/tamreed5" className="nav-link-item glowing-red-btn" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily ,  borderColor: "rgb(255, 40, 147)",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',}}>
+               اذيكو نورتو المستشفى - ابقو تعالو تانى
+                <br/>
+              </Link>
+              <Link to="/tamreed6" className="nav-link-item glowing-red-btn" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily , borderColor: "rgb(255, 40, 147)",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate', }}>
+               اقعد عشان افحصك - مش توجلعنا دمغنا
+                <br/>
+              </Link>
+              <Link to="/tamreed7" className="nav-link-item glowing-red-btn" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily ,  borderColor: "rgb(255, 40, 147)",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',}}>
+               افتح بؤك خد الدوا - متصدعناااااش
+                <br/>
+              </Link>
+              <Link to="/tamreed8" className="nav-link-item glowing-red-btn" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily ,  borderColor: "rgb(255, 40, 147)",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',}}>
+               انتا تعبان - انا تعبان اكتر منك
+                <br/>
+              </Link>
+              <Link to="/tamreed9" className="nav-link-item glowing-red-btn" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily ,  borderColor: "rgb(255, 40, 147)",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate', }}>
+               انتا تعبان - الف سلامه
+                <br/>
+              </Link>
+              <Link to="/tamreed10" className="nav-link-item glowing-red-btn"  style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily ,  borderColor: "rgb(255, 40, 147)",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',}}>
+               الحقوناااا - طوارء و الواد طارق
+                <br/>
+              </Link>
+
+              <Link to="/tamreed11" className="nav-link-item glowing-red-btn"  style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily ,  borderColor: "rgb(255, 40, 147)",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate', marginTop: '30px'}}>
+               انتا دكتور طب تعلا اكشف عليا
+                <br/>
+              </Link>
 
               <Link to="/Gdwal" className="nav-link-item" style={{ width: '100%', textAlign: 'center', fontFamily: activeFontFamily ,visibility:'hidden'}}>
               جدول
@@ -1402,6 +1452,13 @@ function App() {
         <Route path="/tamreed2" element={<Tamreed2 />} />
         <Route path="/tamreed3" element={<Tamreed3 />} />
         <Route path="/tamreed4" element={<Tamreed4 />} />
+        <Route path="/tamreed5" element={<Tamreed5 />} />
+        <Route path="/tamreed6" element={<Tamreed6 />} />
+        <Route path="/tamreed7" element={<Tamreed7 />} />
+        <Route path="/tamreed8" element={<Tamreed8 />} />
+        <Route path="/tamreed9" element={<Tamreed9 />} />
+        <Route path="/tamreed10" element={<Tamreed10 />} />
+        <Route path="/tamreed11" element={<Tamreed11 />} />
 
 
         <Route path="*" element={<EmptyPage />} />
