@@ -1612,6 +1612,21 @@ const familyPeopleData = [
     ]
   },
   {
+    id: 239,
+    article: 'der',
+    word: 'Kumpel',
+    pronunciation: 'كومبل',
+    arabic: 'صديق / صاحبي (عامية)',
+    sentences: [
+      { german: 'Mein Kumpel kommt heute.', arabic: 'صاحبي سيأتي اليوم.' },
+      { german: 'Er ist ein guter Kumpel.', arabic: 'هو صديق جيد.' },
+      { german: 'Wir treffen uns mit Kumpeln.', arabic: 'سنلتقي مع الأصدقاء.' },
+      { german: 'Mein Kumpel hilft mir beim Umzug.', arabic: 'صاحبي يساعدني في النقل.' },
+      { german: 'Hast du Zeit für einen Kaffee, Kumpel?', arabic: 'هل لديك وقت لقهوة يا صاحبي؟' }
+    ]
+  }
+  ,
+  {
     id: 116,
     article: 'die',
     word: 'Freundin',

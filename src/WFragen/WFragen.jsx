@@ -7,12 +7,6 @@ export default function Wfragen() {
     {
       title: "الى أين Wohin",
       links: [
-        // {
-        //   to: "/WFragen/WohinIn",
-        //   label: "Wohin In",
-        //   isSpecial: true,
-        //   accentColor: "#38bdf8" // سماوي
-        // },
         {
           to: "/WFragen/WohinInDen",
           label: "Wohin InDen",

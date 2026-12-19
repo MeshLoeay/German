@@ -88,6 +88,46 @@ import DerWords from './DerWords/DerWords';
 import DasWords from './DasWords/DasWords';
 import DieWords from './DieWords/DieWords';
 
+//
+import EndDer from './EndDer/EndDer';
+import EndDerNew from './EndDer/EndDerNew';
+import EndDerEr from './EndDer/EndDerEr';
+import EndDerLing from './EndDer/EndDerLing';
+import EndDerIsmus from './EndDer/EndDerIsmus';
+import EndDerIst from './EndDer/EndDerIst';
+import EndDerOr from './EndDer/EndDerOr';
+import EndDerAnt from './EndDer/EndDerAnt';
+import EndDerEnt from './EndDer/EndDerEnt';
+import EndDerIker from './EndDer/EndDerIker';
+import EndDerEur from './EndDer/EndDerEur';
+import EndDerLoge from './EndDer/EndDerLoge';
+import EndDerOge from './EndDer/EndDerOge';
+import EndDerAr from './EndDer/EndDerAr';
+import EndDerÄr from './EndDer/EndDerÄr';
+import EndDerIer from './EndDer/EndDerIer';
+import EndDerAst from './EndDer/EndDerAst';
+import EndDerIch from './EndDer/EndDerIch';
+import EndDerIg from './EndDer/EndDerIg';
+import EndDerUs from './EndDer/EndDerUs';
+import EndDerEn from './EndDer/EndDerEn';
+import EndDerEl from './EndDer/EndDerEl';
+import EndDerLer from './EndDer/EndDerLer';
+import EndDerNer from './EndDer/EndDerNer';
+
+
+//
+import EndDas from './EndDas/EndDas';
+import EndDasChen from './EndDas/EndDasChen';
+import EndDasLein from './EndDas/EndDasLein';
+import EndDasMent from './EndDas/EndDasMent';
+import EndDasUm from './EndDas/EndDasUm';
+import EndDasMa from './EndDas/EndDasMa';
+import EndDasO from './EndDas/EndDasO';
+import EndDasTum from './EndDas/EndDasTum';
+import EndDasNis from './EndDas/EndDasNis';
+import EndDasZeug from './EndDas/EndDasZeug';
+
+
 
 
 //
@@ -98,7 +138,7 @@ import WohinIns from './WFragen/WohinIns';
 import WohinInDie from './WFragen/WohinInDie';
 import WohinOufDen from './WFragen/WohinOufDen';
 import WohinNach from './WFragen/WohinNach';
-import WohinIn from './WFragen/WohinIn';
+// import WohinIn from './WFragen/WohinIn';
 import WohinZu from './WFragen/WohinZu';
 
 
@@ -834,6 +874,24 @@ function App() {
                   كلمات - جمل <span style={{color:" rgb(0, 213, 255)",}}>Der</span>
                 </Link>
                  <Link
+                  to="/EndDer"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: activeFontFamily,
+                    borderColor: "rgb(255, 40, 147)",
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  نهايه كلمات  <span style={{color:" rgb(0, 213, 255)",}}>Der</span>
+                </Link>
+
+                 <Link
                   to="/DasWords"
                   className="nav-link-item glowing-red-btn"
                   style={{
@@ -850,6 +908,24 @@ function App() {
                 >
                   كلمات - جمل <span style={{color:" rgb(77, 255, 0)",}}>Das</span>
                 </Link>
+                 <Link
+                  to="/EndDas"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: activeFontFamily,
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  نهايه كلمات <span style={{color:" rgb(77, 255, 0)",}}>Das</span>
+                </Link>
+
                  <Link
                   to="/DieWords"
                   className="nav-link-item glowing-red-btn"
@@ -1279,6 +1355,45 @@ function App() {
 <Route path="/DasWords" element={<DasWords />} />
 <Route path="/DieWords" element={<DieWords />} />
 
+{/*  */}
+<Route path="/EndDer" element={<EndDer />} />
+<Route path="/EndDer/EndDerNew" element={<EndDerNew />} />
+<Route path="/EndDer/EndDerEr" element={<EndDerEr />} />
+<Route path="/EndDer/EndDerLing" element={<EndDerLing />} />
+<Route path="/EndDer/EndDerIsmus" element={<EndDerIsmus />} />
+<Route path="/EndDer/EndDerIst" element={<EndDerIst />} />
+<Route path="/EndDer/EndDerOr" element={<EndDerOr />} />
+<Route path="/EndDer/EndDerAnt" element={<EndDerAnt />} />
+<Route path="/EndDer/EndDerEnt" element={<EndDerEnt />} />
+<Route path="/EndDer/EndDerIker" element={<EndDerIker />} />
+<Route path="/EndDer/EndDerEur" element={<EndDerEur />} />
+<Route path="/EndDer/EndDerLoge" element={<EndDerLoge />} />
+<Route path="/EndDer/EndDerOge" element={<EndDerOge />} />
+<Route path="/EndDer/EndDerAr" element={<EndDerAr />} />
+<Route path="/EndDer/EndDerÄr" element={<EndDerÄr />} />
+<Route path="/EndDer/EndDerIer" element={<EndDerIer />} />
+<Route path="/EndDer/EndDerAst" element={<EndDerAst />} />
+<Route path="/EndDer/EndDerIch" element={<EndDerIch />} />
+<Route path="/EndDer/EndDerIg" element={<EndDerIg />} />
+<Route path="/EndDer/EndDerUs" element={<EndDerUs />} />
+<Route path="/EndDer/EndDerEn" element={<EndDerEn />} />
+<Route path="/EndDer/EndDerEl" element={<EndDerEl />} />
+<Route path="/EndDer/EndDerLer" element={<EndDerLer />} />
+<Route path="/EndDer/EndDerNer" element={<EndDerNer />} />
+
+
+{/*  */}
+<Route path="/EndDas" element={<EndDas />} />
+<Route path="/EndDas/EndDasChen" element={<EndDasChen />} />
+<Route path="/EndDas/EndDasLein" element={<EndDasLein />} />
+<Route path="/EndDas/EndDasMent" element={<EndDasMent />} />
+<Route path="/EndDas/EndDasUm" element={<EndDasUm />} />
+<Route path="/EndDas/EndDasMa" element={<EndDasMa />} />
+<Route path="/EndDas/EndDasO" element={<EndDasO />} />
+<Route path="/EndDas/EndDasTum" element={<EndDasTum />} />
+<Route path="/EndDas/EndDasNis" element={<EndDasNis />} />
+<Route path="/EndDas/EndDasZeug" element={<EndDasZeug />} />
+
 
 {/*  */}
 <Route path="/Wfragen" element={<WFragen />} />
@@ -1288,7 +1403,7 @@ function App() {
 <Route path="/WFragen/WohinInDie" element={<WohinInDie />} />
 <Route path="/WFragen/WohinOufDen" element={<WohinOufDen />} />
 <Route path="/WFragen/WohinNach" element={<WohinNach />} />
-<Route path="/WFragen/WohinIn" element={<WohinIn />} />
+{/* <Route path="/WFragen/WohinIn" element={<WohinIn />} /> */}
 <Route path="/WFragen/WohinZu" element={<WohinZu />} />
 
 
