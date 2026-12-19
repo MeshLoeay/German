@@ -117,6 +117,7 @@ import EndDerNer from './EndDer/EndDerNer';
 
 //
 import EndDas from './EndDas/EndDas';
+import EndDasNew from './EndDas/EndDasNew';
 import EndDasChen from './EndDas/EndDasChen';
 import EndDasLein from './EndDas/EndDasLein';
 import EndDasMent from './EndDas/EndDasMent';
@@ -888,7 +889,7 @@ function App() {
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
                 >
-                  نهايه كلمات  <span style={{color:" rgb(0, 213, 255)",}}>Der</span>
+                  النهايات المختلفه ل اداه <span style={{color:" rgb(0, 213, 255)",}}>Der</span>
                 </Link>
 
                  <Link
@@ -923,7 +924,7 @@ function App() {
                     animation: 'glowAnimation 1.5s infinite alternate',
                   }}
                 >
-                  نهايه كلمات <span style={{color:" rgb(77, 255, 0)",}}>Das</span>
+                  النهايات المختلفه ل اداه <span style={{color:" rgb(77, 255, 0)",}}>Das</span>
                 </Link>
 
                  <Link
@@ -1384,6 +1385,7 @@ function App() {
 
 {/*  */}
 <Route path="/EndDas" element={<EndDas />} />
+<Route path="/EndDas/EndDasNew" element={<EndDasNew />} />
 <Route path="/EndDas/EndDasChen" element={<EndDasChen />} />
 <Route path="/EndDas/EndDasLein" element={<EndDasLein />} />
 <Route path="/EndDas/EndDasMent" element={<EndDasMent />} />

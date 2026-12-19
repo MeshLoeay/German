@@ -7,13 +7,13 @@ export default function A1SentencesNew() {
     {
       // title: "الأسئلة والتدريبات الأساسية",
       links: [
-        // {
-        //   to: "/EndDas/EndDasChen",
-        //   ar: "كلمات نهايتها",
-        //   en: "Chen",
-        //   enColor: "#f50b0b", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
+        {
+          to: "/EndDas/EndDasNew",
+          ar: "كلمات نهايتها مختلفه",
+          en: "استثنائات",
+          enColor: "#f50b0b", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
         {
           to: "/EndDas/EndDasChen",
           ar: "كلمات نهايتها",
