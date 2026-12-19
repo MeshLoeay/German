@@ -138,6 +138,35 @@ import EndDasAl from './EndDas/EndDasAl';
 
 
 
+//
+import EndDie from './EndDie/EndDie';
+import EndDieKeit from './EndDie/EndDieKeit';
+import EndDieSchaft from './EndDie/EndDieSchaft';
+import EndDieTion from './EndDie/EndDieTion';
+import EndDieTät from './EndDie/EndDieTät';
+import EndDieIk from './EndDie/EndDieIk';
+import EndDieIe from './EndDie/EndDieIe';
+import EndDieEi from './EndDie/EndDieEi';
+import EndDieUr from './EndDie/EndDieUr';
+import EndDieE from './EndDie/EndDieE';
+import EndDieEnz from './EndDie/EndDieEnz';
+import EndDieAnz from './EndDie/EndDieAnz';
+import EndDieSion from './EndDie/EndDieSion';
+import EndDieAde from './EndDie/EndDieAde';
+import EndDieAge from './EndDie/EndDieAge';
+import EndDieIsse from './EndDie/EndDieIsse';
+import EndDieItis from './EndDie/EndDieItis';
+import EndDieIve from './EndDie/EndDieIve';
+import EndDieUre from './EndDie/EndDieUre';
+import EndDieEsse from './EndDie/EndDieEsse';
+import EndDieIne from './EndDie/EndDieIne';
+import EndDieEtte from './EndDie/EndDieEtte';
+import EndDieElle from './EndDie/EndDieElle';
+import EndDieAnce from './EndDie/EndDieAnce';
+import EndDieOse from './EndDie/EndDieOse';
+
+
+
 
 //
 import WFragen from './WFragen/WFragen';
@@ -953,6 +982,25 @@ function App() {
                   كلمات - جمل <span style={{color:" rgb(255, 0, 157)",}}>Die</span>
                 </Link>
                  <Link
+                  to="/EndDie"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    // backgroundColor: 'rgb(255, 40, 147)',
+                    color: '#ffffff',
+                    borderColor: "rgb(255, 40, 147)",
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: activeFontFamily,
+                    boxShadow: '0 0 15px rgb(255, 40, 147)  , 0 0 25px rgba(0, 213, 255, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate',
+                  }}
+                >
+                  النهايات المختلفه ل اداه <span style={{color:" rgb(255, 0, 157)",}}>Die</span>
+                </Link>
+
+
+                 <Link
                   to="/Akkusativ"
                   className="nav-link-item glowing-red-btn"
                   style={{
@@ -1411,6 +1459,34 @@ function App() {
 <Route path="/EndDas/EndDasAr" element={<EndDasAr />} />
 <Route path="/EndDas/EndDasAt" element={<EndDasAt />} />
 <Route path="/EndDas/EndDasAl" element={<EndDasAl />} />
+
+
+{/*  */}
+<Route path="/EndDie" element={<EndDie />} />
+<Route path="/EndDie/EndDieKeit" element={<EndDieKeit />} />
+<Route path="/EndDie/EndDieSchaft" element={<EndDieSchaft />} />
+<Route path="/EndDie/EndDieTion" element={<EndDieTion />} />
+<Route path="/EndDie/EndDieTät" element={<EndDieTät />} />
+<Route path="/EndDie/EndDieIk" element={<EndDieIk />} />
+<Route path="/EndDie/EndDieIe" element={<EndDieIe />} />
+<Route path="/EndDie/EndDieEi" element={<EndDieEi />} />
+<Route path="/EndDie/EndDieUr" element={<EndDieUr />} />
+<Route path="/EndDie/EndDieE" element={<EndDieE />} />
+<Route path="/EndDie/EndDieEnz" element={<EndDieEnz />} />
+<Route path="/EndDie/EndDieAnz" element={<EndDieAnz />} />
+<Route path="/EndDie/EndDieSion" element={<EndDieSion />} />
+<Route path="/EndDie/EndDieAde" element={<EndDieAde />} />
+<Route path="/EndDie/EndDieAge" element={<EndDieAge />} />
+<Route path="/EndDie/EndDieIsse" element={<EndDieIsse />} />
+<Route path="/EndDie/EndDieItis" element={<EndDieItis />} />
+<Route path="/EndDie/EndDieIve" element={<EndDieIve />} />
+<Route path="/EndDie/EndDieUre" element={<EndDieUre />} />
+<Route path="/EndDie/EndDieEsse" element={<EndDieEsse />} />
+<Route path="/EndDie/EndDieIne" element={<EndDieIne />} />
+<Route path="/EndDie/EndDieEtte" element={<EndDieEtte />} />
+<Route path="/EndDie/EndDieElle" element={<EndDieElle />} />
+<Route path="/EndDie/EndDieAnce" element={<EndDieAnce />} />
+<Route path="/EndDie/EndDieOse" element={<EndDieOse />} />
 
 
 {/*  */}
