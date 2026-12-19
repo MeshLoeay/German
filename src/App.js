@@ -127,6 +127,14 @@ import EndDasO from './EndDas/EndDasO';
 import EndDasTum from './EndDas/EndDasTum';
 import EndDasNis from './EndDas/EndDasNis';
 import EndDasZeug from './EndDas/EndDasZeug';
+import EndDasEtt from './EndDas/EndDasEtt';
+import EndDasGramm from './EndDas/EndDasGramm';
+import EndDasIum from './EndDas/EndDasIum';
+import EndDasEck from './EndDas/EndDasEck';
+import EndDasTel from './EndDas/EndDasTel';
+import EndDasAr from './EndDas/EndDasAr';
+import EndDasAt from './EndDas/EndDasAt';
+import EndDasAl from './EndDas/EndDasAl';
 
 
 
@@ -1395,6 +1403,14 @@ function App() {
 <Route path="/EndDas/EndDasTum" element={<EndDasTum />} />
 <Route path="/EndDas/EndDasNis" element={<EndDasNis />} />
 <Route path="/EndDas/EndDasZeug" element={<EndDasZeug />} />
+<Route path="/EndDas/EndDasEtt" element={<EndDasEtt />} />
+<Route path="/EndDas/EndDasGramm" element={<EndDasGramm />} />
+<Route path="/EndDas/EndDasIum" element={<EndDasIum />} />
+<Route path="/EndDas/EndDasEck" element={<EndDasEck />} />
+<Route path="/EndDas/EndDasTel" element={<EndDasTel />} />
+<Route path="/EndDas/EndDasAr" element={<EndDasAr />} />
+<Route path="/EndDas/EndDasAt" element={<EndDasAt />} />
+<Route path="/EndDas/EndDasAl" element={<EndDasAl />} />
 
 
 {/*  */}

@@ -77,63 +77,64 @@ export default function A1SentencesNew() {
           enColor: "#00ffbb", // لون الكتابة الإنجليزي (برتقالي ذهبي)
           isSpecial: true
         },
+        {
+          to: "/EndDas/EndDasEtt",
+          ar: "كلمات نهايتها",
+          en: "Ett",
+          enColor: "#00ddff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/EndDas/EndDasGramm",
+          ar: "كلمات نهايتها",
+          en: "Gramm",
+          enColor: "#0015ff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/EndDas/EndDasIum",
+          ar: "كلمات نهايتها",
+          en: "Ium",
+          enColor: "#b700ff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/EndDas/EndDasEck",
+          ar: "كلمات نهايتها",
+          en: "Eck",
+          enColor: "#ff008c", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/EndDas/EndDasTel",
+          ar: "كلمات نهايتها",
+          en: "Tel",
+          enColor: "#ff0000", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/EndDas/EndDasAr",
+          ar: "كلمات نهايتها",
+          en: "Ar",
+          enColor: "#ff6600", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/EndDas/EndDasAt",
+          ar: "كلمات نهايتها",
+          en: "At",
+          enColor: "#e1ff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
+        {
+          to: "/EndDas/EndDasAl",
+          ar: "كلمات نهايتها",
+          en: "Al",
+          enColor: "#37ff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
+          isSpecial: true
+        },
 
-        // {
-        //   to: "/EndDer/EndDerLoge",
-        //   ar: "كلمات نهايتها",
-        //   en: "Loge",
-        //   enColor: "#00ddff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
-        // {
-        //   to: "/EndDer/EndDerOge",
-        //   ar: "كلمات نهايتها",
-        //   en: "Oge",
-        //   enColor: "#0015ff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
-        // {
-        //   to: "/EndDer/EndDerAr",
-        //   ar: "كلمات نهايتها",
-        //   en: "Ar",
-        //   enColor: "#b700ff", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
-        // {
-        //   to: "/EndDer/EndDerÄr",
-        //   ar: "كلمات نهايتها",
-        //   en: "Är",
-        //   enColor: "#ff008c", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
-        // {
-        //   to: "/EndDer/EndDerIer",
-        //   ar: "كلمات نهايتها",
-        //   en: "Ier",
-        //   enColor: "#ff0000", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
-        // {
-        //   to: "/EndDer/EndDerAst",
-        //   ar: "كلمات نهايتها",
-        //   en: "Ast",
-        //   enColor: "#ff6600", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
-        // {
-        //   to: "/EndDer/EndDerIch",
-        //   ar: "كلمات نهايتها",
-        //   en: "Ich",
-        //   enColor: "#e1ff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
-        // {
-        //   to: "/EndDer/EndDerIg",
-        //   ar: "كلمات نهايتها",
-        //   en: "Ig",
-        //   enColor: "#37ff00", // لون الكتابة الإنجليزي (برتقالي ذهبي)
-        //   isSpecial: true
-        // },
+
         // {
         //   to: "/EndDer/EndDerUs",
         //   ar: "كلمات نهايتها",
