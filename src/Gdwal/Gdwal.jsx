@@ -63,6 +63,17 @@ const Gdwal = () => {
       : { fromDay: '', fromMonth: '', fromYear: '٢٠٢٦', toDay: '', toMonth: '', toYear: '٢٠٢٦' };
   });
 
+  // حالة إظهار/إخفاء خانة الملاحظات للجدولين
+  const [showNotes1, setShowNotes1] = useState(() => {
+    const saved = localStorage.getItem('gdwal_showNotes1');
+    return saved !== null ? JSON.parse(saved) : true;
+  });
+
+  const [showNotes2, setShowNotes2] = useState(() => {
+    const saved = localStorage.getItem('gdwal_showNotes2');
+    return saved !== null ? JSON.parse(saved) : true;
+  });
+
   // حفظ التغيرات في LocalStorage
   useEffect(() => {
     localStorage.setItem('gdwal_tableData1', JSON.stringify(tableData1));
@@ -83,6 +94,14 @@ const Gdwal = () => {
   useEffect(() => {
     localStorage.setItem('gdwal_headerInfo', JSON.stringify(headerInfo));
   }, [headerInfo]);
+
+  useEffect(() => {
+    localStorage.setItem('gdwal_showNotes1', JSON.stringify(showNotes1));
+  }, [showNotes1]);
+
+  useEffect(() => {
+    localStorage.setItem('gdwal_showNotes2', JSON.stringify(showNotes2));
+  }, [showNotes2]);
 
   useEffect(() => {
     const styleTag = document.createElement('style');
@@ -566,6 +585,9 @@ const Gdwal = () => {
         <div style={styles.actionsBar}>
           <button style={styles.pngBtn} onClick={() => exportAsImage(table1Ref, 'جدول_الأحد')}>🖼️ حفظ صورة</button>
           <button style={styles.pdfBtn} onClick={() => exportAsPDF(table1Ref, 'جدول_الأحد')}>📄 حفظ PDF</button>
+          <button style={styles.toggleNotesBtn} onClick={() => setShowNotes1(prev => !prev)}>
+            {showNotes1 ? '🙈 إخفاء الملاحظات' : '👁️ إظهار الملاحظات'}
+          </button>
           <button style={styles.clearNameBtn} onClick={clearNamesOnly1}>❌ مسح الأسماء</button>
           <button style={styles.restoreBtn} onClick={restoreDefault1}>🔄 استعادة الأسماء الأصلية</button>
           <button style={styles.clearFieldsBtn} onClick={clearFields1}>🧹 تفريغ الخانات</button>
@@ -586,7 +608,7 @@ const Gdwal = () => {
                   {renderDayThWithSplitDate('الثلاثاء', 'tue', dates1, setDates1)}
                   {renderDayThWithSplitDate('الأربعاء', 'wed', dates1, setDates1)}
                   {renderDayThWithSplitDate('الخميس', 'thu', dates1, setDates1)}
-                  <th style={styles.notesCol}>ملاحظات</th>
+                  {showNotes1 && <th style={styles.notesCol}>ملاحظات</th>}
                 </tr>
               </thead>
               <tbody>
@@ -604,7 +626,9 @@ const Gdwal = () => {
                     <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.tue} onChange={(e) => handleInput1Change(idx, 'tue', e.target.value)} /></td>
                     <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.wed} onChange={(e) => handleInput1Change(idx, 'wed', e.target.value)} /></td>
                     <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.thu} onChange={(e) => handleInput1Change(idx, 'thu', e.target.value)} /></td>
-                    <td style={styles.notesCol}><input autoComplete="off" style={styles.notesColumnInput} value={row.notes || ''} onChange={(e) => handleInput1Change(idx, 'notes', e.target.value)} /></td>
+                    {showNotes1 && (
+                      <td style={styles.notesCol}><input autoComplete="off" style={styles.notesColumnInput} value={row.notes || ''} onChange={(e) => handleInput1Change(idx, 'notes', e.target.value)} /></td>
+                    )}
                   </tr>
                 ))}
               </tbody>
@@ -624,6 +648,9 @@ const Gdwal = () => {
         <div style={styles.actionsBar}>
           <button style={styles.pngBtn} onClick={() => exportAsImage(table2Ref, 'جدول_السبت')}>🖼️ حفظ صورة</button>
           <button style={styles.pdfBtn} onClick={() => exportAsPDF(table2Ref, 'جدول_السبت')}>📄 حفظ PDF</button>
+          <button style={styles.toggleNotesBtn} onClick={() => setShowNotes2(prev => !prev)}>
+            {showNotes2 ? '🙈 إخفاء الملاحظات' : '👁️ إظهار الملاحظات'}
+          </button>
           <button style={styles.clearNameBtn} onClick={clearNamesOnly2}>❌ مسح الأسماء</button>
           <button style={styles.restoreBtn} onClick={restoreDefault2}>🔄 استعادة الأسماء الأصلية</button>
           <button style={styles.clearFieldsBtn} onClick={clearFields2}>🧹 تفريغ الخانات</button>
@@ -645,7 +672,7 @@ const Gdwal = () => {
                   {renderDayThWithSplitDate('الثلاثاء', 'tue', dates2, setDates2)}
                   {renderDayThWithSplitDate('الأربعاء', 'wed', dates2, setDates2)}
                   {renderDayThWithSplitDate('الخميس', 'thu', dates2, setDates2)}
-                  <th style={styles.notesCol}>ملاحظات</th>
+                  {showNotes2 && <th style={styles.notesCol}>ملاحظات</th>}
                 </tr>
               </thead>
               <tbody>
@@ -664,7 +691,9 @@ const Gdwal = () => {
                     <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.tue} onChange={(e) => handleInput2Change(idx, 'tue', e.target.value)} /></td>
                     <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.wed} onChange={(e) => handleInput2Change(idx, 'wed', e.target.value)} /></td>
                     <td style={styles.dayCol}><input autoComplete="off" style={styles.tableCellBoldInput} value={row.thu} onChange={(e) => handleInput2Change(idx, 'thu', e.target.value)} /></td>
-                    <td style={styles.notesCol}><input autoComplete="off" style={styles.notesColumnInput} value={row.notes} onChange={(e) => handleInput2Change(idx, 'notes', e.target.value)} /></td>
+                    {showNotes2 && (
+                      <td style={styles.notesCol}><input autoComplete="off" style={styles.notesColumnInput} value={row.notes} onChange={(e) => handleInput2Change(idx, 'notes', e.target.value)} /></td>
+                    )}
                   </tr>
                 ))}
               </tbody>
@@ -715,6 +744,9 @@ const styles = {
   },
   pdfBtn: {
     padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#c62828', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
+  },
+  toggleNotesBtn: {
+    padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#6a1b9a', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
   },
   clearNameBtn: {
     padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#ef6c00', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
