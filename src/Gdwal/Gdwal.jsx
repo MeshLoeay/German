@@ -9,7 +9,7 @@ const Gdwal = () => {
   // قائمة الأسماء الموحدة والمواد للجداول
   const defaultTeachers = [
     { id: 1, name: 'سامي عبد الرحمن إبراهيم', subject: 'محاسبة مالية' },
-    { id: 2, name: 'مصطفى عبد الحكيم صابر', subject: 'س . ف .' },
+    { id: 2, name: 'مصطفى عبد الحكيم صابر', subject: "س . ف , س . ع" },
     { id: 3, name: 'أمل مصطفى سليمان', subject: 'رياضة مالية وإحصاء' },
     { id: 4, name: 'فاطمة محروس عبد الفتاح', subject: 'تأمينات' },
     { id: 5, name: 'سامي عبد الرازق عبد الجليل', subject: 'حاسب آلي' },
@@ -299,6 +299,29 @@ const Gdwal = () => {
         }
       : null;
 
+    // تثبيت أبعاد الصفحة والجدول وقت التصوير بنفس حجم العرض والكتابة
+    const capturedWidth = Math.max(element.scrollWidth, element.getBoundingClientRect().width, 1150);
+    const prevElementStyle = {
+      width: element.style.width,
+      minWidth: element.style.minWidth,
+      maxWidth: element.style.maxWidth,
+    };
+    element.style.width = `${capturedWidth}px`;
+    element.style.minWidth = `${capturedWidth}px`;
+    element.style.maxWidth = `${capturedWidth}px`;
+
+    const tableEl = element.querySelector('.doc-table');
+    const prevTableStyle = tableEl
+      ? {
+          tableLayout: tableEl.style.tableLayout,
+          width: tableEl.style.width,
+        }
+      : null;
+    if (tableEl) {
+      tableEl.style.tableLayout = 'fixed';
+      tableEl.style.width = '100%';
+    }
+
     // 250px وقت التصوير فقط
     if (headerDates) {
       headerDates.style.width = '250px';
@@ -311,22 +334,34 @@ const Gdwal = () => {
       el.style.display = 'none';
     });
 
-    const inputs = element.querySelectorAll('input');
-    inputs.forEach(input => {
-      const div = document.createElement('div');
+    const inputs = Array.from(element.querySelectorAll('input')).map(input => {
+      const rect = input.getBoundingClientRect();
       const computed = window.getComputedStyle(input);
+      return { input, rect, computed };
+    });
+
+    inputs.forEach(({ input, rect, computed }) => {
+      const div = document.createElement('div');
       const isTableInput = Boolean(input.closest('.doc-table tbody'));
       const isDayNumberInput = isTableInput && input.style.fontSize === '18px';
       const isHeaderDateInput = Boolean(input.closest('[data-export-header-dates="true"]'));
+      const exactHeight = Math.max(rect.height || 0, 36);
+      const exactWidth = isHeaderDateInput ? 60 : Math.max(rect.width || 0, 24);
+
       div.textContent = input.value || '';
+      div.style.display = 'flex';
+      div.style.alignItems = 'center';
+      div.style.justifyContent = 'center';
       div.style.width = isHeaderDateInput ? '60px' : '100%';
-      div.style.minWidth = isHeaderDateInput ? '60px' : '0';
-      div.style.maxWidth = isHeaderDateInput ? '60px' : 'none';
-      div.style.minHeight = '36px';
+      div.style.minWidth = `${exactWidth}px`;
+      div.style.maxWidth = isHeaderDateInput ? '60px' : '100%';
+      div.style.height = `${exactHeight}px`;
+      div.style.minHeight = `${exactHeight}px`;
+      div.style.margin = '0';
       if (isDayNumberInput) {
         div.style.padding = '12px 2px 0 2px';
       } else if (isTableInput) {
-        div.style.padding = '8px 2px 2px 2px';
+        div.style.padding = computed.padding || '5px 2px';
       } else {
         div.style.padding = '0 2px 10px 2px';
       }
@@ -334,11 +369,12 @@ const Gdwal = () => {
       div.style.fontWeight = 'bold';
       div.style.fontFamily = computed.fontFamily;
       div.style.textAlign = 'center';
-      div.style.lineHeight = '1.8';
+      div.style.lineHeight = computed.lineHeight || '1.8';
       div.style.color = '#000';
       div.style.borderBottom = computed.borderBottom;
       div.style.boxSizing = 'border-box';
       div.style.whiteSpace = 'nowrap';
+      div.style.overflow = 'visible';
 
       input.parentNode.insertBefore(div, input);
       input.style.display = 'none';
@@ -364,6 +400,13 @@ const Gdwal = () => {
       hideElements.forEach(el => {
         el.style.display = el.dataset.prevDisplay || '';
       });
+      if (tableEl && prevTableStyle) {
+        tableEl.style.tableLayout = prevTableStyle.tableLayout;
+        tableEl.style.width = prevTableStyle.width;
+      }
+      element.style.width = prevElementStyle.width;
+      element.style.minWidth = prevElementStyle.minWidth;
+      element.style.maxWidth = prevElementStyle.maxWidth;
       if (headerDates && prevHeaderStyle) {
         headerDates.style.width = prevHeaderStyle.width;
         headerDates.style.minWidth = prevHeaderStyle.minWidth;
@@ -590,7 +633,6 @@ const Gdwal = () => {
         <div className="gdwal-wrapper">
           <div ref={table2Ref} className="gdwal-page" style={styles.documentPage} dir="rtl">
             {renderHeader()}
-            <h4 style={styles.sectionTitle}>الجدول الثاني (من السبت إلى الخميس)</h4>
             <table className="doc-table" style={styles.table}>
               <thead>
                 <tr>
@@ -777,10 +819,10 @@ const styles = {
     width: '200px', minWidth: '200px', maxWidth: '200px',
   },
   subjectCol: {
-    width: '160px', minWidth: '160px', maxWidth: '160px',
+    width: '150px', minWidth: '150px', maxWidth: '150px',
   },
   notesCol: {
-    width: '100px', minWidth: '100px', maxWidth: '100px',
+    width: '80px', minWidth: '80px', maxWidth: '80px',
   },
   dayCol: {
     verticalAlign: 'middle',
