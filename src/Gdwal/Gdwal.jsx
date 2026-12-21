@@ -26,31 +26,41 @@ const Gdwal = () => {
   // 1. بيانات الجدول الأول (الأحد - الخميس)
   const [tableData1, setTableData1] = useState(() => {
     const saved = localStorage.getItem('gdwal_tableData1');
-    return saved ? JSON.parse(saved) : defaultTeachers.map(item => ({ ...item, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }));
+    return saved
+      ? JSON.parse(saved)
+      : defaultTeachers.map(teacher => ({ ...teacher, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }));
   });
 
   // 2. بيانات الجدول الثاني (السبت - الخميس)
   const [tableData2, setTableData2] = useState(() => {
     const saved = localStorage.getItem('gdwal_tableData2');
-    return saved ? JSON.parse(saved) : defaultTeachers.map(item => ({ ...item, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }));
+    return saved
+      ? JSON.parse(saved)
+      : defaultTeachers.map(teacher => ({ ...teacher, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }));
   });
 
   // 3. تواريخ أسفل أيام الأسبوع للجدول الأول
   const [dates1, setDates1] = useState(() => {
     const saved = localStorage.getItem('gdwal_dates1');
-    return saved ? JSON.parse(saved) : { sun1: '', sun2: '', mon1: '', mon2: '', tue1: '', tue2: '', wed1: '', wed2: '', thu1: '', thu2: '' };
+    return saved
+      ? JSON.parse(saved)
+      : { sun1: '', sun2: '', mon1: '', mon2: '', tue1: '', tue2: '', wed1: '', wed2: '', thu1: '', thu2: '' };
   });
 
   // 4. تواريخ أسفل أيام الأسبوع للجدول الثاني
   const [dates2, setDates2] = useState(() => {
     const saved = localStorage.getItem('gdwal_dates2');
-    return saved ? JSON.parse(saved) : { sat1: '', sat2: '', sun1: '', sun2: '', mon1: '', mon2: '', tue1: '', tue2: '', wed1: '', wed2: '', thu1: '', thu2: '' };
+    return saved
+      ? JSON.parse(saved)
+      : { sat1: '', sat2: '', sun1: '', sun2: '', mon1: '', mon2: '', tue1: '', tue2: '', wed1: '', wed2: '', thu1: '', thu2: '' };
   });
 
   // 5. بيانات الهيدر المزدوج للتاريخ (السنة العربية ٢٠٢٦)
   const [headerInfo, setHeaderInfo] = useState(() => {
     const saved = localStorage.getItem('gdwal_headerInfo');
-    return saved ? JSON.parse(saved) : { fromDay: '', fromMonth: '', fromYear: '٢٠٢٦', toDay: '', toMonth: '', toYear: '٢٠٢٦' };
+    return saved
+      ? JSON.parse(saved)
+      : { fromDay: '', fromMonth: '', fromYear: '٢٠٢٦', toDay: '', toMonth: '', toYear: '٢٠٢٦' };
   });
 
   // حفظ التغيرات في LocalStorage
@@ -80,26 +90,27 @@ const Gdwal = () => {
     styleTag.innerHTML = `
       .doc-table {
         table-layout: fixed !important;
+        width: 100% !important;
       }
       .doc-table th, .doc-table td {
         border: 1px solid #000 !important;
-        padding: 11px 2px !important;
+        padding: 4px 2px 14px 2px !important;
         text-align: center;
         vertical-align: middle;
         box-sizing: border-box;
-        overflow: hidden;
+        overflow: visible !important;
       }
       .doc-table th {
         background-color: #f8f9fa;
         font-size: 17px;
         font-weight: bold;
         line-height: 1.5;
+        padding-bottom: 10px !important;
       }
       .doc-table input {
-        line-height: 1.5 !important;
-        height: 100% !important;
-        min-height: 26px !important;
-        padding: 5px 2px !important;
+        line-height: 1.8 !important;
+        height: auto !important;
+        min-height: 36px !important;
         margin: 0 !important;
         box-sizing: border-box !important;
         border: none !important;
@@ -108,9 +119,41 @@ const Gdwal = () => {
         vertical-align: middle !important;
         font-weight: bold !important;
         width: 100% !important;
+        overflow: visible !important;
       }
       .doc-table input:focus {
         background-color: #e8f0fe !important;
+      }
+
+      /* الكمبيوتر: الجدول يبان كامل */
+      .gdwal-wrapper {
+        width: 100%;
+        overflow-x: visible;
+        display: flex;
+        justify-content: center;
+      }
+      .gdwal-page {
+        width: 100%;
+        max-width: 1450px;
+        min-width: 1050px;
+      }
+
+      /* الموبايل: سكرول أفقي سلس داخل كارت الجدول */
+      @media (max-width: 1080px) {
+        .gdwal-wrapper {
+          width: 100vw !important;
+          max-width: 100% !important;
+          overflow-x: auto !important;
+          -webkit-overflow-scrolling: touch;
+          justify-content: flex-start !important;
+          padding: 0 8px 15px 8px;
+          box-sizing: border-box;
+        }
+        .gdwal-page {
+          width: 1150px !important;
+          min-width: 1150px !important;
+          margin: 0 !important;
+        }
       }
     `;
     document.head.appendChild(styleTag);
@@ -136,19 +179,93 @@ const Gdwal = () => {
     });
   };
 
-  const clearNamesAndSubjects1 = () => setTableData1(tableData1.map(row => ({ ...row, name: '', subject: '' })));
-  const clearNamesAndSubjects2 = () => setTableData2(tableData2.map(row => ({ ...row, name: '', subject: '' })));
+  // مسح الأسماء فقط مع الإبقاء على المواد
+  const clearNamesOnly1 = () => setTableData1(tableData1.map(row => ({ ...row, name: '' })));
+  const clearNamesOnly2 = () => setTableData2(tableData2.map(row => ({ ...row, name: '' })));
 
   const restoreDefault1 = () => {
-    setTableData1(defaultTeachers.map(item => ({ ...item, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
+    setTableData1(defaultTeachers.map(teacher => ({ ...teacher, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
   };
 
   const restoreDefault2 = () => {
-    setTableData2(defaultTeachers.map(item => ({ ...item, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
+    setTableData2(defaultTeachers.map(teacher => ({ ...teacher, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
   };
 
-  const clearFields1 = () => setTableData1(tableData1.map(row => ({ ...row, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
-  const clearFields2 = () => setTableData2(tableData2.map(row => ({ ...row, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
+  // تفريغ الخانات مع حفظ نسخة احتياطية للاستعادة
+  const clearFields1 = () => {
+    const backup = tableData1.map(row => ({
+      id: row.id,
+      sun: row.sun,
+      mon: row.mon,
+      tue: row.tue,
+      wed: row.wed,
+      thu: row.thu,
+      notes: row.notes || '',
+    }));
+    localStorage.setItem('gdwal_fieldsBackup1', JSON.stringify(backup));
+    setTableData1(tableData1.map(row => ({ ...row, sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
+  };
+
+  const clearFields2 = () => {
+    const backup = tableData2.map(row => ({
+      id: row.id,
+      sat: row.sat,
+      sun: row.sun,
+      mon: row.mon,
+      tue: row.tue,
+      wed: row.wed,
+      thu: row.thu,
+      notes: row.notes || '',
+    }));
+    localStorage.setItem('gdwal_fieldsBackup2', JSON.stringify(backup));
+    setTableData2(tableData2.map(row => ({ ...row, sat: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' })));
+  };
+
+  // استعادة الخانات من النسخة الاحتياطية
+  const restoreFields1 = () => {
+    const savedBackup = localStorage.getItem('gdwal_fieldsBackup1');
+    if (!savedBackup) return;
+    const backup = JSON.parse(savedBackup);
+    setTableData1(prev =>
+      prev.map((row, idx) => {
+        const match = backup.find(b => b.id === row.id) || backup[idx];
+        return match
+          ? {
+              ...row,
+              sun: match.sun ?? '',
+              mon: match.mon ?? '',
+              tue: match.tue ?? '',
+              wed: match.wed ?? '',
+              thu: match.thu ?? '',
+              notes: match.notes ?? '',
+            }
+          : row;
+      })
+    );
+  };
+
+  const restoreFields2 = () => {
+    const savedBackup = localStorage.getItem('gdwal_fieldsBackup2');
+    if (!savedBackup) return;
+    const backup = JSON.parse(savedBackup);
+    setTableData2(prev =>
+      prev.map((row, idx) => {
+        const match = backup.find(b => b.id === row.id) || backup[idx];
+        return match
+          ? {
+              ...row,
+              sat: match.sat ?? '',
+              sun: match.sun ?? '',
+              mon: match.mon ?? '',
+              tue: match.tue ?? '',
+              wed: match.wed ?? '',
+              thu: match.thu ?? '',
+              notes: match.notes ?? '',
+            }
+          : row;
+      })
+    );
+  };
 
   const addRow1 = () => {
     setTableData1([...tableData1, { id: tableData1.length + 1, name: '', subject: '', sun: '', mon: '', tue: '', wed: '', thu: '', notes: '' }]);
@@ -170,19 +287,95 @@ const Gdwal = () => {
     }
   };
 
-  const exportAsImage = async (elementRef, filename) => {
-    if (!elementRef.current) return;
-    const hideElements = elementRef.current.querySelectorAll('.no-print');
-    hideElements.forEach(el => (el.style.display = 'none'));
+  const renderElementToCanvas = async (element) => {
+    const hideElements = element.querySelectorAll('.no-print');
+    const replacements = [];
+    const headerDates = element.querySelector('[data-export-header-dates="true"]');
+    const prevHeaderStyle = headerDates
+      ? {
+          width: headerDates.style.width,
+          minWidth: headerDates.style.minWidth,
+          maxWidth: headerDates.style.maxWidth,
+        }
+      : null;
+
+    // 250px وقت التصوير فقط
+    if (headerDates) {
+      headerDates.style.width = '250px';
+      headerDates.style.minWidth = '250px';
+      headerDates.style.maxWidth = '250px';
+    }
+
+    hideElements.forEach(el => {
+      el.dataset.prevDisplay = el.style.display;
+      el.style.display = 'none';
+    });
+
+    const inputs = element.querySelectorAll('input');
+    inputs.forEach(input => {
+      const div = document.createElement('div');
+      const computed = window.getComputedStyle(input);
+      const isTableInput = Boolean(input.closest('.doc-table tbody'));
+      const isDayNumberInput = isTableInput && input.style.fontSize === '18px';
+      const isHeaderDateInput = Boolean(input.closest('[data-export-header-dates="true"]'));
+      div.textContent = input.value || '';
+      div.style.width = isHeaderDateInput ? '60px' : '100%';
+      div.style.minWidth = isHeaderDateInput ? '60px' : '0';
+      div.style.maxWidth = isHeaderDateInput ? '60px' : 'none';
+      div.style.minHeight = '36px';
+      if (isDayNumberInput) {
+        div.style.padding = '12px 2px 0 2px';
+      } else if (isTableInput) {
+        div.style.padding = '8px 2px 2px 2px';
+      } else {
+        div.style.padding = '0 2px 10px 2px';
+      }
+      div.style.fontSize = computed.fontSize;
+      div.style.fontWeight = 'bold';
+      div.style.fontFamily = computed.fontFamily;
+      div.style.textAlign = 'center';
+      div.style.lineHeight = '1.8';
+      div.style.color = '#000';
+      div.style.borderBottom = computed.borderBottom;
+      div.style.boxSizing = 'border-box';
+      div.style.whiteSpace = 'nowrap';
+
+      input.parentNode.insertBefore(div, input);
+      input.style.display = 'none';
+      replacements.push({ input, div });
+    });
 
     try {
-      const canvas = await html2canvas(elementRef.current, {
+      return await html2canvas(element, {
         scale: 2,
         useCORS: true,
         backgroundColor: '#ffffff',
+        scrollX: 0,
         scrollY: -window.scrollY,
-        windowWidth: document.documentElement.offsetWidth
+        width: element.scrollWidth,
+        height: element.scrollHeight,
+        windowWidth: Math.max(document.documentElement.scrollWidth, element.scrollWidth),
       });
+    } finally {
+      replacements.forEach(({ input, div }) => {
+        input.style.display = '';
+        div.remove();
+      });
+      hideElements.forEach(el => {
+        el.style.display = el.dataset.prevDisplay || '';
+      });
+      if (headerDates && prevHeaderStyle) {
+        headerDates.style.width = prevHeaderStyle.width;
+        headerDates.style.minWidth = prevHeaderStyle.minWidth;
+        headerDates.style.maxWidth = prevHeaderStyle.maxWidth;
+      }
+    }
+  };
+
+  const exportAsImage = async (elementRef, filename) => {
+    if (!elementRef.current) return;
+    try {
+      const canvas = await renderElementToCanvas(elementRef.current);
       const image = canvas.toDataURL('image/png');
       const link = document.createElement('a');
       link.href = image;
@@ -190,37 +383,34 @@ const Gdwal = () => {
       link.click();
     } catch (error) {
       console.error('خطأ أثناء تصدير الصورة:', error);
-    } finally {
-      hideElements.forEach(el => (el.style.display = 'block'));
     }
   };
 
   const exportAsPDF = async (elementRef, filename) => {
     if (!elementRef.current) return;
-    const hideElements = elementRef.current.querySelectorAll('.no-print');
-    hideElements.forEach(el => (el.style.display = 'none'));
-
     try {
-      const canvas = await html2canvas(elementRef.current, {
-        scale: 2,
-        useCORS: true,
-        backgroundColor: '#ffffff',
-        scrollY: -window.scrollY
-      });
+      const canvas = await renderElementToCanvas(elementRef.current);
       const imgData = canvas.toDataURL('image/png');
-      const pdf = new jsPDF('landscape', 'mm', 'a4');
-      const pdfWidth = pdf.internal.pageSize.getWidth();
-      const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
-      pdf.addImage(imgData, 'PNG', 0, 0, pdfWidth, pdfHeight);
+      const imgWidthPx = canvas.width;
+      const imgHeightPx = canvas.height;
+      const orientation = imgWidthPx >= imgHeightPx ? 'landscape' : 'portrait';
+
+      // مقاس الصفحة يطابق أبعاد الصورة بالكامل عشان الجدول يطلع كامل بدون قص
+      const pdf = new jsPDF({
+        orientation,
+        unit: 'px',
+        format: [imgWidthPx, imgHeightPx],
+        hotfixes: ['px_scaling'],
+      });
+
+      pdf.addImage(imgData, 'PNG', 0, 0, imgWidthPx, imgHeightPx);
       pdf.save(`${filename}.pdf`);
     } catch (error) {
       console.error('خطأ أثناء تصدير PDF:', error);
-    } finally {
-      hideElements.forEach(el => (el.style.display = 'block'));
     }
   };
 
-  const RenderHeader = () => (
+  const renderHeader = () => (
     <div style={styles.headerRow}>
       <div style={styles.headerRight}>
         <p>مديرية التربية والتعليم</p>
@@ -228,61 +418,60 @@ const Gdwal = () => {
         <p>مكتب توجيه المواد التجارية</p>
       </div>
       <div style={styles.headerCenter}>
-        <h2 style={{ margin: '0 0 5px 0', fontSize: '22px', fontWeight: 'bold' }}>الموجهون العموم والأوائل</h2>
-        <h3 style={{ margin: 0, fontSize: '20px', fontWeight: 'bold' }}>والموجهون</h3>
+        <h2 style={{ margin: '30px 0 0 0', fontSize: '22px', fontWeight: 'bold' }}>الموجهون العموم والأوائل</h2>
       </div>
-      <div style={styles.headerLeft}>
-        <div style={styles.dateLine}>
-          <span>من</span>
+      <div style={styles.headerLeft} data-export-header-dates="true">
+        <div style={styles.dateLine} dir="ltr">
           <input
             type="text"
             autoComplete="off"
-            value={headerInfo.fromDay}
-            onChange={(e) => setHeaderInfo({ ...headerInfo, fromDay: e.target.value })}
-            style={styles.blankDateInput}
+            value={headerInfo.fromYear}
+            onChange={(e) => setHeaderInfo(prev => ({ ...prev, fromYear: e.target.value }))}
+            style={styles.yearInput}
           />
           <span>/</span>
           <input
             type="text"
             autoComplete="off"
             value={headerInfo.fromMonth}
-            onChange={(e) => setHeaderInfo({ ...headerInfo, fromMonth: e.target.value })}
+            onChange={(e) => setHeaderInfo(prev => ({ ...prev, fromMonth: e.target.value }))}
             style={styles.blankDateInput}
           />
           <span>/</span>
           <input
             type="text"
             autoComplete="off"
-            value={headerInfo.fromYear}
-            onChange={(e) => setHeaderInfo({ ...headerInfo, fromYear: e.target.value })}
-            style={styles.yearInput}
+            value={headerInfo.fromDay}
+            onChange={(e) => setHeaderInfo(prev => ({ ...prev, fromDay: e.target.value }))}
+            style={styles.blankDateInput}
           />
+          <span>من</span>
         </div>
-        <div style={{ ...styles.dateLine, marginTop: '6px' }}>
-          <span>إلى</span>
+        <div style={{ ...styles.dateLine, marginTop: '6px' }} dir="ltr">
           <input
             type="text"
             autoComplete="off"
-            value={headerInfo.toDay}
-            onChange={(e) => setHeaderInfo({ ...headerInfo, toDay: e.target.value })}
-            style={styles.blankDateInput}
+            value={headerInfo.toYear}
+            onChange={(e) => setHeaderInfo(prev => ({ ...prev, toYear: e.target.value }))}
+            style={styles.yearInput}
           />
           <span>/</span>
           <input
             type="text"
             autoComplete="off"
             value={headerInfo.toMonth}
-            onChange={(e) => setHeaderInfo({ ...headerInfo, toMonth: e.target.value })}
+            onChange={(e) => setHeaderInfo(prev => ({ ...prev, toMonth: e.target.value }))}
             style={styles.blankDateInput}
           />
           <span>/</span>
           <input
             type="text"
             autoComplete="off"
-            value={headerInfo.toYear}
-            onChange={(e) => setHeaderInfo({ ...headerInfo, toYear: e.target.value })}
-            style={styles.yearInput}
+            value={headerInfo.toDay}
+            onChange={(e) => setHeaderInfo(prev => ({ ...prev, toDay: e.target.value }))}
+            style={styles.blankDateInput}
           />
+          <span>إلى</span>
         </div>
       </div>
     </div>
@@ -330,14 +519,15 @@ const Gdwal = () => {
         <div style={styles.actionsBar}>
           <button style={styles.pngBtn} onClick={() => exportAsImage(table1Ref, 'جدول_الأحد')}>🖼️ حفظ صورة</button>
           <button style={styles.pdfBtn} onClick={() => exportAsPDF(table1Ref, 'جدول_الأحد')}>📄 حفظ PDF</button>
-          <button style={styles.clearNameBtn} onClick={clearNamesAndSubjects1}>❌ مسح الأسماء والمواد</button>
+          <button style={styles.clearNameBtn} onClick={clearNamesOnly1}>❌ مسح الأسماء</button>
           <button style={styles.restoreBtn} onClick={restoreDefault1}>🔄 استعادة الأسماء الأصلية</button>
           <button style={styles.clearFieldsBtn} onClick={clearFields1}>🧹 تفريغ الخانات</button>
+          <button style={styles.restoreFieldsBtn} onClick={restoreFields1}>↩️ استعادة الخانات</button>
         </div>
 
-        <div style={styles.tableWrapper}>
-          <div ref={table1Ref} style={styles.documentPage} dir="rtl">
-            <RenderHeader />
+        <div className="gdwal-wrapper">
+          <div ref={table1Ref} className="gdwal-page" style={styles.documentPage} dir="rtl">
+            {renderHeader()}
             <table className="doc-table" style={styles.table}>
               <thead>
                 <tr>
@@ -387,14 +577,15 @@ const Gdwal = () => {
         <div style={styles.actionsBar}>
           <button style={styles.pngBtn} onClick={() => exportAsImage(table2Ref, 'جدول_السبت')}>🖼️ حفظ صورة</button>
           <button style={styles.pdfBtn} onClick={() => exportAsPDF(table2Ref, 'جدول_السبت')}>📄 حفظ PDF</button>
-          <button style={styles.clearNameBtn} onClick={clearNamesAndSubjects2}>❌ مسح الأسماء والمواد</button>
+          <button style={styles.clearNameBtn} onClick={clearNamesOnly2}>❌ مسح الأسماء</button>
           <button style={styles.restoreBtn} onClick={restoreDefault2}>🔄 استعادة الأسماء الأصلية</button>
           <button style={styles.clearFieldsBtn} onClick={clearFields2}>🧹 تفريغ الخانات</button>
+          <button style={styles.restoreFieldsBtn} onClick={restoreFields2}>↩️ استعادة الخانات</button>
         </div>
 
-        <div style={styles.tableWrapper}>
-          <div ref={table2Ref} style={styles.documentPage} dir="rtl">
-            <RenderHeader />
+        <div className="gdwal-wrapper">
+          <div ref={table2Ref} className="gdwal-page" style={styles.documentPage} dir="rtl">
+            {renderHeader()}
             <h4 style={styles.sectionTitle}>الجدول الثاني (من السبت إلى الخميس)</h4>
             <table className="doc-table" style={styles.table}>
               <thead>
@@ -454,9 +645,9 @@ const styles = {
     padding: '30px 10px',
     backgroundColor: '#eceff1',
     minHeight: '100vh',
-    position:'absolute',
-    top:"90px",
-    right:'0',
+    width: '100%',
+    boxSizing: 'border-box',
+    marginTop: '90px',
     fontFamily: 'Segoe UI, Tahoma, Geneva, Verdana, sans-serif',
   },
   tableCard: {
@@ -465,13 +656,6 @@ const styles = {
     alignItems: 'center',
     marginBottom: '50px',
     width: '100%',
-  },
-  tableWrapper: {
-    width: '1050px',
-    maxWidth: '1250px',
-    overflowX: 'auto',
-    paddingBottom: '10px',
-    margin: '0 auto',
   },
   actionsBar: {
     display: 'flex',
@@ -495,6 +679,9 @@ const styles = {
   clearFieldsBtn: {
     padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#455a64', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
   },
+  restoreFieldsBtn: {
+    padding: '8px 16px', fontSize: '17px', fontWeight: 'bold', backgroundColor: '#0277bd', color: '#fff', border: 'none', borderRadius: '5px', cursor: 'pointer',
+  },
   addRowBtnInside: {
     padding: '6px 16px',
     fontSize: '17px',
@@ -516,10 +703,6 @@ const styles = {
     cursor: 'pointer',
   },
   documentPage: {
-    width: '1500px',
-    minWidth: '1050px',
-    position: 'relative',
-    right: '0',
     backgroundColor: '#ffffff',
     padding: '25px 35px',
     border: '1px solid #b0bec5',
@@ -534,11 +717,11 @@ const styles = {
   },
   headerRight: { textAlign: 'right', lineHeight: '1.5' },
   headerCenter: { textAlign: 'center' },
-  headerLeft: { textAlign: 'left', display: 'flex', flexDirection: 'column', alignItems: 'flex-end' },
+  headerLeft: { textAlign: 'left', display: 'flex', flexDirection: 'column', alignItems: 'flex-end', minWidth: '240px' },
   dateLine: {
     display: 'flex',
     alignItems: 'center',
-    gap: '4px',
+    gap: '6px',
   },
   blankDateInput: {
     border: 'none',
@@ -548,9 +731,9 @@ const styles = {
     fontWeight: 'bold',
     background: 'transparent',
     textAlign: 'center',
-    width: '45px',
+    width: '60px',
     borderBottom: '1px solid #000',
-    padding: '2px 0',
+    padding: '2px 2px',
   },
   yearInput: {
     border: 'none',
@@ -560,9 +743,9 @@ const styles = {
     fontWeight: 'bold',
     background: 'transparent',
     textAlign: 'center',
-    width: '55px',
+    width: '60px',
     borderBottom: 'none',
-    padding: '2px 0',
+    padding: '2px 2px',
   },
   splitDateInput: {
     border: 'none',
