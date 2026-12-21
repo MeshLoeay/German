@@ -418,7 +418,11 @@ const Gdwal = () => {
         <p>مكتب توجيه المواد التجارية</p>
       </div>
       <div style={styles.headerCenter}>
-        <h2 style={{ margin: '30px 0 0 0', fontSize: '22px', fontWeight: 'bold' }}>الموجهون العموم والأوائل</h2>
+        <h2 style={{ margin: '30px 0 0 0', fontSize: '22px', fontWeight: 'bold' }}>
+        الموجهون العموم والأوائل
+        <br/>
+        و الموجهون
+        </h2>
       </div>
       <div style={styles.headerLeft} data-export-header-dates="true">
         <div style={styles.dateLine} dir="ltr">
