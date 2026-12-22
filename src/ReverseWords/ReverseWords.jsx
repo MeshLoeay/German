@@ -16006,6 +16006,7 @@ export const stylesCss = `
   }
   .border-toggle-btn.closed {
     background-color: #16a34a;
+    border-radius: 30px 6px;
   }
   .border-toggle-btn.open {
     background-color: #ef4444;
