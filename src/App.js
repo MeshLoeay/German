@@ -48,6 +48,7 @@ import Dativ from './Dativ/Dativ';
 import GermanVerbsApp from './GermanVerbsApp/GermanVerbsApp';
 import Mdrassa from './Mdrassa/Mdrassa';
 import Malapes from './Malapes/Malapes';
+import Sentences100FromLife from './Sentences100FromLife/Sentences100FromLife';
 
 //
 import Gdwal from './Gdwal/Gdwal';
@@ -1139,6 +1140,23 @@ function App() {
                 </Link> */}
 
                 <Link
+                  to="/Sentences100FromLife"
+                  className="nav-link-item glowing-red-btn"
+                  style={{
+                    backgroundColor: 'rgba(123, 0, 0, 0.86)',
+                    color: '#ffffff',
+                    borderColor: 'rgb(123, 0, 0)',
+                    textAlign: 'center',
+                    padding: '10px',
+                    fontWeight: 'bold',
+                    fontFamily: activeFontFamily,
+                    boxShadow: '0 0 15px rgb(123, 0, 0)  , 0 0 25px rgba(246, 246, 246, 0.6)',
+                    animation: 'glowAnimation 1.5s infinite alternate'
+                  }}
+                >
+                  اهم 100 جمله روتينيه يوميه
+                </Link>
+                <Link
                   to="/SentencesFromLife"
                   className="nav-link-item glowing-red-btn"
                   style={{
@@ -1379,6 +1397,7 @@ function App() {
         <Route path="/GermanVerbsApp" element={<GermanVerbsApp />} />
         <Route path="/Mdrassa" element={<Mdrassa />} />
         <Route path="/Malapes" element={<Malapes />} />
+        <Route path="/Sentences100FromLife" element={<Sentences100FromLife />} />
 
         {/*  */}
         <Route path="/SentencesFromLife" element={<SentencesFromLife />} />

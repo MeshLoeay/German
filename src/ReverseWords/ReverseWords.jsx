@@ -15809,6 +15809,3606 @@ export const adjectivesFirst50 = [
       answerGerman: 'Nein, sie ist zuversichtlich.',
       answerArabic: 'لا، إنها متفائلة.'
     }
+  },
+{
+    id: 501,
+    level: 'C1',
+    german1: 'plausibel',
+    arabic1: 'مقنع / معقول منطقياً',
+    german2: 'abwegig',
+    arabic2: 'بعيد عن المنطق / مستبعد',
+    sentences1: [
+      { german: 'Die Begründung wirkt durchaus plausibel.', arabic: 'يبدو التبرير مقنعاً تماماً.' },
+      { german: 'Plausible Hypothesen lassen sich gezielt prüfen.', arabic: 'يمكن اختبار الفرضيات المعقولة بشكل موجه.' },
+      { german: 'Ohne plausible Daten fehlt dem Modell der Rückhalt.', arabic: 'دون بيانات معقولة يفتقر النموذج إلى السند.' }
+    ],
+    question1: {
+      questionGerman: 'Hält der Ausschuss den Einwand für plausibel?',
+      questionArabic: 'هل تعتبر اللجنة الاعتراض مقنعاً؟',
+      answerGerman: 'Nein, die Gegenthese gilt als abwegig.',
+      answerArabic: 'لا، يُعد الطرح المضاد بعيداً عن المنطق.'
+    },
+    sentences2: [
+      { german: 'Dieser Verdacht ist keineswegs abwegig.', arabic: 'هذا الشك ليس بعيداً عن الصواب بأي حال.' },
+      { german: 'Abwegige Deutungen verstellen den Blick auf die Fakten.', arabic: 'تحجب التأويلات المستبعدة النظر عن الحقائق.' },
+      { german: 'Man sollte selbst abwegige Szenarien kurz durchdenken.', arabic: 'ينبغي التفكير سريعاً حتى في السيناريوهات المستبعدة.' }
+    ],
+    question2: {
+      questionGerman: 'Verwerfen Sie den Vorschlag als abwegig?',
+      questionArabic: 'هل ترفضون المقترح باعتباره غير منطقي؟',
+      answerGerman: 'Nicht vollständig, ein Teil bleibt plausibel.',
+      answerArabic: 'ليس بالكامل، يظل جزء منه معقولاً.'
+    }
+  },
+  {
+    id: 502,
+    level: 'C1',
+    german1: 'kohärent',
+    arabic1: 'متماسك / مترابط',
+    german2: 'inkohärent',
+    arabic2: 'مفكك / غير مترابط',
+    sentences1: [
+      { german: 'Der Bericht folgt einer kohärenten Argumentation.', arabic: 'يتبع التقرير حجاجاً متماسكاً.' },
+      { german: 'Kohärente Konzepte erleichtern die Umsetzung.', arabic: 'تسهل المفاهيم المترابطة التنفيذ.' },
+      { german: 'Eine kohärente Strategie verbindet Ziele und Mittel.', arabic: 'تربط الاستراتيجية المتماسكة الأهداف بالوسائل.' }
+    ],
+    question1: {
+      questionGerman: 'Wirkt der Entwurf insgesamt kohärent?',
+      questionArabic: 'هل تبدو المسودة متماسكة ككل؟',
+      answerGerman: 'Nein, einzelne Passagen sind inkohärent.',
+      answerArabic: 'لا، بعض المقاطع مفككة.'
+    },
+    sentences2: [
+      { german: 'Inkohärente Aussagen untergraben die Glaubwürdigkeit.', arabic: 'تقوّض التصريحات المفككة المصداقية.' },
+      { german: 'Nach der Kürzung klang die Rede inkohärent.', arabic: 'بعد الحذف بدا الخطاب غير مترابط.' },
+      { german: 'Inkohärente Vorgaben führen zu Reibungsverlusten.', arabic: 'تؤدي التوجيهات المتضاربة إلى فاقد في الأداء.' }
+    ],
+    question2: {
+      questionGerman: 'Warum wurde der Text inkohärent?',
+      questionArabic: 'لماذا أصبح النص مفككاً؟',
+      answerGerman: 'Weil mehrere Quellen unverbunden blieben.',
+      answerArabic: 'لأن عدة مصادر بقيت دون ربط.'
+    }
+  },
+  {
+    id: 503,
+    level: 'C1',
+    german1: 'nuanciert',
+    arabic1: 'دقيق الفروق / متدرج',
+    german2: 'pauschal',
+    arabic2: 'تعميمي / إجمالي',
+    sentences1: [
+      { german: 'Die Studie bietet eine nuancierte Bewertung.', arabic: 'تقدم الدراسة تقييماً دقيقاً للتفاصيل.' },
+      { german: 'Nuancierte Analysen vermeiden vorschnelle Urteile.', arabic: 'تتجنب التحليلات الدقيقة الأحكام المتسرعة.' },
+      { german: 'Eine nuancierte Haltung wird der Lage gerechter.', arabic: 'الموقف المتدرج أكثر إنصافاً للوضع.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Debatte hinreichend nuanciert?',
+      questionArabic: 'هل النقاش دقيق بما يكفي؟',
+      answerGerman: 'Zu oft bleibt sie pauschal.',
+      answerArabic: 'غالباً ما يظل تعميمياً.'
+    },
+    sentences2: [
+      { german: 'Pauschale Vorwürfe helfen der Sache nicht.', arabic: 'لا تخدم الاتهامات التعميمية القضية.' },
+      { german: 'Pauschale Annahmen verzerren den Vergleich.', arabic: 'تشوّه الافتراضات الإجمالية المقارنة.' },
+      { german: 'Man sollte pauschale Etiketten kritisch hinterfragen.', arabic: 'ينبغي مساءلة التصنيفات التعميمية نقدياً.' }
+    ],
+    question2: {
+      questionGerman: 'Lässt sich das pauschal beantworten?',
+      questionArabic: 'هل يمكن الإجابة عن ذلك بشكل إجمالي؟',
+      answerGerman: 'Nein, es braucht eine nuancierte Antwort.',
+      answerArabic: 'لا، الأمر يتطلب إجابة دقيقة.'
+    }
+  },
+  {
+    id: 504,
+    level: 'C1',
+    german1: 'nachhaltig',
+    arabic1: 'مستدام / بعيد الأثر',
+    german2: 'kurzfristig',
+    arabic2: 'قصير الأمد / مؤقت',
+    sentences1: [
+      { german: 'Nachhaltige Reformen brauchen institutionelle Stärke.', arabic: 'تحتاج الإصلاحات المستدامة إلى قوة مؤسسية.' },
+      { german: 'Der Schritt zeigt nachhaltige Wirkung.', arabic: 'تُظهر الخطوة أثراً مستداماً.' },
+      { german: 'Nachhaltiges Lernen setzt auf Wiederholung.', arabic: 'يعتمد التعلم المستدام على التكرار.' }
+    ],
+    question1: {
+      questionGerman: 'Erzielt die Maßnahme nachhaltige Effekte?',
+      questionArabic: 'هل يحقق الإجراء آثاراً مستدامة؟',
+      answerGerman: 'Bisher nur kurzfristige.',
+      answerArabic: 'حتى الآن قصيرة الأمد فقط.'
+    },
+    sentences2: [
+      { german: 'Kurzfristige Gewinne verdecken oft Risiken.', arabic: 'غالباً ما تخفي المكاسب قصيرة الأمد المخاطر.' },
+      { german: 'Kurzfristige Maßnahmen lösen das Grundproblem nicht.', arabic: 'لا تحل الإجراءات المؤقتة المشكلة الجذرية.' },
+      { german: 'Ein kurzfristiger Anstieg sagt wenig über den Trend.', arabic: 'لا يقول الارتفاع المؤقت الكثير عن الاتجاه.' }
+    ],
+    question2: {
+      questionGerman: 'Reicht eine kurzfristige Lösung aus?',
+      questionArabic: 'هل يكفي حل قصير الأمد؟',
+      answerGerman: 'Nein, wir brauchen eine nachhaltige.',
+      answerArabic: 'لا، نحتاج إلى حل مستدام.'
+    }
+  },
+  {
+    id: 505,
+    level: 'C1',
+    german1: 'ambivalent',
+    arabic1: 'متضارب المشاعر / مزدوج',
+    german2: 'eindeutig',
+    arabic2: 'قاطع / لا لبس فيه',
+    sentences1: [
+      { german: 'Das Echo auf den Entwurf fiel ambivalent aus.', arabic: 'جاءت أصداء المسودة متباينة ومزدوجة.' },
+      { german: 'Ambivalente Gefühle sind in Umbruchphasen normal.', arabic: 'المشاعر المزدوجة طبيعية في مراحل التحول.' },
+      { german: 'Die Rolle der Technik bleibt ambivalent.', arabic: 'يظل دور التقنية ذا وجهين.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Votum eindeutig ausgefallen?',
+      questionArabic: 'هل جاء التصويت حاسماً؟',
+      answerGerman: 'Nein, das Bild ist ambivalent.',
+      answerArabic: 'لا، الصورة مزدوجة.'
+    },
+    sentences2: [
+      { german: 'Eindeutige Kriterien verhindern Streitigkeiten.', arabic: 'تمنع المعايير القاطعة الخلافات.' },
+      { german: 'Die Rechtslage ist hier eindeutig.', arabic: 'الوضع القانوني هنا لا لبس فيه.' },
+      { german: 'Eindeutige Signale schaffen Verlässlichkeit.', arabic: 'تخلق الإشارات الواضحة موثوقية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Botschaft ambivalent?',
+      questionArabic: 'هل تبقى الرسالة مزدوجة؟',
+      answerGerman: 'Nein, der Schluss ist eindeutig.',
+      answerArabic: 'لا، الخاتمة قاطعة.'
+    }
+  },
+  {
+    id: 506,
+    level: 'C1',
+    german1: 'pragmatisch',
+    arabic1: 'عملي / واقعي',
+    german2: 'dogmatisch',
+    arabic2: 'جامد عقائدياً / متشدد',
+    sentences1: [
+      { german: 'Ein pragmatischer Ansatz beschleunigt die Arbeit.', arabic: 'يسرّع النهج العملي العمل.' },
+      { german: 'Pragmatische Kompromisse sichern den Fortschritt.', arabic: 'تؤمن التسويات الواقعية التقدم.' },
+      { german: 'Die Leitung entschied sich pragmatisch.', arabic: 'اختارت الإدارة حلاً واقعياً.' }
+    ],
+    question1: {
+      questionGerman: 'Verläuft die Debatte pragmatisch?',
+      questionArabic: 'هل يسير النقاش بشكل عملي؟',
+      answerGerman: 'Teilweise zu dogmatisch.',
+      answerArabic: 'أحياناً يتسم بالجمود.'
+    },
+    sentences2: [
+      { german: 'Dogmatische Positionen blockieren den Dialog.', arabic: 'تعرقل المواقف الجامدة الحوار.' },
+      { german: 'Eine dogmatische Lesart lässt wenig Spielraum.', arabic: 'تترك القراءة المتشددة هامشاً ضئيلاً.' },
+      { german: 'Dogmatische Vorgaben passen selten zur Praxis.', arabic: 'نادراً ما تتناسب الإملاءات الجامدة مع الواقع.' }
+    ],
+    question2: {
+      questionGerman: 'Wird der Streit dogmatisch geführt?',
+      questionArabic: 'هل يُدار الخلاف بتشدد؟',
+      answerGerman: 'Nein, man sucht pragmatische Wege.',
+      answerArabic: 'لا، يُبحث عن مسارات عملية.'
+    }
+  },
+  {
+    id: 507,
+    level: 'C1',
+    german1: 'exemplarisch',
+    arabic1: 'نموذجي / مثالي للتمثيل',
+    german2: 'singulär',
+    arabic2: 'منفرد / فريد الحالة',
+    sentences1: [
+      { german: 'Der Fall zeigt exemplarisch das Problem.', arabic: 'تُظهر الحالة المشكلة بشكل نموذجي.' },
+      { german: 'Exemplarische Beispiele vertiefen das Verständnis.', arabic: 'تعمّق الأمثلة النموذجية الفهم.' },
+      { german: 'Die Dokumentation ist exemplarisch aufgebaut.', arabic: 'بُني التوثيق بصورة يُحتذى بها.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Vorfall exemplarisch für die Branche?',
+      questionArabic: 'هل الحادثة نموذجية للقطاع؟',
+      answerGerman: 'Eher singulär.',
+      answerArabic: 'حالة منفردة نسبياً.'
+    },
+    sentences2: [
+      { german: 'Singuläre Ereignisse lassen keinen Trend erkennen.', arabic: 'لا تتيح الأحداث المنفردة رصد اتجاه.' },
+      { german: 'Ein singulärer Befund reicht nicht aus.', arabic: 'لا تكفي نتيجة منفردة.' },
+      { german: 'Singuläre Ausnahmen bestätigen die Regel.', arabic: 'تؤكد الاستثناءات الفريدة القاعدة.' }
+    ],
+    question2: {
+      questionGerman: 'Handelt es sich um ein singuläres Phänomen?',
+      questionArabic: 'هل الأمر ظاهرة منفردة؟',
+      answerGerman: 'Nein, es tritt exemplarisch häufiger auf.',
+      answerArabic: 'لا، يظهر بشكل نموذجي أكثر تكراراً.'
+    }
+  },
+  {
+    id: 508,
+    level: 'C1',
+    german1: 'fundiert',
+    arabic1: 'راسخ / مبني على أسس',
+    german2: 'oberflächlich',
+    arabic2: 'سطحي',
+    sentences1: [
+      { german: 'Eine fundierte Analyse braucht verlässliche Quellen.', arabic: 'يحتاج التحليل الراسخ إلى مصادر موثوقة.' },
+      { german: 'Fundierte Kenntnisse stärken die Urteilskraft.', arabic: 'تقوّي المعارف الراسخة ملكة الحكم.' },
+      { german: 'Die Kritik fällt fachlich fundiert aus.', arabic: 'يأتي النقد مبنياً على أسس مهنية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Gutachten fundiert genug?',
+      questionArabic: 'هل التقرير مبني على أسس كافية؟',
+      answerGerman: 'Nein, in Teilen zu oberflächlich.',
+      answerArabic: 'لا، سطحي في بعض الأجزاء.'
+    },
+    sentences2: [
+      { german: 'Oberflächliche Vergleiche führen in die Irre.', arabic: 'تضلّل المقارنات السطحية.' },
+      { german: 'Eine oberflächliche Prüfung übersieht Details.', arabic: 'يغفل الفحص السطحي عن التفاصيل.' },
+      { german: 'Oberflächliche Lösungen halten selten stand.', arabic: 'نادراً ما تصمد الحلول السطحية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Debatte oberflächlich?',
+      questionArabic: 'هل يبقى النقاش سطحياً؟',
+      answerGerman: 'Nein, die Argumente sind fundiert.',
+      answerArabic: 'لا، الحجج راسخة.'
+    }
+  },
+  {
+    id: 509,
+    level: 'C1',
+    german1: 'elastisch',
+    arabic1: 'مرن / قابل للتكيف',
+    german2: 'starr',
+    arabic2: 'جامد / غير مرن',
+    sentences1: [
+      { german: 'Elastische Strukturen fangen Spitzen ab.', arabic: 'تمتص الهياكل المرنة ذروات الضغط.' },
+      { german: 'Ein elastischer Zeitplan schont Ressourcen.', arabic: 'يحافظ الجدول الزمني المرن على الموارد.' },
+      { german: 'Die Nachfrage reagiert elastisch.', arabic: 'يستجيب الطلب بمرونة.' }
+    ],
+    question1: {
+      questionGerman: 'Sind die Regeln elastisch genug?',
+      questionArabic: 'هل القواعد مرنة بما يكفي؟',
+      answerGerman: 'Nein, sie wirken zu starr.',
+      answerArabic: 'لا، تبدو جامدة جداً.'
+    },
+    sentences2: [
+      { german: 'Starre Vorgaben bremsen Innovationen.', arabic: 'تكبح الضوابط الجامدة الابتكار.' },
+      { german: 'Ein starres System passt sich schwer an.', arabic: 'يصعب على النظام الجامد التكيف.' },
+      { german: 'Starre Grenzen erschweren die Abstimmung.', arabic: 'تصعّب الحدود الجامدة التنسيق.' }
+    ],
+    question2: {
+      questionGerman: 'Ist der Ablauf starr festgelegt?',
+      questionArabic: 'هل المسار محدد بشكل جامد؟',
+      answerGerman: 'Nein, er bleibt elastisch.',
+      answerArabic: 'لا، يظل مرناً.'
+    }
+  },
+  {
+    id: 510,
+    level: 'C1',
+    german1: 'transparent',
+    arabic1: 'شفاف / واضح الإجراءات',
+    german2: 'intransparent',
+    arabic2: 'غامض / غير شفاف',
+    sentences1: [
+      { german: 'Transparente Kriterien fördern das Vertrauen.', arabic: 'تعزز المعايير الشفافة الثقة.' },
+      { german: 'Die Abrechnung ist nachvollziehbar und transparent.', arabic: 'التسوية واضحة وشفافة.' },
+      { german: 'Transparente Prozesse erleichtern die Kontrolle.', arabic: 'تسهل العمليات الشفافة الرقابة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Vergabe transparent geregelt?',
+      questionArabic: 'هل التخصيص منظم بشفافية؟',
+      answerGerman: 'Bisher noch intransparent.',
+      answerArabic: 'ما زال غير شفاف حتى الآن.'
+    },
+    sentences2: [
+      { german: 'Intransparente Entscheidungen wecken Misstrauen.', arabic: 'تثير القرارات غير الشفافة الريبة.' },
+      { german: 'Intransparente Gebühren schrecken Nutzer ab.', arabic: 'تنفر الرسوم غير الواضحة المستخدمين.' },
+      { german: 'Intransparente Abläufe erschweren die Prüfung.', arabic: 'تصعّب الإجراءات الغامضة المراجعة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Verfahren intransparent?',
+      questionArabic: 'هل يظل الإجراء غامضاً؟',
+      answerGerman: 'Nein, es wird transparent offengelegt.',
+      answerArabic: 'لا، يتم الإفصاح عنه بشفافية.'
+    }
+  },
+  {
+    id: 511,
+    level: 'C1',
+    german1: 'verbindlich',
+    arabic1: 'ملزم / قاطع',
+    german2: 'unverbindlich',
+    arabic2: 'غير ملزم / استرشادي',
+    sentences1: [
+      { german: 'Verbindliche Fristen schaffen Planungssicherheit.', arabic: 'تخلق المواعيد الملزمة أماناً تخطيطياً.' },
+      { german: 'Die Zusage gilt ab sofort als verbindlich.', arabic: 'يُعد التعهد ملزماً اعتباراً من الآن.' },
+      { german: 'Verbindliche Standards sichern die Qualität.', arabic: 'تضمن المعايير الملزمة الجودة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Angebot bereits verbindlich?',
+      questionArabic: 'هل العرض ملزم بالفعل؟',
+      answerGerman: 'Nein, es ist noch unverbindlich.',
+      answerArabic: 'لا، ما زال غير ملزم.'
+    },
+    sentences2: [
+      { german: 'Unverbindliche Hinweise ersetzen keine Prüfung.', arabic: 'لا تغني الإشارات الاسترشادية عن الفحص.' },
+      { german: 'Die Auskunft blieb bewusst unverbindlich.', arabic: 'ظلت الإفادة غير ملزمة عمداً.' },
+      { german: 'Unverbindliche Zusagen führen oft zu Enttäuschung.', arabic: 'تؤدي الوعود غير الملزمة غالباً إلى خيبة أمل.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Empfehlung unverbindlich?',
+      questionArabic: 'هل تظل التوصية غير ملزمة؟',
+      answerGerman: 'Nein, sie wird in den Vertrag verbindlich übernommen.',
+      answerArabic: 'لا، تُدرج بشكل ملزم في العقد.'
+    }
+  },
+  {
+    id: 512,
+    level: 'C1',
+    german1: 'stichhaltig',
+    arabic1: 'دامغ / متماسك الحجة',
+    german2: 'fadenscheinig',
+    arabic2: 'واهٍ / واهي الذريعة',
+    sentences1: [
+      { german: 'Nur stichhaltige Argumente überzeugen das Gremium.', arabic: 'الحجج الدامغة وحدها تقنع الهيئة.' },
+      { german: 'Die Kritik stützt sich auf stichhaltige Belege.', arabic: 'يستند النقد إلى أدلة متماسكة.' },
+      { german: 'Ohne stichhaltige Gründe wird der Antrag abgelehnt.', arabic: 'دون أسباب دامغة يُرفض الطلب.' }
+    ],
+    question1: {
+      questionGerman: 'Klingt die Begründung stichhaltig?',
+      questionArabic: 'هل يبدو التبرير دامغاً؟',
+      answerGerman: 'Nein, sie wirkt ziemlich fadenscheinig.',
+      answerArabic: 'لا، يبدو واهياً إلى حدٍ ما.'
+    },
+    sentences2: [
+      { german: 'Fadenscheinige Ausreden halten keiner Nachfrage stand.', arabic: 'لا تصمد الأعذار الواهية أمام أي مساءلة.' },
+      { german: 'Das Argument erwies sich als fadenscheinig.', arabic: 'اتضح أن الحجة واهية.' },
+      { german: 'Fadenscheinige Erklärungen schaden dem Vertrauen.', arabic: 'تضر التفسيرات الواهية بالثقة.' }
+    ],
+    question2: {
+      questionGerman: 'Akzeptieren Sie den Einwand als fadenscheinig?',
+      questionArabic: 'هل تعتبرون الاعتراض واهياً؟',
+      answerGerman: 'Noch nicht, wir prüfen ihn auf Stichhaltigkeit.',
+      answerArabic: 'ليس بعد، نفحص مدى متانته.'
+    }
+  },
+  {
+    id: 513,
+    level: 'C1',
+    german1: 'wegweisend',
+    arabic1: 'رائد / يرسم المسار',
+    german2: 'rückständig',
+    arabic2: 'متخلف / رجعي',
+    sentences1: [
+      { german: 'Die Studie gilt als wegweisend für das Fach.', arabic: 'تُعد الدراسة رائدة في التخصص.' },
+      { german: 'Wegweisende Entscheidungen prägen ganze Jahrzehnte.', arabic: 'تشكل القرارات الرائدة عقوداً كاملة.' },
+      { german: 'Das Institut entwickelt wegweisende Methoden.', arabic: 'يطور المعهد مناهج رائدة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Infrastruktur hier wegweisend?',
+      questionArabic: 'هل البنية التحتية هنا رائدة؟',
+      answerGerman: 'In Teilen noch rückständig.',
+      answerArabic: 'ما زالت متأخرة في بعض الجوانب.'
+    },
+    sentences2: [
+      { german: 'Rückständige Verfahren kosten unnötig Zeit.', arabic: 'تستهلك الإجراءات المتخلفة وقتاً بلا داعي.' },
+      { german: 'Die Ausstattung wirkt in diesem Bereich rückständig.', arabic: 'يبدو التجهيز متأخراً في هذا المجال.' },
+      { german: 'Rückständige Strukturen hemmen den Austausch.', arabic: 'تعوق الهياكل المتخلفة التبادل.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Modell rückständig?',
+      questionArabic: 'هل يبقى النموذج متأخراً؟',
+      answerGerman: 'Nein, eine Reform macht es wegweisend.',
+      answerArabic: 'لا، إصلاحه يجعله رائداً.'
+    }
+  },
+  {
+    id: 514,
+    level: 'C1',
+    german1: 'ergiebig',
+    arabic1: 'مثمر / غني بالمحتوى',
+    german2: 'unergiebig',
+    arabic2: 'عقيم / قليل الجدوى',
+    sentences1: [
+      { german: 'Das Gespräch war fachlich äußerst ergiebig.', arabic: 'كان الحوار مثمراً للغاية من الناحية المهنية.' },
+      { german: 'Ergiebige Quellen sparen lange Recherchen.', arabic: 'توفر المصادر الغنية عناء البحث الطويل.' },
+      { german: 'Die Sitzung lieferte ergiebige Ansätze.', arabic: 'قدمت الجلسة مداخل ثرية.' }
+    ],
+    question1: {
+      questionGerman: 'War die Suche nach Daten ergiebig?',
+      questionArabic: 'هل كان البحث عن البيانات مثمراً؟',
+      answerGerman: 'Nein, der Ordner war völlig unergiebig.',
+      answerArabic: 'لا، كان المجلد عديم الجدوى تماماً.'
+    },
+    sentences2: [
+      { german: 'Unergiebige Debatten führen zu Erschöpfung.', arabic: 'تؤدي النقاشات العقيمة إلى الإرهاق.' },
+      { german: 'Der erste Versuch blieb unergiebig.', arabic: 'ظلت المحاولة الأولى قليلة الجدوى.' },
+      { german: 'Unergiebige Tabellen erschweren die Auswertung.', arabic: 'تصعّب الجداول الفقيرة التحليل.' }
+    ],
+    question2: {
+      questionGerman: 'Brechen wir die Runde als unergiebig ab?',
+      questionArabic: 'هل ننهي الجولة باعتبارها غير مجدية؟',
+      answerGerman: 'Nein, mit neuen Fragen wird sie ergiebig.',
+      answerArabic: 'لا، بأسئلة جديدة تصبح مثمرة.'
+    }
+  },
+  {
+    id: 515,
+    level: 'C1',
+    german1: 'differenziert',
+    arabic1: 'متمايز / دقيق التفصيل',
+    german2: 'undifferenziert',
+    arabic2: 'غير متمايز / خلط عشوائي',
+    sentences1: [
+      { german: 'Eine differenzierte Sicht berücksichtigt Ausnahmen.', arabic: 'تأخذ الرؤية المتمايزة الاستثناءات في الحسبان.' },
+      { german: 'Differenzierte Kennzahlen zeigen echte Trends.', arabic: 'تُظهر المؤشرات الدقيقة الاتجاهات الحقيقية.' },
+      { german: 'Er antwortete überraschend differenziert.', arabic: 'أجاب بدقة وتمييز مفاجئ.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Kritik differenziert formuliert?',
+      questionArabic: 'هل صيغ النقد بدقة وتمييز؟',
+      answerGerman: 'Nein, sie wirkt eher undifferenziert.',
+      answerArabic: 'لا، يبدو غير متمايز نسبياً.'
+    },
+    sentences2: [
+      { german: 'Undifferenzierte Urteile verfehlen den Kern.', arabic: 'تخطئ الأحكام العشوائية الجوهر.' },
+      { german: 'Eine undifferenzierte Sammlung hilft kaum.', arabic: 'لا تفيد المجموعة غير المصنفة كثيراً.' },
+      { german: 'Undifferenzierte Vergleiche erzeugen Missverständnisse.', arabic: 'تولّد المقارنات غير الدقيقة سوء فهم.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Bewertung undifferenziert?',
+      questionArabic: 'هل يظل التقييم غير متمايز؟',
+      answerGerman: 'Nein, sie wird nach Gruppen differenziert.',
+      answerArabic: 'لا، يُصنف حسب الفئات.'
+    }
+  },
+  {
+    id: 516,
+    level: 'C1',
+    german1: 'substantiell',
+    arabic1: 'جوهري / ملموس',
+    german2: 'marginal',
+    arabic2: 'هامشي / ضئيل الأثر',
+    sentences1: [
+      { german: 'Der Beitrag liefert substantielle Erkenntnisse.', arabic: 'تقدم المساهمة استنتاجات جوهرية.' },
+      { german: 'Substantielle Änderungen erfordern Zeit.', arabic: 'تتطلب التعديلات الجوهرية وقتاً.' },
+      { german: 'Es gab einen substantiellen Fortschritt.', arabic: 'كان هناك تقدم ملموس.' }
+    ],
+    question1: {
+      questionGerman: 'Betrifft der Eingriff substantielle Teile?',
+      questionArabic: 'هل يمس التدخل أجزاء جوهرية؟',
+      answerGerman: 'Nein, der Effekt ist eher marginal.',
+      answerArabic: 'لا، الأثر هامشي نسبياً.'
+    },
+    sentences2: [
+      { german: 'Marginale Abweichungen fallen kaum ins Gewicht.', arabic: 'لا تكاد الفروق الهامشية تؤثر.' },
+      { german: 'Die Rolle des Faktors blieb marginal.', arabic: 'ظل دور العامل هامشياً.' },
+      { german: 'Marginale Verbesserungen reichen hier nicht.', arabic: 'لا تكفي التحسينات الهامشية هنا.' }
+    ],
+    question2: {
+      questionGerman: 'Ist die Korrektur nur marginal?',
+      questionArabic: 'هل التصحيح هامشي فقط؟',
+      answerGerman: 'Nein, sie ist substantiell.',
+      answerArabic: 'لا، إنه جوهري.'
+    }
+  },
+  {
+    id: 517,
+    level: 'C1',
+    german1: 'schlüssig',
+    arabic1: 'منطقي متكامل / مقنع',
+    german2: 'widersprüchlich',
+    arabic2: 'متناقض',
+    sentences1: [
+      { german: 'Der Beweisgang ist in sich schlüssig.', arabic: 'مسار البرهان متكامل في ذاته.' },
+      { german: 'Schlüssige Modelle lassen sich gut vermitteln.', arabic: 'يسهل نقل النماذج المتماسكة.' },
+      { german: 'Ihre Darstellung klingt äußerst schlüssig.', arabic: 'يبدو عرضها مقنعاً للغاية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Chronologie schlüssig?',
+      questionArabic: 'هل التسلسل الزمني منطقي؟',
+      answerGerman: 'Nein, zwei Angaben sind widersprüchlich.',
+      answerArabic: 'لا، بيانان متناقضان.'
+    },
+    sentences2: [
+      { german: 'Widersprüchliche Signale verunsichern das Team.', arabic: 'تربك الإشارات المتناقضة الفريق.' },
+      { german: 'Die Aussagen waren teilweise widersprüchlich.', arabic: 'كانت التصريحات متناقضة جزئياً.' },
+      { german: 'Widersprüchliche Regeln blockieren den Ablauf.', arabic: 'تعرقل القواعد المتناقضة سير العمل.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Bericht widersprüchlich?',
+      questionArabic: 'هل يبقى التقرير متناقضاً؟',
+      answerGerman: 'Nein, nach dem Abgleich ist er schlüssig.',
+      answerArabic: 'لا، بعد المطابقة يصبح متماسكاً.'
+    }
+  },
+  {
+    id: 518,
+    level: 'C1',
+    german1: 'konstruktiv',
+    arabic1: 'بنّاء',
+    german2: 'destruktiv',
+    arabic2: 'هدّام / تخريبي',
+    sentences1: [
+      { german: 'Konstruktive Kritik fördert die Entwicklung.', arabic: 'يعزز النقد البنّاء التطور.' },
+      { german: 'Das Gremium arbeitete konstruktiv zusammen.', arabic: 'تعاونت الهيئة بشكل بنّاء.' },
+      { german: 'Konstruktive Vorschläge finden Gehör.', arabic: 'تجد المقترحات البنّاءة آذاناً صاغية.' }
+    ],
+    question1: {
+      questionGerman: 'Wirkt der Ton in der Runde konstruktiv?',
+      questionArabic: 'هل تبدو النبرة في الجلسة بنّاءة؟',
+      answerGerman: 'Teilweise eher destruktiv.',
+      answerArabic: 'أحياناً هدّامة نسبياً.'
+    },
+    sentences2: [
+      { german: 'Destruktive Muster untergraben den Zusammenhalt.', arabic: 'تقوّض الأنماط الهدّامة التماسك.' },
+      { german: 'Die Dynamik kippte ins Destruktive.', arabic: 'انقلب المسار نحو التخريب.' },
+      { german: 'Destruktive Einwände liefern keine Alternative.', arabic: 'لا تقدم الاعتراضات الهدّامة بديلاً.' }
+    ],
+    question2: {
+      questionGerman: 'War die Intervention destruktiv?',
+      questionArabic: 'هل كان التدخل هدّاماً؟',
+      answerGerman: 'Nein, sie war konstruktiv gemeint.',
+      answerArabic: 'لا، كان المقصود به البناء.'
+    }
+  },
+  {
+    id: 519,
+    level: 'C1',
+    german1: 'tragfähig',
+    arabic1: 'قابل للاستمرار / متين الأساس',
+    german2: 'brüchig',
+    arabic2: 'هش / متصدع',
+    sentences1: [
+      { german: 'Ein tragfähiger Konsens braucht Geduld.', arabic: 'يحتاج التوافق المتين إلى صبر.' },
+      { german: 'Die Prognose ruht auf tragfähigen Daten.', arabic: 'يستند التوقع إلى بيانات متينة.' },
+      { german: 'Nur tragfähige Konzepte überdauern Krisen.', arabic: 'المفاهيم القابلة للاستمرار وحدها تصمد أمام الأزمات.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Vereinbarung tragfähig?',
+      questionArabic: 'هل الاتفاق قابل للصمود؟',
+      answerGerman: 'Nein, das Vertrauen ist brüchig.',
+      answerArabic: 'لا، الثقة هشة.'
+    },
+    sentences2: [
+      { german: 'Brüchige Allianzen zerfallen unter Druck.', arabic: 'تتفكك التحالفات الهشة تحت الضغط.' },
+      { german: 'Die Begründung wurde zunehmend brüchig.', arabic: 'أصبح التبرير هشاً بشكل متزايد.' },
+      { german: 'Brüchige Grundlagen gefährden das Ziel.', arabic: 'تهدد الأسس المتصدعة الهدف.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Basis brüchig?',
+      questionArabic: 'هل تبقى القاعدة هشة؟',
+      answerGerman: 'Nein, sie wird tragfähig ausgebaut.',
+      answerArabic: 'لا، تُبنى لتكون متينة.'
+    }
+  },
+  {
+    id: 520,
+    level: 'C1',
+    german1: 'umfassend',
+    arabic1: 'شامل / مستفيض',
+    german2: 'lückenhaft',
+    arabic2: 'ناقص / متقطع الثغرات',
+    sentences1: [
+      { german: 'Die Studie bietet einen umfassenden Überblick.', arabic: 'تقدم الدراسة نظرة شاملة.' },
+      { german: 'Umfassende Reformen greifen ineinander.', arabic: 'تتكامل الإصلاحات الشاملة فيما بينها.' },
+      { german: 'Eine umfassende Prüfung schützt vor Fehlern.', arabic: 'يقي الفحص الشامل من الأخطاء.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Dokumentation umfassend?',
+      questionArabic: 'هل التوثيق شامل؟',
+      answerGerman: 'Nein, die Archive sind lückenhaft.',
+      answerArabic: 'لا، الأرشيف مليء بالثغرات.'
+    },
+    sentences2: [
+      { german: 'Lückenhafte Protokolle erschweren die Nachvollziehbarkeit.', arabic: 'تصعّب المحاضر الناقصة التتبع.' },
+      { german: 'Die Überlieferung ist hier lückenhaft.', arabic: 'الرواية هنا متقطعة.' },
+      { german: 'Lückenhafte Angaben verzögern die Freigabe.', arabic: 'تؤخر البيانات الناقصة الاعتماد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Übersicht lückenhaft?',
+      questionArabic: 'هل تظل النظرة ناقصة؟',
+      answerGerman: 'Nein, sie wird umfassend ergänzt.',
+      answerArabic: 'لا، تُستكمل بشكل شامل.'
+    }
+  },
+  {
+    id: 521,
+    level: 'C1',
+    german1: 'präzise',
+    arabic1: 'دقيق / محدد بدقة',
+    german2: 'diffus',
+    arabic2: 'ضبابي / غير محدد المعالم',
+    sentences1: [
+      { german: 'Präzise Formulierungen vermeiden Missverständnisse.', arabic: 'تتجنب الصياغات الدقيقة سوء الفهم.' },
+      { german: 'Das Gerät misst äußerst präzise.', arabic: 'يقيس الجهاز بدقة متناهية.' },
+      { german: 'Präzise Ziele lenken die Anstrengung.', arabic: 'توجّه الأهداف المحددة الجهد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Auftrag präzise formuliert?',
+      questionArabic: 'هل التكليف محدد بدقة؟',
+      answerGerman: 'Nein, die Erwartungen sind diffus.',
+      answerArabic: 'لا، التوقعات ضبابية.'
+    },
+    sentences2: [
+      { german: 'Diffuse Ängste lassen sich schwer benennen.', arabic: 'يصعب تسمية المخاوف الضبابية.' },
+      { german: 'Das Bild blieb im Randbereich diffus.', arabic: 'ظلت الصورة غير واضحة عند الأطراف.' },
+      { german: 'Diffuse Forderungen schwächen die Verhandlung.', arabic: 'تضعف المطالب غير المحددة التفاوض.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Profil diffus?',
+      questionArabic: 'هل يبقى التوصيف غامضاً؟',
+      answerGerman: 'Nein, es wird präzise geschärft.',
+      answerArabic: 'لا، يُحدد بدقة أكبر.'
+    }
+  },
+  {
+    id: 522,
+    level: 'C1',
+    german1: 'wegweisend',
+    arabic1: 'سبّاق / مؤثر في المستقبل',
+    german2: 'konventionell',
+    arabic2: 'تقليدي / مألوف',
+    sentences1: [
+      { german: 'Ein wegweisender Entwurf verändert den Markt.', arabic: 'يغيّر تصميم سبّاق السوق.' },
+      { german: 'Die Arbeitsgruppe verfolgt wegweisende Ziele.', arabic: 'تتبنى مجموعة العمل أهدافاً رائدة.' },
+      { german: 'Wegweisende Forschung öffnet neue Felder.', arabic: 'يفتح البحث الرائد مجالات جديدة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Methode bereits wegweisend?',
+      questionArabic: 'هل المنهج رائد بالفعل؟',
+      answerGerman: 'Noch eher konventionell.',
+      answerArabic: 'ما زال تقليدياً نسبياً.'
+    },
+    sentences2: [
+      { german: 'Konventionelle Wege sind oft berechenbarer.', arabic: 'غالباً ما تكون المسارات التقليدية أكثر قابلية للتنبؤ.' },
+      { german: 'Die Lösung wirkt durchaus konventionell.', arabic: 'يبدو الحل تقليدياً تماماً.' },
+      { german: 'Konventionelle Formate stoßen an Grenzen.', arabic: 'تصطدم الصيغ التقليدية بحدود.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ansatz konventionell?',
+      questionArabic: 'هل يبقى النهج تقليدياً؟',
+      answerGerman: 'Nein, er entwickelt sich wegweisend.',
+      answerArabic: 'لا، يتطور ليصبح رائداً.'
+    }
+  },
+  {
+    id: 523,
+    level: 'C1',
+    german1: 'unverzichtbar',
+    arabic1: 'لا غنى عنه / أساسي',
+    german2: 'entbehrlich',
+    arabic2: 'يمكن الاستغناء عنه',
+    sentences1: [
+      { german: 'Kritische Quellen sind für die Arbeit unverzichtbar.', arabic: 'المصادر النقدية لا غنى عنها للعمل.' },
+      { german: 'Unverzichtbare Grundlagen gehören an den Anfang.', arabic: 'الأسس الجوهرية مكانها في البداية.' },
+      { german: 'Der Austausch bleibt unverzichtbar.', arabic: 'يظل التبادل ضرورياً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Schritt unverzichtbar?',
+      questionArabic: 'هل هذه الخطوة لا غنى عنها؟',
+      answerGerman: 'Nein, in dieser Phase entbehrlich.',
+      answerArabic: 'لا، يمكن الاستغناء عنها في هذه المرحلة.'
+    },
+    sentences2: [
+      { german: 'Entbehrliche Details bremsen den Lesefluss.', arabic: 'تبطئ التفاصيل الزائدة سلاسة القراءة.' },
+      { german: 'Einige Felder erwiesen sich als entbehrlich.', arabic: 'اتضح أن بعض الحقول قابلة للحذف.' },
+      { german: 'Entbehrliche Kosten lassen sich streichen.', arabic: 'يمكن شطب التكاليف غير الضرورية.' }
+    ],
+    question2: {
+      questionGerman: 'Ist der Anhang entbehrlich?',
+      questionArabic: 'هل يمكن الاستغناء عن الملحق؟',
+      answerGerman: 'Nein, er ist unverzichtbar.',
+      answerArabic: 'لا، إنه ضروري.'
+    }
+  },
+  {
+    id: 524,
+    level: 'C1',
+    german1: 'verhältnismäßig',
+    arabic1: 'متناسب / نسبي',
+    german2: 'unverhältnismäßig',
+    arabic2: 'غير متناسب / مفرط',
+    sentences1: [
+      { german: 'Die Reaktion fiel verhältnismäßig ruhig aus.', arabic: 'جاء رد الفعل هادئاً نسبياً.' },
+      { german: 'Verhältnismäßige Auflagen erleichtern die Akzeptanz.', arabic: 'تسهل الشروط المتناسبة القبول.' },
+      { german: 'Der Aufwand ist verhältnismäßig gering.', arabic: 'الجهد قليل نسبياً.' }
+    ],
+    question1: {
+      questionGerman: 'War die Maßnahme verhältnismäßig?',
+      questionArabic: 'هل كان الإجراء متناسباً؟',
+      answerGerman: 'Nein, der Eingriff war unverhältnismäßig.',
+      answerArabic: 'لا، كان التدخل مفرطاً.'
+    },
+    sentences2: [
+      { german: 'Unverhältnismäßige Strafen schaden dem Rechtsfrieden.', arabic: 'تضر العقوبات غير المتناسبة بالسلم القانوني.' },
+      { german: 'Die Kosten standen in keinem Verhältnis.', arabic: 'لم تكن التكاليف متناسبة بأي حال.' },
+      { german: 'Unverhältnismäßige Reaktionen eskalieren Konflikte.', arabic: 'تصعّد ردود الفعل المفرطة النزاعات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Forderung unverhältnismäßig?',
+      questionArabic: 'هل يظل المطلب مفرطاً؟',
+      answerGerman: 'Nein, sie wird verhältnismäßig angepasst.',
+      answerArabic: 'لا، يُعدّل ليصبح متناسباً.'
+    }
+  },
+  {
+    id: 525,
+    level: 'C1',
+    german1: 'zwingend',
+    arabic1: 'حتمي / لا مفر منه',
+    german2: 'optional',
+    arabic2: 'اختياري',
+    sentences1: [
+      { german: 'Zwingende Gründe rechtfertigen die Ausnahme.', arabic: 'تبرر الأسباب الحتمية الاستثناء.' },
+      { german: 'Der Schluss folgt zwingend aus den Prämissen.', arabic: 'تترتب النتيجة حتماً على المقدمات.' },
+      { german: 'Zwingende Vorgaben gelten für alle.', arabic: 'تسري الضوابط الملزمة على الجميع.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Teilnahme zwingend?',
+      questionArabic: 'هل المشاركة إلزامية؟',
+      answerGerman: 'Nein, sie ist optional.',
+      answerArabic: 'لا، إنها اختيارية.'
+    },
+    sentences2: [
+      { german: 'Optionale Module erweitern das Angebot.', arabic: 'توسع الوحدات الاختيارية العرض.' },
+      { german: 'Die Angabe bleibt freiwillig und optional.', arabic: 'يظل البيان طوعياً واختيارياً.' },
+      { german: 'Optionale Felder lassen sich überspringen.', arabic: 'يمكن تجاوز الحقول الاختيارية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Zusatz optional?',
+      questionArabic: 'هل تبقى الإضافة اختيارية؟',
+      answerGerman: 'Nein, sie ist zwingend erforderlich.',
+      answerArabic: 'لا، إنها مطلوبة حتماً.'
+    }
+  },
+  {
+    id: 526,
+    level: 'C2',
+    german1: 'aporetisch',
+    arabic1: 'مأزقي / بلا مخرج منطقي',
+    german2: 'auflösbar',
+    arabic2: 'قابل للحل / قابل للتفكيك',
+    sentences1: [
+      { german: 'Die Debatte geriet in eine aporetische Lage.', arabic: 'انزلق النقاش إلى مأزق منطقي.' },
+      { german: 'Aporetische Fragestellungen entziehen sich schnellen Antworten.', arabic: 'تستعصي الإشكالات المأزقية على الإجابات السريعة.' },
+      { german: 'Der Text legt das Aporetische offen.', arabic: 'يكشف النص الطابع المأزقي بوضوح.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Widerspruch aporetisch?',
+      questionArabic: 'هل التناقض مأزقي؟',
+      answerGerman: 'Nein, er ist methodisch auflösbar.',
+      answerArabic: 'لا، يمكن حله منهجياً.'
+    },
+    sentences2: [
+      { german: 'Auflösbare Spannungen lassen sich neu ordnen.', arabic: 'يمكن إعادة ترتيب التوترات القابلة للحل.' },
+      { german: 'Der Konflikt erwies sich als auflösbar.', arabic: 'اتضح أن النزاع قابل للتسوية.' },
+      { german: 'Auflösbare Paradoxien klären den Begriff.', arabic: 'توضح المفارقات القابلة للحل المفهوم.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Aporie bestehen?',
+      questionArabic: 'هل يبقى المأزق قائماً؟',
+      answerGerman: 'Nein, durch Perspektivwechsel wird sie auflösbar.',
+      answerArabic: 'لا، بتغيير المنظور يصبح قابلاً للحل.'
+    }
+  },
+  {
+    id: 527,
+    level: 'C2',
+    german1: 'ephemer',
+    arabic1: 'زائل / عابر سريع الزوال',
+    german2: 'beständig',
+    arabic2: 'راسخ / دائم',
+    sentences1: [
+      { german: 'Ephemer wirken viele Moden im Netz.', arabic: 'تبدو صيحات كثيرة على الإنترنت زائلة.' },
+      { german: 'Ephemere Eindrücke verblassen rasch.', arabic: 'تتلاشى الانطباعات العابرة سريعاً.' },
+      { german: 'Das Phänomen blieb ephemer.', arabic: 'ظلت الظاهرة عابرة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Einfluss ephemer?',
+      questionArabic: 'هل التأثير زائل؟',
+      answerGerman: 'Nein, die Wirkung ist beständig.',
+      answerArabic: 'لا، الأثر دائم.'
+    },
+    sentences2: [
+      { german: 'Beständige Institutionen sichern Kontinuität.', arabic: 'تؤمن المؤسسات الراسخة الاستمرارية.' },
+      { german: 'Beständige Werte tragen in Krisen.', arabic: 'تسند القيم الراسخة في الأزمات.' },
+      { german: 'Beständige Arbeit zahlt sich aus.', arabic: 'يثمر العمل الدؤوب.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Trend ephemer?',
+      questionArabic: 'هل يبقى الاتجاه عابراً؟',
+      answerGerman: 'Nein, er verdichtet sich zu beständigen Formen.',
+      answerArabic: 'لا، يتبلور في أشكال راسخة.'
+    }
+  },
+  {
+    id: 528,
+    level: 'C2',
+    german1: 'kontingent',
+    arabic1: 'عرضي / غير حتمي',
+    german2: 'notwendig',
+    arabic2: 'ضروري / حتمي',
+    sentences1: [
+      { german: 'Historische Entwicklungen sind oft kontingent.', arabic: 'غالباً ما تكون التطورات التاريخية غير حتمية.' },
+      { german: 'Kontingente Ereignisse hätten anders verlaufen können.', arabic: 'كان يمكن للأحداث العرضية أن تسير بشكل مختلف.' },
+      { german: 'Die Zuordnung ist kontingent.', arabic: 'الإسناد غير حتمي.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Bedingung kontingent?',
+      questionArabic: 'هل هذا الشرط عرضي؟',
+      answerGerman: 'Nein, sie ist logisch notwendig.',
+      answerArabic: 'لا، إنه ضروري منطقياً.'
+    },
+    sentences2: [
+      { german: 'Notwendige Voraussetzungen lassen sich nicht umgehen.', arabic: 'لا يمكن تجاوز الشروط الضرورية.' },
+      { german: 'Eine notwendige Folge steht fest.', arabic: 'النتيجة الحتمية مؤكدة.' },
+      { german: 'Notwendige Korrekturen folgen sofort.', arabic: 'تأتي التصحيحات الضرورية فوراً.' }
+    ],
+    question2: {
+      questionGerman: 'Gilt die Regel als notwendig?',
+      questionArabic: 'هل تُعد القاعدة ضرورية؟',
+      answerGerman: 'Nein, sie ist kontingent gesetzt.',
+      answerArabic: 'لا، وُضعت بصورة عرضية.'
+    }
+  },
+  {
+    id: 529,
+    level: 'C2',
+    german1: 'lakonisch',
+    arabic1: 'مقتضب بإيجاز شديد',
+    german2: 'weitschweifig',
+    arabic2: 'إسهابي / مطنب',
+    sentences1: [
+      { german: 'Der Kommentar fiel lakonisch aus.', arabic: 'جاء التعليق مقتضباً للغاية.' },
+      { german: 'Lakonische Antworten verbergen oft Ironie.', arabic: 'غالباً ما تخفي الإجابات المقتضبة سخرية.' },
+      { german: 'Er fasste den Befund lakonisch zusammen.', arabic: 'لخص النتيجة بإيجاز حاد.' }
+    ],
+    question1: {
+      questionGerman: 'War die Stellungnahme lakonisch?',
+      questionArabic: 'هل كان الموقف مقتضباً؟',
+      answerGerman: 'Nein, sie war ausgesprochen weitschweifig.',
+      answerArabic: 'لا، كان مطنباً إلى حدٍ لافت.'
+    },
+    sentences2: [
+      { german: 'Weitschweifige Exkurse ermüden die Leser.', arabic: 'تُرهق الاستطرادات المطنبة القراء.' },
+      { german: 'Weitschweifige Einleitungen verzögern den Kern.', arabic: 'تؤخر المقدمات الإسهابية الجوهر.' },
+      { german: 'Der Bericht wirkte stellenweise weitschweifig.', arabic: 'بدا التقرير مطنباً في مواضع.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Antwort weitschweifig?',
+      questionArabic: 'هل تبقى الإجابة مطنبة؟',
+      answerGerman: 'Nein, sie wird lakonisch gekürzt.',
+      answerArabic: 'لا، تُختصر بإيجاز شديد.'
+    }
+  },
+  {
+    id: 530,
+    level: 'C2',
+    german1: 'polemisch',
+    arabic1: 'سجالي / حاد الجدل',
+    german2: 'versöhnlich',
+    arabic2: 'تصالحي / توفيقي',
+    sentences1: [
+      { german: 'Die Replik war scharf polemisch.', arabic: 'كان الرد سجالياً حاداً.' },
+      { german: 'Polemische Zuspitzungen polarisieren das Publikum.', arabic: 'تستقطب التهويلات الجدلية الجمهور.' },
+      { german: 'Der Aufsatz schlägt einen polemischen Ton an.', arabic: 'يعتمد المقال نبرة سجالية.' }
+    ],
+    question1: {
+      questionGerman: 'Klang das Schlusswort polemisch?',
+      questionArabic: 'هل بدت الكلمة الختامية سجالية؟',
+      answerGerman: 'Nein, eher versöhnlich.',
+      answerArabic: 'لا، تصالحية نسبياً.'
+    },
+    sentences2: [
+      { german: 'Versöhnliche Gesten öffnen neue Gespräche.', arabic: 'تفتح البوادر التصالحية حوارات جديدة.' },
+      { german: 'Ein versöhnlicher Ausklang beruhigt die Lage.', arabic: 'تهدئ الخاتمة التوفيقية الأوضاع.' },
+      { german: 'Versöhnliche Worte bauen Brücken.', arabic: 'تبني الكلمات التصالحية جسوراً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ton versöhnlich?',
+      questionArabic: 'هل تبقى النبرة تصالحية؟',
+      answerGerman: 'Nein, bei Streit wird er polemisch.',
+      answerArabic: 'لا، عند الخلاف تصبح سجالية.'
+    }
+  },
+  {
+    id: 531,
+    level: 'C2',
+    german1: 'subtil',
+    arabic1: 'دقيق خفي / لطيف المأخذ',
+    german2: 'grob',
+    arabic2: 'فظ / خشن التفاصيل',
+    sentences1: [
+      { german: 'Subtile Verschiebungen verändern den Sinn.', arabic: 'تغيّر التحولات الدقيقة المعنى.' },
+      { german: 'Die Analyse arbeitet subtile Unterschiede heraus.', arabic: 'يستخرج التحليل فروقاً خفية.' },
+      { german: 'Eine subtile Ironie durchzieht den Text.', arabic: 'تسري سخرية خفية في النص.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Unterscheidung subtil?',
+      questionArabic: 'هل التمييز دقيق وخفي؟',
+      answerGerman: 'Nein, das Raster ist zu grob.',
+      answerArabic: 'لا، الشبكة خشنة جداً.'
+    },
+    sentences2: [
+      { german: 'Grobe Schätzungen genügen hier nicht.', arabic: 'لا تكفي التقديرات التقريبية الخشنة هنا.' },
+      { german: 'Grobe Vereinfachungen verzerren das Bild.', arabic: 'تشوّه التبسيطات الفظة الصورة.' },
+      { german: 'Der Eingriff erfolgte mit grobem Werkzeug.', arabic: 'تم التدخل بأداة خشنة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Einteilung grob?',
+      questionArabic: 'هل يبقى التصنيف خشناً؟',
+      answerGerman: 'Nein, sie wird subtil verfeinert.',
+      answerArabic: 'لا، يُصقل بدقة خفية.'
+    }
+  },
+  {
+    id: 532,
+    level: 'C2',
+    german1: 'ubiquitär',
+    arabic1: 'واسع الانتشار في كل مكان',
+    german2: 'rar',
+    arabic2: 'نادر / شحيح',
+    sentences1: [
+      { german: 'Digitale Schnittstellen sind heute ubiquitär.', arabic: 'الواجهات الرقمية منتشرة في كل مكان اليوم.' },
+      { german: 'Ubiquitäre Daten werfen Datenschutzfragen auf.', arabic: 'تثير البيانات المنتشرة تساؤلات الخصوصية.' },
+      { german: 'Das Motiv begegnet ubiquitär.', arabic: 'يتكرر الدافع في كل مكان.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Variante ubiquitär?',
+      questionArabic: 'هل هذا النمط واسع الانتشار؟',
+      answerGerman: 'Nein, in Archiven ist sie rar.',
+      answerArabic: 'لا، في الأرشيف نادر.'
+    },
+    sentences2: [
+      { german: 'Rare Quellen erfordern besondere Sorgfalt.', arabic: 'تتطلب المصادر النادرة عناية خاصة.' },
+      { german: 'Rara Belege gelten als wertvoll.', arabic: 'تُعد الشواهد النادرة ثمينة.' },
+      { german: 'Solche Befunde sind rar gesät.', arabic: 'هذه النتائج نادرة الوجود.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Material rar?',
+      questionArabic: 'هل تبقى المادة شحيحة؟',
+      answerGerman: 'Nein, durch Kopien wird sie ubiquitär.',
+      answerArabic: 'لا، بالنسخ تصبح واسعة الانتشار.'
+    }
+  },
+  {
+    id: 533,
+    level: 'C2',
+    german1: 'vermeintlich',
+    arabic1: 'مزعوم / مفترض خطأً',
+    german2: 'tatsächlich',
+    arabic2: 'فعلي / حقيقي',
+    sentences1: [
+      { german: 'Der vermeintliche Vorteil erwies sich als Risiko.', arabic: 'اتضح أن الميزة المفترضة مخاطرة.' },
+      { german: 'Vermeintliche Gewissheiten gehören geprüft.', arabic: 'تستوجب اليقينيات المزعومة الفحص.' },
+      { german: 'Die vermeintliche Lösung scheiterte.', arabic: 'فشل الحل المفترض.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Befund nur vermeintlich?',
+      questionArabic: 'هل النتيجة مفترضة فقط؟',
+      answerGerman: 'Nein, er ist tatsächlich belegt.',
+      answerArabic: 'لا، إنها مثبتة فعلياً.'
+    },
+    sentences2: [
+      { german: 'Tatsächliche Ursachen liegen oft tiefer.', arabic: 'غالباً ما تكون الأسباب الفعلية أعمق.' },
+      { german: 'Die tatsächliche Wirkung zeigte sich später.', arabic: 'ظهر الأثر الحقيقي لاحقاً.' },
+      { german: 'Tatsächliche Zahlen korrigieren Annahmen.', arabic: 'تصحح الأرقام الفعلية الافتراضات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Angabe vermeintlich?',
+      questionArabic: 'هل يبقى البيان مزعوماً؟',
+      answerGerman: 'Nein, die Messung ist tatsächlich.',
+      answerArabic: 'لا، القياس فعلي.'
+    }
+  },
+  {
+    id: 534,
+    level: 'C2',
+    german1: 'exemplarisch',
+    arabic1: 'تمثيلي رفيع المستوى',
+    german2: 'idiosynkratisch',
+    arabic2: 'فردي المزاج / خاص جداً',
+    sentences1: [
+      { german: 'Die Edition gilt als exemplarisch.', arabic: 'تُعد الطبعة نموذجية رفيعة.' },
+      { german: 'Exemplarische Standards leiten die Forschung.', arabic: 'تقود المعايير النموذجية البحث.' },
+      { german: 'Der Entwurf steht exemplarisch für die Epoche.', arabic: 'يمثل التصميم الحقبة بصورة نموذجية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Auswahl exemplarisch?',
+      questionArabic: 'هل الاختيار نموذجي؟',
+      answerGerman: 'Nein, sie wirkt eher idiosynkratisch.',
+      answerArabic: 'لا، يبدو خاصاً ومزاجياً نسبياً.'
+    },
+    sentences2: [
+      { german: 'Idiosynkratische Vorlieben erschweren Vergleiche.', arabic: 'تصعّب الميول الخاصة جداً المقارنات.' },
+      { german: 'Die Notation blieb idiosynkratisch.', arabic: 'ظل التدوين خاصاً وفردياً.' },
+      { german: 'Idiosynkratische Regeln irritieren Neue.', arabic: 'تربك القواعد الخاصة الجدد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Deutung idiosynkratisch?',
+      questionArabic: 'هل يبقى التأويل فردياً خاصاً؟',
+      answerGerman: 'Nein, sie wird exemplarisch anschlussfähig.',
+      answerArabic: 'لا، يصبح قابلاً للبناء عليه نموذجياً.'
+    }
+  },
+  {
+    id: 535,
+    level: 'C2',
+    german1: 'konkludent',
+    arabic1: 'دال ضمناً / قاطع الاستنتاج',
+    german2: 'ausdrücklich',
+    arabic2: 'صريح / معلن بوضوح',
+    sentences1: [
+      { german: 'Das Verhalten gilt als konkludent.', arabic: 'يُعد السلوك دالاً ضمناً.' },
+      { german: 'Konkludente Handlungen ersetzen oft Erklärungen.', arabic: 'تحل الأفعال الضمنية غالباً محل التصريحات.' },
+      { german: 'Die Zustimmung erfolgte konkludent.', arabic: 'تمت الموافقة ضمناً.' }
+    ],
+    question1: {
+      questionGerman: 'Reicht eine konkludente Erklärung?',
+      questionArabic: 'هل يكفي إقرار ضمني؟',
+      answerGerman: 'Nein, das Gesetz verlangt ausdrückliche Form.',
+      answerArabic: 'لا، يشترط القانون صيغة صريحة.'
+    },
+    sentences2: [
+      { german: 'Ausdrückliche Hinweise schützen vor Irrtum.', arabic: 'تقي التنبيهات الصريحة من الخطأ.' },
+      { german: 'Die Klausel wurde ausdrücklich vereinbart.', arabic: 'تم الاتفاق على البند صراحة.' },
+      { german: 'Ausdrückliche Vorbehalte sind zu protokollieren.', arabic: 'يجب تدوين التحفظات الصريحة في المحضر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Vorbehalt ausdrücklich?',
+      questionArabic: 'هل يبقى التحفظ صريحاً؟',
+      answerGerman: 'Nein, im Alltag wirkt er konkludent.',
+      answerArabic: 'لا، في التعامل اليومي يظهر ضمنياً.'
+    }
+  },
+  {
+    id: 536,
+    level: 'C2',
+    german1: 'obsolet',
+    arabic1: 'متقادم / ساقط الصلاحية',
+    german2: 'aktuell',
+    arabic2: 'راهن / قائم الفاعلية',
+    sentences1: [
+      { german: 'Veraltete Normen werden rasch obsolet.', arabic: 'تصبح المعايير المتقادمة ساقطة الصلاحية سريعاً.' },
+      { german: 'Der Paragraph ist inzwischen obsolet.', arabic: 'أصبح البند متقادماً في هذه الأثناء.' },
+      { german: 'Obsolete Annahmen sind zu streichen.', arabic: 'يجب شطب الافتراضات المتقادمة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Richtlinie obsolet?',
+      questionArabic: 'هل التوجيه متقادم؟',
+      answerGerman: 'Nein, sie ist weiterhin aktuell.',
+      answerArabic: 'لا، لا يزال سارياً وراهناً.'
+    },
+    sentences2: [
+      { german: 'Aktuelle Befunde korrigieren den Stand.', arabic: 'تصحح النتائج الراهنة الوضع.' },
+      { german: 'Aktuelle Debatten greifen das Thema auf.', arabic: 'تتناول النقاشات الراهنة الموضوع.' },
+      { german: 'Aktuelle Leitlinien ersetzen ältere.', arabic: 'تحل الإرشادات الحالية محل القديمة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Auflage aktuell?',
+      questionArabic: 'هل يبقى الشرط قائماً؟',
+      answerGerman: 'Nein, nach der Reform wird sie obsolet.',
+      answerArabic: 'لا، بعد الإصلاح يسقط.'
+    }
+  },
+  {
+    id: 537,
+    level: 'C2',
+    german1: 'prägnant',
+    arabic1: 'موجز بليغ / مركز المعنى',
+    german2: 'geschwätzig',
+    arabic2: 'ثرثار / مفرط الكلام',
+    sentences1: [
+      { german: 'Prägnante Leitsätze prägen den Vortrag.', arabic: 'تطبع العبارات الموجزة البليغة المحاضرة.' },
+      { german: 'Die Definition ist knapp und prägnant.', arabic: 'التعريف مختصر وبليغ.' },
+      { german: 'Prägnante Titel erleichtern das Wiederfinden.', arabic: 'تسهل العناوين المركزة الاسترجاع.' }
+    ],
+    question1: {
+      questionGerman: 'Wirkt die Zusammenfassung prägnant?',
+      questionArabic: 'هل يبدو الملخص بليغاً وموجزاً؟',
+      answerGerman: 'Nein, der Entwurf ist zu geschwätzig.',
+      answerArabic: 'لا، المسودة مفرطة في الثرثرة.'
+    },
+    sentences2: [
+      { german: 'Geschwätzige Passagen verwässern die These.', arabic: 'تُميّع المقاطع الثرثارة الأطروحة.' },
+      { german: 'Ein geschwätziger Stil lenkt vom Inhalt ab.', arabic: 'يصرف الأسلوب الثرثار الانتباه عن المضمون.' },
+      { german: 'Geschwätzige Kommentare stören die Sitzung.', arabic: 'تشوش التعليقات الثرثارة على الجلسة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ton geschwätzig?',
+      questionArabic: 'هل تبقى النبرة ثرثارة؟',
+      answerGerman: 'Nein, durch Straffung wird er prägnant.',
+      answerArabic: 'لا، بالتكثيف تصبح بليغة.'
+    }
+  },
+  {
+    id: 538,
+    level: 'C2',
+    german1: 'rudimentär',
+    arabic1: 'بدائي / غير مكتمل التكوين',
+    german2: 'ausgereift',
+    arabic2: 'ناضج / مكتمل التطور',
+    sentences1: [
+      { german: 'Rudimentäre Ansätze zeigen erste Richtungen.', arabic: 'تُظهر البدايات الأولية اتجاهات أولى.' },
+      { german: 'Die Unterstützung blieb rudimentär.', arabic: 'ظل الدعم بدائياً.' },
+      { german: 'Rudimentäre Spuren lassen sich noch deuten.', arabic: 'يمكن تأويل الآثار الأولية بعد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Konzept noch rudimentär?',
+      questionArabic: 'هل المفهوم ما زال بدائياً؟',
+      answerGerman: 'Nein, es ist bereits ausgereift.',
+      answerArabic: 'لا، أصبح ناضجاً ومكتملاً.'
+    },
+    sentences2: [
+      { german: 'Ausgereifte Verfahren senken Fehlerquoten.', arabic: 'تخفض الإجراءات الناضجة معدلات الخطأ.' },
+      { german: 'Eine ausgereifte Architektur trägt Lasten.', arabic: 'تتحمل البنية الناضجة الأحمال.' },
+      { german: 'Ausgereifte Kriterien sichern Vergleiche.', arabic: 'تضمن المعايير الناضجة المقارنات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Modell ausgereift?',
+      questionArabic: 'هل يبقى النموذج ناضجاً؟',
+      answerGerman: 'Nein, bei neuen Daten wird es rudimentär.',
+      answerArabic: 'لا، أمام بيانات جديدة يبدو أولياً.'
+    }
+  },
+  {
+    id: 539,
+    level: 'C2',
+    german1: 'spekulativ',
+    arabic1: 'تخميني / نظري غير مثبت',
+    german2: 'empirisch',
+    arabic2: 'تجريبي / قائم على الرصد',
+    sentences1: [
+      { german: 'Spekulative Deutungen bedürfen der Prüfung.', arabic: 'تحتاج التأويلات التخمينين إلى فحص.' },
+      { german: 'Der Ausblick bleibt stark spekulativ.', arabic: 'تظل النظرة المستقبلية تخمينية بشدة.' },
+      { german: 'Spekulative Annahmen tragen keinen Beweis.', arabic: 'لا تحمل الافتراضات التخمينين برهاناً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die These rein spekulativ?',
+      questionArabic: 'هل الأطروحة تخمينية محضة؟',
+      answerGerman: 'Nein, sie ist empirisch untermauert.',
+      answerArabic: 'لا، مدعومة تجريبياً.'
+    },
+    sentences2: [
+      { german: 'Empirische Studien überprüfen Hypothesen.', arabic: 'تختبر الدراسات التجريبية الفرضيات.' },
+      { german: 'Empirische Befunde stützen die Modellierung.', arabic: 'تدعم النتائج التجريبية النمذجة.' },
+      { german: 'Empirische Grenzen sind offen zu benennen.', arabic: 'يجب تسمية الحدود التجريبية بصراحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Nachweis empirisch?',
+      questionArabic: 'هل يبقى الإثبات تجريبياً؟',
+      answerGerman: 'Nein, ohne Daten wird er spekulativ.',
+      answerArabic: 'لا، دون بيانات يصبح تخمينياً.'
+    }
+  },
+  {
+    id: 540,
+    level: 'C2',
+    german1: 'stringent',
+    arabic1: 'صارم الاتساق / محكم المنطق',
+    german2: 'inkonsequent',
+    arabic2: 'متناقض في التطبيق / غير متسق',
+    sentences1: [
+      { german: 'Eine stringente Methodik schützt vor Verzerrung.', arabic: 'يقي المنهج الصارم من التحيز.' },
+      { german: 'Die Beweisführung wirkt stringent.', arabic: 'يبدو الاستدلال محكم الاتساق.' },
+      { german: 'Stringente Regeln verlangen klare Ausnahmen.', arabic: 'تتطلب القواعد الصارمة استثناءات واضحة.' }
+    ],
+    question1: {
+      questionGerman: 'Wird die Linie stringent durchgehalten?',
+      questionArabic: 'هل يُلتزم بالخط بصرامة؟',
+      answerGerman: 'Nein, die Praxis ist inkonsequent.',
+      answerArabic: 'لا، الممارسة غير متسقة.'
+    },
+    sentences2: [
+      { german: 'Inkonsequente Entscheidungen untergraben Regeln.', arabic: 'تقوّض القرارات غير المتسقة القواعد.' },
+      { german: 'Das Vorgehen erschien inkonsequent.', arabic: 'بدا المسلك غير متسق.' },
+      { german: 'Inkonsequente Maßnahmen verpuffen.', arabic: 'تتلاشى الإجراءات غير المتسقة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Umsetzung inkonsequent?',
+      questionArabic: 'هل يبقى التنفيذ غير متسق؟',
+      answerGerman: 'Nein, sie wird stringent ausgerichtet.',
+      answerArabic: 'لا، يُضبط بصرامة.'
+    }
+  },
+  {
+    id: 541,
+    level: 'C2',
+    german1: 'tendenziös',
+    arabic1: 'موجّه / متحيز في العرض',
+    german2: 'ausgewogen',
+    arabic2: 'متوازن / منصف',
+    sentences1: [
+      { german: 'Tendenziöse Schlagzeilen verengen den Blick.', arabic: 'تضيّق العناوين الموجّهة الرؤية.' },
+      { german: 'Die Auswahl wirkte tendenziös.', arabic: 'بدا الاختيار متحيزاً.' },
+      { german: 'Tendenziöse Berichte verlieren an Gewicht.', arabic: 'تفقد التقارير الموجّهة وزنها.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Darstellung tendenziös?',
+      questionArabic: 'هل العرض متحيز؟',
+      answerGerman: 'Nein, sie ist ausgewogen.',
+      answerArabic: 'لا، إنه متوازن.'
+    },
+    sentences2: [
+      { german: 'Ausgewogene Darstellungen nennen Gegenargumente.', arabic: 'تذكر العروض المتوازنة الحجج المضادة.' },
+      { german: 'Ein ausgewogenes Gremium stärkt Vertrauen.', arabic: 'تعزز الهيئة المتوازنة الثقة.' },
+      { german: 'Ausgewogene Berichte fördern Debatten.', arabic: 'تدعم التقارير المتوازنة النقاش.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Kritik ausgewogen?',
+      questionArabic: 'هل يبقى النقد متوازناً؟',
+      answerGerman: 'Nein, bei Zuspitzung wird sie tendenziös.',
+      answerArabic: 'لا، عند التهويل يصبح متحيزاً.'
+    }
+  },
+  {
+    id: 542,
+    level: 'C2',
+    german1: 'unantastbar',
+    arabic1: 'مصون / غير قابل للمساس',
+    german2: 'disponibel',
+    arabic2: 'قابل للتصرف أو التعديل',
+    sentences1: [
+      { german: 'Grundrechte gelten als unantastbar.', arabic: 'تُعد الحقوق الأساسية مصونة.' },
+      { german: 'Unantastbare Standards sichern Stabilität.', arabic: 'تؤمن المعايير المصونة الاستقرار.' },
+      { german: 'Die Würde bleibt unantastbar.', arabic: 'تبقى الكرامة مصونة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Termin unantastbar?',
+      questionArabic: 'هل هذا الموعد غير قابل للتعديل؟',
+      answerGerman: 'Nein, er ist durchaus disponibel.',
+      answerArabic: 'لا، يمكن تعديله تماماً.'
+    },
+    sentences2: [
+      { german: 'Disponible Mittel lassen sich umschichten.', arabic: 'يمكن إعادة توجيه الموارد المتاحة.' },
+      { german: 'Die Reihenfolge blieb disponibel.', arabic: 'ظل الترتيب قابلاً للتغيير.' },
+      { german: 'Disponible Zeitfenster erleichtern Planung.', arabic: 'تسهل النوافذ الزمنية المتاحة التخطيط.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Rahmen disponibel?',
+      questionArabic: 'هل يبقى الإطار قابلاً للتعديل؟',
+      answerGerman: 'Nein, der Kern ist unantastbar.',
+      answerArabic: 'لا، الجوهر مصون.'
+    }
+  },
+  {
+    id: 543,
+    level: 'C2',
+    german1: 'unerschütterlich',
+    arabic1: 'راسخ لا يتزعزع',
+    german2: 'wankelmütig',
+    arabic2: 'متقلب الرأي / متردد',
+    sentences1: [
+      { german: 'Unerschütterliches Vertrauen trägt Projekte.', arabic: 'تحمل الثقة الراسخة المشاريع.' },
+      { german: 'Sie vertrat die Position unerschütterlich.', arabic: 'دافعت عن الموقف دون تزعزع.' },
+      { german: 'Unerschütterliche Prinzipien geben Halt.', arabic: 'تمنح المبادئ الراسخة سنداً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Haltung unerschütterlich?',
+      questionArabic: 'هل الموقف راسخ لا يتزعزع؟',
+      answerGerman: 'Nein, sie wirkt wankelmütig.',
+      answerArabic: 'لا، يبدو متقلباً.'
+    },
+    sentences2: [
+      { german: 'Wankelmütige Zusagen erschweren Verträge.', arabic: 'تصعّب التعهدات المتقلبة العقود.' },
+      { german: 'Die Mehrheit erwies sich als wankelmütig.', arabic: 'اتضح أن الأغلبية مترددة.' },
+      { german: 'Wankelmütige Kurse verunsichern Partner.', arabic: 'تربك المسارات المتقلبة الشركاء.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Entscheidung wankelmütig?',
+      questionArabic: 'هل يبقى القرار متقلباً؟',
+      answerGerman: 'Nein, sie festigt sich unerschütterlich.',
+      answerArabic: 'لا، يترسخ دون تزعزع.'
+    }
+  },
+  {
+    id: 544,
+    level: 'C2',
+    german1: 'vertrackt',
+    arabic1: 'معقد متشابك / شائك',
+    german2: 'geradlinig',
+    arabic2: 'مباشر مستقيم / واضح',
+    sentences1: [
+      { german: 'Die Rechtsfrage ist ziemlich vertrackt.', arabic: 'المسألة القانونية شائكة إلى حدٍ ما.' },
+      { german: 'Vertrackte Abhängigkeiten bremsen Tests.', arabic: 'تبطئ التبعيات المتشابكة الاختبارات.' },
+      { german: 'Der Fall gestaltete sich vertrackt.', arabic: 'اتخذت القضية طابعاً معقداً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Ablauf vertrackt?',
+      questionArabic: 'هل المسار معقد متشابك؟',
+      answerGerman: 'Nein, er ist geradlinig.',
+      answerArabic: 'لا، إنه مباشر.'
+    },
+    sentences2: [
+      { german: 'Geradlinige Lösungen sparen Reibung.', arabic: 'توفر الحلول المباشرة الاحتكاك.' },
+      { german: 'Eine geradlinige Begründung überzeugt.', arabic: 'يقنع التبرير المستقيم.' },
+      { german: 'Geradlinige Schritte erleichtern Audits.', arabic: 'تسهل الخطوات المباشرة المراجعة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Route geradlinig?',
+      questionArabic: 'هل يبقى المسار مستقيماً؟',
+      answerGerman: 'Nein, bei Störungen wird er vertrackt.',
+      answerArabic: 'لا، عند الأعطال يصبح شائكاً.'
+    }
+  },
+  {
+    id: 545,
+    level: 'C2',
+    german1: 'volatil',
+    arabic1: 'متقلب سريع التذبذب',
+    german2: 'stabil',
+    arabic2: 'مستقر / ثابت',
+    sentences1: [
+      { german: 'Volatile Märkte erschweren Prognosen.', arabic: 'تصعّب الأسواق المتقلبة التنبؤات.' },
+      { german: 'Die Nachfrage zeigte sich volatil.', arabic: 'أظهر الطلب تذبذباً سريعاً.' },
+      { german: 'Volatile Kennzahlen erfordern Puffer.', arabic: 'تتطلب المؤشرات المتقلبة هوامش أمان.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Lage volatil?',
+      questionArabic: 'هل الوضع متقلب؟',
+      answerGerman: 'Nein, die Werte sind stabil.',
+      answerArabic: 'لا، القيم مستقرة.'
+    },
+    sentences2: [
+      { german: 'Stabile Systeme fangen Stöße ab.', arabic: 'تمتص الأنظمة المستقرة الصدمات.' },
+      { german: 'Eine stabile Basis trägt Wachstum.', arabic: 'تحمل القاعدة المستقرة النمو.' },
+      { german: 'Stabile Schnittstellen senken Pflegeaufwand.', arabic: 'تخفض الواجهات المستقرة كلفة الصيانة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Kurve stabil?',
+      questionArabic: 'هل يبقى المنحنى مستقراً؟',
+      answerGerman: 'Nein, im Umbruch wird sie volatil.',
+      answerArabic: 'لا، في التحول يصبح متقلباً.'
+    }
+  },
+  {
+    id: 546,
+    level: 'C2',
+    german1: 'zielführend',
+    arabic1: 'مفضٍ إلى الهدف / مجدٍ',
+    german2: 'kontraproduktiv',
+    arabic2: 'عكسي الأثر / مضر بالهدف',
+    sentences1: [
+      { german: 'Zielführende Fragen klären den Kern.', arabic: 'توضح الأسئلة المجدية الجوهر.' },
+      { german: 'Das Verfahren erwies sich als zielführend.', arabic: 'أثبت الإجراء جدواه في بلوغ الهدف.' },
+      { german: 'Zielführende Kriterien lenken Auswahl.', arabic: 'توجّه المعايير المجدية الاختيار.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Eingriff zielführend?',
+      questionArabic: 'هل هذا التدخل مجدٍ؟',
+      answerGerman: 'Nein, er wirkt kontraproduktiv.',
+      answerArabic: 'لا، أثره عكسي.'
+    },
+    sentences2: [
+      { german: 'Kontraproduktive Vorgaben lähmen Teams.', arabic: 'تشل الضوابط ذات الأثر العكسي الفرق.' },
+      { german: 'Die Maßnahme war kontraproduktiv.', arabic: 'كان الإجراء مضراً بالهدف.' },
+      { german: 'Kontraproduktive Anreize verzerren Ziele.', arabic: 'تشوّه الحوافز العكسية الأهداف.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Taktik kontraproduktiv?',
+      questionArabic: 'هل يظل التكتيك عكسياً؟',
+      answerGerman: 'Nein, nach Korrektur wird sie zielführend.',
+      answerArabic: 'لا، بعد التعديل يصبح مجدياً.'
+    }
+  },
+  {
+    id: 547,
+    level: 'C2',
+    german1: 'zukunftsfähig',
+    arabic1: 'قابل للاستمرار مستقبلاً',
+    german2: 'überholt',
+    arabic2: 'متجاوز / عفا عليه الزمن',
+    sentences1: [
+      { german: 'Zukunftsfähige Modelle integrieren Wandel.', arabic: 'تدمج النماذج المستدامة التحول.' },
+      { german: 'Die Strategie gilt als zukunftsfähig.', arabic: 'تُعد الاستراتيجية صالحة للمستقبل.' },
+      { german: 'Zukunftsfähige Netze sind offen.', arabic: 'الشبكات القابلة للمستقبل مفتوحة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Format zukunftsfähig?',
+      questionArabic: 'هل الصيغة صالحة للمستقبل؟',
+      answerGerman: 'Nein, sie ist bereits überholt.',
+      answerArabic: 'لا، عفا عليها الزمن بالفعل.'
+    },
+    sentences2: [
+      { german: 'Überholte Annahmen bremsen Analysen.', arabic: 'تعيق الافتراضات المتجاوزة التحليلات.' },
+      { german: 'Die Technik wirkt heute überholt.', arabic: 'تبدو التقنية متجاوزة اليوم.' },
+      { german: 'Überholte Formen verlieren Nutzer.', arabic: 'تفقد الصيغ القديمة المستخدمين.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Struktur überholt?',
+      questionArabic: 'هل تبقى البنية متجاوزة؟',
+      answerGerman: 'Nein, sie wird zukunftsfähig erneuert.',
+      answerArabic: 'لا، تُجدد لتكون قابلة للمستقبل.'
+    }
+  },
+  {
+    id: 548,
+    level: 'C2',
+    german1: 'zwiespältig',
+    arabic1: 'منقسم داخلياً / مزدوج الدلالة',
+    german2: 'einstimmig',
+    arabic2: 'بالإجماع / متفق عليه',
+    sentences1: [
+      { german: 'Die Bilanz fällt zwiespältig aus.', arabic: 'تأتي الحصيلة مزدوجة ومقسمة.' },
+      { german: 'Zwiespältige Gefühle begleiten Abschiede.', arabic: 'ترافق المشاعر المتنازعة لحظات الوداع.' },
+      { german: 'Der Eindruck blieb zwiespältig.', arabic: 'ظل الانطباع متناقضاً.' }
+    ],
+    question1: {
+      questionGerman: 'War das Urteil zwiespältig?',
+      questionArabic: 'هل كان الحكم منقسماً؟',
+      answerGerman: 'Nein, der Beschluss fiel einstimmig.',
+      answerArabic: 'لا، صدر القرار بالإجماع.'
+    },
+    sentences2: [
+      { german: 'Einstimmige Voten stärken Legitimität.', arabic: 'تعزز الأصوات المجمعة الشرعية.' },
+      { german: 'Die Gruppe stimmte einstimmig zu.', arabic: 'وافقت المجموعة بالإجماع.' },
+      { german: 'Einstimmige Empfehlungen erleichtern Start.', arabic: 'تسهل التوصيات المجمعة الانطلاق.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Linie einstimmig?',
+      questionArabic: 'هل يبقى الخط متفقاً عليه؟',
+      answerGerman: 'Nein, bei Details wird sie zwiespältig.',
+      answerArabic: 'لا، في التفاصيل يصبح منقسماً.'
+    }
+  },
+  {
+    id: 549,
+    level: 'C2',
+    german1: 'unwiderlegbar',
+    arabic1: 'لا يُدحض / قاطع البرهان',
+    german2: 'widerlegbar',
+    arabic2: 'قابل للتفنيد',
+    sentences1: [
+      { german: 'Unwiderlegbare Belege beenden den Streit.', arabic: 'تنهي الأدلة الدامغة الخلاف.' },
+      { german: 'Die These galt als unwiderlegbar.', arabic: 'عُدت الأطروحة غير قابلة للدحض.' },
+      { german: 'Unwiderlegbare Daten sichern das Urteil.', arabic: 'تؤمن البيانات القاطعة الحكم.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Behauptung unwiderlegbar?',
+      questionArabic: 'هل الادعاء غير قابل للدحض؟',
+      answerGerman: 'Nein, sie ist leicht widerlegbar.',
+      answerArabic: 'لا، يسهل تفنيده.'
+    },
+    sentences2: [
+      { german: 'Widerlegbare Hypothesen sind wissenschaftlich.', arabic: 'الفرضيات القابلة للتفنيد علمية.' },
+      { german: 'Der Einwand erwies sich als widerlegbar.', arabic: 'اتضح أن الاعتراض قابل للنقض.' },
+      { german: 'Widerlegbare Annahmen erfordern Tests.', arabic: 'تتطلب الافتراضات القابلة للتفنيد اختبارات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Befund widerlegbar?',
+      questionArabic: 'هل تبقى النتيجة قابلة للتفنيد؟',
+      answerGerman: 'Nein, durch Replikation wird er unwiderlegbar.',
+      answerArabic: 'لا، بالتكرار يصبح غير قابل للدحض.'
+    }
+  },
+  {
+    id: 550,
+    level: 'C2',
+    german1: 'unerschöpflich',
+    arabic1: 'لا ينضب / ثري بلا حدود',
+    german2: 'erschöpflich',
+    arabic2: 'قابل للنضوب / محدود',
+    sentences1: [
+      { german: 'Unerschöpfliche Quellen prägen das Werk.', arabic: 'تطبع المصادر التي لا تنضب العمل.' },
+      { german: 'Die Beispiele scheinen unerschöpflich.', arabic: 'تبدو الأمثلة بلا حدود.' },
+      { german: 'Unerschöpfliche Geduld hilft beim Lehren.', arabic: 'يساعد الصبر الذي لا ينفد في التعليم.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Vorrat unerschöpflich?',
+      questionArabic: 'هل الرصيد لا ينضب؟',
+      answerGerman: 'Nein, die Mittel sind erschöpflich.',
+      answerArabic: 'لا، الموارد قابلة للنضوب.'
+    },
+    sentences2: [
+      { german: 'Erschöpfliche Ressourcen verlangen Haushalten.', arabic: 'تتطلب الموارد المحدودة حسن التدبير.' },
+      { german: 'Die Kapazität erwies sich als erschöpflich.', arabic: 'اتضح أن السعة محدودة.' },
+      { german: 'Erschöpfliche Reserven erfordern Planung.', arabic: 'تتطلب الاحتياطيات المحدودة تخطيطاً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Energie erschöpflich?',
+      questionArabic: 'هل تبقى الطاقة محدودة؟',
+      answerGerman: 'Nein, bei Erneuerung wirkt sie unerschöpflich.',
+      answerArabic: 'لا، بالتجدد تبدو لا تنضب.'
+    }
+  },
+  {
+    id: 551,
+    level: 'C2',
+    german1: 'akribisch',
+    arabic1: 'دقيق للغاية / متأنٍ',
+    german2: 'schlampig',
+    arabic2: 'مهمل / رديء التنفيذ',
+    sentences1: [
+      { german: 'Akribische Quellenarbeit sichert die Studie ab.', arabic: 'يؤمّن العمل الدقيق على المصادر الدراسة.' },
+      { german: 'Die Prüfung erfolgte mit akribischer Sorgfalt.', arabic: 'تم الفحص بعناية فائقة.' },
+      { german: 'Akribische Notizen erleichtern die Auswertung.', arabic: 'تسهل الملاحظات الدقيقة التحليل.' }
+    ],
+    question1: {
+      questionGerman: 'Wurde das Protokoll akribisch geführt?',
+      questionArabic: 'هل دُوّن المحضر بدقة متناهية؟',
+      answerGerman: 'Nein, die Mitschrift war leider schlampig.',
+      answerArabic: 'لا، كان التدوين للأسف مهملاً.'
+    },
+    sentences2: [
+      { german: 'Schlampige Recherchen führen zu Fehlschlüssen.', arabic: 'تؤدي الأبحاث المهملة إلى استنتاجات خاطئة.' },
+      { german: 'Eine schlampige Übersetzung verfälscht den Sinn.', arabic: 'تحرف الترجمة الرديئة المعنى.' },
+      { german: 'Schlampige Ablagen verzögern die Suche.', arabic: 'تؤخر الأرشفة المهملة عملية البحث.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Dokumentation schlampig?',
+      questionArabic: 'هل يظل التوثيق مهملاً؟',
+      answerGerman: 'Nein, sie wird akribisch überarbeitet.',
+      answerArabic: 'لا، يُراجع بدقة متناهية.'
+    }
+  },
+  {
+    id: 552,
+    level: 'C2',
+    german1: 'autark',
+    arabic1: 'مكتفٍ ذاتياً',
+    german2: 'heteronom',
+    arabic2: 'خاضع لتوجيه خارجي',
+    sentences1: [
+      { german: 'Autarke Systeme arbeiten unabhängig von Netzen.', arabic: 'تعمل الأنظمة المكتفية ذاتياً بمعزل عن الشبكات.' },
+      { german: 'Die Region strebt eine autarke Versorgung an.', arabic: 'تسعى المنطقة إلى تأمين إمداد ذاتي.' },
+      { german: 'Ein autarker Betrieb senkt Ausfallrisiken.', arabic: 'يخفض التشغيل الذاتي مخاطر التوقف.' }
+    ],
+    question1: {
+      questionGerman: 'Agieren die Einrichtungen völlig autark?',
+      questionArabic: 'هل تعمل المؤسسات باكتفاء ذاتي كامل؟',
+      answerGerman: 'Nein, sie bleiben heteronom gesteuert.',
+      answerArabic: 'لا، تبقى موجّهة من الخارج.'
+    },
+    sentences2: [
+      { german: 'Heteronome Vorgaben engen den Spielraum ein.', arabic: 'تضيق الإملاءات الخارجية هامش الحركة.' },
+      { german: 'Eine heteronome Entscheidung mindert Verantwortung.', arabic: 'يقلل القرار المفروض خارجياً من المسؤولية.' },
+      { german: 'Heteronome Strukturen reagieren oft träge.', arabic: 'غالباً ما تستجيب الهياكل التابعة ببطء.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Gruppe heteronom abhängig?',
+      questionArabic: 'هل تبقى المجموعة خاضعة لتوجيه خارجي؟',
+      answerGerman: 'Nein, sie wird zunehmend autark.',
+      answerArabic: 'لا، تصبح مكتفية ذاتياً بشكل متزايد.'
+    }
+  },
+  {
+    id: 553,
+    level: 'C2',
+    german1: 'bündig',
+    arabic1: 'موجز ومقنع',
+    german2: 'ausufernd',
+    arabic2: 'متشعب / مفرط الامتداد',
+    sentences1: [
+      { german: 'Bündige Erklärungen sparen wertvolle Zeit.', arabic: 'توفر التفسيرات الموجزة وقتاً ثميناً.' },
+      { german: 'Der Schlussatz fiel kurz und bündig aus.', arabic: 'جاءت الجملة الختامية قصيرة ومركزة.' },
+      { german: 'Eine bündige Gliederung erleichtert Orientierung.', arabic: 'يسهل التقسيم الموجز التوجيه.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Einführung bündig formuliert?',
+      questionArabic: 'هل صيغت المقدمة بإيجاز؟',
+      answerGerman: 'Nein, sie ist zu ausufernd geraten.',
+      answerArabic: 'لا، جاءت متشعبة أكثر من اللازم.'
+    },
+    sentences2: [
+      { german: 'Ausufernde Debatten verlieren den Fokus.', arabic: 'تفقد النقاشات المتشعبة التركيز.' },
+      { german: 'Ausufernde Fußnoten stören den Lesefluss.', arabic: 'تشوش الهوامش المفرطة على سلاسة القراءة.' },
+      { german: 'Der Entwurf wurde unnötig ausufernd.', arabic: 'أصبحت المسودة مطولة بلا داعي.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Abschnitt ausufernd?',
+      questionArabic: 'هل يبقى المقطع متشعباً؟',
+      answerGerman: 'Nein, er wird bündig zusammengefasst.',
+      answerArabic: 'لا، يُلخص بإيجاز ووضوح.'
+    }
+  },
+  {
+    id: 554,
+    level: 'C2',
+    german1: 'definitiv',
+    arabic1: 'نهائي / باتّ',
+    german2: 'vorläufig',
+    arabic2: 'مؤقت / أولي',
+    sentences1: [
+      { german: 'Die definitive Fassung erscheint am Montag.', arabic: 'تصدر النسخة النهائية يوم الاثنين.' },
+      { german: 'Ein definitiver Beschluss beendet die Schwebe.', arabic: 'ينهي القرار الباتّ حالة التعليق.' },
+      { german: 'Definitive Zahlen liegen erst nach Prüfung vor.', arabic: 'تتوفر الأرقام النهائية بعد المراجعة فقط.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Terminplan schon definitiv?',
+      questionArabic: 'هل الجدول الزمني نهائي بالفعل؟',
+      answerGerman: 'Nein, er ist noch vorläufig.',
+      answerArabic: 'لا، ما زال أولياً.'
+    },
+    sentences2: [
+      { german: 'Vorläufige Ergebnisse deuten einen Trend an.', arabic: 'تشير النتائج الأولية إلى اتجاه معين.' },
+      { german: 'Die Regelung gilt nur vorläufig.', arabic: 'يسري التنظيم بشكل مؤقت فقط.' },
+      { german: 'Vorläufige Zusagen können sich ändern.', arabic: 'قد تتغير الوعود المؤقتة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Zusage vorläufig?',
+      questionArabic: 'هل تبقى الموافقة مؤقتة؟',
+      answerGerman: 'Nein, ab Freitag ist sie definitiv.',
+      answerArabic: 'لا، اعتباراً من الجمعة تصبح نهائية.'
+    }
+  },
+  {
+    id: 555,
+    level: 'C2',
+    german1: 'dialektisch',
+    arabic1: 'جدلي / قائم على التفاعل',
+    german2: 'statisch',
+    arabic2: 'ثابت / ساكن',
+    sentences1: [
+      { german: 'Dialektische Prozesse leben vom Widerspruch.', arabic: 'تتغذى العمليات الجدلية من التناقض.' },
+      { german: 'Eine dialektische Sicht verbindet Gegensätze.', arabic: 'تربط الرؤية الجدلية الأضداد.' },
+      { german: 'Die Argumentation verläuft dialektisch.', arabic: 'يسير الحجاج بصورة جدلية.' }
+    ],
+    question1: {
+      questionGerman: 'Bleibt das Verhältnis statisch?',
+      questionArabic: 'هل تبقى العلاقة ساكنة؟',
+      answerGerman: 'Nein, sie entwickelt sich dialektisch.',
+      answerArabic: 'لا، تتطور بصورة جدلية.'
+    },
+    sentences2: [
+      { german: 'Statische Modelle übersehen Wechselwirkungen.', arabic: 'تغفل النماذج الساكنة التفاعلات المتبادلة.' },
+      { german: 'Eine statische Ordnung wirkt oft starr.', arabic: 'يبدو الترتيب الثابت جامداً في الغالب.' },
+      { german: 'Statische Annahmen passen selten zu Dynamik.', arabic: 'نادراً ما تلائم الافتراضات الثابتة الديناميكية.' }
+    ],
+    question2: {
+      questionGerman: 'Wird der Begriff statisch verstanden?',
+      questionArabic: 'هل يُفهم المصطلح بشكل ثابت؟',
+      answerGerman: 'Nein, man fasst ihn dialektisch.',
+      answerArabic: 'لا، يُفهم ضمن حركة جدلية.'
+    }
+  },
+  {
+    id: 556,
+    level: 'C2',
+    german1: 'eminent',
+    arabic1: 'بالغ الأهمية / بارز',
+    german2: 'belanglos',
+    arabic2: 'تافه / عديم الأهمية',
+    sentences1: [
+      { german: 'Dieser Befund ist von eminenter Tragweite.', arabic: 'هذه النتيجة بالغة الأهمية والأثر.' },
+      { german: 'Eminente Fragen dulden keinen Aufschub.', arabic: 'لا تحتمل القضايا البارزة التأجيل.' },
+      { german: 'Die Rolle des Faktors bleibt eminent.', arabic: 'يظل دور العامل بالغ الأهمية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Änderung wirklich eminent?',
+      questionArabic: 'هل التغيير بالغ الأهمية حقاً؟',
+      answerGerman: 'Nein, sie erscheint eher belanglos.',
+      answerArabic: 'لا، يبدو قليل الأهمية نسبياً.'
+    },
+    sentences2: [
+      { german: 'Belanglose Nebensätze lenken vom Kern ab.', arabic: 'تصرف الجمل الثانوية التافهة الانتباه عن الجوهر.' },
+      { german: 'Der Streit erwies sich als belanglos.', arabic: 'اتضح أن الخلاف بلا أهمية.' },
+      { german: 'Belanglose Details lassen sich streichen.', arabic: 'يمكن شطب التفاصيل عديمة الأهمية.' }
+    ],
+    question2: {
+      questionGerman: 'Ist der Einwand belanglos?',
+      questionArabic: 'هل الاعتراض عديم الأهمية؟',
+      answerGerman: 'Nein, er ist für den Schluss eminent.',
+      answerArabic: 'لا، إنه بالغ الأهمية للخاتمة.'
+    }
+  },
+  {
+    id: 557,
+    level: 'C2',
+    german1: 'explizit',
+    arabic1: 'صريح / واضح النص',
+    german2: 'implizit',
+    arabic2: 'ضمني / مضمر',
+    sentences1: [
+      { german: 'Explizite Regeln erleichtern die Kontrolle.', arabic: 'تسهل القواعد الصريحة الرقابة.' },
+      { german: 'Der Text nennt das Ziel explizit.', arabic: 'يذكر النص الهدف صراحة.' },
+      { german: 'Explizite Vereinbarungen beugen Streit vor.', arabic: 'تمنع الاتفاقات الصريحة النزاع.' }
+    ],
+    question1: {
+      questionGerman: 'Steht die Warnung explizit im Text?',
+      questionArabic: 'هل ورد التحذير صراحة في النص؟',
+      answerGerman: 'Nein, sie ist nur implizit enthalten.',
+      answerArabic: 'لا، ورد مضمراً فقط.'
+    },
+    sentences2: [
+      { german: 'Implizite Erwartungen bleiben oft unausgesprochen.', arabic: 'غالباً ما تبقى التوقعات الضمنية غير مصرح بها.' },
+      { german: 'Eine implizite Annahme prägt die Frage.', arabic: 'تطبع الفرضية الضمنية السؤال.' },
+      { german: 'Implizites Wissen lässt sich schwer übertragen.', arabic: 'يصعب نقل المعرفة الضمنية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Klausel implizit?',
+      questionArabic: 'هل يبقى البند ضمنياً؟',
+      answerGerman: 'Nein, er wird explizit aufgenommen.',
+      answerArabic: 'لا، يُدرج بصورة صريحة.'
+    }
+  },
+  {
+    id: 558,
+    level: 'C2',
+    german1: 'fakultativ',
+    arabic1: 'اختياري / تطوعي',
+    german2: 'obligatorisch',
+    arabic2: 'إلزامي / إجباري',
+    sentences1: [
+      { german: 'Fakultative Seminare vertiefen Spezialwissen.', arabic: 'تعمق الندوات الاختيارية المعرفة المتخصصة.' },
+      { german: 'Die Abgabe bleibt diesmal fakultativ.', arabic: 'يبقى التسليم اختيارياً هذه المرة.' },
+      { german: 'Fakultative Angebote erhöhen die Flexibilität.', arabic: 'تزيد العروض الاختيارية المرونة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Modul fakultativ?',
+      questionArabic: 'هل الوحدة اختيارية؟',
+      answerGerman: 'Nein, es ist obligatorisch.',
+      answerArabic: 'لا، إنها إلزامية.'
+    },
+    sentences2: [
+      { german: 'Obligatorische Tests sichern den Mindeststandard.', arabic: 'تضمن الاختبارات الإلزامية الحد الأدنى.' },
+      { german: 'Die Anmeldung ist für alle obligatorisch.', arabic: 'التسجيل إجباري للجميع.' },
+      { german: 'Obligatorische Kurse finden regelmäßig statt.', arabic: 'تُعقد الدورات الإلزامية بانتظام.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Teilnahme obligatorisch?',
+      questionArabic: 'هل تبقى المشاركة إلزامية؟',
+      answerGerman: 'Nein, im zweiten Semester ist sie fakultativ.',
+      answerArabic: 'لا، في الفصل الثاني تصبح اختيارية.'
+    }
+  },
+  {
+    id: 559,
+    level: 'C2',
+    german1: 'fiktiv',
+    arabic1: 'خيالي / افتراضي',
+    german2: 'real',
+    arabic2: 'واقعي / فعلي',
+    sentences1: [
+      { german: 'Fiktive Beispiele veranschaulichen das Modell.', arabic: 'توضح الأمثلة الافتراضية النموذج.' },
+      { german: 'Der Dialog ist bewusst fiktiv angelegt.', arabic: 'صُمم الحوار خيالياً عن قصد.' },
+      { german: 'Fiktive Daten schützen echte Personen.', arabic: 'تحمي البيانات الافتراضية الأشخاص الحقيقيين.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Fall rein fiktiv?',
+      questionArabic: 'هل الحالة خيالية تماماً؟',
+      answerGerman: 'Nein, die Ausgangslage ist real.',
+      answerArabic: 'لا، الوضع الأصلي واقعي.'
+    },
+    sentences2: [
+      { german: 'Reale Kosten weichen oft vom Plan ab.', arabic: 'غالباً ما تنحرف التكاليف الفعلية عن الخطة.' },
+      { german: 'Reale Risiken verlangen rasche Reaktion.', arabic: 'تتطلب المخاطر الواقعية استجابة سريعة.' },
+      { german: 'Die Gefahr bleibt durchaus real.', arabic: 'يظل الخطر واقعياً تماماً.' }
+    ],
+    question2: {
+      questionGerman: 'Sind die Zahlen real?',
+      questionArabic: 'هل الأرقام حقيقية؟',
+      answerGerman: 'Nein, sie sind für die Übung fiktiv.',
+      answerArabic: 'لا، إنها افتراضية للتدريب.'
+    }
+  },
+  {
+    id: 560,
+    level: 'C2',
+    german1: 'fragil',
+    arabic1: 'هش / سريع الانكسار',
+    german2: 'resilient',
+    arabic2: 'مرن مقاوم للصدمات',
+    sentences1: [
+      { german: 'Fragile Lieferketten reagieren empfindlich auf Krisen.', arabic: 'تتأثر سلاسل الإمداد الهشة بشدة بالأزمات.' },
+      { german: 'Der Frieden blieb lange fragil.', arabic: 'ظل السلام هشاً لفترة طويلة.' },
+      { german: 'Fragile Balance erfordert stete Pflege.', arabic: 'يتطلب التوازن الهش عناية مستمرة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Netzwerk resilient genug?',
+      questionArabic: 'هل الشبكة مقاومة بما يكفي؟',
+      answerGerman: 'Nein, es wirkt noch fragil.',
+      answerArabic: 'لا، ما زالت تبدو هشة.'
+    },
+    sentences2: [
+      { german: 'Resiliente Strukturen überstehen Rückschläge.', arabic: 'تصمد الهياكل المقاومة أمام الانتكاسات.' },
+      { german: 'Ein resilientes Team passt sich rasch an.', arabic: 'يتكيف الفريق المرن سريعاً.' },
+      { german: 'Resiliente Planung baut Reserven ein.', arabic: 'يدمج التخطيط المقاوم احتياطيات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Struktur fragil?',
+      questionArabic: 'هل تبقى البنية هشة؟',
+      answerGerman: 'Nein, sie wird schrittweise resilient.',
+      answerArabic: 'لا، تصبح مقاومة تدريجياً.'
+    }
+  },
+  {
+    id: 561,
+    level: 'C2',
+    german1: 'homogen',
+    arabic1: 'متجانس',
+    german2: 'heterogen',
+    arabic2: 'غير متجانس / متنوع العناصر',
+    sentences1: [
+      { german: 'Homogene Gruppen erzielen rascher Konsens.', arabic: 'تحقق المجموعات المتجانسة توافقاً أسرع.' },
+      { german: 'Die Mischung erschien völlig homogen.', arabic: 'بدا المزيج متجانساً تماماً.' },
+      { german: 'Homogene Kriterien vereinfachen Vergleiche.', arabic: 'تبسط المعايير المتجانسة المقارنات.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Zielgruppe homogen?',
+      questionArabic: 'هل الفئة المستهدفة متجانسة؟',
+      answerGerman: 'Nein, sie ist stark heterogen.',
+      answerArabic: 'لا، إنها غير متجانسة بشدة.'
+    },
+    sentences2: [
+      { german: 'Heterogene Teams bringen mehr Perspektiven ein.', arabic: 'تجلب الفرق المتنوعة وجهات نظر أكثر.' },
+      { german: 'Die Stichprobe blieb heterogen.', arabic: 'ظلت العينة غير متجانسة.' },
+      { german: 'Heterogene Daten erschweren Aggregation.', arabic: 'تصعّب البيانات المتباينة التجميع.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Klasse heterogen?',
+      questionArabic: 'هل يبقى الفصل غير متجانس؟',
+      answerGerman: 'Nein, nach dem Kurs wird sie homogener.',
+      answerArabic: 'لا، بعد الدورة يصبح أكثر تجانساً.'
+    }
+  },
+  {
+    id: 562,
+    level: 'C2',
+    german1: 'immanent',
+    arabic1: 'كامن / ملازم للذات',
+    german2: 'extern',
+    arabic2: 'خارجي',
+    sentences1: [
+      { german: 'Immanente Kritik prüft Maßstäbe von innen.', arabic: 'يفحص النقد الكامن المعايير من الداخل.' },
+      { german: 'Das Risiko ist dem System immanent.', arabic: 'الخطر ملازم للنظام نفسه.' },
+      { german: 'Immanente Widersprüche zeigen Grenzen auf.', arabic: 'تكشف التناقضات الكامنة الحدود.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Ursache extern bedingt?',
+      questionArabic: 'هل السبب ناتج عن عامل خارجي؟',
+      answerGerman: 'Nein, sie ist strukturell immanent.',
+      answerArabic: 'لا، إنه كامن هيكلياً.'
+    },
+    sentences2: [
+      { german: 'Externe Gutachter liefern frischen Blick.', arabic: 'يقدم المراجعون الخارجيون نظرة جديدة.' },
+      { german: 'Externe Faktoren verzögerten den Start.', arabic: 'أخرت عوامل خارجية الانطلاق.' },
+      { german: 'Externe Prüfungen sichern Akzeptanz.', arabic: 'تؤمّن المراجعات الخارجية القبول.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Impuls rein immanent?',
+      questionArabic: 'هل يبقى الدافع كامناً فقط؟',
+      answerGerman: 'Nein, er wird extern verstärkt.',
+      answerArabic: 'لا، يُعزز خارجياً.'
+    }
+  },
+  {
+    id: 563,
+    level: 'C2',
+    german1: 'kongruent',
+    arabic1: 'متطابق / متوافق',
+    german2: 'diskrepant',
+    arabic2: 'متفاوت / متباين',
+    sentences1: [
+      { german: 'Die Aussagen sind inhaltlich kongruent.', arabic: 'التصريحات متطابقة في المضمون.' },
+      { german: 'Kongruente Ziele stärken die Kooperation.', arabic: 'تعزز الأهداف المتوافقة التعاون.' },
+      { german: 'Beide Datensätze laufen kongruent.', arabic: 'تسير مجموعتا البيانات بتطابق.' }
+    ],
+    question1: {
+      questionGerman: 'Sind die Berichte kongruent?',
+      questionArabic: 'هل التقارير متطابقة؟',
+      answerGerman: 'Nein, einige Werte sind diskrepant.',
+      answerArabic: 'لا، بعض القيم متباينة.'
+    },
+    sentences2: [
+      { german: 'Diskrepante Ergebnisse verlangen Nachprüfung.', arabic: 'تستدعي النتائج المتباينة إعادة فحص.' },
+      { german: 'Die Angaben blieben diskrepant.', arabic: 'بقيت البيانات متفاوتة.' },
+      { german: 'Diskrepante Erwartungen erzeugen Konflikte.', arabic: 'تولّد التوقعات المتباينة نزاعات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Befund diskrepant?',
+      questionArabic: 'هل تبقى النتيجة متباينة؟',
+      answerGerman: 'Nein, nach Korrektur ist er kongruent.',
+      answerArabic: 'لا، بعد التصحيح تصبح متطابقة.'
+    }
+  },
+  {
+    id: 564,
+    level: 'C2',
+    german1: 'latent',
+    arabic1: 'كامن / غير ظاهر بعد',
+    german2: 'manifest',
+    arabic2: 'جَلِيّ / ظاهر للعيان',
+    sentences1: [
+      { german: 'Latente Konflikte schwelen oft jahrelang.', arabic: 'غالباً ما تشتعل النزاعات الكامنة خفية لسنوات.' },
+      { german: 'Eine latente Gefahr bleibt leicht unbemerkt.', arabic: 'يسهل أن يمر الخطر الكامن دون ملاحظة.' },
+      { german: 'Latente Muster zeigen sich in Daten.', arabic: 'تظهر الأنماط الكامنة في البيانات.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Spannung noch latent?',
+      questionArabic: 'هل التوتر ما زال كامناً؟',
+      answerGerman: 'Nein, er ist längst manifest.',
+      answerArabic: 'لا، أصبح جلياً منذ مدة.'
+    },
+    sentences2: [
+      { german: 'Manifeste Krisen erfordern rasche Eingriffe.', arabic: 'تستدعي الأزمات الظاهرة تدخلات سريعة.' },
+      { german: 'Der Mangel wurde nun manifest.', arabic: 'أصبح النقص جلياً الآن.' },
+      { german: 'Manifeste Fehler lassen sich direkt beheben.', arabic: 'يمكن إصلاح الأخطاء الظاهرة مباشرة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Effekt manifest?',
+      questionArabic: 'هل يبقى الأثر ظاهراً؟',
+      answerGerman: 'Nein, vorerst wirkt er nur latent.',
+      answerArabic: 'لا، حالياً يظهر كامناً فقط.'
+    }
+  },
+  {
+    id: 565,
+    level: 'C2',
+    german1: 'legitim',
+    arabic1: 'مشروع / مبرر قانونياً أو أخلاقياً',
+    german2: 'illegitim',
+    arabic2: 'غير مشروع',
+    sentences1: [
+      { german: 'Legitime Interessen verdienen fairen Ausgleich.', arabic: 'تستحق المصالح المشروعة توازناً عادلاً.' },
+      { german: 'Die Forderung erscheint durchaus legitim.', arabic: 'يبدو المطلب مشروعاً تماماً.' },
+      { german: 'Legitime Verfahren sichern Akzeptanz.', arabic: 'تضمن الإجراءات المشروعة القبول.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Schritt legitim?',
+      questionArabic: 'هل هذه الخطوة مشروعة؟',
+      answerGerman: 'Nein, die Juristen halten ihn für illegitim.',
+      answerArabic: 'لا، يعتبرها القانونيون غير مشروعة.'
+    },
+    sentences2: [
+      { german: 'Illegitime Eingriffe untergraben das Vertrauen.', arabic: 'تقوّض التدخلات غير المشروعة الثقة.' },
+      { german: 'Eine illegitime Praxis wird untersagt.', arabic: 'تُحظر الممارسة غير المشروعة.' },
+      { german: 'Illegitime Ansprüche finden keine Stütze.', arabic: 'لا تجد المطالب غير المشروعة سنداً.' }
+    ],
+    question2: {
+      questionGerman: 'Gilt das Verfahren als illegitim?',
+      questionArabic: 'هل يُعد الإجراء غير مشروع؟',
+      answerGerman: 'Nein, durch Beschluss wurde es legitim.',
+      answerArabic: 'لا، بالقرار أصبح مشروعاً.'
+    }
+  },
+  {
+    id: 566,
+    level: 'C2',
+    german1: 'linear',
+    arabic1: 'خطي / متدرج باستقامة',
+    german2: 'rekursiv',
+    arabic2: 'تكراري / عائد على ذاته',
+    sentences1: [
+      { german: 'Lineare Modelle sind einfach zu deuten.', arabic: 'يسهل تفسير النماذج الخطية.' },
+      { german: 'Der Verlauf blieb nicht linear.', arabic: 'لم يبقَ المسار خطياً.' },
+      { german: 'Lineare Planung übersieht Rückkopplungen.', arabic: 'يغفل التخطيط الخطي التغذية الراجعة.' }
+    ],
+    question1: {
+      questionGerman: 'Läuft der Prozess linear ab?',
+      questionArabic: 'هل تسير العملية خطياً؟',
+      answerGerman: 'Nein, sie ist rekursiv angelegt.',
+      answerArabic: 'لا، صُممت بصورة تكرارية.'
+    },
+    sentences2: [
+      { german: 'Rekursive Abläufe nutzen frühere Ergebnisse.', arabic: 'تستخدم العمليات التكرارية النتائج السابقة.' },
+      { german: 'Die Funktion ruft sich rekursiv auf.', arabic: 'تستدعي الدالة نفسها تكرارياً.' },
+      { german: 'Rekursive Schleifen verlangen Abbruchbedingungen.', arabic: 'تتطلب الحلقات التكرارية شروط توقف.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Schleife rekursiv?',
+      questionArabic: 'هل تبقى الحلقة تكرارية؟',
+      answerGerman: 'Nein, sie wird linear umgeschrieben.',
+      answerArabic: 'لا، يُعاد كتابتها بشكل خطي.'
+    }
+  },
+  {
+    id: 567,
+    level: 'C2',
+    german1: 'lukrativ',
+    arabic1: 'مربح / مجزٍ مالياً',
+    german2: 'defizitär',
+    arabic2: 'خاسر / يعاني عجزاً',
+    sentences1: [
+      { german: 'Lukrativ wirkt das Geschäft nur langfristig.', arabic: 'يبدو العمل مربحاً على المدى البعيد فقط.' },
+      { german: 'Ein lukrativer Auftrag stärkt das Budget.', arabic: 'يقوّي العقد المجزي الميزانية.' },
+      { german: 'Lukrativere Wege sind selten risikofrei.', arabic: 'نادراً ما تخلو المسارات الأكثر ربحية من المخاطر.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Sparte bereits lukrativ?',
+      questionArabic: 'هل القطاع مربح بالفعل؟',
+      answerGerman: 'Nein, derzeit ist sie defizitär.',
+      answerArabic: 'لا، حالياً يعاني عجزاً.'
+    },
+    sentences2: [
+      { german: 'Defizitäre Zweige belasten den Gesamthaushalt.', arabic: 'تثقل الفروع الخاسرة الميزانية العامة.' },
+      { german: 'Der Betrieb blieb zwei Jahre defizitär.', arabic: 'بقي النشاط خاسراً لعامين.' },
+      { german: 'Defizitäre Projekte werden neu bewertet.', arabic: 'تُعاد تقييم المشاريع ذات العجز.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Angebot defizitär?',
+      questionArabic: 'هل يبقى العرض خاسراً؟',
+      answerGerman: 'Nein, nach Umstellung wird es lukrativ.',
+      answerArabic: 'لا، بعد التحويل يصبح مربحاً.'
+    }
+  },
+  {
+    id: 568,
+    level: 'C2',
+    german1: 'makellos',
+    arabic1: 'لا تشوبه شائبة / متقن تماماً',
+    german2: 'fehlerbehaftet',
+    arabic2: 'معيب / كثير الأخطاء',
+    sentences1: [
+      { german: 'Makellose Verarbeitung rechtfertigt den Preis.', arabic: 'يبرر الإتقان الخالي من العيوب السعر.' },
+      { german: 'Die Aufnahme klang technisch makellos.', arabic: 'بدا التسجيل خالياً من الشوائب تقنياً.' },
+      { german: 'Makellose Bilanz stärkt die Stellung.', arabic: 'يعزز السجل الخالي من العيوب المكانة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Übersetzung makellos?',
+      questionArabic: 'هل الترجمة خالية من العيوب؟',
+      answerGerman: 'Nein, sie ist noch fehlerbehaftet.',
+      answerArabic: 'لا، ما زالت مليئة بالأخطاء.'
+    },
+    sentences2: [
+      { german: 'Fehlerbehaftete Dateien lassen sich kaum nutzen.', arabic: 'يصعب استخدام الملفات المعيبة.' },
+      { german: 'Der Entwurf blieb fehlerbehaftet.', arabic: 'بقيت المسودة تحوي أخطاء.' },
+      { german: 'Fehlerbehaftete Messungen verfälschen Trends.', arabic: 'تحرّف القياسات المعيبة الاتجاهات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Datensatz fehlerbehaftet?',
+      questionArabic: 'هل تبقى البيانات معيبة؟',
+      answerGerman: 'Nein, nach Bereinigung ist er makellos.',
+      answerArabic: 'لا، بعد التنقية تصبح خالية من العيوب.'
+    }
+  },
+  {
+    id: 569,
+    level: 'C2',
+    german1: 'marginal',
+    arabic1: 'هامشي / ضئيل الأثر',
+    german2: 'zentral',
+    arabic2: 'مركزي / محوري',
+    sentences1: [
+      { german: 'Marginale Faktoren erklären den Umbruch nicht.', arabic: 'لا تفسر العوامل الهامشية التحول.' },
+      { german: 'Die Differenz fiel marginal aus.', arabic: 'جاء الفارق ضئيلاً.' },
+      { german: 'Marginale Anpassungen kosten wenig Zeit.', arabic: 'لا تستغرق التعديلات الهامشية وقتاً كثيراً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Punkt nur marginal?',
+      questionArabic: 'هل هذه النقطة هامشية فقط؟',
+      answerGerman: 'Nein, sie ist für die These zentral.',
+      answerArabic: 'لا، إنها محورية للأطروحة.'
+    },
+    sentences2: [
+      { german: 'Zentrale Begriffe gehören klar definiert.', arabic: 'يجب تعريف المصطلحات المركزية بوضوح.' },
+      { german: 'Die Frage bildet den zentralen Kern.', arabic: 'يشكل السؤال الجوهر المحوري.' },
+      { german: 'Zentrale Aufgaben genießen Vorrang.', arabic: 'تحظى المهام المركزية بالأولوية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Aspekt zentral?',
+      questionArabic: 'هل يبقى الجانب محورياً؟',
+      answerGerman: 'Nein, im Anhang wirkt er marginal.',
+      answerArabic: 'لا، في الملحق يبدو هامشياً.'
+    }
+  },
+  {
+    id: 570,
+    level: 'C2',
+    german1: 'monokausal',
+    arabic1: 'أحادي السبب',
+    german2: 'multikausal',
+    arabic2: 'متعدد الأسباب',
+    sentences1: [
+      { german: 'Monokausale Erklärungen greifen meist zu kurz.', arabic: 'غالباً ما تقصر التفسيرات أحادية السبب.' },
+      { german: 'Das Problem lässt sich nicht monokausal deuten.', arabic: 'لا يمكن تأويل المشكلة بسبب واحد.' },
+      { german: 'Monokausales Denken vereinfacht stark.', arabic: 'يبسّط التفكير أحادي السبب الأمور بشدة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Ursache monokausal?',
+      questionArabic: 'هل السبب واحد فقط؟',
+      answerGerman: 'Nein, der Verlauf ist multikausal.',
+      answerArabic: 'لا، المسار متعدد الأسباب.'
+    },
+    sentences2: [
+      { german: 'Multikausale Analysen wägen mehrere Faktoren ab.', arabic: 'توازن التحليلات متعددة الأسباب عدة عوامل.' },
+      { german: 'Krisen entstehen meist multikausal.', arabic: 'تنشأ الأزمات غالباً عن أسباب متعددة.' },
+      { german: 'Ein multikausaler Ansatz beugt Irrtümern vor.', arabic: 'يقي النهج متعدد الأسباب من الأخطاء.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Diagnose multikausal?',
+      questionArabic: 'هل يبقى التشخيص متعدد الأسباب؟',
+      answerGerman: 'Nein, hier reicht ein monokausaler Grund.',
+      answerArabic: 'لا، يكفي هنا سبب واحد.'
+    }
+  },
+  {
+    id: 571,
+    level: 'C2',
+    german1: 'monoton',
+    arabic1: 'رتيب / ممل الإيقاع',
+    german2: 'abwechslungsreich',
+    arabic2: 'متنوع / حيوي',
+    sentences1: [
+      { german: 'Monotone Wiederholung mindert die Aufmerksamkeit.', arabic: 'يقلل التكرار الرتيب من الانتباه.' },
+      { german: 'Der Vortrag klang streckenweise monoton.', arabic: 'بدت المحاضرة رتيبة في مواضع.' },
+      { german: 'Monotone Arbeit verlangt klare Pausen.', arabic: 'يتطلب العمل الرتيب استراحات واضحة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Kursaufbau monoton?',
+      questionArabic: 'هل بناء الدورة رتيب؟',
+      answerGerman: 'Nein, er ist sehr abwechslungsreich.',
+      answerArabic: 'لا، إنه متنوع جداً.'
+    },
+    sentences2: [
+      { german: 'Abwechslungsreiche Übungen fördern das Lernen.', arabic: 'تعزز التمارين المتنوعة التعلم.' },
+      { german: 'Der Tagesablauf blieb abwechslungsreich.', arabic: 'بقي إيقاع اليوم متنوعاً.' },
+      { german: 'Abwechslungsreiche Formate halten Interesse wach.', arabic: 'تحافظ الصيغ المتنوعة على الاهتمام.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Woche abwechslungsreich?',
+      questionArabic: 'هل يبقى الأسبوع متنوعاً؟',
+      answerGerman: 'Nein, durch Routine wird sie monoton.',
+      answerArabic: 'لا، بالروتين يصبح رتيباً.'
+    }
+  },
+  {
+    id: 572,
+    level: 'C2',
+    german1: 'mutmaßlich',
+    arabic1: 'مُفترَض / محتمل الحدوث',
+    german2: 'erwiesen',
+    arabic2: 'ثابت / مُبرهَن',
+    sentences1: [
+      { german: 'Die mutmaßliche Ursache wird noch untersucht.', arabic: 'ما زال السبب المفترض قيد التحقيق.' },
+      { german: 'Mutmaßliche Täter gelten bis Urteil als unschuldig.', arabic: 'يُعد المتهمون المفترضون أبرياء حتى الحكم.' },
+      { german: 'Das mutmaßliche Risiko bleibt hoch.', arabic: 'يظل الخطر المفترض مرتفعاً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Zusammenhang nur mutmaßlich?',
+      questionArabic: 'هل الصلة مفترضة فقط؟',
+      answerGerman: 'Nein, sie gilt inzwischen als erwiesen.',
+      answerArabic: 'لا، تُعد الآن ثابتة ومبرهنة.'
+    },
+    sentences2: [
+      { german: 'Erwiesene Tatsachen tragen jede Beweisführung.', arabic: 'تحمل الحقائق الثابتة كل استدلال.' },
+      { german: 'Die Wirksamkeit ist klinisch erwiesen.', arabic: 'الفعالية مثبتة سريرياً.' },
+      { german: 'Erwiesene Mängel werden sofort abgestellt.', arabic: 'تُعالج العيوب الثابتة فوراً.' }
+    ],
+    question2: {
+      questionGerman: 'Ist der Befund erwiesen?',
+      questionArabic: 'هل النتيجة ثابتة؟',
+      answerGerman: 'Noch nicht, er ist vorerst mutmaßlich.',
+      answerArabic: 'ليس بعد، إنها مفترضة حالياً.'
+    }
+  },
+  {
+    id: 573,
+    level: 'C2',
+    german1: 'nichtssagend',
+    arabic1: 'خاوٍ من المعنى / باهت',
+    german2: 'aussagekräftig',
+    arabic2: 'معبّر / غني بالدلالة',
+    sentences1: [
+      { german: 'Nichtssagende Floskeln ersetzen keine Antwort.', arabic: 'لا تغني العبارات الجوفاء عن الإجابة.' },
+      { german: 'Der Kommentar blieb nichtssagend.', arabic: 'ظل التعليق باهتاً بلا معنى.' },
+      { german: 'Nichtssagende Zahlen helfen bei Planung kaum.', arabic: 'لا تفيد الأرقام الخالية من الدلالة في التخطيط.' }
+    ],
+    question1: {
+      questionGerman: 'Wirkt die Kennzahl nichtssagend?',
+      questionArabic: 'هل يبدو المؤشر خاوياً من الدلالة؟',
+      answerGerman: 'Nein, sie ist äußerst aussagekräftig.',
+      answerArabic: 'لا، إنه غني جداً بالدلالة.'
+    },
+    sentences2: [
+      { german: 'Aussagekräftige Grafiken zeigen Trends sofort.', arabic: 'تُظهر الرسوم المعبّرة الاتجاهات فوراً.' },
+      { german: 'Eine aussagekräftige Probe reicht aus.', arabic: 'تكفي عينة معبرة.' },
+      { german: 'Aussagekräftige Belege überzeugen Fachleute.', arabic: 'تقنع الأدلة الدالة المختصين.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Tabelle aussagekräftig?',
+      questionArabic: 'هل يبقى الجدول معبراً؟',
+      answerGerman: 'Nein, ohne Bezug wird sie nichtssagend.',
+      answerArabic: 'لا، دون مرجع يصبح باهتاً.'
+    }
+  },
+  {
+    id: 574,
+    level: 'C2',
+    german1: 'normativ',
+    arabic1: 'معياري / يقرر ما ينبغي',
+    german2: 'deskriptiv',
+    arabic2: 'وصفي / يرصد ما هو كائن',
+    sentences1: [
+      { german: 'Normative Aussagen formulieren Maßstäbe.', arabic: 'تصوغ العبارات المعيارية مقاييس.' },
+      { german: 'Die Debatte hat einen normativen Kern.', arabic: 'للنقاش جوهر معياري.' },
+      { german: 'Normative Ziele verlangen Begründung.', arabic: 'تتطلب الأهداف المعيارية تبريراً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Beitrag normativ ausgerichtet?',
+      questionArabic: 'هل المساهمة ذات طابع معياري؟',
+      answerGerman: 'Nein, sie bleibt strikt deskriptiv.',
+      answerArabic: 'لا، تبقى وصفية بصرامة.'
+    },
+    sentences2: [
+      { german: 'Deskriptive Studien bilden den Ist-Zustand ab.', arabic: 'تعكس الدراسات الوصفية الوضع الراهن.' },
+      { german: 'Der Abschnitt ist rein deskriptiv.', arabic: 'المقطع وصفي محض.' },
+      { german: 'Deskriptive Statistik fasst Daten zusammen.', arabic: 'تلخص الإحصاءات الوصفية البيانات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Bericht deskriptiv?',
+      questionArabic: 'هل يبقى التقرير وصفياً؟',
+      answerGerman: 'Nein, im Fazit wird er normativ.',
+      answerArabic: 'لا، في الخاتمة يصبح معيارياً.'
+    }
+  },
+  {
+    id: 575,
+    level: 'C2',
+    german1: 'opulent',
+    arabic1: 'فخم / باذخ',
+    german2: 'spartanisch',
+    arabic2: 'متقشف / شديد البساطة',
+    sentences1: [
+      { german: 'Opulente Ausstattungen steigern die Kosten.', arabic: 'ترفع التجهيزات الفاخرة التكاليف.' },
+      { german: 'Die Bühne wirkte fast opulent.', arabic: 'بدا المسرح فخماً للغاية.' },
+      { german: 'Ein opulentes Mahl dauerte Stunden.', arabic: 'استغرقت الوليمة الباذخة ساعات.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Raum opulent eingerichtet?',
+      questionArabic: 'هل الغرفة مؤثثة بفخامة؟',
+      answerGerman: 'Nein, sie wirkt eher spartanisch.',
+      answerArabic: 'لا، تبدو متقشفة نسبياً.'
+    },
+    sentences2: [
+      { german: 'Spartanische Zimmer beschränken sich aufs Nötigste.', arabic: 'تقتصر الغرف المتقشفة على الضروريات.' },
+      { german: 'Die Oberfläche blieb bewusst spartanisch.', arabic: 'ظلت الواجهة بسيطة جداً عمداً.' },
+      { german: 'Spartanische Mittel verlangen Einfallsreichtum.', arabic: 'تتطلب الموارد المحدودة إبداعاً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Design spartanisch?',
+      questionArabic: 'هل يبقى التصميم متقشفاً؟',
+      answerGerman: 'Nein, die neue Version ist opulenter.',
+      answerArabic: 'لا، النسخة الجديدة أكثر فخامة.'
+    }
+  },
+  {
+    id: 576,
+    level: 'C2',
+    german1: 'orthodox',
+    arabic1: 'تقليدي متشدد / مأثور',
+    german2: 'heterodox',
+    arabic2: 'مخالف للسائد / غير تقليدي',
+    sentences1: [
+      { german: 'Orthodoxe Lesarten halten an Traditionen fest.', arabic: 'تتمسك القراءات التقليدية بالموروث.' },
+      { german: 'Der Ansatz gilt als orthodox.', arabic: 'يُعد النهج تقليدياً.' },
+      { german: 'Orthodoxe Schulen scheuen Brüche.', arabic: 'تتجنب المدارس التقليدية القطيعة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Deutung orthodox?',
+      questionArabic: 'هل هذا التأويل تقليدي؟',
+      answerGerman: 'Nein, sie gilt als heterodox.',
+      answerArabic: 'لا، يُعد مخالفاً للسائد.'
+    },
+    sentences2: [
+      { german: 'Heterodoxe Theorien fordern den Konsens heraus.', arabic: 'تتحدى النظريات غير التقليدية الإجماع.' },
+      { german: 'Eine heterodoxe Sicht öffnet Spielräume.', arabic: 'تفتح الرؤية المغايرة مساحات.' },
+      { german: 'Heterodoxe Modelle stoßen zunächst auf Skepsis.', arabic: 'تصطدم النماذج المغايرة بتشكك في البداية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Schule heterodox?',
+      questionArabic: 'هل تبقى المدرسة غير تقليدية؟',
+      answerGerman: 'Nein, mit der Zeit wird sie orthodox.',
+      answerArabic: 'لا، مع الوقت تصبح تقليدية.'
+    }
+  },
+  {
+    id: 577,
+    level: 'C2',
+    german1: 'paradox',
+    arabic1: 'متناقض ظاهرياً / مفارق',
+    german2: 'folgerichtig',
+    arabic2: 'منطقي متسق / تالٍ بالضرورة',
+    sentences1: [
+      { german: 'Der Effekt wirkt zunächst paradox.', arabic: 'يبدو الأثر متناقضاً ظاهرياً في البداية.' },
+      { german: 'Paradoxe Befunde wecken Forschungsinteresse.', arabic: 'تثير النتائج المفارقة اهتمام الباحثين.' },
+      { german: 'Die Lage ist durchaus paradox.', arabic: 'الوضع مفارق تماماً.' }
+    ],
+    question1: {
+      questionGerman: 'Erscheint das Ergebnis paradox?',
+      questionArabic: 'هل تبدو النتيجة مفارقة؟',
+      answerGerman: 'Nein, es ist völlig folgerichtig.',
+      answerArabic: 'لا، إنها منطقية تماماً.'
+    },
+    sentences2: [
+      { german: 'Folgerichtige Schritte ergeben ein Gesamtbild.', arabic: 'تشكل الخطوات المتسقة صورة كلية.' },
+      { german: 'Die Konsequenz ist folgerichtig.', arabic: 'النتيجة منطقية ومتسقة.' },
+      { german: 'Folgerichtiges Handeln schafft Berechenbarkeit.', arabic: 'يخلق التصرف المتسق قابلية للتنبؤ.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Folge folgerichtig?',
+      questionArabic: 'هل تبقى النتيجة منطقية؟',
+      answerGerman: 'Nein, unter anderen Bedingungen wirkt sie paradox.',
+      answerArabic: 'لا، تحت ظروف أخرى تبدو مفارقة.'
+    }
+  },
+  {
+    id: 578,
+    level: 'C2',
+    german1: 'partiell',
+    arabic1: 'جزئي',
+    german2: 'total',
+    arabic2: 'كلي / شامل بالكامل',
+    sentences1: [
+      { german: 'Partielle Erfolge rechtfertigen den Fortgang.', arabic: 'تبرر النجاحات الجزئية الاستمرار.' },
+      { german: 'Die Sperrung gilt nur partiell.', arabic: 'يسري الإغلاق جزئياً فقط.' },
+      { german: 'Partielle Ausfälle fangen Reserven ab.', arabic: 'تمتص الاحتياطيات الأعطال الجزئية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Änderung nur partiell?',
+      questionArabic: 'هل التعديل جزئي فقط؟',
+      answerGerman: 'Nein, der Umbau ist total.',
+      answerArabic: 'لا، إعادة الهيكلة شاملة كلياً.'
+    },
+    sentences2: [
+      { german: 'Totale Stillstände treffen ganze Betriebe.', arabic: 'تؤثر التوقفات الكلية في مؤسسات كاملة.' },
+      { german: 'Der Ausfall war kurzzeitig total.', arabic: 'كان العطل كلياً لفترة وجيزة.' },
+      { german: 'Totale Abschottung hemmt Austausch.', arabic: 'يعيق الانغلاق التام التبادل.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Verlust total?',
+      questionArabic: 'هل تبقى الخسارة كلية؟',
+      answerGerman: 'Nein, er ist nur partiell.',
+      answerArabic: 'لا، إنها جزئية فقط.'
+    }
+  },
+  {
+    id: 579,
+    level: 'C2',
+    german1: 'penetrant',
+    arabic1: 'حاد نافذ / مزعج الإلحاح',
+    german2: 'dezent',
+    arabic2: 'هادئ / غير مزعج',
+    sentences1: [
+      { german: 'Penetrante Werbung schreckt viele Nutzer ab.', arabic: 'تنفر الإعلانات المزعجة كثيراً من المستخدمين.' },
+      { german: 'Der Geruch wirkte ziemlich penetrant.', arabic: 'بدت الرائحة نفاذة ومزعجة جداً.' },
+      { german: 'Penetrante Hinweise stören die Konzentration.', arabic: 'تشوش التنبيهات الملحة على التركيز.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Hinweis tonlich penetrant?',
+      questionArabic: 'هل التنبيه مزعج الصوت؟',
+      answerGerman: 'Nein, er bleibt angenehm dezent.',
+      answerArabic: 'لا، يبقى هادئاً ولطيفاً.'
+    },
+    sentences2: [
+      { german: 'Dezente Farben wirken im Alltag ruhig.', arabic: 'تبدو الألوان الهادئة مريحة يومياً.' },
+      { german: 'Ein dezentes Symbol genügt hier.', arabic: 'يكفي رمز هادئ هنا.' },
+      { german: 'Dezente Korrekturen wahren den Fluss.', arabic: 'تحافظ التصحيحات اللطيفة على السلاسة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Gestaltung dezent?',
+      questionArabic: 'هل يبقى التصميم هادئاً؟',
+      answerGerman: 'Nein, zu grelle Farben wirken penetrant.',
+      answerArabic: 'لا، الألوان الفاقعة تبدو مزعجة.'
+    }
+  },
+  {
+    id: 580,
+    level: 'C2',
+    german1: 'peripher',
+    arabic1: 'هامشي / طرفي',
+    german2: 'kernrelevant',
+    arabic2: 'متصل بالجوهر / أساسي',
+    sentences1: [
+      { german: 'Periphere Fragen können später folgen.', arabic: 'يمكن تأجيل الأسئلة الطرفية لاحقاً.' },
+      { german: 'Das Problem lag eher peripher.', arabic: 'كانت المشكلة طرفية نسبياً.' },
+      { german: 'Periphere Notizen ergänzen das Bild.', arabic: 'تكمل الملاحظات الجانبية الصورة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Punkt nur peripher?',
+      questionArabic: 'هل هذه النقطة طرفية فقط؟',
+      answerGerman: 'Nein, er ist absolut kernrelevant.',
+      answerArabic: 'لا، إنها متصلة بالجوهر تماماً.'
+    },
+    sentences2: [
+      { german: 'Kernrelevante Daten gehören nach vorn.', arabic: 'مكان البيانات الجوهرية في المقدمة.' },
+      { german: 'Die Schnittstelle bleibt kernrelevant.', arabic: 'تظل الواجهة أساسية للنظام.' },
+      { german: 'Kernrelevante Risiken werden priorisiert.', arabic: 'تُعطى المخاطر الجوهرية الأولوية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Modul kernrelevant?',
+      questionArabic: 'هل تبقى الوحدة جوهرية؟',
+      answerGerman: 'Nein, nach Umbau wirkt sie peripher.',
+      answerArabic: 'لا، بعد التعديل تبدو طرفية.'
+    }
+  },
+  {
+    id: 581,
+    level: 'C2',
+    german1: 'persistent',
+    arabic1: 'مستمر / ثابت الأثر',
+    german2: 'flüchtig',
+    arabic2: 'زائل / مؤقت في الذاكرة',
+    sentences1: [
+      { german: 'Persistente Speicher sichern Daten dauerhaft.', arabic: 'تحفظ الذاكرة الدائمة البيانات باستمرار.' },
+      { german: 'Ein persistenter Trend lässt sich messen.', arabic: 'يمكن قياس الاتجاه المستمر.' },
+      { german: 'Persistente Muster kehren wieder.', arabic: 'تتكرر الأنماط الثابتة.' }
+    ],
+    question1: {
+      questionGerman: 'Werden die Einstellungen persistent abgelegt?',
+      questionArabic: 'هل تُحفظ الإعدادات بشكل دائم؟',
+      answerGerman: 'Nein, sie sind nur flüchtig gespeichert.',
+      answerArabic: 'لا، تُحفظ مؤقتاً فقط.'
+    },
+    sentences2: [
+      { german: 'Flüchtige Speicher leeren sich beim Neustart.', arabic: 'تُفرغ الذاكرة المؤقتة عند إعادة التشغيل.' },
+      { german: 'Der Eindruck blieb flüchtig.', arabic: 'بقي الانطباع عابراً.' },
+      { german: 'Flüchtige Fehler sind schwer reproduzierbar.', arabic: 'يصعب إعادة إنتاج الأخطاء العابرة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Zustand flüchtig?',
+      questionArabic: 'هل يبقى الوضع مؤقتاً؟',
+      answerGerman: 'Nein, über localStorage wird er persistent.',
+      answerArabic: 'لا، عبر localStorage يصبح دائماً.'
+    }
+  },
+  {
+    id: 582,
+    level: 'C2',
+    german1: 'pompös',
+    arabic1: 'فخم متكلف / طنان',
+    german2: 'schlicht',
+    arabic2: 'بسيط / متواضع الأسلوب',
+    sentences1: [
+      { german: 'Pompöse Reden verbergen oft wenig Inhalt.', arabic: 'غالباً ما تخفي الخطب الطنانة مضموناً قليلاً.' },
+      { german: 'Der Rahmen wirkte unnötig pompös.', arabic: 'بدا الإطار متكلف الفخامة بلا داعي.' },
+      { german: 'Pompöse Gesten wirken schnell überzogen.', arabic: 'تبدو الإيماءات المتكلفة مبالغاً فيها سريعاً.' }
+    ],
+    question1: {
+      questionGerman: 'War der Auftritt pompös?',
+      questionArabic: 'هل كان الحضور متكلف الفخامة؟',
+      answerGerman: 'Nein, er blieb erfreulich schlicht.',
+      answerArabic: 'لا، ظل بسيطاً على نحو مريح.'
+    },
+    sentences2: [
+      { german: 'Schlichte Lösungen lassen sich leicht pflegen.', arabic: 'يسهل صيانة الحلول البسيطة.' },
+      { german: 'Ein schlichtes Layout fördert Lesbarkeit.', arabic: 'يعزز التخطيط البسيط قابلية القراءة.' },
+      { german: 'Schlichte Worte treffen oft am besten.', arabic: 'تصيب الكلمات البسيطة الهدف غالباً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Aufmachung schlicht?',
+      questionArabic: 'هل يبقى المظهر بسيطاً؟',
+      answerGerman: 'Nein, zu viele Effekte machen sie pompös.',
+      answerArabic: 'لا، كثرة المؤثرات تجعله متكلفاً.'
+    }
+  },
+  {
+    id: 583,
+    level: 'C2',
+    german1: 'profund',
+    arabic1: 'عميق / متبحر',
+    german2: 'seicht',
+    arabic2: 'ضحل / سطحي المحتوى',
+    sentences1: [
+      { german: 'Profunde Kenntnisse zeigen sich in Details.', arabic: 'تظهر المعرفة المتعمقة في التفاصيل.' },
+      { german: 'Die Studie bietet eine profunde Analyse.', arabic: 'تقدم الدراسة تحليلاً عميقاً.' },
+      { german: 'Profundes Verständnis braucht Übung.', arabic: 'يتطلب الفهم العميق ممارسة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Darstellung profund?',
+      questionArabic: 'هل العرض متعمق؟',
+      answerGerman: 'Nein, der Artikel bleibt eher seicht.',
+      answerArabic: 'لا، يبقى المقال سطحياً نسبياً.'
+    },
+    sentences2: [
+      { german: 'Seichte Beiträge kratzen nur an der Fläche.', arabic: 'تلامس المقالات الضحلة السطح فقط.' },
+      { german: 'Der Film wirkt inhaltlich seicht.', arabic: 'يبدو الفيلم ضحلاً في محتواه.' },
+      { german: 'Seichte Antworten genügen selten.', arabic: 'نادراً ما تكفي الإجابات السطحية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Debatte seicht?',
+      questionArabic: 'هل يبقى النقاش سطحياً؟',
+      answerGerman: 'Nein, mit Fachbeiträgen wird sie profund.',
+      answerArabic: 'لا، بالمداخلات المتخصصة يصبح عميقاً.'
+    }
+  },
+  {
+    id: 584,
+    level: 'C2',
+    german1: 'provisorisch',
+    arabic1: 'مؤقت / ترقيعي',
+    german2: 'dauerhaft',
+    arabic2: 'دائم / مستقر',
+    sentences1: [
+      { german: 'Provisorische Brücken überbrücken Reparaturen.', arabic: 'تسد الجسور المؤقتة فترة الإصلاح.' },
+      { german: 'Die Lösung gilt nur provisorisch.', arabic: 'الحل صالح بشكل مؤقت فقط.' },
+      { german: 'Provisorische Regeln wecken Unsicherheit.', arabic: 'تثير القواعد المؤقتة عدم اليقين.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Aufbau nur provisorisch?',
+      questionArabic: 'هل البناء مؤقت فقط؟',
+      answerGerman: 'Nein, er ist dauerhaft geplant.',
+      answerArabic: 'لا، خُطط ليكون دائماً.'
+    },
+    sentences2: [
+      { german: 'Dauerhafte Standards schaffen Ruhe.', arabic: 'تخلق المعايير الدائمة استقراراً.' },
+      { german: 'Eine dauerhafte Lösung lohnt den Aufwand.', arabic: 'يستحق الحل الدائم الجهد المبذول.' },
+      { german: 'Dauerhafte Fehler erfordern Umbau.', arabic: 'تتطلب الأخطاء الدائمة إعادة هيكلة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Sperre dauerhaft?',
+      questionArabic: 'هل يبقى الإغلاق دائماً؟',
+      answerGerman: 'Nein, sie ist nur provisorisch.',
+      answerArabic: 'لا، إنه مؤقت فقط.'
+    }
+  },
+  {
+    id: 585,
+    level: 'C2',
+    german1: 'redundant',
+    arabic1: 'زائد عن الحاجة / مكرر',
+    german2: 'essenziell',
+    arabic2: 'جوهري / ضروري',
+    sentences1: [
+      { german: 'Redundante Sätze blähen Texte unnötig auf.', arabic: 'تضخم الجمل المكررة النصوص بلا داعي.' },
+      { german: 'Die Datei wurde redundant gespeichert.', arabic: 'حُفظ الملف بشكل مكرر.' },
+      { german: 'Redundante Abfragen verlangsamen Systeme.', arabic: 'تبطئ الاستعلامات الزائدة الأنظمة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Zeile redundant?',
+      questionArabic: 'هل هذا السطر زائد مكرر؟',
+      answerGerman: 'Nein, er ist für den Ablauf essenziell.',
+      answerArabic: 'لا، إنه جوهري لسير العمل.'
+    },
+    sentences2: [
+      { german: 'Essenzielle Daten gehören gesichert.', arabic: 'يجب تأمين البيانات الجوهرية.' },
+      { german: 'Der Schritt bleibt essenziell.', arabic: 'تظل الخطوة ضرورية.' },
+      { german: 'Essenzielle Begriffe klären Zusammenhänge.', arabic: 'توضح المصطلحات الجوهرية الروابط.' }
+    ],
+    question2: {
+      questionGerman: 'Ist die Kopie essenziell?',
+      questionArabic: 'هل النسخة ضرورية؟',
+      answerGerman: 'Nein, ohne Nutzen wirkt sie redundant.',
+      answerArabic: 'لا، دون فائدة تبدو زائدة.'
+    }
+  },
+  {
+    id: 586,
+    level: 'C2',
+    german1: 'relevant',
+    arabic1: 'ذي صلة / مهم للموضوع',
+    german2: 'irrelevant',
+    arabic2: 'غير ذي صلة',
+    sentences1: [
+      { german: 'Relevante Quellen stützen das Argument.', arabic: 'تدعم المصادر ذات الصلة الحجة.' },
+      { german: 'Der Hinweis ist äußerst relevant.', arabic: 'الملاحظة مهمة جداً للموضوع.' },
+      { german: 'Relevante Daten filtern Rauschen heraus.', arabic: 'تصفي البيانات المهمة الضوضاء.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Befund relevant?',
+      questionArabic: 'هل هذه النتيجة ذات صلة؟',
+      answerGerman: 'Nein, für den Fall ist er irrelevant.',
+      answerArabic: 'لا، غير ذات صلة بالحالة.'
+    },
+    sentences2: [
+      { german: 'Irrelevante Angaben kosten Aufmerksamkeit.', arabic: 'تستنزف البيانات غير المهمة الانتباه.' },
+      { german: 'Das Detail erschien irrelevant.', arabic: 'بدا التفصيل غير ذي صلة.' },
+      { german: 'Irrelevante Fragen lassen sich auslassen.', arabic: 'يمكن تجاوز الأسئلة غير المتصلة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Punkt irrelevant?',
+      questionArabic: 'هل يبقى البند غير ذي صلة؟',
+      answerGerman: 'Nein, im zweiten Teil wird er relevant.',
+      answerArabic: 'لا، في الجزء الثاني يصبح مهماً.'
+    }
+  },
+  {
+    id: 587,
+    level: 'C2',
+    german1: 'renitent',
+    arabic1: 'عنيد / متمرد على التوجيه',
+    german2: 'fügsam',
+    arabic2: 'مطيع / لين الانقياد',
+    sentences1: [
+      { german: 'Renitentes Verhalten erschwert die Abstimmung.', arabic: 'يصعّب السلوك العنيد التنسيق.' },
+      { german: 'Der Zeuge blieb renitent.', arabic: 'بقي الشاهد معانداً.' },
+      { german: 'Renitente Haltungen verlangsamen Prozesse.', arabic: 'تبطئ المواقف المتمردة العمليات.' }
+    ],
+    question1: {
+      questionGerman: 'War die Gruppe fügsam?',
+      questionArabic: 'هل كانت المجموعة مطيعة؟',
+      answerGerman: 'Nein, sie zeigte sich renitent.',
+      answerArabic: 'لا، أبدت عناداً.'
+    },
+    sentences2: [
+      { german: 'Fügsame Mitarbeiter hinterfragen selten.', arabic: 'نادراً ما يسائل الموظفون المطيعون.' },
+      { german: 'Das Tier blieb erstaunlich fügsam.', arabic: 'بقي الحيوان مطيعاً بشكل مدهش.' },
+      { german: 'Fügsame Zustimmung prüft Risiken kaum.', arabic: 'لا تكاد الموافقة المطلقة تفحص المخاطر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt er renitent?',
+      questionArabic: 'هل يبقى معانداً؟',
+      answerGerman: 'Nein, nach dem Gespräch wird er fügsam.',
+      answerArabic: 'لا، بعد الحديث يصبح ليناً.'
+    }
+  },
+  {
+    id: 588,
+    level: 'C2',
+    german1: 'reversibel',
+    arabic1: 'قابل للعكس / يمكن التراجع عنه',
+    german2: 'irreversibel',
+    arabic2: 'لا رجعة فيه',
+    sentences1: [
+      { german: 'Reversible Änderungen lassen sich rückgängig machen.', arabic: 'يمكن التراجع عن التغييرات القابلة للعكس.' },
+      { german: 'Der Prozess bleibt vorerst reversibel.', arabic: 'تبقى العملية قابلة للعكس حالياً.' },
+      { german: 'Reversible Schritte senken das Risiko.', arabic: 'تخفض الخطوات القابلة للتراجع المخاطر.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Löschung reversibel?',
+      questionArabic: 'هل يمكن التراجع عن الحذف؟',
+      answerGerman: 'Nein, sie ist leider irreversibel.',
+      answerArabic: 'لا، للأسف لا رجعة فيه.'
+    },
+    sentences2: [
+      { german: 'Irreversible Schäden verlangen höchste Vorsicht.', arabic: 'تتطلب الأضرار غير القابلة للإصلاح أقصى حذر.' },
+      { german: 'Der Eingriff erwies sich als irreversibel.', arabic: 'اتضح أن التدخل لا رجعة فيه.' },
+      { german: 'Irreversible Entscheidungen brauchen Prüfung.', arabic: 'تحتاج القرارات النهائية إلى فحص.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Fehler irreversibel?',
+      questionArabic: 'هل يبقى الخطأ نهائياً؟',
+      answerGerman: 'Nein, dank Backup ist er reversibel.',
+      answerArabic: 'لا، بفضل النسخ الاحتياطي يمكن عكسه.'
+    }
+  },
+  {
+    id: 589,
+    level: 'C2',
+    german1: 'rigid',
+    arabic1: 'متزمت / شديد الصرامة',
+    german2: 'kulant',
+    arabic2: 'متسامح / مرن التعامل',
+    sentences1: [
+      { german: 'Rigide Fristen lassen wenig Spielraum.', arabic: 'تترك المواعيد الصارمة هامشاً ضيقاً.' },
+      { german: 'Eine rigide Auslegung wirkt oft hart.', arabic: 'يبدو التفسير المتزمت قاسياً غالباً.' },
+      { german: 'Rigide Regeln erschweren Ausnahmen.', arabic: 'تصعّب القواعد المتزمتة الاستثناءات.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Regelung rigid?',
+      questionArabic: 'هل التنظيم متشدد؟',
+      answerGerman: 'Nein, der Anbieter zeigt sich kulant.',
+      answerArabic: 'لا، يبدي المزود مرونة وتسامحاً.'
+    },
+    sentences2: [
+      { german: 'Kulante Lösungen stärken die Kundenbindung.', arabic: 'تعزز الحلول المرنة ولاء العملاء.' },
+      { german: 'Die Frist wurde kulant verlängert.', arabic: 'مُدّد الموعد بتسامح.' },
+      { german: 'Kulantes Verhalten entschärft Konflikte.', arabic: 'يخفف السلوك المرن النزاعات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Verfahren kulant?',
+      questionArabic: 'هل يبقى الإجراء مرناً؟',
+      answerGerman: 'Nein, bei Missbrauch wird es rigid.',
+      answerArabic: 'لا، عند إساءة الاستخدام يصبح صارماً.'
+    }
+  },
+  {
+    id: 590,
+    level: 'C2',
+    german1: 'sachlich',
+    arabic1: 'موضوعي / رصين',
+    german2: 'emotional',
+    arabic2: 'عاطفي / انفعالي',
+    sentences1: [
+      { german: 'Sachliche Debatten führen schneller zu Lösungen.', arabic: 'تقود النقاشات الموضوعية إلى حلول أسرع.' },
+      { german: 'Der Ton blieb angenehm sachlich.', arabic: 'ظلت النبرة موضوعية ومريحة.' },
+      { german: 'Sachliche Kritik nimmt nichts persönlich.', arabic: 'لا يأخذ النقد الموضوعي الأمور بشكل شخصي.' }
+    ],
+    question1: {
+      questionGerman: 'Verlief das Gespräch sachlich?',
+      questionArabic: 'هل سار الحوار بموضوعية؟',
+      answerGerman: 'Nein, es wurde zunehmend emotional.',
+      answerArabic: 'لا، أصبح انفعالياً بشكل متزايد.'
+    },
+    sentences2: [
+      { german: 'Emotionale Reaktionen verstellen oft Fakten.', arabic: 'غالباً ما تحجب ردود الفعل العاطفية الحقائق.' },
+      { german: 'Die Rede klang stark emotional.', arabic: 'بدا الخطاب عاطفياً بشدة.' },
+      { german: 'Emotionale Spannungen verlangen Pausen.', arabic: 'تتطلب التوترات الانفعالية استراحات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Streit emotional?',
+      questionArabic: 'هل يبقى الخلاف انفعالياً؟',
+      answerGerman: 'Nein, er kehrt auf eine sachliche Ebene zurück.',
+      answerArabic: 'لا، يعود إلى مستوى موضوعي.'
+    }
+  },
+  {
+    id: 591,
+    level: 'C2',
+    german1: 'schlüssig',
+    arabic1: 'مبرهن / محكم التسلسل',
+    german2: 'unstimmig',
+    arabic2: 'غير متسق / متنافر',
+    sentences1: [
+      { german: 'Ein schlüssiger Aufbau überzeugt Leser sofort.', arabic: 'يقنع البناء المحكم القراء فوراً.' },
+      { german: 'Die Kette bleibt logisch schlüssig.', arabic: 'تبقى السلسلة محكمة منطقياً.' },
+      { german: 'Schlüssige Indizien stützen die These.', arabic: 'تدعم القرائن المتماسكة الأطروحة.' }
+    ],
+    question1: {
+      questionGerman: 'Wirkt der Zeitplan schlüssig?',
+      questionArabic: 'هل يبدو الجدول الزمني متماسكاً؟',
+      answerGerman: 'Nein, zwei Termine sind unstimmig.',
+      answerArabic: 'لا، موعدان غير متسقين.'
+    },
+    sentences2: [
+      { german: 'Unstimmige Zahlen wecken Zweifel.', arabic: 'تثير الأرقام المتنافرة الشكوك.' },
+      { german: 'Der Entwurf blieb stellenweise unstimmig.', arabic: 'ظلت المسودة غير متسقة في مواضع.' },
+      { german: 'Unstimmige Angaben müssen geklärt werden.', arabic: 'يجب توضيح البيانات غير المتسقة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Bericht unstimmig?',
+      questionArabic: 'هل يبقى التقرير متنافراً؟',
+      answerGerman: 'Nein, nach Korrektur ist er schlüssig.',
+      answerArabic: 'لا، بعد التصحيح يصبح محكماً.'
+    }
+  },
+  {
+    id: 592,
+    level: 'C2',
+    german1: 'selektiv',
+    arabic1: 'انتقائي',
+    german2: 'pauschal',
+    arabic2: 'شامل بلا تمييز',
+    sentences1: [
+      { german: 'Selektive Wahrnehmung blendet Gegenbeispiele aus.', arabic: 'يحجب الإدراك الانتقائي الأمثلة المضادة.' },
+      { german: 'Die Auswahl erfolgte bewusst selektiv.', arabic: 'تم الاختيار بصورة انتقائية عمداً.' },
+      { german: 'Selektive Förderung setzt Schwerpunkte.', arabic: 'يضع الدعم الانتقائي أولويات.' }
+    ],
+    question1: {
+      questionGerman: 'Wird der Filter selektiv eingesetzt?',
+      questionArabic: 'هل يُستخدم الفلتر بشكل انتقائي؟',
+      answerGerman: 'Nein, er greift momentan pauschal.',
+      answerArabic: 'لا، يعمل حالياً بشكل شامل بلا تمييز.'
+    },
+    sentences2: [
+      { german: 'Pauschale Regeln treffen auch Ausnahmen.', arabic: 'تطال القواعد التعميمية حتى الاستثناءات.' },
+      { german: 'Das Urteil fiel zu pauschal aus.', arabic: 'جاء الحكم تعميمياً أكثر من اللازم.' },
+      { german: 'Pauschale Kürzungen schaden Kernbereichen.', arabic: 'تضر التخفيضات الإجمالية بالمجالات الأساسية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Maßnahme pauschal?',
+      questionArabic: 'هل يبقى الإجراء تعميمياً؟',
+      answerGerman: 'Nein, sie wird selektiv verfeinert.',
+      answerArabic: 'لا، يُصقل بشكل انتقائي.'
+    }
+  },
+  {
+    id: 593,
+    level: 'C2',
+    german1: 'seriös',
+    arabic1: 'رصين / موثوق المهنية',
+    german2: 'unseriös',
+    arabic2: 'مشبوه / غير جاد',
+    sentences1: [
+      { german: 'Seriöse Medien prüfen Angaben doppelt.', arabic: 'تتحقق الوسائل الرصينة من البيانات مرتين.' },
+      { german: 'Das Angebot wirkt durchweg seriös.', arabic: 'يبدو العرض موثوقاً تماماً.' },
+      { german: 'Seriöse Partner kommunizieren offen.', arabic: 'يتواصل الشركاء الجادون بصراحة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Quelle seriös?',
+      questionArabic: 'هل هذا المصدر موثوق؟',
+      answerGerman: 'Nein, der Auftritt wirkt unseriös.',
+      answerArabic: 'لا، المظهر يبدو غير جاد.'
+    },
+    sentences2: [
+      { german: 'Unseriöse Versprechen wecken sofort Skepsis.', arabic: 'تثير الوعود المشبوهة التشكك فوراً.' },
+      { german: 'Die Berechnung schien unseriös.', arabic: 'بدا الحساب غير جاد.' },
+      { german: 'Unseriöse Anzeigen gehören gemeldet.', arabic: 'يجب الإبلاغ عن الإعلانات المشبوهة.' }
+    ],
+    question2: {
+      questionGerman: 'Wirkt der Kontakt unseriös?',
+      questionArabic: 'هل يبدو جهة الاتصال مشبوهة؟',
+      answerGerman: 'Nein, die Referenzen sind seriös.',
+      answerArabic: 'لا، التزكيات رصينة وموثوقة.'
+    }
+  },
+  {
+    id: 594,
+    level: 'C2',
+    german1: 'signifikant',
+    arabic1: 'دالّ إحصائياً / ملموس جداً',
+    german2: 'unerheblich',
+    arabic2: 'ضئيل / لا يُعتدّ به',
+    sentences1: [
+      { german: 'Der Anstieg ist statistisch signifikant.', arabic: 'الارتفاع دالّ إحصائياً.' },
+      { german: 'Signifikante Unterschiede prägen das Ergebnis.', arabic: 'تطبع الفروق الملموسة النتيجة.' },
+      { german: 'Die Methode brachte signifikante Vorteile.', arabic: 'جلب المنهج مزايا ملموسة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Effekt signifikant?',
+      questionArabic: 'هل الأثر دالّ وملموس؟',
+      answerGerman: 'Nein, die Abweichung ist unerheblich.',
+      answerArabic: 'لا، الانحراف لا يُعتدّ به.'
+    },
+    sentences2: [
+      { german: 'Unerhebliche Fehler lassen sich vernachlässigen.', arabic: 'يمكن تجاهل الأخطاء الضئيلة.' },
+      { german: 'Der Zeitverlust blieb unerheblich.', arabic: 'بقي ضياع الوقت غير مؤثر.' },
+      { german: 'Unerhebliche Reste werden verworfen.', arabic: 'تُهمل البقايا غير المؤثرة.' }
+    ],
+    question2: {
+      questionGerman: 'Ist der Unterschied unerheblich?',
+      questionArabic: 'هل الفرق ضئيل غير مؤثر؟',
+      answerGerman: 'Nein, er ist im Test signifikant.',
+      answerArabic: 'لا، إنه دالّ في الاختبار.'
+    }
+  },
+  {
+    id: 595,
+    level: 'C2',
+    german1: 'sukzessive',
+    arabic1: 'تدريجي / متعاقب الخطوات',
+    german2: 'abrupt',
+    arabic2: 'مفاجئ / حاد التوقف',
+    sentences1: [
+      { german: 'Sukzessive Anpassungen schonen die Teams.', arabic: 'تريح التعديلات التدريجية الفرق.' },
+      { german: 'Der Umbau erfolgt sukzessive.', arabic: 'تتم إعادة الهيكلة تدريجياً.' },
+      { german: 'Sukzessive Fortschritte summieren sich.', arabic: 'تتراكم الخطوات التدريجية.' }
+    ],
+    question1: {
+      questionGerman: 'Erfolgt der Wechsel sukzessive?',
+      questionArabic: 'هل يتم التحول تدريجياً؟',
+      answerGerman: 'Nein, der Schnitt fiel abrupt aus.',
+      answerArabic: 'لا، جاء القطع مفاجئاً.'
+    },
+    sentences2: [
+      { german: 'Abrupte Stopps belasten die Abläufe.', arabic: 'تثقل التوقفات المفاجئة سير العمل.' },
+      { german: 'Das Gespräch endete abrupt.', arabic: 'انتهى الحوار بشكل مفاجئ.' },
+      { german: 'Abrupte Wendungen irritieren Beteiligte.', arabic: 'تربك التحولات المفاجئة المشاركين.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Übergang abrupt?',
+      questionArabic: 'هل يبقى الانتقال مفاجئاً؟',
+      answerGerman: 'Nein, er wird sukzessive geglättet.',
+      answerArabic: 'لا، يُسوى تدريجياً.'
+    }
+  },
+  {
+    id: 596,
+    level: 'C2',
+    german1: 'synthetisch',
+    arabic1: 'تركيبي / اصطناعي',
+    german2: 'natürlich',
+    arabic2: 'طبيعي',
+    sentences1: [
+      { german: 'Synthetische Daten ergänzen fehlende Fälle.', arabic: 'تكمل البيانات الاصطناعية الحالات الناقصة.' },
+      { german: 'Der Stoff wirkt rein synthetisch.', arabic: 'تبدو المادة اصطناعية خالصة.' },
+      { german: 'Synthetische Tests simulieren Extremwerte.', arabic: 'تحاكي الاختبارات الاصطناعية القيم القصوى.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Probe synthetisch erzeugt?',
+      questionArabic: 'هل العينة مصنعة اصطناعياً؟',
+      answerGerman: 'Nein, sie stammt aus natürlicher Quelle.',
+      answerArabic: 'لا، مأخوذة من مصدر طبيعي.'
+    },
+    sentences2: [
+      { german: 'Natürliche Abläufe variieren leicht.', arabic: 'تتنوع المسارات الطبيعية قليلاً.' },
+      { german: 'Der Klang wirkt angenehm natürlich.', arabic: 'يبدو الصوت طبيعياً ومريحاً.' },
+      { german: 'Natürliche Grenzen bestimmen das Wachstum.', arabic: 'تحدد الحدود الطبيعية النمو.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Text natürlich formuliert?',
+      questionArabic: 'هل يبقى النص مصوغاً بشكل طبيعي؟',
+      answerGerman: 'Nein, zu steife Muster wirken synthetisch.',
+      answerArabic: 'لا، القوالب الجامدة تبدو مصطنعة.'
+    }
+  },
+  {
+    id: 597,
+    level: 'C2',
+    german1: 'triftig',
+    arabic1: 'وجيه / مقنع قانونياً أو منطقياً',
+    german2: 'nichtig',
+    arabic2: 'باطل / واهٍ بلا قيمة',
+    sentences1: [
+      { german: 'Triftige Gründe rechtfertigen eine Fristverlängerung.', arabic: 'تبرر الأسباب الوجيهة تمديد المهلة.' },
+      { german: 'Die Absage hatte triftige Ursachen.', arabic: 'كان للاعتذار أسباب وجيهة.' },
+      { german: 'Ohne triftigen Anlass bleibt die Regel bestehen.', arabic: 'دون مسوغ وجيه تبقى القاعدة سارية.' }
+    ],
+    question1: {
+      questionGerman: 'Liegt ein triftiger Grund vor?',
+      questionArabic: 'هل يوجد سبب وجيه؟',
+      answerGerman: 'Nein, der Vorwand ist nichtig.',
+      answerArabic: 'لا، الذريعة واهية باطلة.'
+    },
+    sentences2: [
+      { german: 'Nichtige Klauseln entfalten keine Wirkung.', arabic: 'لا تُرتب البنود الباطلة أي أثر.' },
+      { german: 'Der Vertrag wurde für nichtig erklärt.', arabic: 'أُعلن العقد باطلاً.' },
+      { german: 'Nichtige Streitigkeiten binden Energie.', arabic: 'تستنزف الخلافات التافهة الطاقة.' }
+    ],
+    question2: {
+      questionGerman: 'Ist der Einwand nichtig?',
+      questionArabic: 'هل الاعتراض باطل؟',
+      answerGerman: 'Nein, er ist durchaus triftig.',
+      answerArabic: 'لا، إنه وجيه تماماً.'
+    }
+  },
+  {
+    id: 598,
+    level: 'C2',
+    german1: 'unabdingbar',
+    arabic1: 'لا مفر منه / شرط حتمي',
+    german2: 'verzichtbar',
+    arabic2: 'يمكن التخلي عنه',
+    sentences1: [
+      { german: 'Unabdingbare Standards gelten ohne Ausnahme.', arabic: 'تسري المعايير الحتمية دون استثناء.' },
+      { german: 'Ehrliche Kommunikation bleibt unabdingbar.', arabic: 'يظل التواصل الصادق شرطاً أساسياً.' },
+      { german: 'Unabdingbare Vorarbeiten sichern den Start.', arabic: 'تؤمّن التجهيزات الحتمية الانطلاق.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Unterschrift unabdingbar?',
+      questionArabic: 'هل التوقيع لا مفر منه؟',
+      answerGerman: 'Nein, in diesem Schritt verzichtbar.',
+      answerArabic: 'لا، يمكن التخلي عنه في هذه الخطوة.'
+    },
+    sentences2: [
+      { german: 'Verzichtbare Extras erhöhen nur Komplexität.', arabic: 'لا تزيد الإضافات الزائدة سوى التعقيد.' },
+      { german: 'Dieser Zusatz erwies sich als verzichtbar.', arabic: 'اتضح أن هذه الإضافة غير ضرورية.' },
+      { german: 'Verzichtbare Termine schaffen Luft im Kalender.', arabic: 'يوفر حذف المواعيد غير الضرورية مساحة في التقويم.' }
+    ],
+    question2: {
+      questionGerman: 'Ist die Prüfung verzichtbar?',
+      questionArabic: 'هل يمكن التخلي عن الفحص؟',
+      answerGerman: 'Nein, sie ist unabdingbar.',
+      answerArabic: 'لا، إنه حتمي لا مفر منه.'
+    }
+  },
+  {
+    id: 599,
+    level: 'C2',
+    german1: 'unverblümt',
+    arabic1: 'صريح دون مواربة',
+    german2: 'verklausuliert',
+    arabic2: 'ملتوٍ / مثقل بالتحفظات',
+    sentences1: [
+      { german: 'Unverblümte Kritik trifft zwar hart, klärt aber.', arabic: 'النقد الصريح مؤلم لكنه يوضّح الأمور.' },
+      { german: 'Sie nannte den Fehler unverblümt.', arabic: 'ذكرت الخطأ دون مواربة.' },
+      { german: 'Unverblümte Worte vermeiden Illusionen.', arabic: 'تمنع الكلمات المباشرة الأوهام.' }
+    ],
+    question1: {
+      questionGerman: 'War die Botschaft unverblümt?',
+      questionArabic: 'هل كانت الرسالة صريحة دون مواربة؟',
+      answerGerman: 'Nein, sie klang sehr verklausuliert.',
+      answerArabic: 'لا، بدت ملتوية مثقلة بالتحفظات.'
+    },
+    sentences2: [
+      { german: 'Verklausulierte Zusagen lassen viele Hintertüren.', arabic: 'تترك الوعود الملتوية مخارج كثيرة.' },
+      { german: 'Die Antwort blieb bewusst verklausuliert.', arabic: 'ظلت الإجابة غامضة ملتوية عمداً.' },
+      { german: 'Verklausulierte Texte erschweren Verständnis.', arabic: 'تصعّب النصوص المعقدة الملتوية الفهم.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Antwort verklausuliert?',
+      questionArabic: 'هل تبقى الإجابة ملتوية؟',
+      answerGerman: 'Nein, im Gespräch wird sie unverblümt.',
+      answerArabic: 'لا، في الحديث تصبح صريحة تماماً.'
+    }
+  },
+  {
+    id: 600,
+    level: 'C2',
+    german1: 'valid',
+    arabic1: 'سليم المنهج / صالح القياس',
+    german2: 'invalid',
+    arabic2: 'غير صالح / باطل القياس',
+    sentences1: [
+      { german: 'Valide Messungen bilden den Sachverhalt ab.', arabic: 'تعكس القياسات الصالحة الواقع بدقة.' },
+      { german: 'Der Befund gilt als methodisch valide.', arabic: 'تُعد النتيجة سليمة منهجياً.' },
+      { german: 'Valide Kriterien sichern faire Vergleiche.', arabic: 'تضمن المعايير السليمة مقارنات عادلة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Stichprobe valide?',
+      questionArabic: 'هل العينة صالحة منهجياً؟',
+      answerGerman: 'Nein, durch Verzerrung ist sie invalid.',
+      answerArabic: 'لا، بسبب التحيز أصبحت غير صالحة.'
+    },
+    sentences2: [
+      { german: 'Invalide Eingaben fängt das Formular sofort ab.', arabic: 'تلتقط الاستمارة المدخلات غير الصالحة فوراً.' },
+      { german: 'Der Link wurde inzwischen invalid.', arabic: 'أصبح الرابط غير صالح الآن.' },
+      { german: 'Invalide Codes lösen eine Fehlermeldung aus.', arabic: 'تثير الرموز غير الصالحة رسالة خطأ.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Nachweis invalid?',
+      questionArabic: 'هل يبقى الدليل غير صالح؟',
+      answerGerman: 'Nein, mit neuen Daten wird er valide.',
+      answerArabic: 'لا، ببيانات جديدة يصبح صالحاً.'
+    }
+  },
+  {
+    id: 601,
+    level: 'C2',
+    german1: 'ambivalent',
+    arabic1: 'مزدوج الدلالة / متضارب',
+    german2: 'eindeutig',
+    arabic2: 'قاطع / لا لبس فيه',
+    sentences1: [
+      { german: 'Die Wirkung des Entwurfs blieb ambivalent.', arabic: 'بقي أثر المسودة مزدوج الدلالة.' },
+      { german: 'Ambivalente Befunde erschweren ein schnelles Urteil.', arabic: 'تصعّب النتائج المتضاربة إصدار حكم سريع.' },
+      { german: 'Ambivalente Gefühle begleiten oft große Umbrüche.', arabic: 'غالباً ما ترافق المشاعر المزدوجة التحولات الكبرى.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Bewertung ambivalent?',
+      questionArabic: 'هل التقييم مزدوج الدلالة؟',
+      answerGerman: 'Nein, das Ergebnis ist eindeutig.',
+      answerArabic: 'لا، النتيجة قاطعة.'
+    },
+    sentences2: [
+      { german: 'Eindeutige Grenzen schützen vor Missverständnissen.', arabic: 'تحمي الحدود الواضحة من سوء الفهم.' },
+      { german: 'Die Klausel formuliert den Anspruch eindeutig.', arabic: 'يصوغ البند الاستحقاق بوضوح لا لبس فيه.' },
+      { german: 'Eindeutige Signale erleichtern die Abstimmung.', arabic: 'تسهل الإشارات القاطعة التنسيق.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Lage eindeutig?',
+      questionArabic: 'هل يبقى الوضع واضحاً لا لبس فيه؟',
+      answerGerman: 'Nein, bei Ausnahmen wird sie ambivalent.',
+      answerArabic: 'لا، عند الاستثناءات يصبح مزدوجاً.'
+    }
+  },
+  {
+    id: 602,
+    level: 'C2',
+    german1: 'arbiträr',
+    arabic1: 'تعسفي / اعتباطي',
+    german2: 'systematisch',
+    arabic2: 'منهجي / منظم',
+    sentences1: [
+      { german: 'Arbiträre Kriterien untergraben das Vertrauen.', arabic: 'تقوّض المعايير التعسفية الثقة.' },
+      { german: 'Die Auswahl wirkte auf viele arbiträr.', arabic: 'بدا الاختيار اعتباطياً لكثيرين.' },
+      { german: 'Arbiträre Grenzen lassen sich schwer begründen.', arabic: 'يصعب تبرير الحدود التعسفية.' }
+    ],
+    question1: {
+      questionGerman: 'Erfolgte die Einteilung arbiträr?',
+      questionArabic: 'هل تم التقسيم بشكل تعسفي؟',
+      answerGerman: 'Nein, sie folgt einem systematischen Raster.',
+      answerArabic: 'لا، يتبع شبكة منهجية.'
+    },
+    sentences2: [
+      { german: 'Systematische Tests decken Randfälle auf.', arabic: 'تكشف الاختبارات المنهجية الحالات الحدية.' },
+      { german: 'Eine systematische Archivierung spart Zeit.', arabic: 'توفر الأرشفة المنهجية الوقت.' },
+      { german: 'Systematische Vergleiche sichern Objektivität.', arabic: 'تضمن المقارنات المنهجية الموضوعية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Prüfung systematisch?',
+      questionArabic: 'هل تبقى المراجعة منهجية؟',
+      answerGerman: 'Nein, unter Zeitdruck wird sie arbiträr.',
+      answerArabic: 'لا، تحت ضغط الوقت تصبح اعتباطية.'
+    }
+  },
+  {
+    id: 603,
+    level: 'C2',
+    german1: 'doktrinär',
+    arabic1: 'عقائدي جامد',
+    german2: 'offen',
+    arabic2: 'منفتح / قابل للمراجعة',
+    sentences1: [
+      { german: 'Doktrinäre Positionen blockieren Kompromisse.', arabic: 'تعرقل المواقف العقائدية التسويات.' },
+      { german: 'Der Ton wirkte unnötig doktrinär.', arabic: 'بدت النبرة جامدة عقائدياً بلا داعي.' },
+      { german: 'Doktrinäre Vorgaben ignorieren Praxisdaten.', arabic: 'تتجاهل الإملاءات الجامدة بيانات الواقع.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Debatte doktrinär?',
+      questionArabic: 'هل النقاش عقائدي جامد؟',
+      answerGerman: 'Nein, das Gremium zeigt sich offen.',
+      answerArabic: 'لا، تبدي الهيئة انفتاحاً.'
+    },
+    sentences2: [
+      { german: 'Offene Verfahren fördern neue Ideen.', arabic: 'تحفز الإجراءات المنفتحة أفكاراً جديدة.' },
+      { german: 'Ein offener Austausch klärt Vorbehalte.', arabic: 'يوضح الحوار المنفتح التحفظات.' },
+      { german: 'Offene Schnittstellen erleichtern Integration.', arabic: 'تسهل الواجهات المفتوحة التكامل.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Runde offen?',
+      questionArabic: 'هل تبقى الجلسة منفتحة؟',
+      answerGerman: 'Nein, bei Dogmen kippt sie ins Doktrinäre.',
+      answerArabic: 'لا، عند التمسك بالجمود تميل للتعصب.'
+    }
+  },
+  {
+    id: 604,
+    level: 'C2',
+    german1: 'eklektisch',
+    arabic1: 'انتقائي المزج من مدارس متعددة',
+    german2: 'einheitlich',
+    arabic2: 'موحّد / متجانس الشكل',
+    sentences1: [
+      { german: 'Eklektische Ansätze verbinden verschiedene Schulen.', arabic: 'تجمع المقاربات الانتقائية بين مدارس متعددة.' },
+      { german: 'Die Auswahl wirkte bewusst eklektisch.', arabic: 'بدا الاختيار انتقائياً عن قصد.' },
+      { german: 'Eklektische Sammlungen brauchen klaren Rahmen.', arabic: 'تحتاج المجموعات المتنوعة إلى إطار واضح.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Stil einheitlich?',
+      questionArabic: 'هل الأسلوب موحّد؟',
+      answerGerman: 'Nein, er ist eklektisch zusammengesetzt.',
+      answerArabic: 'لا، مركب بشكل انتقائي.'
+    },
+    sentences2: [
+      { german: 'Einheitliche Standards vereinfachen Wartung.', arabic: 'تبسط المعايير الموحدة الصيانة.' },
+      { german: 'Der Aufbau blieb durchweg einheitlich.', arabic: 'ظل البناء موحداً بالكامل.' },
+      { german: 'Einheitliche Begriffe vermeiden Reibung.', arabic: 'تتجنب المصطلحات الموحدة الاحتكاك.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Struktur einheitlich?',
+      questionArabic: 'هل تبقى البنية موحدة؟',
+      answerGerman: 'Nein, durch Zitate wird sie eklektisch.',
+      answerArabic: 'لا، بالاقتباسات تصبح انتقائية.'
+    }
+  },
+  {
+    id: 605,
+    level: 'C2',
+    german1: 'figürlich',
+    arabic1: 'مجازي / تصويري',
+    german2: 'wörtlich',
+    arabic2: 'حرفي',
+    sentences1: [
+      { german: 'Figürliche Wendungen prägen literarische Texte.', arabic: 'تطبع التعبيرات المجازية النصوص الأدبية.' },
+      { german: 'Der Begriff ist hier figürlich gemeint.', arabic: 'المصطلح مقصود هنا بمعنى مجازي.' },
+      { german: 'Figürliche Bilder verdichten den Sinn.', arabic: 'تكثف الصور المجازية المعنى.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Aussage wörtlich zu nehmen?',
+      questionArabic: 'هل يُؤخذ القول حرفياً؟',
+      answerGerman: 'Nein, sie ist figürlich zu verstehen.',
+      answerArabic: 'لا، يُفهم مجازياً.'
+    },
+    sentences2: [
+      { german: 'Wörtliche Übersetzungen klingen oft fremd.', arabic: 'غالباً ما تبدو الترجمات الحرفية غريبة.' },
+      { german: 'Der Gesetzestext gilt wörtlich.', arabic: 'يسري نص القانون حرفياً.' },
+      { german: 'Wörtliche Zitate erfordern genaue Angabe.', arabic: 'تتطلب الاقتباسات الحرفية إسناداً دقيقاً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Deutung wörtlich?',
+      questionArabic: 'هل يبقى التأويل حرفياً؟',
+      answerGerman: 'Nein, im Kontext wirkt sie figürlich.',
+      answerArabic: 'لا، في السياق يبدو مجازياً.'
+    }
+  },
+  {
+    id: 606,
+    level: 'C2',
+    german1: 'hermetisch',
+    arabic1: 'مغلق بإحكام / مستعصٍ على الخارج',
+    german2: 'durchlässig',
+    arabic2: 'منفذ / قابل للاختراق',
+    sentences1: [
+      { german: 'Hermetische Systeme verhindern äußere Eingriffe.', arabic: 'تمنع الأنظمة المغلقة بإحكام التدخل الخارجي.' },
+      { german: 'Die Argumentation wirkte hermetisch.', arabic: 'بدا الحجاج مغلقاً على ذاته.' },
+      { german: 'Hermetische Zirkel erschweren Zugang.', arabic: 'تصعّب الدوائر المغلقة الوصول.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Modell hermetisch?',
+      questionArabic: 'هل النموذج مغلق بإحكام؟',
+      answerGerman: 'Nein, die Grenzen sind durchlässig.',
+      answerArabic: 'لا، الحدود منفذة.'
+    },
+    sentences2: [
+      { german: 'Durchlässige Strukturen fördern Austausch.', arabic: 'تعزز الهياكل المنفذة التبادل.' },
+      { german: 'Die Schicht blieb durchlässig.', arabic: 'ظلت الطبقة قابلة للنفاذ.' },
+      { german: 'Durchlässige Übergänge erleichtern Wechsel.', arabic: 'تسهل المراحل الانتقالية المرنة التحول.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Rahmen durchlässig?',
+      questionArabic: 'هل يبقى الإطار منفذاً؟',
+      answerGerman: 'Nein, nach Sperrung wird er hermetisch.',
+      answerArabic: 'لا، بعد الإغلاق يصبح محكماً.'
+    }
+  },
+  {
+    id: 607,
+    level: 'C2',
+    german1: 'kursorisch',
+    arabic1: 'عابر سريع / استعراضي',
+    german2: 'eingehend',
+    arabic2: 'متعمق / مستفيض',
+    sentences1: [
+      { german: 'Eine kursorische Durchsicht genügt für den Anfang.', arabic: 'تكفي نظرة استعراضية سريعة للبداية.' },
+      { german: 'Der Text wurde nur kursorisch geprüft.', arabic: 'فُحص النص بشكل سريع فقط.' },
+      { german: 'Kursorische Hinweise ersetzen keine Analyse.', arabic: 'لا تغني الإشارات العابرة عن التحليل.' }
+    ],
+    question1: {
+      questionGerman: 'War die Prüfung kursorisch?',
+      questionArabic: 'هل كانت المراجعة سريعة؟',
+      answerGerman: 'Nein, die Kommission prüfte eingehend.',
+      answerArabic: 'لا، راجعت اللجنة باستفاضة.'
+    },
+    sentences2: [
+      { german: 'Eingehende Studien klären Ursachen.', arabic: 'توضح الدراسات المستفيضة الأسباب.' },
+      { german: 'Eine eingehende Beratung schafft Klarheit.', arabic: 'تخلق الاستشارة المتعمقة وضوحاً.' },
+      { german: 'Eingehende Tests sichern Qualität.', arabic: 'تضمن الاختبارات المتعمقة الجودة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Bewertung eingehend?',
+      questionArabic: 'هل يبقى التقييم مستفيضاً؟',
+      answerGerman: 'Nein, bei Routine wird sie kursorisch.',
+      answerArabic: 'لا، في الروتين يصبح سريعاً.'
+    }
+  },
+  {
+    id: 608,
+    level: 'C2',
+    german1: 'lapidar',
+    arabic1: 'موجز جاف / مقتضب جداً',
+    german2: 'ausführlich',
+    arabic2: 'مفصل / وافٍ',
+    sentences1: [
+      { german: 'Der Hinweis lautete lapidar: abgelehnt.', arabic: 'جاء التنبيه مقتضباً: مرفوض.' },
+      { german: 'Lapidare Antworten lassen Fragen offen.', arabic: 'تترك الإجابات المقتضبة أسئلة مفتوحة.' },
+      { german: 'Sein Eintrag blieb lapidar.', arabic: 'ظل قيده شديد الإيجاز.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Begründung lapidar?',
+      questionArabic: 'هل التبرير مقتضب جداً؟',
+      answerGerman: 'Nein, der Bericht ist ausführlich.',
+      answerArabic: 'لا، التقرير مفصل.'
+    },
+    sentences2: [
+      { german: 'Ausführliche Belege stützen das Fazit.', arabic: 'تدعم الأدلة المفصلة الخلاصة.' },
+      { german: 'Eine ausführliche Einleitung hilft Einsteigern.', arabic: 'تساعد المقدمة الوافية المبتدئين.' },
+      { german: 'Ausführliche Antworten vermeiden Rückfragen.', arabic: 'تتجنب الإجابات المفصلة كثرة الاستفسار.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Erläuterung ausführlich?',
+      questionArabic: 'هل يبقى الشرح مفصلاً؟',
+      answerGerman: 'Nein, im Anhang wird sie lapidar.',
+      answerArabic: 'لا، في الملحق يصبح مقتضباً.'
+    }
+  },
+  {
+    id: 609,
+    level: 'C2',
+    german1: 'marginalisierend',
+    arabic1: 'مهمِّش / مقصٍ للهامش',
+    german2: 'integrierend',
+    arabic2: 'دامج / جامع',
+    sentences1: [
+      { german: 'Marginalisierende Praktiken verengen Teilhabe.', arabic: 'تضيّق الممارسات المهمِّشة المشاركة.' },
+      { german: 'Die Formulierung wirkte marginalisierend.', arabic: 'بدت الصياغة ذات أثر إقصائي.' },
+      { german: 'Marginalisierende Muster sind zu benennen.', arabic: 'يجب تسمية الأنماط المهمِّشة.' }
+    ],
+    question1: {
+      questionGerman: 'Wirkt der Ansatz marginalisierend?',
+      questionArabic: 'هل يبدو النهج مهمِّشاً؟',
+      answerGerman: 'Nein, das Konzept ist integrierend.',
+      answerArabic: 'لا، المفهوم دامج.'
+    },
+    sentences2: [
+      { german: 'Integrierende Modelle stärken Zusammenhalt.', arabic: 'تعزز النماذج الدامجة التماسك.' },
+      { german: 'Eine integrierende Politik öffnet Zugänge.', arabic: 'تفتح السياسة الدامجة المنافذ.' },
+      { german: 'Integrierende Maßnahmen mindern Brüche.', arabic: 'تخفف الإجراءات الدامجة الانقسامات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Strategie integrierend?',
+      questionArabic: 'هل تبقى الاستراتيجية دامجة؟',
+      answerGerman: 'Nein, bei Ausschluss wird sie marginalisierend.',
+      answerArabic: 'لا، عند الإقصاء تصبح مهمِّشة.'
+    }
+  },
+  {
+    id: 610,
+    level: 'C2',
+    german1: 'reaktionär',
+    arabic1: 'رجعي مناهض للتغيير',
+    german2: 'emanzipatorisch',
+    arabic2: 'تحرري / دافع للتمكين',
+    sentences1: [
+      { german: 'Reaktionäre Impulse richten sich gegen Wandel.', arabic: 'تناهض الدوافع الرجعية التحول.' },
+      { german: 'Die Forderung galt als reaktionär.', arabic: 'عُد المطلب رجعياً.' },
+      { german: 'Reaktionäre Kräfte blockieren Reformen.', arabic: 'تعرقل القوى الرجعية الإصلاحات.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Vorschlag reaktionär?',
+      questionArabic: 'هل المقترح رجعي؟',
+      answerGerman: 'Nein, er wirkt emanzipatorisch.',
+      answerArabic: 'لا، يبدو تحررياً.'
+    },
+    sentences2: [
+      { german: 'Emanzipatorische Ideen erweitern Spielräume.', arabic: 'توسع الأفكار التحررية هوامش الحركة.' },
+      { german: 'Die Bewegung verfolgte emanzipatorische Ziele.', arabic: 'تبنت الحركة أهدافاً تحررية.' },
+      { german: 'Emanzipatorische Bildung stärkt Selbstbestimmung.', arabic: 'يقوي التعليم التحرري تقرير المصير.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Strömung emanzipatorisch?',
+      questionArabic: 'هل يبقى التيار تحررياً؟',
+      answerGerman: 'Nein, in der Rückwendung wird sie reaktionär.',
+      answerArabic: 'لا، بالارتداد يصبح رجعياً.'
+    }
+  },
+  {
+    id: 611,
+    level: 'C2',
+    german1: 'restriktiv',
+    arabic1: 'تقييدي / صارم القيود',
+    german2: 'permissiv',
+    arabic2: 'متساهل / واسع السماح',
+    sentences1: [
+      { german: 'Restriktive Vorgaben bremsen Experimente.', arabic: 'تبطئ الضوابط التقييدية التجارب.' },
+      { german: 'Die Richtlinie gilt als restriktiv.', arabic: 'تُعد اللائحة تقييدية.' },
+      { german: 'Restriktive Zugänge schützen sensible Daten.', arabic: 'تحمي الصلاحيات المقيدة البيانات الحساسة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Regelung restriktiv?',
+      questionArabic: 'هل التنظيم تقييدي؟',
+      answerGerman: 'Nein, sie ist eher permissiv.',
+      answerArabic: 'لا، يميل للتساهل.'
+    },
+    sentences2: [
+      { german: 'Permissive Regeln lassen viele Freiheiten.', arabic: 'تتيح القواعد المتساهلة حريات واسعة.' },
+      { german: 'Ein permissives Umfeld senkt Hürden.', arabic: 'تخفض البيئة المتساهلة العوائق.' },
+      { german: 'Permissive Standards erschweren Kontrolle.', arabic: 'تصعّب المعايير المتساهلة الرقابة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Rahmen permissiv?',
+      questionArabic: 'هل يبقى الإطار متساهلاً؟',
+      answerGerman: 'Nein, bei Risiken wird er restriktiv.',
+      answerArabic: 'لا، عند المخاطر يصبح تقييدياً.'
+    }
+  },
+  {
+    id: 612,
+    level: 'C2',
+    german1: 'retrospektiv',
+    arabic1: 'استعادي / بأثر رجعي للنظر',
+    german2: 'prospektiv',
+    arabic2: 'استشرافي / متطلع للمستقبل',
+    sentences1: [
+      { german: 'Retrospektive Analysen deuten vergangene Krisen.', arabic: 'تفسر التحليلات الاستعادية الأزمات الماضية.' },
+      { german: 'Der Blick fällt hier retrospektiv aus.', arabic: 'تأتي النظرة هنا استعادية.' },
+      { german: 'Retrospektive Daten zeigen Langzeitmuster.', arabic: 'تُظهر البيانات الاستعادية أنماطاً طويلة المدى.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Studie retrospektiv angelegt?',
+      questionArabic: 'هل صُممت الدراسة استعادياً؟',
+      answerGerman: 'Nein, sie ist prospektiv ausgerichtet.',
+      answerArabic: 'لا، تتجه استشرافياً.'
+    },
+    sentences2: [
+      { german: 'Prospektive Modelle schätzen Risiken ab.', arabic: 'تقدر النماذج الاستشرافية المخاطر.' },
+      { german: 'Eine prospektive Planung schafft Puffer.', arabic: 'يخلق التخطيط الاستشرافي هوامش أمان.' },
+      { german: 'Prospektive Studien begleiten Verläufe.', arabic: 'تواكب الدراسات الاستشرافية المسارات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Auswertung prospektiv?',
+      questionArabic: 'هل يبقى التقييم استشرافياً؟',
+      answerGerman: 'Nein, im Rückblick wird sie retrospektiv.',
+      answerArabic: 'لا، في الاسترجاع يصبح استعادياً.'
+    }
+  },
+  {
+    id: 613,
+    level: 'C2',
+    german1: 'rudimentär',
+    arabic1: 'أولي غير مكتمل',
+    german2: 'ausdifferenziert',
+    arabic2: 'متمايز متطور التفاصيل',
+    sentences1: [
+      { german: 'Rudimentäre Entwürfe zeigen nur Umrisse.', arabic: 'تُظهر المسودات الأولية الخطوط العريضة فقط.' },
+      { german: 'Die Schnittstelle blieb rudimentär.', arabic: 'ظلت الواجهة بدائية.' },
+      { german: 'Rudimentäre Kenntnisse reichen kaum.', arabic: 'لا تكاد تكفي المعارف الأولية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das System noch rudimentär?',
+      questionArabic: 'هل النظام ما زال بدائياً؟',
+      answerGerman: 'Nein, es ist stark ausdifferenziert.',
+      answerArabic: 'لا، أصبح متمايزاً ومتطوراً.'
+    },
+    sentences2: [
+      { german: 'Ausdifferenzierte Rollen klären Zuständigkeiten.', arabic: 'توضح الأدوار المتمايزة الاختصاصات.' },
+      { german: 'Eine ausdifferenzierte Skala misst fein.', arabic: 'يقيس المقياس المتطور بدقة.' },
+      { german: 'Ausdifferenzierte Regeln passen zu Vielfalt.', arabic: 'تلائم القواعد المتمايزة التنوع.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Gliederung ausdifferenziert?',
+      questionArabic: 'هل يبقى التقسيم متطوراً؟',
+      answerGerman: 'Nein, bei Kürzung wird sie rudimentär.',
+      answerArabic: 'لا، عند الاختصار يصبح أولياً.'
+    }
+  },
+  {
+    id: 614,
+    level: 'C2',
+    german1: 'solide',
+    arabic1: 'متين رصين',
+    german2: 'marode',
+    arabic2: 'متهالك / متداعٍ',
+    sentences1: [
+      { german: 'Solide Grundlagen tragen lange Projekte.', arabic: 'تحمل الأسس المتينة المشاريع الطويلة.' },
+      { german: 'Die Finanzierung wirkt solide.', arabic: 'يبدو التمويل رصيناً.' },
+      { german: 'Solide Arbeit schafft Glaubwürdigkeit.', arabic: 'يخلق العمل المتين المصداقية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Infrastruktur solide?',
+      questionArabic: 'هل البنية التحتية متينة؟',
+      answerGerman: 'Nein, Teile sind inzwischen marode.',
+      answerArabic: 'لا، أجزاء أصبحت متهالكة.'
+    },
+    sentences2: [
+      { german: 'Marode Leitungen verursachen Ausfälle.', arabic: 'تسبب التمديدات المتهالكة أعطالاً.' },
+      { german: 'Der Bestand gilt als marode.', arabic: 'يُعد الرصيد متداعياً.' },
+      { german: 'Marode Strukturen brauchen Sanierung.', arabic: 'تحتاج الهياكل المتهالكة إلى تأهيل.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Zustand marode?',
+      questionArabic: 'هل يبقى الوضع متهالكاً؟',
+      answerGerman: 'Nein, nach Sanierung ist er solide.',
+      answerArabic: 'لا، بعد التأهيل يصبح متيناً.'
+    }
+  },
+  {
+    id: 615,
+    level: 'C2',
+    german1: 'souverän',
+    arabic1: 'متمكن واثق القيادة',
+    german2: 'überfordert',
+    arabic2: 'مثقل عاجز عن الاستيعاب',
+    sentences1: [
+      { german: 'Souveräne Moderation beruhigt Konflikte.', arabic: 'تهدئ الإدارة المتمكنة النزاعات.' },
+      { german: 'Sie löste die Frage souverän.', arabic: 'حسمت المسألة باقتدار.' },
+      { german: 'Souveräne Teams reagieren gelassen.', arabic: 'تستجيب الفرق المتمكنة بهدوء.' }
+    ],
+    question1: {
+      questionGerman: 'Wirkt die Leitung souverän?',
+      questionArabic: 'هل تبدو القيادة متمكنة؟',
+      answerGerman: 'Nein, sie ist zeitweise überfordert.',
+      answerArabic: 'لا، تبدو مثقلة في بعض الفترات.'
+    },
+    sentences2: [
+      { german: 'Überforderte Systeme verlangsamen Antworten.', arabic: 'تبطئ الأنظمة المثقلة الاستجابات.' },
+      { german: 'Viele Nutzer fühlten sich überfordert.', arabic: 'شعر كثير من المستخدمين بالإرهاق.' },
+      { german: 'Überforderte Abläufe erhöhen Fehler.', arabic: 'ترفع المسارات المثقلة الأخطاء.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Team überfordert?',
+      questionArabic: 'هل يبقى الفريق مثقلاً؟',
+      answerGerman: 'Nein, mit Klarheit agiert es souverän.',
+      answerArabic: 'لا، بالوضوح يتصرف باقتدار.'
+    }
+  },
+  {
+    id: 616,
+    level: 'C2',
+    german1: 'supponiert',
+    arabic1: 'مفترض ضمناً',
+    german2: 'ausgewiesen',
+    arabic2: 'مصرّح به رسمياً',
+    sentences1: [
+      { german: 'Supponierte Motive lassen sich schwer belegen.', arabic: 'يصعب إثبات الدوافع المفترضة.' },
+      { german: 'Die Annahme blieb supponiert.', arabic: 'ظلت الفرضية مفترضة فقط.' },
+      { german: 'Supponierte Ziele verzerren Kritik.', arabic: 'تشوّه الأهداف المفترضة النقد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Wert nur supponiert?',
+      questionArabic: 'هل القيمة مفترضة فقط؟',
+      answerGerman: 'Nein, sie ist offiziell ausgewiesen.',
+      answerArabic: 'لا، معلنة رسمياً.'
+    },
+    sentences2: [
+      { german: 'Ausgewiesene Kosten sind transparent.', arabic: 'التكاليف المعلنة شفافة.' },
+      { german: 'Der Betrag ist klar ausgewiesen.', arabic: 'المبلغ موضح بوضوح.' },
+      { german: 'Ausgewiesene Risiken werden geprüft.', arabic: 'تُفحص المخاطر المعلنة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Angabe ausgewiesen?',
+      questionArabic: 'هل يبقى البيان معلناً؟',
+      answerGerman: 'Nein, ohne Beleg wirkt sie supponiert.',
+      answerArabic: 'لا، دون دليل يبدو مفترضاً.'
+    }
+  },
+  {
+    id: 617,
+    level: 'C2',
+    german1: 'tautologisch',
+    arabic1: 'تحصيلي مكرر المعنى',
+    german2: 'informativ',
+    arabic2: 'إخباري غني بالمعلومة',
+    sentences1: [
+      { german: 'Tautologische Sätze liefern keinen Mehrwert.', arabic: 'لا تقدم الجمل التكرارية قيمة مضافة.' },
+      { german: 'Die Definition klang tautologisch.', arabic: 'بدا التعريف تكرارياً.' },
+      { german: 'Tautologische Formeln klären nichts.', arabic: 'لا توضح الصيغ التكرارية شيئاً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Satz tautologisch?',
+      questionArabic: 'هل الجملة تكرارية المعنى؟',
+      answerGerman: 'Nein, die Erklärung ist informativ.',
+      answerArabic: 'لا، الشرح غني بالمعلومة.'
+    },
+    sentences2: [
+      { german: 'Informative Übersichten sparen Lesezeit.', arabic: 'توفر الملخصات الغنية وقت القراءة.' },
+      { german: 'Der Beitrag blieb sachlich informativ.', arabic: 'بقي الإسهام مفيداً وموضوعياً.' },
+      { german: 'Informative Beispiele stützen Regeln.', arabic: 'تدعم الأمثلة المفيدة القواعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Abschnitt informativ?',
+      questionArabic: 'هل يبقى المقطع غنياً بالمعلومة؟',
+      answerGerman: 'Nein, bei Wiederholung wird er tautologisch.',
+      answerArabic: 'لا، بالتكرار يصبح تحصيل حاصل.'
+    }
+  },
+  {
+    id: 618,
+    level: 'C2',
+    german1: 'unverbindlich',
+    arabic1: 'غير ملزم',
+    german2: 'rechtsverbindlich',
+    arabic2: 'ملزم قانوناً',
+    sentences1: [
+      { german: 'Unverbindliche Entwürfe dienen der Orientierung.', arabic: 'تخدم المسودات غير الملزمة الاسترشاد.' },
+      { german: 'Die Auskunft war unverbindlich.', arabic: 'كانت الإفادة غير ملزمة.' },
+      { german: 'Unverbindliche Notizen ändern nichts.', arabic: 'لا تغير الملاحظات غير الملزمة شيئاً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Zusage unverbindlich?',
+      questionArabic: 'هل التعهد غير ملزم؟',
+      answerGerman: 'Nein, der Vertrag ist rechtsverbindlich.',
+      answerArabic: 'لا، العقد ملزم قانوناً.'
+    },
+    sentences2: [
+      { german: 'Rechtsverbindliche Fristen erfordern Schriftform.', arabic: 'تتطلب المواعيد الملزمة قانوناً صيغة خطية.' },
+      { german: 'Die Entscheidung gilt rechtsverbindlich.', arabic: 'يسري القرار بإلزام قانوني.' },
+      { german: 'Rechtsverbindliche Texte sind exakt zu prüfen.', arabic: 'يجب فحص النصوص الملزمة بدقة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Klausel rechtsverbindlich?',
+      questionArabic: 'هل يبقى البند ملزماً قانوناً؟',
+      answerGerman: 'Nein, nach Aufhebung wird sie unverbindlich.',
+      answerArabic: 'لا، بعد الإلغاء يصبح غير ملزم.'
+    }
+  },
+  {
+    id: 619,
+    level: 'C2',
+    german1: 'verbindend',
+    arabic1: 'جامع / رابط',
+    german2: 'spaltend',
+    arabic2: 'مفرِّق / مثير للانقسام',
+    sentences1: [
+      { german: 'Verbindende Ziele stärken Kooperation.', arabic: 'تعزز الأهداف الجامعة التعاون.' },
+      { german: 'Der Ton wirkte verbindend.', arabic: 'بدت النبرة جامعة.' },
+      { german: 'Verbindende Werte tragen Gemeinschaften.', arabic: 'تحمل القيم الجامعة المجتمعات.' }
+    ],
+    question1: {
+      questionGerman: 'Wirkt die Botschaft verbindend?',
+      questionArabic: 'هل تبدو الرسالة جامعة؟',
+      answerGerman: 'Nein, die Rhetorik ist spaltend.',
+      answerArabic: 'لا، الخطاب مفرِّق.'
+    },
+    sentences2: [
+      { german: 'Spaltende Parolen erschweren Ausgleich.', arabic: 'تصعّب الشعارات المفرِّقة التسوية.' },
+      { german: 'Die Debatte verlief spaltend.', arabic: 'سار النقاش بشكل مثير للانقسام.' },
+      { german: 'Spaltende Muster schwächen Teams.', arabic: 'تضعف الأنماط المفرِّقة الفرق.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Kurs spaltend?',
+      questionArabic: 'هل يبقى المسار مفرِّقاً؟',
+      answerGerman: 'Nein, durch Dialog wird er verbindend.',
+      answerArabic: 'لا، بالحوار يصبح جامعاً.'
+    }
+  },
+  {
+    id: 620,
+    level: 'C2',
+    german1: 'zwingend',
+    arabic1: 'حتمي الاستنتاج',
+    german2: 'beliebig',
+    arabic2: 'عشوائي / غير مقيّد',
+    sentences1: [
+      { german: 'Zwingende Logik lässt kaum Zweifel.', arabic: 'لا يترك المنطق الحتمي مجالاً للشك.' },
+      { german: 'Der Schluss folgt zwingend.', arabic: 'تترتب النتيجة حتماً.' },
+      { german: 'Zwingende Gründe sichern die Ausnahme.', arabic: 'تؤمّن الأسباب الحتمية الاستثناء.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Folge zwingend?',
+      questionArabic: 'هل النتيجة حتمية؟',
+      answerGerman: 'Nein, die Auswahl bleibt beliebig.',
+      answerArabic: 'لا، الاختيار يظل غير مقيّد.'
+    },
+    sentences2: [
+      { german: 'Beliebige Beispiele schwächen den Beweis.', arabic: 'تضعف الأمثلة العشوائية البرهان.' },
+      { german: 'Die Reihenfolge war beliebig.', arabic: 'كان الترتيب غير مقيّد.' },
+      { german: 'Beliebige Kriterien führen zu Streit.', arabic: 'تؤدي المعايير العشوائية إلى الخلاف.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Wahl beliebig?',
+      questionArabic: 'هل يبقى الاختيار غير مقيّد؟',
+      answerGerman: 'Nein, nach Vorgabe wird sie zwingend.',
+      answerArabic: 'لا، وفق الضابط يصبح حتمياً.'
+    }
   }
 ];
 
