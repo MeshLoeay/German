@@ -3401,6 +3401,906 @@ export const adjectivesFirst50 = [
       answerGerman: 'Nein, er ist schon ganz fertig.',
       answerArabic: 'لا، لقد أصبح جاهزاً بالكامل.'
     }
+  },
+  {
+    id: 621,
+    level: 'A1',
+    german1: 'schön',
+    arabic1: 'جميل',
+    german2: 'hässlich',
+    arabic2: 'قبيح',
+    sentences1: [
+      { german: 'Das Wetter heute ist sehr schön.', arabic: 'الطقس اليوم جميل جداً.' },
+      { german: 'Sie hat eine schöne Wohnung.', arabic: 'لديها شقة جميلة.' },
+      { german: 'Ein schönes Bild hängt an der Wand.', arabic: 'لوحة جميلة معلقة على الحائط.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Gebäude schön?',
+      questionArabic: 'هل المبنى جميل؟',
+      answerGerman: 'Nein, es sieht ziemlich hässlich aus.',
+      answerArabic: 'لا، يبدو قبيحاً إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Der alte Zaun wirkt hässlich.', arabic: 'يبدو السياج القديم قبيحاً.' },
+      { german: 'Hässliche Flecken lassen sich entfernen.', arabic: 'يمكن إزالة البقع القبيحة.' },
+      { german: 'Niemand mag hässliche Kommentare.', arabic: 'لا أحد يحب التعليقات القبيحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Fassade hässlich?',
+      questionArabic: 'هل تبقى الواجهة قبيحة؟',
+      answerGerman: 'Nein, nach dem Streichen wird sie schön.',
+      answerArabic: 'لا، بعد الدهان تصبح جميلة.'
+    }
+  },
+  {
+    id: 622,
+    level: 'A1',
+    german1: 'sauber',
+    arabic1: 'نظيف',
+    german2: 'schmutzig',
+    arabic2: 'متسخ',
+    sentences1: [
+      { german: 'Die Küche ist nach dem Kochen sauber.', arabic: 'المطبخ نظيف بعد الطبخ.' },
+      { german: 'Saubere Hände sind wichtig.', arabic: 'الأيدي النظيفة مهمة.' },
+      { german: 'Das Zimmer sieht sauber aus.', arabic: 'الغرفة تبدو نظيفة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dein Auto sauber?',
+      questionArabic: 'هل سيارتك نظيفة؟',
+      answerGerman: 'Nein, nach dem Regen ist sie schmutzig.',
+      answerArabic: 'لا، بعد المطر أصبحت متسخة.'
+    },
+    sentences2: [
+      { german: 'Schmutzige Schuhe bleiben vor der Tür.', arabic: 'الأحذية المتسخة تبقى خارج الباب.' },
+      { german: 'Er wäscht die schmutzige Jacke.', arabic: 'هو يغسل الجاكيت المتسخ.' },
+      { german: 'Schmutziges Wasser darf man nicht trinken.', arabic: 'لا يجوز شرب الماء المتسخ.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Boden schmutzig?',
+      questionArabic: 'هل تبقى الأرضية متسخة؟',
+      answerGerman: 'Nein, wir machen ihn gleich sauber.',
+      answerArabic: 'لا، سننظفها حالاً.'
+    }
+  },
+  {
+    id: 623,
+    level: 'A1',
+    german1: 'einfach',
+    arabic1: 'سهل / بسيط',
+    german2: 'schwierig',
+    arabic2: 'صعب للغاية',
+    sentences1: [
+      { german: 'Die Aufgabe ist heute einfach.', arabic: 'المهمة اليوم بسيطة.' },
+      { german: 'Ein einfacher Plan hilft am Anfang.', arabic: 'الخطة البسيطة تساعد في البداية.' },
+      { german: 'Das Rezept klingt ganz einfach.', arabic: 'الوصفة تبدو سهلة تماماً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Prüfung einfach?',
+      questionArabic: 'هل الامتحان سهل؟',
+      answerGerman: 'Nein, der letzte Teil ist schwierig.',
+      answerArabic: 'لا، الجزء الأخير صعب.'
+    },
+    sentences2: [
+      { german: 'Schwierige Wörter üben wir laut.', arabic: 'نتدرب على الكلمات الصعبة بصوت عالٍ.' },
+      { german: 'Die Lage ist gerade schwierig.', arabic: 'الوضع صعب حالياً.' },
+      { german: 'Schwierige Fragen brauchen Ruhe.', arabic: 'الأسئلة الصعبة تحتاج إلى هدوء.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Text schwierig?',
+      questionArabic: 'هل يبقى النص صعباً؟',
+      answerGerman: 'Nein, mit Übung wird er einfach.',
+      answerArabic: 'لا، بالتدريب يصبح سهلاً.'
+    }
+  },
+  {
+    id: 624,
+    level: 'A1',
+    german1: 'gesund',
+    arabic1: 'صحي / سليم',
+    german2: 'ungesund',
+    arabic2: 'غير صحي',
+    sentences1: [
+      { german: 'Frisches Gemüse ist sehr gesund.', arabic: 'الخضار الطازجة صحية جداً.' },
+      { german: 'Er fühlt sich wieder gesund.', arabic: 'يشعر أنه بصحة جيدة مجدداً.' },
+      { german: 'Gesunder Schlaf stärkt den Körper.', arabic: 'النوم الصحي يقوي الجسم.' }
+    ],
+    question1: {
+      questionGerman: 'Ist Fast Food jeden Tag gesund?',
+      questionArabic: 'هل الوجبات السريعة كل يوم صحية؟',
+      answerGerman: 'Nein, das ist ungesund.',
+      answerArabic: 'لا، هذا غير صحي.'
+    },
+    sentences2: [
+      { german: 'Zu viel Zucker ist ungesund.', arabic: 'السكر الزائد غير صحي.' },
+      { german: 'Ungesunde Gewohnheiten ändern wir.', arabic: 'نحن نغير العادات غير الصحية.' },
+      { german: 'Die Luft hier wirkt ungesund.', arabic: 'الهواء هنا يبدو غير صحي.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Plan ungesund?',
+      questionArabic: 'هل تبقى الخطة غير صحية؟',
+      answerGerman: 'Nein, wir essen jetzt gesünder.',
+      answerArabic: 'لا، نأكل الآن بشكل أصح.'
+    }
+  },
+  {
+    id: 666,
+    level: 'A1',
+    german1: 'frei',
+    arabic1: 'متاح / حر',
+    german2: 'besetzt',
+    arabic2: 'مشغول',
+    sentences1: [
+      { german: 'Ist dieser Platz noch frei?', arabic: 'هل هذا المقعد ما زال شاغراً؟' },
+      { german: 'Am Freitag habe ich frei.', arabic: 'يوم الجمعة عندي إجازة.' },
+      { german: 'Ein freier Tisch steht am Fenster.', arabic: 'طاولة شاغرة تقف عند النافذة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Zimmer frei?',
+      questionArabic: 'هل الغرفة متاحة؟',
+      answerGerman: 'Nein, sie ist schon besetzt.',
+      answerArabic: 'لا، مشغولة بالفعل.'
+    },
+    sentences2: [
+      { german: 'Die Leitung ist gerade besetzt.', arabic: 'الخط مشغول حالياً.' },
+      { german: 'Alle Plätze sind besetzt.', arabic: 'كل المقاعد مشغولة.' },
+      { german: 'Das Bad ist besetzt.', arabic: 'الحمام مشغول.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Tisch besetzt?',
+      questionArabic: 'هل تبقى الطاولة مشغولة؟',
+      answerGerman: 'Nein, in zehn Minuten ist er frei.',
+      answerArabic: 'لا، بعد عشر دقائق تصبح متاحة.'
+    }
+  },
+  {
+    id: 667,
+    level: 'A1',
+    german1: 'geöffnet',
+    arabic1: 'مفتوح',
+    german2: 'geschlossen',
+    arabic2: 'مغلق',
+    sentences1: [
+      { german: 'Das Geschäft ist heute geöffnet.', arabic: 'المحل مفتوح اليوم.' },
+      { german: 'Die Tür steht geöffnet.', arabic: 'الباب مفتوح.' },
+      { german: 'Geöffnete Fenster bringen Luft.', arabic: 'النوافذ المفتوحة تجلب الهواء.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Bank geöffnet?',
+      questionArabic: 'هل البنك مفتوح؟',
+      answerGerman: 'Nein, am Sonntag ist sie geschlossen.',
+      answerArabic: 'لا، يوم الأحد مغلق.'
+    },
+    sentences2: [
+      { german: 'Die Praxis bleibt heute geschlossen.', arabic: 'العيادة تبقى مغلقة اليوم.' },
+      { german: 'Geschlossene Läden haben Schilder.', arabic: 'المحلات المغلقة عليها لافتات.' },
+      { german: 'Das Fenster ist geschlossen.', arabic: 'النافذة مغلقة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Laden geschlossen?',
+      questionArabic: 'هل يبقى المحل مغلقاً؟',
+      answerGerman: 'Nein, um neun wird er geöffnet.',
+      answerArabic: 'لا، في التاسعة يُفتح.'
+    }
+  },
+  {
+    id: 668,
+    level: 'A1',
+    german1: 'früh',
+    arabic1: 'مبكر',
+    german2: 'spät',
+    arabic2: 'متأخر',
+    sentences1: [
+      { german: 'Ich stehe morgens früh auf.', arabic: 'أستيقظ صباحاً مبكراً.' },
+      { german: 'Der frühe Zug ist leer.', arabic: 'القطار المبكر فارغ.' },
+      { german: 'Wir kommen früh an.', arabic: 'نصل مبكراً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist es noch früh?',
+      questionArabic: 'هل الوقت ما زال مبكراً؟',
+      answerGerman: 'Nein, schon ziemlich spät.',
+      answerArabic: 'لا، متأخر إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Heute Abend wird es spät.', arabic: 'هذا المساء سيصبح متأخراً.' },
+      { german: 'Der späte Bus fährt um elf.', arabic: 'الحافلة المتأخرة تتحرك في الحادية عشرة.' },
+      { german: 'Entschuldige, ich bin spät.', arabic: 'عذراً، أنا متأخر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Termin spät?',
+      questionArabic: 'هل يبقى الموعد متأخراً؟',
+      answerGerman: 'Nein, wir legen ihn früh.',
+      answerArabic: 'لا، نجعله مبكراً.'
+    }
+  },
+  {
+    id: 669,
+    level: 'A1',
+    german1: 'fremd',
+    arabic1: 'غريب / أجنبي',
+    german2: 'vertraut',
+    arabic2: 'مألوف / قريب',
+    sentences1: [
+      { german: 'Die Stadt ist mir noch fremd.', arabic: 'المدينة ما زالت غريبة عليّ.' },
+      { german: 'Fremde Wörter notiere ich.', arabic: 'أدوّن الكلمات الغريبة.' },
+      { german: 'Ein fremder Gast klingelt.', arabic: 'ضيف غريب يرن الجرس.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Name fremd?',
+      questionArabic: 'هل الاسم غريب؟',
+      answerGerman: 'Nein, er klingt sehr vertraut.',
+      answerArabic: 'لا، يبدو مألوفاً جداً.'
+    },
+    sentences2: [
+      { german: 'Vertraute Stimmen beruhigen.', arabic: 'الأصوات المألوفة تهدئ.' },
+      { german: 'Das Lied ist mir vertraut.', arabic: 'الأغنية مألوفة لي.' },
+      { german: 'Vertraute Orte helfen beim Start.', arabic: 'الأماكن المألوفة تساعد في البداية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Weg vertraut?',
+      questionArabic: 'هل يبقى الطريق مألوفاً؟',
+      answerGerman: 'Nein, im Umbau wirkt er fremd.',
+      answerArabic: 'لا، أثناء التعديل يبدو غريباً.'
+    }
+  },
+  {
+    id: 670,
+    level: 'A1',
+    german1: 'privat',
+    arabic1: 'خاص',
+    german2: 'öffentlich',
+    arabic2: 'عام',
+    sentences1: [
+      { german: 'Das ist ein privates Gespräch.', arabic: 'هذا حديث خاص.' },
+      { german: 'Privat arbeite ich lieber ruhig.', arabic: 'على المستوى الخاص أفضل العمل بهدوء.' },
+      { german: 'Private Daten schützen wir.', arabic: 'نحمي البيانات الخاصة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Park privat?',
+      questionArabic: 'هل الحديقة خاصة؟',
+      answerGerman: 'Nein, sie ist öffentlich.',
+      answerArabic: 'لا، عامة.'
+    },
+    sentences2: [
+      { german: 'Öffentliche Verkehrsmittel sind praktisch.', arabic: 'المواصلات العامة عملية.' },
+      { german: 'Der Platz ist öffentlich.', arabic: 'الساحة عامة.' },
+      { german: 'Öffentliche Infos stehen online.', arabic: 'المعلومات العامة متاحة أونلاين.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Bereich öffentlich?',
+      questionArabic: 'هل يبقى القسم عاماً؟',
+      answerGerman: 'Nein, abends ist er privat.',
+      answerArabic: 'لا، مساءً يكون خاصاً.'
+    }
+  },
+  {
+    id: 671,
+    level: 'A1',
+    german1: 'normal',
+    arabic1: 'عادي / طبيعي',
+    german2: 'seltsam',
+    arabic2: 'عجيب / غريب الأطوار',
+    sentences1: [
+      { german: 'Das ist ein normaler Tag.', arabic: 'هذا يوم عادي.' },
+      { german: 'Der Preis wirkt normal.', arabic: 'السعر يبدو طبيعياً.' },
+      { german: 'Normale Zeiten stehen im Plan.', arabic: 'الأوقات العادية مكتوبة في الجدول.' }
+    ],
+    question1: {
+      questionGerman: 'Klingt die Nachricht normal?',
+      questionArabic: 'هل تبدو الرسالة عادية؟',
+      answerGerman: 'Nein, sie ist ziemlich seltsam.',
+      answerArabic: 'لا، غريبة إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Seltsame Geräusche wecken uns.', arabic: 'الأصوات العجيبة توقظنا.' },
+      { german: 'Die Idee war seltsam.', arabic: 'الفكرة كانت عجيبة.' },
+      { german: 'Seltsame Fehler prüfen wir.', arabic: 'نفحص الأخطاء الغريبة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Ergebnis seltsam?',
+      questionArabic: 'هل تبقى النتيجة غريبة؟',
+      answerGerman: 'Nein, nach Neustart ist es normal.',
+      answerArabic: 'لا، بعد إعادة التشغيل تصبح طبيعية.'
+    }
+  },
+  {
+    id: 672,
+    level: 'A1',
+    german1: 'perfekt',
+    arabic1: 'مثالي',
+    german2: 'schrecklich',
+    arabic2: 'فظيع / سيئ للغاية',
+    sentences1: [
+      { german: 'Das Timing ist perfekt.', arabic: 'التوقيت مثالي.' },
+      { german: 'Perfekte Notizen sparen Zeit.', arabic: 'الملاحظات المثالية توفر الوقت.' },
+      { german: 'Der Kaffee schmeckt perfekt.', arabic: 'القهوة مذاقها مثالي.' }
+    ],
+    question1: {
+      questionGerman: 'War das Wetter perfekt?',
+      questionArabic: 'هل كان الطقس مثالياً؟',
+      answerGerman: 'Nein, der Sturm war schrecklich.',
+      answerArabic: 'لا، العاصفة كانت فظيعة.'
+    },
+    sentences2: [
+      { german: 'Schreckliche Kopfschmerzen nerven.', arabic: 'الصداع الفظيع يزعج.' },
+      { german: 'Der Lärm war schrecklich.', arabic: 'الضجيج كان فظيعاً.' },
+      { german: 'Schreckliche Nachrichten hören wir ungern.', arabic: 'لا نحب سماع الأخبار الفظيعة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Lage schrecklich?',
+      questionArabic: 'هل يبقى الوضع فظيعاً؟',
+      answerGerman: 'Nein, morgen wird es perfekt.',
+      answerArabic: 'لا، غداً يصبح مثالياً.'
+    }
+  },
+  {
+    id: 673,
+    level: 'A1',
+    german1: 'wunderbar',
+    arabic1: 'رائع',
+    german2: 'furchtbar',
+    arabic2: 'مريع / كريه',
+    sentences1: [
+      { german: 'Wir hatten einen wunderbaren Tag.', arabic: 'قضينا يوماً رائعاً.' },
+      { german: 'Wunderbare Musik läuft leise.', arabic: 'موسيقى رائعة تعمل بهدوء.' },
+      { german: 'Die Aussicht ist wunderbar.', arabic: 'الإطلالة رائعة.' }
+    ],
+    question1: {
+      questionGerman: 'War der Film wunderbar?',
+      questionArabic: 'هل كان الفيلم رائعاً؟',
+      answerGerman: 'Nein, der Ton war furchtbar.',
+      answerArabic: 'لا، الصوت كان مريعاً.'
+    },
+    sentences2: [
+      { german: 'Furchtbare Staus kosten Stunden.', arabic: 'الازدحامات المريعة تكلف ساعات.' },
+      { german: 'Das Wetter ist furchtbar.', arabic: 'الطقس مريع.' },
+      { german: 'Furchtbare Fehler vermeiden wir.', arabic: 'نتجنب الأخطاء المريعة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Geruch furchtbar?',
+      questionArabic: 'هل تبقى الرائحة كريهة؟',
+      answerGerman: 'Nein, nach Lüften ist sie wunderbar.',
+      answerArabic: 'لا، بعد التهوية تصبح رائعة.'
+    }
+  },
+  {
+    id: 674,
+    level: 'A1',
+    german1: 'lang',
+    arabic1: 'طويل',
+    german2: 'kurz',
+    arabic2: 'قصير',
+    sentences1: [
+      { german: 'Der Weg ist heute lang.', arabic: 'الطريق اليوم طويل.' },
+      { german: 'Lange Listen brauchen Struktur.', arabic: 'القوائم الطويلة تحتاج تنظيماً.' },
+      { german: 'Wir warten schon lang.', arabic: 'ننتظر منذ وقت طويل.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Pause lang?',
+      questionArabic: 'هل الاستراحة طويلة؟',
+      answerGerman: 'Nein, nur fünf Minuten kurz.',
+      answerArabic: 'لا، قصيرة خمس دقائق فقط.'
+    },
+    sentences2: [
+      { german: 'Kurze Sätze sind leicht.', arabic: 'الجمل القصيرة سهلة.' },
+      { german: 'Der Text ist kurz.', arabic: 'النص قصير.' },
+      { german: 'Kurze Wege sparen Zeit.', arabic: 'المسافات القصيرة توفر الوقت.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Film kurz?',
+      questionArabic: 'هل يبقى الفيلم قصيراً؟',
+      answerGerman: 'Nein, die Version ist lang.',
+      answerArabic: 'لا، النسخة طويلة.'
+    }
+  },
+  {
+    id: 675,
+    level: 'A1',
+    german1: 'hoch',
+    arabic1: 'مرتفع / عالٍ',
+    german2: 'niedrig',
+    arabic2: 'منخفض',
+    sentences1: [
+      { german: 'Die Berge hier sind hoch.', arabic: 'الجبال هنا عالية.' },
+      { german: 'Hohe Kosten belasten.', arabic: 'التكاليف العالية تثقل.' },
+      { german: 'Das Regal ist zu hoch.', arabic: 'الرف عالٍ جداً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Miete hoch?',
+      questionArabic: 'هل الإيجار مرتفع؟',
+      answerGerman: 'Nein, sie ist niedrig.',
+      answerArabic: 'لا، منخفض.'
+    },
+    sentences2: [
+      { german: 'Niedrige Preise ziehen Kunden an.', arabic: 'الأسعار المنخفضة تجذب العملاء.' },
+      { german: 'Die Temperatur ist niedrig.', arabic: 'درجة الحرارة منخفضة.' },
+      { german: 'Niedrige Risiken helfen.', arabic: 'المخاطر المنخفضة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Stand niedrig?',
+      questionArabic: 'هل يبقى المستوى منخفضاً؟',
+      answerGerman: 'Nein, im Sommer wird er hoch.',
+      answerArabic: 'لا، في الصيف يصبح مرتفعاً.'
+    }
+  },
+  {
+    id: 676,
+    level: 'A1',
+    german1: 'breit',
+    arabic1: 'عريض',
+    german2: 'schmal',
+    arabic2: 'ضيق',
+    sentences1: [
+      { german: 'Die Straße ist sehr breit.', arabic: 'الشارع عريض جداً.' },
+      { german: 'Breite Tische bieten Platz.', arabic: 'الطاولات العريضة توفر مساحة.' },
+      { german: 'Er hat breite Schultern.', arabic: 'لديه كتفان عريضان.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Flur breit?',
+      questionArabic: 'هل الممر عريض؟',
+      answerGerman: 'Nein, er ist schmal.',
+      answerArabic: 'لا، ضيق.'
+    },
+    sentences2: [
+      { german: 'Schmale Gassen sind typisch.', arabic: 'الأزقة الضيقة مألوفة.' },
+      { german: 'Der Streifen ist schmal.', arabic: 'الشريط ضيق.' },
+      { german: 'Schmale Ränder sparen Platz.', arabic: 'الهوامش الضيقة توفر مساحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Weg schmal?',
+      questionArabic: 'هل يبقى الطريق ضيقاً؟',
+      answerGerman: 'Nein, nach Ausbau ist er breit.',
+      answerArabic: 'لا، بعد التوسعة يصبح عريضاً.'
+    }
+  },
+  {
+    id: 677,
+    level: 'A1',
+    german1: 'dick',
+    arabic1: 'سميك',
+    german2: 'dünn',
+    arabic2: 'رقيق / نحيف',
+    sentences1: [
+      { german: 'Das Buch ist sehr dick.', arabic: 'الكتاب سميك جداً.' },
+      { german: 'Dicke Jacken wärmen gut.', arabic: 'السترات السميكة تدفئ جيداً.' },
+      { german: 'Die Wand ist dick.', arabic: 'الجدار سميك.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Papier dick?',
+      questionArabic: 'هل الورق سميك؟',
+      answerGerman: 'Nein, es ist dünn.',
+      answerArabic: 'لا، رقيق.'
+    },
+    sentences2: [
+      { german: 'Dünne Seiten reißen leicht.', arabic: 'الصفحات الرقيقة تتمزق بسهولة.' },
+      { german: 'Der Stoff ist dünn.', arabic: 'القماش رقيق.' },
+      { german: 'Dünne Linien wirken fein.', arabic: 'الخطوط الرقيقة تبدو دقيقة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Schicht dünn?',
+      questionArabic: 'هل تبقى الطبقة رقيقة؟',
+      answerGerman: 'Nein, wir machen sie dick.',
+      answerArabic: 'لا، نجعلها سميكة.'
+    }
+  },
+  {
+    id: 678,
+    level: 'A1',
+    german1: 'voll',
+    arabic1: 'ممتلئ',
+    german2: 'leer',
+    arabic2: 'فارغ',
+    sentences1: [
+      { german: 'Der Bus ist morgens voll.', arabic: 'الحافلة ممتلئة صباحاً.' },
+      { german: 'Mein Akku ist voll.', arabic: 'بطاريتي ممتلئة.' },
+      { german: 'Volle Körbe sind schwer.', arabic: 'السلال الممتلئة ثقيلة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Flasche voll?',
+      questionArabic: 'هل الزجاجة ممتلئة؟',
+      answerGerman: 'Nein, sie ist leer.',
+      answerArabic: 'لا، فارغة.'
+    },
+    sentences2: [
+      { german: 'Leere Ordner löschen wir.', arabic: 'نحذف المجلدات الفارغة.' },
+      { german: 'Der Raum ist leer.', arabic: 'الغرفة فارغة.' },
+      { german: 'Leere Seiten füllen wir.', arabic: 'نملأ الصفحات الفارغة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Saal leer?',
+      questionArabic: 'هل تبقى القاعة فارغة؟',
+      answerGerman: 'Nein, gleich wird er voll.',
+      answerArabic: 'لا، بعد قليل تمتلئ.'
+    }
+  },
+  {
+    id: 679,
+    level: 'A1',
+    german1: 'reich',
+    arabic1: 'غني',
+    german2: 'arm',
+    arabic2: 'فقير',
+    sentences1: [
+      { german: 'Die Region ist reich an Kultur.', arabic: 'المنطقة غنية بالثقافة.' },
+      { german: 'Reiche Daten helfen.', arabic: 'البيانات الغنية تساعد.' },
+      { german: 'Er lebt reich an Erfahrung.', arabic: 'يعيش غنياً بالخبرة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Quelle reich an Details?',
+      questionArabic: 'هل المصدر غني بالتفاصيل؟',
+      answerGerman: 'Nein, der Entwurf ist arm daran.',
+      answerArabic: 'لا، المسودة فقيرة فيها.'
+    },
+    sentences2: [
+      { german: 'Arme Böden brauchen Pflege.', arabic: 'التربة الفقيرة تحتاج عناية.' },
+      { german: 'Das Beispiel ist arm an Tiefe.', arabic: 'المثال فقير في العمق.' },
+      { german: 'Arme Regionen fördern wir.', arabic: 'ندعم المناطق الفقيرة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Text arm an Infos?',
+      questionArabic: 'هل يبقى النص فقيراً بالمعلومات؟',
+      answerGerman: 'Nein, bald wird er reich.',
+      answerArabic: 'لا، قريباً يصبح غنياً.'
+    }
+  },
+  {
+    id: 680,
+    level: 'A1',
+    german1: 'nass',
+    arabic1: 'مبلل',
+    german2: 'trocken',
+    arabic2: 'جاف',
+    sentences1: [
+      { german: 'Die Straße ist nass.', arabic: 'الشارع مبلل.' },
+      { german: 'Nasse Schuhe trocknen langsam.', arabic: 'الأحذية المبللة تجف ببطء.' },
+      { german: 'Er kam nass nach Hause.', arabic: 'عاد إلى البيت مبللاً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Wäsche nass?',
+      questionArabic: 'هل الغسيل مبلل؟',
+      answerGerman: 'Nein, schon trocken.',
+      answerArabic: 'لا، جاف بالفعل.'
+    },
+    sentences2: [
+      { german: 'Trockene Luft braucht Lüften.', arabic: 'الهواء الجاف يحتاج تهوية.' },
+      { german: 'Der Boden ist trocken.', arabic: 'الأرضية جافة.' },
+      { german: 'Trockene Notizen halten lange.', arabic: 'الملاحظات الجافة تدوم طويلاً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Jacke trocken?',
+      questionArabic: 'هل يبقى الجاكيت جافاً؟',
+      answerGerman: 'Nein, im Regen wird sie nass.',
+      answerArabic: 'لا، في المطر يصبح مبللاً.'
+    }
+  },
+  {
+    id: 681,
+    level: 'A1',
+    german1: 'hart',
+    arabic1: 'قاسٍ / صلب',
+    german2: 'weich',
+    arabic2: 'لين / رطب',
+    sentences1: [
+      { german: 'Der Tisch ist hart.', arabic: 'الطاولة صلبة.' },
+      { german: 'Harte Arbeit zahlt sich aus.', arabic: 'العمل الجاد يؤتي ثماره.' },
+      { german: 'Das Brot ist hart.', arabic: 'الخبز قاسٍ.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Kissen hart?',
+      questionArabic: 'هل الوسادة قاسية؟',
+      answerGerman: 'Nein, angenehm weich.',
+      answerArabic: 'لا، لينة ومريحة.'
+    },
+    sentences2: [
+      { german: 'Weiches Licht schont die Augen.', arabic: 'الضوء اللين يريح العينين.' },
+      { german: 'Der Stoff ist weich.', arabic: 'القماش لين.' },
+      { german: 'Weiche Übergänge wirken gut.', arabic: 'الانتقالات الناعمة تبدو جيدة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Butter weich?',
+      questionArabic: 'هل تبقى الزبدة لينة؟',
+      answerGerman: 'Nein, im Kühlschrank wird sie hart.',
+      answerArabic: 'لا، في الثلاجة تصبح صلبة.'
+    }
+  },
+  {
+    id: 698,
+    level: 'A1',
+    german1: 'wichtig',
+    arabic1: 'مهم',
+    german2: 'unwichtig',
+    arabic2: 'غير مهم',
+    sentences1: [
+      { german: 'Dieser Termin ist sehr wichtig.', arabic: 'هذا الموعد مهم جداً.' },
+      { german: 'Wichtige Notizen speichere ich.', arabic: 'أحفظ الملاحظات المهمة.' },
+      { german: 'Schlaf ist wichtig für uns.', arabic: 'النوم مهم لنا.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Punkt wichtig?',
+      questionArabic: 'هل هذه النقطة مهمة؟',
+      answerGerman: 'Nein, für heute ist er unwichtig.',
+      answerArabic: 'لا، لليوم غير مهمة.'
+    },
+    sentences2: [
+      { german: 'Unwichtige Details überspringen wir.', arabic: 'نتجاوز التفاصيل غير المهمة.' },
+      { german: 'Der Kommentar war unwichtig.', arabic: 'التعليق كان غير مهم.' },
+      { german: 'Unwichtige Mails löschen wir.', arabic: 'نحذف الرسائل غير المهمة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Frage unwichtig?',
+      questionArabic: 'هل يبقى السؤال غير مهم؟',
+      answerGerman: 'Nein, im Test wird sie wichtig.',
+      answerArabic: 'لا، في الاختبار يصبح مهماً.'
+    }
+  },
+  {
+    id: 699,
+    level: 'A1',
+    german1: 'richtig',
+    arabic1: 'صحيح',
+    german2: 'falsch',
+    arabic2: 'خاطئ',
+    sentences1: [
+      { german: 'Die Antwort ist richtig.', arabic: 'الإجابة صحيحة.' },
+      { german: 'Richtige Daten helfen allen.', arabic: 'البيانات الصحيحة تساعد الجميع.' },
+      { german: 'Wir nehmen den richtigen Weg.', arabic: 'نسلك الطريق الصحيح.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Zahl richtig?',
+      questionArabic: 'هل هذا الرقم صحيح؟',
+      answerGerman: 'Nein, sie ist falsch.',
+      answerArabic: 'لا، خاطئ.'
+    },
+    sentences2: [
+      { german: 'Falsche Links melden wir.', arabic: 'نبلّغ عن الروابط الخاطئة.' },
+      { german: 'Der Satz war falsch.', arabic: 'الجملة كانت خاطئة.' },
+      { german: 'Falsche Eingaben blockieren.', arabic: 'الإدخالات الخاطئة تمنع التقدم.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Kopie falsch?',
+      questionArabic: 'هل تبقى النسخة خاطئة؟',
+      answerGerman: 'Nein, nach Korrektur ist sie richtig.',
+      answerArabic: 'لا، بعد التصحيح تصبح صحيحة.'
+    }
+  },
+  {
+    id: 700,
+    level: 'A1',
+    german1: 'teuer',
+    arabic1: 'غالٍ',
+    german2: 'billig',
+    arabic2: 'رخيص',
+    sentences1: [
+      { german: 'Die Wohnung ist zu teuer.', arabic: 'الشقة غالية جداً.' },
+      { german: 'Teure Geräte prüfen wir gut.', arabic: 'نفحص الأجهزة الغالية جيداً.' },
+      { german: 'Der Kaffee war teuer.', arabic: 'القهوة كانت غالية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Ticket teuer?',
+      questionArabic: 'هل التذكرة غالية؟',
+      answerGerman: 'Nein, heute ist sie billig.',
+      answerArabic: 'لا، اليوم رخيصة.'
+    },
+    sentences2: [
+      { german: 'Billige Kabel halten oft kurz.', arabic: 'الكابلات الرخيصة غالباً لا تدوم.' },
+      { german: 'Das Heft war billig.', arabic: 'الدفتر كان رخيصاً.' },
+      { german: 'Billige Angebote vergleichen wir.', arabic: 'نقارن العروض الرخيصة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Preis billig?',
+      questionArabic: 'هل يبقى السعر رخيصاً؟',
+      answerGerman: 'Nein, nach Aktion wird er teuer.',
+      answerArabic: 'لا، بعد العرض يصبح غالياً.'
+    }
+  },
+  {
+    id: 701,
+    level: 'A1',
+    german1: 'glücklich',
+    arabic1: 'سعيد',
+    german2: 'unglücklich',
+    arabic2: 'تعيس / غير سعيد',
+    sentences1: [
+      { german: 'Sie ist heute sehr glücklich.', arabic: 'هي سعيدة جداً اليوم.' },
+      { german: 'Glückliche Teams arbeiten gern.', arabic: 'الفرق السعيدة تعمل برغبة.' },
+      { german: 'Ein glücklicher Moment bleibt.', arabic: 'اللحظة السعيدة تبقى.' }
+    ],
+    question1: {
+      questionGerman: 'Ist er mit dem Ergebnis glücklich?',
+      questionArabic: 'هل هو سعيد بالنتيجة؟',
+      answerGerman: 'Nein, er wirkt unglücklich.',
+      answerArabic: 'لا، يبدو غير سعيد.'
+    },
+    sentences2: [
+      { german: 'Unglückliche Worte verletzen.', arabic: 'الكلمات غير الموفقة تجرح.' },
+      { german: 'Der Start war unglücklich.', arabic: 'البداية كانت غير موفقة.' },
+      { german: 'Unglückliche Zufälle passieren.', arabic: 'المصادفات السيئة تحدث.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Lage unglücklich?',
+      questionArabic: 'هل يبقى الوضع غير سعيد؟',
+      answerGerman: 'Nein, bald wird sie glücklich.',
+      answerArabic: 'لا، قريباً تصبح سعيدة.'
+    }
+  },
+  {
+    id: 702,
+    level: 'A1',
+    german1: 'neu',
+    arabic1: 'جديد',
+    german2: 'gebraucht',
+    arabic2: 'مستعمل',
+    sentences1: [
+      { german: 'Wir testen die neue Version.', arabic: 'نجرب النسخة الجديدة.' },
+      { german: 'Neue Wörter üben wir laut.', arabic: 'نتدرب على الكلمات الجديدة بصوت عالٍ.' },
+      { german: 'Das Handy ist neu.', arabic: 'الهاتف جديد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Fahrrad neu?',
+      questionArabic: 'هل الدراجة جديدة؟',
+      answerGerman: 'Nein, sie ist gebraucht.',
+      answerArabic: 'لا، مستعملة.'
+    },
+    sentences2: [
+      { german: 'Gebrauchte Bücher sind günstig.', arabic: 'الكتب المستعملة رخيصة.' },
+      { german: 'Der Wagen ist gebraucht.', arabic: 'السيارة مستعملة.' },
+      { german: 'Gebrauchte Teile prüfen wir.', arabic: 'نفحص القطع المستعملة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Schrank gebraucht?',
+      questionArabic: 'هل تبقى الخزانة مستعملة؟',
+      answerGerman: 'Nein, im Büro steht ein neuer.',
+      answerArabic: 'لا، في المكتب توجد واحدة جديدة.'
+    }
+  },
+  {
+    id: 703,
+    level: 'A1',
+    german1: 'schwer',
+    arabic1: 'ثقيل',
+    german2: 'leicht',
+    arabic2: 'خفيف',
+    sentences1: [
+      { german: 'Der Koffer ist sehr schwer.', arabic: 'الحقيبة ثقيلة جداً.' },
+      { german: 'Schwere Pakete tragen wir.', arabic: 'نحمل الطرود الثقيلة.' },
+      { german: 'Der Stein ist schwer.', arabic: 'الحجر ثقيل.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Tasche schwer?',
+      questionArabic: 'هل الحقيبة ثقيلة؟',
+      answerGerman: 'Nein, sie ist leicht.',
+      answerArabic: 'لا، خفيفة.'
+    },
+    sentences2: [
+      { german: 'Leichte Jacken reichen im Frühling.', arabic: 'السترات الخفيفة تكفي في الربيع.' },
+      { german: 'Der Rucksack ist leicht.', arabic: 'حقيبة الظهر خفيفة.' },
+      { german: 'Leichte Schritte helfen.', arabic: 'الخطوات الخفيفة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Paket leicht?',
+      questionArabic: 'هل يبقى الطرد خفيفاً؟',
+      answerGerman: 'Nein, mit Büchern wird es schwer.',
+      answerArabic: 'لا، مع الكتب يصبح ثقيلاً.'
+    }
+  },
+  {
+    id: 704,
+    level: 'A1',
+    german1: 'krank',
+    arabic1: 'مريض',
+    german2: 'fit',
+    arabic2: 'لائق بدنياً / نشيط',
+    sentences1: [
+      { german: 'Er bleibt heute krank zu Hause.', arabic: 'يبقى اليوم في البيت مريضاً.' },
+      { german: 'Kranke Kollegen entlasten wir.', arabic: 'نخفف عن الزملاء المرضى.' },
+      { german: 'Sie fühlt sich krank.', arabic: 'تشعر أنها مريضة.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du noch krank?',
+      questionArabic: 'هل ما زلت مريضاً؟',
+      answerGerman: 'Nein, schon wieder fit.',
+      answerArabic: 'لا، عدت لائقاً ونشيطاً.'
+    },
+    sentences2: [
+      { german: 'Fitte Teams starten schnell.', arabic: 'الفرق النشيطة تبدأ سريعاً.' },
+      { german: 'Ich bin morgens fit.', arabic: 'أكون نشيطاً في الصباح.' },
+      { german: 'Fit bleiben lohnt sich.', arabic: 'البقاء لائقاً يستحق.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt er fit?',
+      questionArabic: 'هل يبقى نشيطاً؟',
+      answerGerman: 'Nein, ohne Schlaf wird er krank.',
+      answerArabic: 'لا، بدون نوم يمرض.'
+    }
+  },
+  {
+    id: 733,
+    level: 'A1',
+    german1: 'viel',
+    arabic1: 'كثير',
+    german2: 'wenig',
+    arabic2: 'قليل',
+    sentences1: [
+      { german: 'Wir haben heute viel Zeit.', arabic: 'لدينا اليوم وقت كثير.' },
+      { german: 'Viele Wörter sind leicht.', arabic: 'كلمات كثيرة سهلة.' },
+      { german: 'Er trinkt viel Wasser.', arabic: 'يشرب ماءً كثيراً.' }
+    ],
+    question1: {
+      questionGerman: 'Hast du viel Geld dabei?',
+      questionArabic: 'هل معك مال كثير؟',
+      answerGerman: 'Nein, nur wenig.',
+      answerArabic: 'لا، قليل فقط.'
+    },
+    sentences2: [
+      { german: 'Wenig Schlaf macht müde.', arabic: 'النوم القليل يسبب التعب.' },
+      { german: 'Es gibt wenig Zucker im Tee.', arabic: 'يوجد سكر قليل في الشاي.' },
+      { german: 'Wir machen wenig Fehler.', arabic: 'نرتكب أخطاءً قليلة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Zeit wenig?',
+      questionArabic: 'هل يبقى الوقت قليلاً؟',
+      answerGerman: 'Nein, später wird es viel.',
+      answerArabic: 'لا، لاحقاً يصبح كثيراً.'
+    }
+  },
+  {
+    id: 734,
+    level: 'A1',
+    german1: 'nah',
+    arabic1: 'قريب',
+    german2: 'fern',
+    arabic2: 'بعيد',
+    sentences1: [
+      { german: 'Der Bahnhof ist ganz nah.', arabic: 'المحطة قريبة جداً.' },
+      { german: 'Nahe Ziele erreichen wir schnell.', arabic: 'الأهداف القريبة نصل إليها سريعاً.' },
+      { german: 'Die Schule liegt nah.', arabic: 'المدرسة تقع قريباً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Ziel nah?',
+      questionArabic: 'هل الهدف قريب؟',
+      answerGerman: 'Nein, es liegt ziemlich fern.',
+      answerArabic: 'لا، يقع بعيداً إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Ferne Länder interessieren uns.', arabic: 'البلاد البعيدة تثير اهتمامنا.' },
+      { german: 'Das Dorf ist fern.', arabic: 'القرية بعيدة.' },
+      { german: 'Ferne Pläne warten noch.', arabic: 'الخطط البعيدة تنتظر بعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ort fern?',
+      questionArabic: 'هل يبقى المكان بعيداً؟',
+      answerGerman: 'Nein, mit Zug ist er nah.',
+      answerArabic: 'لا، بالقطار يصبح قريباً.'
+    }
+  },
+  {
+    id: 735,
+    level: 'A1',
+    german1: 'sicher',
+    arabic1: 'آمن / متأكد',
+    german2: 'unsicher',
+    arabic2: 'غير آمن / غير متأكد',
+    sentences1: [
+      { german: 'Der Weg ist jetzt sicher.', arabic: 'الطريق الآن آمن.' },
+      { german: 'Sichere Passwörter schützen.', arabic: 'كلمات المرور الآمنة تحمي.' },
+      { german: 'Ich bin mir sicher.', arabic: 'أنا متأكد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Antwort sicher?',
+      questionArabic: 'هل الإجابة مؤكدة؟',
+      answerGerman: 'Nein, noch unsicher.',
+      answerArabic: 'لا، غير مؤكدة بعد.'
+    },
+    sentences2: [
+      { german: 'Unsichere Links öffnen wir nicht.', arabic: 'لا نفتح الروابط غير الآمنة.' },
+      { german: 'Die Lage war unsicher.', arabic: 'الوضع كان غير مستقر.' },
+      { german: 'Unsichere Werte prüfen wir.', arabic: 'نفحص القيم غير المؤكدة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Plan unsicher?',
+      questionArabic: 'هل تبقى الخطة غير مؤكدة؟',
+      answerGerman: 'Nein, morgen ist sie sicher.',
+      answerArabic: 'لا، غداً تصبح مؤكدة.'
+    }
   }
 ,
  {
@@ -6803,7 +7703,818 @@ export const adjectivesFirst50 = [
       answerGerman: 'Nein, er ist freiwillig.',
       answerArabic: 'لا، إنها طوعية.'
     }
+  },
+  {
+    id: 625,
+    level: 'A2',
+    german1: 'hilfreich',
+    arabic1: 'مفيد / مساعد',
+    german2: 'nutzlos',
+    arabic2: 'غير مفيد / بلا جدوى',
+    sentences1: [
+      { german: 'Deine Notizen sind sehr hilfreich.', arabic: 'ملاحظاتك مفيدة جداً.' },
+      { german: 'Ein hilfreicher Tipp spart Zeit.', arabic: 'النصيحة المفيدة توفر الوقت.' },
+      { german: 'Das Wörterbuch ist hilfreich.', arabic: 'القاموس مفيد.' }
+    ],
+    question1: {
+      questionGerman: 'War der Link hilfreich?',
+      questionArabic: 'هل كان الرابط مفيداً؟',
+      answerGerman: 'Nein, für mein Ziel war er nutzlos.',
+      answerArabic: 'لا، لهدفي كان بلا جدوى.'
+    },
+    sentences2: [
+      { german: 'Alte Kabel sind oft nutzlos.', arabic: 'الكابلات القديمة غالباً بلا فائدة.' },
+      { german: 'Nutzloser Streit kostet Kraft.', arabic: 'الجدال العقيم يستنزف الطاقة.' },
+      { german: 'Der Versuch blieb nutzlos.', arabic: 'ظلت المحاولة غير مجدية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Datei nutzlos?',
+      questionArabic: 'هل يبقى الملف بلا فائدة؟',
+      answerGerman: 'Nein, als Vorlage ist sie hilfreich.',
+      answerArabic: 'لا، كقالب هي مفيدة.'
+    }
+  },
+  {
+    id: 626,
+    level: 'A2',
+    german1: 'mühsam',
+    arabic1: 'شاق / متعب',
+    german2: 'mühelos',
+    arabic2: 'بلا عناء / سهل',
+    sentences1: [
+      { german: 'Der Aufstieg war ziemlich mühsam.', arabic: 'كان الصعود شاقاً إلى حد ما.' },
+      { german: 'Mühsame Arbeit braucht Geduld.', arabic: 'العمل الشاق يحتاج إلى صبر.' },
+      { german: 'Die Suche verlief mühsam.', arabic: 'سار البحث بصعوبة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Übersetzung mühsam?',
+      questionArabic: 'هل الترجمة شاقة؟',
+      answerGerman: 'Nein, mit Wörterbuch geht es mühelos.',
+      answerArabic: 'لا، بالقاموس تتم بلا عناء.'
+    },
+    sentences2: [
+      { german: 'Sie löst die Aufgabe mühelos.', arabic: 'تحل المهمة دون عناء.' },
+      { german: 'Mühelose Schritte sparen Energie.', arabic: 'الخطوات السهلة توفر الطاقة.' },
+      { german: 'Der Start gelang mühelos.', arabic: 'نجحت البداية بسهولة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Weg mühelos?',
+      questionArabic: 'هل يبقى الطريق سهلاً؟',
+      answerGerman: 'Nein, im Regen wird er mühsam.',
+      answerArabic: 'لا، في المطر يصبح شاقاً.'
+    }
+  },
+  {
+    id: 627,
+    level: 'A2',
+    german1: 'unterschiedlich',
+    arabic1: 'مختلف / متنوع',
+    german2: 'gleich',
+    arabic2: 'متماثل / متساوٍ',
+    sentences1: [
+      { german: 'Wir haben unterschiedliche Meinungen.', arabic: 'لدينا آراء مختلفة.' },
+      { german: 'Die Preise sind unterschiedlich.', arabic: 'الأسعار مختلفة.' },
+      { german: 'Unterschiedliche Wege führen ans Ziel.', arabic: 'طرق مختلفة تؤدي إلى الهدف.' }
+    ],
+    question1: {
+      questionGerman: 'Sind die Texte unterschiedlich?',
+      questionArabic: 'هل النصوص مختلفة؟',
+      answerGerman: 'Nein, sie sind fast gleich.',
+      answerArabic: 'لا، متماثلة تقريباً.'
+    },
+    sentences2: [
+      { german: 'Beide Karten haben den gleichen Wert.', arabic: 'البطاقتان لهما القيمة نفسها.' },
+      { german: 'Gleiche Bedingungen gelten für alle.', arabic: 'تسري الشروط نفسها على الجميع.' },
+      { german: 'Das Ergebnis blieb gleich.', arabic: 'بقيت النتيجة كما هي.' }
+    ],
+    question2: {
+      questionGerman: 'Bleiben die Mengen gleich?',
+      questionArabic: 'هل تبقى الكميات متساوية؟',
+      answerGerman: 'Nein, ab morgen sind sie unterschiedlich.',
+      answerArabic: 'لا، من الغد تصبح مختلفة.'
+    }
+  },
+  {
+    id: 628,
+    level: 'A2',
+    german1: 'gemeinsam',
+    arabic1: 'مشترك / جماعي',
+    german2: 'getrennt',
+    arabic2: 'منفصل',
+    sentences1: [
+      { german: 'Wir lernen gemeinsam für den Test.', arabic: 'نذاكر معاً للاختبار.' },
+      { german: 'Ein gemeinsames Ziel motiviert.', arabic: 'الهدف المشترك يحفز.' },
+      { german: 'Gemeinsame Pausen tun gut.', arabic: 'الاستراحات المشتركة مفيدة.' }
+    ],
+    question1: {
+      questionGerman: 'Zahlen wir gemeinsam?',
+      questionArabic: 'هل ندفع معاً؟',
+      answerGerman: 'Nein, wir zahlen getrennt.',
+      answerArabic: 'لا، ندفع بشكل منفصل.'
+    },
+    sentences2: [
+      { german: 'Die Gruppen arbeiten getrennt.', arabic: 'المجموعات تعمل منفصلة.' },
+      { german: 'Getrennte Listen sind übersichtlicher.', arabic: 'القوائم المنفصلة أوضح.' },
+      { german: 'Wir wohnen jetzt getrennt.', arabic: 'نسكن الآن منفصلين.' }
+    ],
+    question2: {
+      questionGerman: 'Bleiben die Akten getrennt?',
+      questionArabic: 'هل تبقى الملفات منفصلة؟',
+      answerGerman: 'Nein, später fassen wir sie gemeinsam.',
+      answerArabic: 'لا، لاحقاً نجمعها معاً.'
+    }
+  },
+  {
+    id: 629,
+    level: 'A2',
+    german1: 'beliebt',
+    arabic1: 'محبوب / شائع',
+    german2: 'unbeliebt',
+    arabic2: 'غير محبوب',
+    sentences1: [
+      { german: 'Dieser Kurs ist sehr beliebt.', arabic: 'هذه الدورة محبوبة جداً.' },
+      { german: 'Beliebte Orte sind oft voll.', arabic: 'الأماكن الشائعة غالباً مزدحمة.' },
+      { german: 'Sie ist im Team beliebt.', arabic: 'هي محبوبة في الفريق.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Regel beliebt?',
+      questionArabic: 'هل القاعدة محبوبة؟',
+      answerGerman: 'Nein, sie ist eher unbeliebt.',
+      answerArabic: 'لا، غير محبوبة نسبياً.'
+    },
+    sentences2: [
+      { german: 'Unbeliebte Aufgaben schiebt man auf.', arabic: 'المهام غير المحبوبة تُؤجَّل.' },
+      { german: 'Der Vorschlag blieb unbeliebt.', arabic: 'ظل المقترح غير محبوب.' },
+      { german: 'Unbeliebte Änderungen erklären wir gut.', arabic: 'نشرح التغييرات غير المحبوبة بوضوح.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Thema unbeliebt?',
+      questionArabic: 'هل يبقى الموضوع غير محبوب؟',
+      answerGerman: 'Nein, mit Praxis wird es beliebt.',
+      answerArabic: 'لا، بالممارسة يصبح محبوباً.'
+    }
+  },
+  {
+    id: 630,
+    level: 'A2',
+    german1: 'nervös',
+    arabic1: 'عصبي / متوتر',
+    german2: 'gelassen',
+    arabic2: 'هادئ الأعصاب / رزين',
+    sentences1: [
+      { german: 'Vor der Prüfung bin ich nervös.', arabic: 'قبل الامتحان أكون متوتراً.' },
+      { german: 'Nervöse Hände machen mehr Fehler.', arabic: 'الأيدي المتوترة ترتكب أخطاء أكثر.' },
+      { german: 'Er wirkte heute nervös.', arabic: 'بدا متوتراً اليوم.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du vor dem Gespräch nervös?',
+      questionArabic: 'هل أنت متوتر قبل المقابلة؟',
+      answerGerman: 'Nein, ich bleibe gelassen.',
+      answerArabic: 'لا، أبقى هادئ الأعصاب.'
+    },
+    sentences2: [
+      { german: 'Gelassene Antworten helfen allen.', arabic: 'الردود الهادئة تساعد الجميع.' },
+      { german: 'Sie reagiert gelassen auf Kritik.', arabic: 'تستجيب بهدوء للنقد.' },
+      { german: 'Gelassene Planung spart Stress.', arabic: 'التخطيط الهادئ يوفر التوتر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt er gelassen?',
+      questionArabic: 'هل يبقى هادئاً؟',
+      answerGerman: 'Nein, bei Verspätung wird er nervös.',
+      answerArabic: 'لا، عند التأخير يتوتر.'
+    }
+  },
+  {
+    id: 682,
+    level: 'A2',
+    german1: 'genau',
+    arabic1: 'دقيق',
+    german2: 'ungenau',
+    arabic2: 'غير دقيق',
+    sentences1: [
+      { german: 'Die Angabe ist sehr genau.', arabic: 'البيان دقيق جداً.' },
+      { german: 'Genaue Zeiten helfen allen.', arabic: 'الأوقات الدقيقة تساعد الجميع.' },
+      { german: 'Wir prüfen das genau.', arabic: 'نفحص ذلك بدقة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Messung genau?',
+      questionArabic: 'هل القياس دقيق؟',
+      answerGerman: 'Nein, noch ungenau.',
+      answerArabic: 'لا، غير دقيق بعد.'
+    },
+    sentences2: [
+      { german: 'Ungenaue Schätzungen irren.', arabic: 'التقديرات غير الدقيقة تخطئ.' },
+      { german: 'Der Wert war ungenau.', arabic: 'القيمة كانت غير دقيقة.' },
+      { german: 'Ungenaue Daten korrigieren wir.', arabic: 'نصحح البيانات غير الدقيقة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Plan ungenau?',
+      questionArabic: 'هل تبقى الخطة غير دقيقة؟',
+      answerGerman: 'Nein, nach Update ist er genau.',
+      answerArabic: 'لا، بعد التحديث تصبح دقيقة.'
+    }
+  },
+  {
+    id: 683,
+    level: 'A2',
+    german1: 'spannend',
+    arabic1: 'مشوّق',
+    german2: 'langweilig',
+    arabic2: 'ممل',
+    sentences1: [
+      { german: 'Das Buch ist sehr spannend.', arabic: 'الكتاب مشوّق جداً.' },
+      { german: 'Spannende Themen fesseln.', arabic: 'المواضيع المشوّقة تجذب.' },
+      { german: 'Der Vortrag war spannend.', arabic: 'المحاضرة كانت مشوّقة.' }
+    ],
+    question1: {
+      questionGerman: 'War die Folge spannend?',
+      questionArabic: 'هل كانت الحلقة مشوّقة؟',
+      answerGerman: 'Nein, ziemlich langweilig.',
+      answerArabic: 'لا، مملة إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Langweilige Übungen kürzen wir.', arabic: 'نختصر التمارين المملة.' },
+      { german: 'Der Film war langweilig.', arabic: 'الفيلم كان مملاً.' },
+      { german: 'Langweilige Listen nerven.', arabic: 'القوائم المملة تزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Kurs langweilig?',
+      questionArabic: 'هل تبقى الدورة مملة؟',
+      answerGerman: 'Nein, mit Praxis wird er spannend.',
+      answerArabic: 'لا، بالممارسة تصبح مشوّقة.'
+    }
+  },
+  {
+    id: 684,
+    level: 'A2',
+    german1: 'kompliziert',
+    arabic1: 'معقد',
+    german2: 'unkompliziert',
+    arabic2: 'غير معقد / سلس',
+    sentences1: [
+      { german: 'Die Regel klingt kompliziert.', arabic: 'القاعدة تبدو معقدة.' },
+      { german: 'Komplizierte Wege dauern.', arabic: 'الطرق المعقدة تستغرق وقتاً.' },
+      { german: 'Der Start war kompliziert.', arabic: 'البداية كانت معقدة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Anmeldung kompliziert?',
+      questionArabic: 'هل التسجيل معقد؟',
+      answerGerman: 'Nein, ganz unkompliziert.',
+      answerArabic: 'لا، سلس تماماً.'
+    },
+    sentences2: [
+      { german: 'Unkomplizierte Tools sparen Zeit.', arabic: 'الأدوات السلسة توفر الوقت.' },
+      { german: 'Die Lösung ist unkompliziert.', arabic: 'الحل غير معقد.' },
+      { german: 'Unkomplizierte Schritte helfen.', arabic: 'الخطوات البسيطة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ablauf unkompliziert?',
+      questionArabic: 'هل يبقى السير سلساً؟',
+      answerGerman: 'Nein, bei Ausnahmen wird er kompliziert.',
+      answerArabic: 'لا، عند الاستثناءات يصبح معقداً.'
+    }
+  },
+  {
+    id: 685,
+    level: 'A2',
+    german1: 'wach',
+    arabic1: 'مستيقظ / فايق',
+    german2: 'müde',
+    arabic2: 'متعب / نعسان',
+    sentences1: [
+      { german: 'Nach dem Kaffee bin ich wach.', arabic: 'بعد القهوة أكون مستيقظاً.' },
+      { german: 'Wache Augen merken mehr.', arabic: 'العيون اليقظة تلاحظ أكثر.' },
+      { german: 'Sie blieb lange wach.', arabic: 'بقيت مستيقظة طويلاً.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du noch wach?',
+      questionArabic: 'هل ما زلت مستيقظاً؟',
+      answerGerman: 'Nein, schon sehr müde.',
+      answerArabic: 'لا، متعب جداً بالفعل.'
+    },
+    sentences2: [
+      { german: 'Müde Fahrer brauchen Pause.', arabic: 'السائقون المتعبون يحتاجون راحة.' },
+      { german: 'Ich bin heute müde.', arabic: 'أنا متعب اليوم.' },
+      { german: 'Müde Köpfe machen Fehler.', arabic: 'الأذهان المتعبة تخطئ.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt er müde?',
+      questionArabic: 'هل يبقى متعباً؟',
+      answerGerman: 'Nein, nach Schlaf ist er wach.',
+      answerArabic: 'لا، بعد النوم يصبح مستيقظاً.'
+    }
+  },
+  {
+    id: 686,
+    level: 'A2',
+    german1: 'satt',
+    arabic1: 'شبعان',
+    german2: 'hungrig',
+    arabic2: 'جائع',
+    sentences1: [
+      { german: 'Nach dem Essen bin ich satt.', arabic: 'بعد الأكل أكون شبعان.' },
+      { german: 'Satte Gäste lächeln.', arabic: 'الضيوف الشبعانون يبتسمون.' },
+      { german: 'Die Kinder sind satt.', arabic: 'الأطفال شبعانون.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du noch satt?',
+      questionArabic: 'هل ما زلت شبعان؟',
+      answerGerman: 'Nein, abends bin ich hungrig.',
+      answerArabic: 'لا، مساءً أكون جائعاً.'
+    },
+    sentences2: [
+      { german: 'Hungrige Gäste warten ungern.', arabic: 'الضيوف الجائعون لا يحبون الانتظار.' },
+      { german: 'Ich bin hungrig.', arabic: 'أنا جائع.' },
+      { german: 'Hungrige Teams brauchen Pause.', arabic: 'الفرق الجائعة تحتاج استراحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt sie hungrig?',
+      questionArabic: 'هل تبقى جائعة؟',
+      answerGerman: 'Nein, nach Suppe ist sie satt.',
+      answerArabic: 'لا، بعد الحساء تصبح شبعانة.'
+    }
+  },
+  {
+    id: 687,
+    level: 'A2',
+    german1: 'entspannt',
+    arabic1: 'مسترخٍ',
+    german2: 'gestresst',
+    arabic2: 'مضغوط / متوتر',
+    sentences1: [
+      { german: 'Im Urlaub bin ich entspannt.', arabic: 'في الإجازة أكون مسترخياً.' },
+      { german: 'Entspannte Gespräche helfen.', arabic: 'الحوارات الهادئة تساعد.' },
+      { german: 'Sie wirkt entspannt.', arabic: 'تبدو مسترخية.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du entspannt?',
+      questionArabic: 'هل أنت مسترخٍ؟',
+      answerGerman: 'Nein, vor Abgabe gestresst.',
+      answerArabic: 'لا، مضغوط قبل التسليم.'
+    },
+    sentences2: [
+      { german: 'Gestresste Teams brauchen Ruhe.', arabic: 'الفرق المضغوطة تحتاج هدوءاً.' },
+      { german: 'Er klingt gestresst.', arabic: 'يبدو متوتراً.' },
+      { german: 'Gestresste Tage sind schwer.', arabic: 'الأيام المضغوطة صعبة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Tag gestresst?',
+      questionArabic: 'هل يبقى اليوم مضغوطاً؟',
+      answerGerman: 'Nein, abends wird er entspannt.',
+      answerArabic: 'لا، مساءً يصبح مسترخياً.'
+    }
+  },
+  {
+    id: 705,
+    level: 'A2',
+    german1: 'froh',
+    arabic1: 'مسرور',
+    german2: 'enttäuscht',
+    arabic2: 'خائب الأمل',
+    sentences1: [
+      { german: 'Wir sind froh über die Hilfe.', arabic: 'نحن مسرورون بالمساعدة.' },
+      { german: 'Frohe Nachrichten verbreiten sich.', arabic: 'الأخبار السارة تنتشر.' },
+      { german: 'Sie klingt froh.', arabic: 'تبدو مسرورة.' }
+    ],
+    question1: {
+      questionGerman: 'Warst du froh über den Preis?',
+      questionArabic: 'هل كنت مسروراً بالسعر؟',
+      answerGerman: 'Nein, eher enttäuscht.',
+      answerArabic: 'لا، خائب الأمل نسبياً.'
+    },
+    sentences2: [
+      { german: 'Enttäuschte Gäste kommen selten.', arabic: 'الضيوف المحبطون نادراً ما يعودون.' },
+      { german: 'Er wirkte enttäuscht.', arabic: 'بدا خائب الأمل.' },
+      { german: 'Enttäuschende Tests korrigieren wir.', arabic: 'نراجع الاختبارات المخيبة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Team enttäuscht?',
+      questionArabic: 'هل يبقى الفريق محبطاً؟',
+      answerGerman: 'Nein, bald sind alle froh.',
+      answerArabic: 'لا، قريباً يصبح الجميع مسرورين.'
+    }
+  },
+  {
+    id: 706,
+    level: 'A2',
+    german1: 'verärgert',
+    arabic1: 'منزعج',
+    german2: 'erleichtert',
+    arabic2: 'مرتاح البال',
+    sentences1: [
+      { german: 'Sie war über den Fehler verärgert.', arabic: 'كانت منزعجة من الخطأ.' },
+      { german: 'Verärgerte Mails prüfen wir erst.', arabic: 'نفحص الرسائل المنزعجة أولاً.' },
+      { german: 'Er klingt verärgert.', arabic: 'يبدو منزعجاً.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du noch verärgert?',
+      questionArabic: 'هل ما زلت منزعجاً؟',
+      answerGerman: 'Nein, jetzt bin ich erleichtert.',
+      answerArabic: 'لا، الآن أنا مرتاح البال.'
+    },
+    sentences2: [
+      { german: 'Erleichterte Eltern atmen auf.', arabic: 'الأهالي المطمئنون يتنفسون الصعداء.' },
+      { german: 'Wir waren erleichtert.', arabic: 'كنا مرتاحي البال.' },
+      { german: 'Erleichterte Worte helfen.', arabic: 'الكلمات المطمئنة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt sie erleichtert?',
+      questionArabic: 'هل تبقى مرتاحة البال؟',
+      answerGerman: 'Nein, bei Verspätung verärgert.',
+      answerArabic: 'لا، عند التأخير تنزعج.'
+    }
+  },
+  {
+    id: 707,
+    level: 'A2',
+    german1: 'überrascht',
+    arabic1: 'متفاجئ',
+    german2: 'erschrocken',
+    arabic2: 'مذعور / فزع',
+    sentences1: [
+      { german: 'Ich war über den Besuch überrascht.', arabic: 'فوجئت بالزيارة.' },
+      { german: 'Überraschte Blicke sind normal.', arabic: 'النظرات المتفاجئة طبيعية.' },
+      { german: 'Sie wirkte überrascht.', arabic: 'بدت متفاجئة.' }
+    ],
+    question1: {
+      questionGerman: 'Warst du nur überrascht?',
+      questionArabic: 'هل كنت متفاجئاً فقط؟',
+      answerGerman: 'Nein, kurz auch erschrocken.',
+      answerArabic: 'لا، فزعت للحظة أيضاً.'
+    },
+    sentences2: [
+      { german: 'Erschrockene Gäste stoppten.', arabic: 'الضيوف الفزعون توقفوا.' },
+      { german: 'Er sah erschrocken aus.', arabic: 'بدا مذعوراً.' },
+      { german: 'Erschrockene Reaktionen vergehen.', arabic: 'ردود الفعل الفزعة تزول.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Runde erschrocken?',
+      questionArabic: 'هل تبقى المجموعة فزعة؟',
+      answerGerman: 'Nein, nach Erklärung überrascht.',
+      answerArabic: 'لا، بعد التوضيح تتفاجأ.'
+    }
+  },
+  {
+    id: 708,
+    level: 'A2',
+    german1: 'einsam',
+    arabic1: 'وحيد',
+    german2: 'gesellig',
+    arabic2: 'اجتماعي / أنيس',
+    sentences1: [
+      { german: 'In der neuen Stadt fühlte er sich einsam.', arabic: 'شعر بالوحدة في المدينة الجديدة.' },
+      { german: 'Einsame Abende sind lang.', arabic: 'الأمسيات الوحيدة طويلة.' },
+      { german: 'Der Ort wirkt einsam.', arabic: 'المكان يبدو منعزلاً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Gruppe einsam?',
+      questionArabic: 'هل المجموعة منعزلة؟',
+      answerGerman: 'Nein, sehr gesellig.',
+      answerArabic: 'لا، اجتماعية جداً.'
+    },
+    sentences2: [
+      { german: 'Gesellige Runden verbinden.', arabic: 'الجلسات الاجتماعية تقرّب.' },
+      { german: 'Wir treffen uns gesellig.', arabic: 'نلتقي بشكل ودي واجتماعي.' },
+      { german: 'Gesellige Nachbarn helfen.', arabic: 'الجيران الاجتماعيون يساعدون.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Abend gesellig?',
+      questionArabic: 'هل تبقى الأمسية اجتماعية؟',
+      answerGerman: 'Nein, später wird er einsam.',
+      answerArabic: 'لا، لاحقاً تصبح هادئة ومنعزلة.'
+    }
+  },
+  {
+    id: 709,
+    level: 'A2',
+    german1: 'besorgt',
+    arabic1: 'قلق',
+    german2: 'unbesorgt',
+    arabic2: 'مطمئن / بلا هم',
+    sentences1: [
+      { german: 'Die Eltern sind besorgt.', arabic: 'الوالدان قلقان.' },
+      { german: 'Besorgte Fragen sind verständlich.', arabic: 'الأسئلة القلقة مفهومة.' },
+      { german: 'Er klingt besorgt.', arabic: 'يبدو قلقاً.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du besorgt wegen der Reise?',
+      questionArabic: 'هل أنت قلق بسبب الرحلة؟',
+      answerGerman: 'Nein, ich reise unbesorgt.',
+      answerArabic: 'لا، أسافر مطمئناً.'
+    },
+    sentences2: [
+      { german: 'Unbesorgte Tage tun gut.', arabic: 'الأيام المطمئنة مفيدة.' },
+      { german: 'Sie startet unbesorgt.', arabic: 'تبدأ بلا قلق.' },
+      { german: 'Unbesorgte Planung hilft.', arabic: 'التخطيط المطمئن يساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Start unbesorgt?',
+      questionArabic: 'هل تبقى البداية مطمئنة؟',
+      answerGerman: 'Nein, bei Regen besorgt.',
+      answerArabic: 'لا، مع المطر تصبح مقلقة.'
+    }
+  },
+  {
+    id: 710,
+    level: 'A2',
+    german1: 'motiviert',
+    arabic1: 'متحفز',
+    german2: 'demotiviert',
+    arabic2: 'محبط / فاقد الحافز',
+    sentences1: [
+      { german: 'Motivierte Lernende üben täglich.', arabic: 'المتعلمون المتحفزون يتدربون يومياً.' },
+      { german: 'Ich bin heute motiviert.', arabic: 'أنا متحفز اليوم.' },
+      { german: 'Motivierende Ziele helfen.', arabic: 'الأهداف المحفزة تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Gruppe motiviert?',
+      questionArabic: 'هل المجموعة متحفزة؟',
+      answerGerman: 'Nein, nach dem Fehler demotiviert.',
+      answerArabic: 'لا، بعد الخطأ محبطة.'
+    },
+    sentences2: [
+      { german: 'Demotivierte Teams bremsen.', arabic: 'الفرق المحبطة تبطئ التقدم.' },
+      { german: 'Er wirkte demotiviert.', arabic: 'بدا فاقداً للحافز.' },
+      { german: 'Demotivierende Kritik vermeiden wir.', arabic: 'نتجنب النقد المحبط.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt er demotiviert?',
+      questionArabic: 'هل يبقى فاقداً للحافز؟',
+      answerGerman: 'Nein, mit Lob motiviert.',
+      answerArabic: 'لا، بالثناء يتحفز.'
+    }
+  },
+  {
+    id: 711,
+    level: 'A2',
+    german1: 'dankbar',
+    arabic1: 'ممتن',
+    german2: 'undankbar',
+    arabic2: 'ناكر للجميل',
+    sentences1: [
+      { german: 'Wir sind für den Tipp dankbar.', arabic: 'نحن ممتنون للنصيحة.' },
+      { german: 'Dankbare Worte bleiben.', arabic: 'الكلمات الممتنة تبقى.' },
+      { german: 'Sie zeigte sich dankbar.', arabic: 'أبدت امتنانها.' }
+    ],
+    question1: {
+      questionGerman: 'War die Reaktion dankbar?',
+      questionArabic: 'هل كان رد الفعل ممتناً؟',
+      answerGerman: 'Nein, ziemlich undankbar.',
+      answerArabic: 'لا، جاحداً إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Undankbare Sprüche nerven.', arabic: 'العبارات الجاحدة تزعج.' },
+      { german: 'Der Ton war undankbar.', arabic: 'النبرة كانت ناكرة للجميل.' },
+      { german: 'Undankbares Verhalten schadet.', arabic: 'السلوك الجاحد يضر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ton undankbar?',
+      questionArabic: 'هل تبقى النبرة ناكرة للجميل؟',
+      answerGerman: 'Nein, später dankbar.',
+      answerArabic: 'لا، لاحقاً تصبح ممتنة.'
+    }
+  },
+  {
+    id: 712,
+    level: 'A2',
+    german1: 'schlank',
+    arabic1: 'رشيق',
+    german2: 'kräftig',
+    arabic2: 'ممتلئ البنية / قوي',
+    sentences1: [
+      { german: 'Ein schlankes Layout wirkt klar.', arabic: 'التصميم الرشيق يبدو واضحاً.' },
+      { german: 'Schlanke Listen laden schnell.', arabic: 'القوائم الخفيفة تُحمَّل سريعاً.' },
+      { german: 'Sie wirkt schlank.', arabic: 'تبدو رشيقة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Rahmen schlank?',
+      questionArabic: 'هل الإطار نحيف؟',
+      answerGerman: 'Nein, eher kräftig.',
+      answerArabic: 'لا، قوي البنية نسبياً.'
+    },
+    sentences2: [
+      { german: 'Kräftige Farben fallen auf.', arabic: 'الألوان القوية تلفت النظر.' },
+      { german: 'Der Kaffee ist kräftig.', arabic: 'القهوة قوية المذاق.' },
+      { german: 'Kräftige Linien stützen.', arabic: 'الخطوط القوية تدعم.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Linie kräftig?',
+      questionArabic: 'هل يبقى الخط قوياً؟',
+      answerGerman: 'Nein, im Druck schlank.',
+      answerArabic: 'لا، في الطباعة يصبح رشيقاً.'
+    }
+  },
+  {
+    id: 736,
+    level: 'A2',
+    german1: 'gerade',
+    arabic1: 'مستقيم',
+    german2: 'krumm',
+    arabic2: 'معوج / منحني',
+    sentences1: [
+      { german: 'Die Linie ist ganz gerade.', arabic: 'الخط مستقيم تماماً.' },
+      { german: 'Gerade Wege sparen Zeit.', arabic: 'الطرق المستقيمة توفر الوقت.' },
+      { german: 'Das Bild hängt gerade.', arabic: 'الصورة معلقة باستقامة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Ast gerade?',
+      questionArabic: 'هل الغصن مستقيم؟',
+      answerGerman: 'Nein, ziemlich krumm.',
+      answerArabic: 'لا، معوج إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Krumme Linien korrigieren wir.', arabic: 'نصحح الخطوط المعوجة.' },
+      { german: 'Der Nagel ist krumm.', arabic: 'المسمار معوج.' },
+      { german: 'Krumme Wege dauern länger.', arabic: 'الطرق الملتوية تستغرق وقتاً أطول.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Rahmen krumm?',
+      questionArabic: 'هل يبقى الإطار معوجاً؟',
+      answerGerman: 'Nein, gleich hängt er gerade.',
+      answerArabic: 'لا، بعد قليل يُعلق باستقامة.'
+    }
+  },
+  {
+    id: 737,
+    level: 'A2',
+    german1: 'glatt',
+    arabic1: 'أملس / ناعم',
+    german2: 'rau',
+    arabic2: 'خشن',
+    sentences1: [
+      { german: 'Der Stein ist oben glatt.', arabic: 'الحجر أملس من الأعلى.' },
+      { german: 'Glatte Flächen sind leicht zu putzen.', arabic: 'الأسطح الملساء سهلة التنظيف.' },
+      { german: 'Das Papier fühlt sich glatt an.', arabic: 'ملمس الورق أملس.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Wand glatt?',
+      questionArabic: 'هل الجدار أملس؟',
+      answerGerman: 'Nein, ziemlich rau.',
+      answerArabic: 'لا، خشن إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Raue Hände brauchen Creme.', arabic: 'الأيدي الخشنة تحتاج كريماً.' },
+      { german: 'Der Stoff ist rau.', arabic: 'القماش خشن.' },
+      { german: 'Raue Oberflächen schleifen wir.', arabic: 'ننعم الأسطح الخشنة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Rand rau?',
+      questionArabic: 'هل تبقى الحافة خشنة؟',
+      answerGerman: 'Nein, nach Politur glatt.',
+      answerArabic: 'لا، بعد الصقل تصبح ملساء.'
+    }
+  },
+  {
+    id: 738,
+    level: 'A2',
+    german1: 'bunt',
+    arabic1: 'متعدد الألوان / ملون',
+    german2: 'farblos',
+    arabic2: 'عديم اللون',
+    sentences1: [
+      { german: 'Die Seite ist sehr bunt.', arabic: 'الصفحة ملونة جداً.' },
+      { german: 'Bunte Karten helfen beim Lernen.', arabic: 'البطاقات الملونة تساعد في التعلم.' },
+      { german: 'Das Bild wirkt bunt.', arabic: 'تبدو الصورة زاهية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Grafik bunt?',
+      questionArabic: 'هل الرسم ملون؟',
+      answerGerman: 'Nein, fast farblos.',
+      answerArabic: 'لا، شبه عديم اللون.'
+    },
+    sentences2: [
+      { german: 'Farblose Tabellen wirken trocken.', arabic: 'الجداول عديمة اللون تبدو جافة.' },
+      { german: 'Das Glas ist farblos.', arabic: 'الزجاج عديم اللون.' },
+      { german: 'Farblose Entwürfe ergänzen wir.', arabic: 'نكمل المسودات الباهتة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Ansicht farblos?',
+      questionArabic: 'هل يبقى العرض باهتاً؟',
+      answerGerman: 'Nein, im Theme wird sie bunt.',
+      answerArabic: 'لا، في السمة يصبح ملوناً.'
+    }
+  },
+  {
+    id: 739,
+    level: 'A2',
+    german1: 'kaputt',
+    arabic1: 'معطل / تالف',
+    german2: 'heil',
+    arabic2: 'سليم',
+    sentences1: [
+      { german: 'Das Ladegerät ist kaputt.', arabic: 'الشاحن معطل.' },
+      { german: 'Kaputte Teile tauschen wir aus.', arabic: 'نستبدل القطع التالفة.' },
+      { german: 'Der Link ist kaputt.', arabic: 'الرابط معطل.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Paket kaputt?',
+      questionArabic: 'هل الطرد متضرر؟',
+      answerGerman: 'Nein, alles kam heil an.',
+      answerArabic: 'لا، وصل كل شيء سليماً.'
+    },
+    sentences2: [
+      { german: 'Heile Geräte sparen Kosten.', arabic: 'الأجهزة السليمة توفر التكاليف.' },
+      { german: 'Die Datei ist heil.', arabic: 'الملف سليم.' },
+      { german: 'Heile Gläser packen wir ein.', arabic: 'نغلف الأكواب السليمة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Box heil?',
+      questionArabic: 'هل يبقى الصندوق سليماً؟',
+      answerGerman: 'Nein, bei Sturz kaputt.',
+      answerArabic: 'لا، عند السقوط يتلف.'
+    }
+  },
+  {
+    id: 740,
+    level: 'A2',
+    german1: 'kostenlos',
+    arabic1: 'مجاني',
+    german2: 'kostenpflichtig',
+    arabic2: 'مدفوع',
+    sentences1: [
+      { german: 'Der Einstieg ist kostenlos.', arabic: 'البداية مجانية.' },
+      { german: 'Kostenlose Tools testen viele.', arabic: 'الأدوات المجانية يجربها كثيرون.' },
+      { german: 'Das WLAN ist kostenlos.', arabic: 'الواي فاي مجاني.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Kurs kostenlos?',
+      questionArabic: 'هل الدورة مجانية؟',
+      answerGerman: 'Nein, das Modul ist kostenpflichtig.',
+      answerArabic: 'لا، الوحدة مدفوعة.'
+    },
+    sentences2: [
+      { german: 'Kostenpflichtige Extras sind markiert.', arabic: 'الإضافات المدفوعة محددة.' },
+      { german: 'Der Export ist kostenpflichtig.', arabic: 'التصدير مدفوع.' },
+      { german: 'Kostenpflichtige Pläne vergleichen wir.', arabic: 'نقارن الخطط المدفوعة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die App kostenpflichtig?',
+      questionArabic: 'هل يبقى التطبيق مدفوعاً؟',
+      answerGerman: 'Nein, die Basis ist kostenlos.',
+      answerArabic: 'لا، النسخة الأساسية مجانية.'
+    }
+  },
+  {
+    id: 741,
+    level: 'A2',
+    german1: 'erlaubt',
+    arabic1: 'مسموح',
+    german2: 'verboten',
+    arabic2: 'ممنوع',
+    sentences1: [
+      { german: 'Hier ist Fotografieren erlaubt.', arabic: 'التصوير مسموح هنا.' },
+      { german: 'Erlaubte Schritte stehen im Plan.', arabic: 'الخطوات المسموحة مذكورة في الخطة.' },
+      { german: 'Das ist erlaubt.', arabic: 'هذا مسموح.' }
+    ],
+    question1: {
+      questionGerman: 'Ist Parken hier erlaubt?',
+      questionArabic: 'هل الركن مسموح هنا؟',
+      answerGerman: 'Nein, streng verboten.',
+      answerArabic: 'لا، ممنوع منعاً باتاً.'
+    },
+    sentences2: [
+      { german: 'Verbotene Zonen meiden wir.', arabic: 'نتجنب المناطق الممنوعة.' },
+      { german: 'Rauchen ist verboten.', arabic: 'التدخين ممنوع.' },
+      { german: 'Verbotene Eingaben blockieren.', arabic: 'الإدخالات الممنوعة تُحظر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Zutritt verboten?',
+      questionArabic: 'هل يبقى الدخول ممنوعاً؟',
+      answerGerman: 'Nein, mit Ausweis erlaubt.',
+      answerArabic: 'لا، بالبطاقة مسموح.'
+    }
+  },
+  {
+    id: 742,
+    level: 'A2',
+    german1: 'lecker',
+    arabic1: 'لذيذ',
+    german2: 'fade',
+    arabic2: 'باهت المذاق / بلا نكهة',
+    sentences1: [
+      { german: 'Die Suppe schmeckt sehr lecker.', arabic: 'الحساء مذاقه لذيذ جداً.' },
+      { german: 'Leckere Gerichte sind beliebt.', arabic: 'الأطباق اللذيذة محبوبة.' },
+      { german: 'Das Brot ist lecker.', arabic: 'الخبز لذيذ.' }
+    ],
+    question1: {
+      questionGerman: 'War die Soße lecker?',
+      questionArabic: 'هل كانت الصلصة لذيذة؟',
+      answerGerman: 'Nein, ziemlich fade.',
+      answerArabic: 'لا، باهتة إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Fade Speisen würzen wir nach.', arabic: 'نضيف التوابل للأطعمة الباهتة.' },
+      { german: 'Der Tee wirkte fade.', arabic: 'بدا الشاي بلا نكهة.' },
+      { german: 'Fade Texte wirken langweilig.', arabic: 'النصوص الباهتة تبدو مملة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Gericht fade?',
+      questionArabic: 'هل يبقى الطبق باهتاً؟',
+      answerGerman: 'Nein, mit Kräutern lecker.',
+      answerArabic: 'لا، بالأعشاب يصبح لذيذاً.'
+    }
   }
+
 ,
   {
     id: 201,
@@ -12807,6 +14518,1446 @@ export const adjectivesFirst50 = [
       answerGerman: 'Nein, sie ist eigenständig.',
       answerArabic: 'لا، إنه مستقل بذاته.'
     }
+  },
+  {
+    id: 631,
+    level: 'B1',
+    german1: 'selbstständig',
+    arabic1: 'مستقل / يعمل لحسابه',
+    german2: 'abhängig',
+    arabic2: 'معتمد على غيره / تابع',
+    sentences1: [
+      { german: 'Sie arbeitet seit Jahren selbstständig.', arabic: 'تعمل مستقلة منذ سنوات.' },
+      { german: 'Selbstständiges Lernen lohnt sich.', arabic: 'التعلم المستقل يستحق.' },
+      { german: 'Er löst Aufgaben selbstständig.', arabic: 'يحل المهام بشكل مستقل.' }
+    ],
+    question1: {
+      questionGerman: 'Läuft das Modul selbstständig?',
+      questionArabic: 'هل تعمل الوحدة بشكل مستقل؟',
+      answerGerman: 'Nein, sie ist noch abhängig.',
+      answerArabic: 'لا، ما زالت معتمدة على غيرها.'
+    },
+    sentences2: [
+      { german: 'Abhängige Systeme brauchen Updates.', arabic: 'الأنظمة التابعة تحتاج تحديثات.' },
+      { german: 'Der Erfolg ist vom Plan abhängig.', arabic: 'النجاح يعتمد على الخطة.' },
+      { german: 'Abhängige Entscheidungen dauern länger.', arabic: 'القرارات التابعة تستغرق وقتاً أطول.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die App abhängig?',
+      questionArabic: 'هل يبقى التطبيق معتمداً؟',
+      answerGerman: 'Nein, bald arbeitet sie selbstständig.',
+      answerArabic: 'لا، قريباً يعمل بشكل مستقل.'
+    }
+  },
+  {
+    id: 632,
+    level: 'B1',
+    german1: 'zuverlässig',
+    arabic1: 'جدير بالثقة / موثوق',
+    german2: 'unzuverlässig',
+    arabic2: 'غير موثوق',
+    sentences1: [
+      { german: 'Eine zuverlässige Quelle ist Gold wert.', arabic: 'المصدر الموثوق يساوي ذهباً.' },
+      { german: 'Er kommt immer zuverlässig.', arabic: 'يأتي دائماً بموثوقية.' },
+      { german: 'Zuverlässige Daten sparen Arbeit.', arabic: 'البيانات الموثوقة توفر العمل.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Verbindung zuverlässig?',
+      questionArabic: 'هل الاتصال موثوق؟',
+      answerGerman: 'Nein, im Keller ist sie unzuverlässig.',
+      answerArabic: 'لا، في القبو غير موثوق.'
+    },
+    sentences2: [
+      { german: 'Unzuverlässige Infos führen irre.', arabic: 'المعلومات غير الموثوقة تضلِّل.' },
+      { german: 'Der Plan wirkte unzuverlässig.', arabic: 'بدت الخطة غير موثوقة.' },
+      { german: 'Unzuverlässige Zeiten nerven.', arabic: 'المواعيد غير الموثوقة تزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Antwort unzuverlässig?',
+      questionArabic: 'هل تبقى الإجابة غير موثوقة؟',
+      answerGerman: 'Nein, nach Prüfung ist sie zuverlässig.',
+      answerArabic: 'لا، بعد الفحص تصبح موثوقة.'
+    }
+  },
+  {
+    id: 633,
+    level: 'B1',
+    german1: 'verantwortlich',
+    arabic1: 'مسؤول',
+    german2: 'unverantwortlich',
+    arabic2: 'غير مسؤول / طائش',
+    sentences1: [
+      { german: 'Wer ist für das Projekt verantwortlich?', arabic: 'من المسؤول عن المشروع؟' },
+      { german: 'Verantwortliches Handeln zählt.', arabic: 'التصرف المسؤول مهم.' },
+      { german: 'Sie fühlt sich verantwortlich.', arabic: 'تشعر بالمسؤولية.' }
+    ],
+    question1: {
+      questionGerman: 'War die Entscheidung verantwortlich?',
+      questionArabic: 'هل كان القرار مسؤولاً؟',
+      answerGerman: 'Nein, ohne Test war sie unverantwortlich.',
+      answerArabic: 'لا، بدون اختبار كان غير مسؤول.'
+    },
+    sentences2: [
+      { german: 'Unverantwortliche Risiken vermeiden wir.', arabic: 'نتجنب المخاطر غير المسؤولة.' },
+      { german: 'Das Tempo wirkt unverantwortlich.', arabic: 'السرعة تبدو غير مسؤولة.' },
+      { german: 'Unverantwortliche Aussagen schaden.', arabic: 'التصريحات غير المسؤولة تضر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Verhalten unverantwortlich?',
+      questionArabic: 'هل يبقى السلوك غير مسؤول؟',
+      answerGerman: 'Nein, mit Regeln wird es verantwortlich.',
+      answerArabic: 'لا، بالقواعد يصبح مسؤولاً.'
+    }
+  },
+  {
+    id: 634,
+    level: 'B1',
+    german1: 'notwendig',
+    arabic1: 'ضروري',
+    german2: 'überflüssig',
+    arabic2: 'زائد عن الحاجة / غير ضروري',
+    sentences1: [
+      { german: 'Ein Passwort ist hier notwendig.', arabic: 'كلمة المرور ضرورية هنا.' },
+      { german: 'Notwendige Schritte planen wir vorab.', arabic: 'نخطط للخطوات الضرورية مسبقاً.' },
+      { german: 'Die Pause war notwendig.', arabic: 'الاستراحة كانت ضرورية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Kopie notwendig?',
+      questionArabic: 'هل هذه النسخة ضرورية؟',
+      answerGerman: 'Nein, sie ist überflüssig.',
+      answerArabic: 'لا، زائدة عن الحاجة.'
+    },
+    sentences2: [
+      { german: 'Überflüssige Fragen kürzen wir.', arabic: 'نختصر الأسئلة الزائدة.' },
+      { german: 'Der Zusatz war überflüssig.', arabic: 'الإضافة كانت غير ضرورية.' },
+      { german: 'Überflüssiger Lärm stört.', arabic: 'الضجيج الزائد يزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Schritt überflüssig?',
+      questionArabic: 'هل تبقى الخطوة زائدة؟',
+      answerGerman: 'Nein, später wird er notwendig.',
+      answerArabic: 'لا، لاحقاً تصبح ضرورية.'
+    }
+  },
+  {
+    id: 635,
+    level: 'B1',
+    german1: 'freiwillig',
+    arabic1: 'تطوعي / اختياري',
+    german2: 'pflichtgemäß',
+    arabic2: 'بحكم الواجب / إلزامي',
+    sentences1: [
+      { german: 'Die Teilnahme ist freiwillig.', arabic: 'المشاركة اختيارية.' },
+      { german: 'Freiwillige Hilfe wird geschätzt.', arabic: 'المساعدة التطوعية مقدَّرة.' },
+      { german: 'Er arbeitet freiwillig im Verein.', arabic: 'يعمل تطوعاً في النادي.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Meldung freiwillig?',
+      questionArabic: 'هل الإبلاغ تطوعي؟',
+      answerGerman: 'Nein, sie erfolgt pflichtgemäß.',
+      answerArabic: 'لا، يتم بحكم الواجب.'
+    },
+    sentences2: [
+      { german: 'Pflichtgemäße Berichte kommen pünktlich.', arabic: 'التقارير الواجبة تصل في موعدها.' },
+      { german: 'Er handelte pflichtgemäß.', arabic: 'تصرف وفق واجبه.' },
+      { german: 'Pflichtgemäße Angaben prüfen wir.', arabic: 'نفحص البيانات الإلزامية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Angabe pflichtgemäß?',
+      questionArabic: 'هل يبقى البيان إلزامياً؟',
+      answerGerman: 'Nein, im Test ist sie freiwillig.',
+      answerArabic: 'لا، في الاختبار اختياري.'
+    }
+  },
+  {
+    id: 636,
+    level: 'B1',
+    german1: 'erfolgreich',
+    arabic1: 'ناجح',
+    german2: 'erfolglos',
+    arabic2: 'غير ناجح',
+    sentences1: [
+      { german: 'Das Projekt war sehr erfolgreich.', arabic: 'كان المشروع ناجحاً جداً.' },
+      { german: 'Erfolgreiche Teams teilen Wissen.', arabic: 'الفرق الناجحة تشارك المعرفة.' },
+      { german: 'Sie startete erfolgreich.', arabic: 'بدأت بنجاح.' }
+    ],
+    question1: {
+      questionGerman: 'War die Suche erfolgreich?',
+      questionArabic: 'هل كان البحث ناجحاً؟',
+      answerGerman: 'Nein, der erste Versuch blieb erfolglos.',
+      answerArabic: 'لا، المحاولة الأولى كانت غير ناجحة.'
+    },
+    sentences2: [
+      { german: 'Erfolglose Wege brechen wir ab.', arabic: 'نوقف المسارات غير الناجحة.' },
+      { german: 'Die Bitte blieb erfolglos.', arabic: 'بقي الطلب دون جدوى.' },
+      { german: 'Erfolglose Tests dokumentieren wir.', arabic: 'نوثق الاختبارات غير الناجحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Versuch erfolglos?',
+      questionArabic: 'هل تبقى المحاولة غير ناجحة؟',
+      answerGerman: 'Nein, mit neuem Plan wird er erfolgreich.',
+      answerArabic: 'لا، بخطة جديدة تنجح.'
+    }
+  },
+  {
+    id: 637,
+    level: 'B1',
+    german1: 'bekannt',
+    arabic1: 'معروف',
+    german2: 'unbekannt',
+    arabic2: 'مجهول',
+    sentences1: [
+      { german: 'Der Ort ist vielen bekannt.', arabic: 'المكان معروف لكثيرين.' },
+      { german: 'Bekannte Regeln helfen schnell.', arabic: 'القواعد المعروفة تساعد سريعاً.' },
+      { german: 'Das Problem ist bekannt.', arabic: 'المشكلة معروفة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Absender bekannt?',
+      questionArabic: 'هل المرسل معروف؟',
+      answerGerman: 'Nein, die Nummer ist unbekannt.',
+      answerArabic: 'لا، الرقم مجهول.'
+    },
+    sentences2: [
+      { german: 'Unbekannte Dateien öffne ich nicht.', arabic: 'لا أفتح الملفات المجهولة.' },
+      { german: 'Die Ursache bleibt unbekannt.', arabic: 'السبب يبقى مجهولاً.' },
+      { german: 'Unbekannte Begriffe schlage ich nach.', arabic: 'أبحث عن المصطلحات المجهولة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Quelle unbekannt?',
+      questionArabic: 'هل يبقى المصدر مجهولاً؟',
+      answerGerman: 'Nein, bald wird sie bekannt.',
+      answerArabic: 'لا، قريباً يُعرف.'
+    }
+  },
+  {
+    id: 638,
+    level: 'B1',
+    german1: 'neugierig',
+    arabic1: 'فضولي',
+    german2: 'gleichgültig',
+    arabic2: 'لامبالٍ',
+    sentences1: [
+      { german: 'Kinder sind oft sehr neugierig.', arabic: 'الأطفال غالباً فضوليون جداً.' },
+      { german: 'Neugierige Fragen bringen weiter.', arabic: 'الأسئلة الفضولية تأخذنا أبعد.' },
+      { german: 'Ich bin neugierig auf das Ergebnis.', arabic: 'أنا فضولي لمعرفة النتيجة.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du neugierig auf den Film?',
+      questionArabic: 'هل أنت فضولي للفيلم؟',
+      answerGerman: 'Nein, das Thema ist mir gleichgültig.',
+      answerArabic: 'لا، الموضوع لا يعنيني.'
+    },
+    sentences2: [
+      { german: 'Gleichgültige Reaktionen bremsen.', arabic: 'ردود الفعل اللامبالية تعيق.' },
+      { german: 'Er bleibt bei Streit gleichgültig.', arabic: 'يبقى لامبالياً عند الخلاف.' },
+      { german: 'Gleichgültiger Ton wirkt kalt.', arabic: 'النبرة اللامبالية تبدو باردة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt er gleichgültig?',
+      questionArabic: 'هل يبقى لامبالياً؟',
+      answerGerman: 'Nein, beim Projekt wird er neugierig.',
+      answerArabic: 'لا، في المشروع يصبح فضولياً.'
+    }
+  },
+  {
+    id: 639,
+    level: 'B1',
+    german1: 'ängstlich',
+    arabic1: 'خائف / قلق',
+    german2: 'beherzt',
+    arabic2: 'مقدام / جريء',
+    sentences1: [
+      { german: 'Sie wirkt im Dunkeln ängstlich.', arabic: 'تبدو خائفة في الظلام.' },
+      { german: 'Ängstliche Blicke verraten Unsicherheit.', arabic: 'النظرات القلقة تكشف التردد.' },
+      { german: 'Der Hund war anfangs ängstlich.', arabic: 'كان الكلب خائفاً في البداية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Reaktion ängstlich?',
+      questionArabic: 'هل رد الفعل خائف؟',
+      answerGerman: 'Nein, der Schritt war beherzt.',
+      answerArabic: 'لا، الخطوة كانت جريئة.'
+    },
+    sentences2: [
+      { german: 'Beherztes Eingreifen rettet Zeit.', arabic: 'التدخل الجريء يوفر الوقت.' },
+      { german: 'Sie traf eine beherzte Wahl.', arabic: 'اتخذت اختياراً جريئاً.' },
+      { german: 'Beherzte Worte klären die Lage.', arabic: 'الكلمات الجريئة توضح الموقف.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt sie beherzt?',
+      questionArabic: 'هل تبقى جريئة؟',
+      answerGerman: 'Nein, bei Sturm wirkt sie ängstlich.',
+      answerArabic: 'لا، في العاصفة تبدو خائفة.'
+    }
+  },
+  {
+    id: 640,
+    level: 'B1',
+    german1: 'geduldig',
+    arabic1: 'صبور',
+    german2: 'ungeduldig',
+    arabic2: 'غير صبور / نفد صبره',
+    sentences1: [
+      { german: 'Geduldige Lehrer erklären ruhig.', arabic: 'المعلمون الصبورون يشرحون بهدوء.' },
+      { german: 'Beim Lernen bin ich geduldig.', arabic: 'في التعلم أنا صبور.' },
+      { german: 'Geduldige Planung zahlt sich aus.', arabic: 'التخطيط الصبور يؤتي ثماره.' }
+    ],
+    question1: {
+      questionGerman: 'Bist du im Stau geduldig?',
+      questionArabic: 'هل أنت صبور في الزحام؟',
+      answerGerman: 'Nein, ich werde schnell ungeduldig.',
+      answerArabic: 'لا، أصبح غير صبور بسرعة.'
+    },
+    sentences2: [
+      { german: 'Ungeduldige Klicks lösen Fehler aus.', arabic: 'النقرات المتعجلة تسبب أخطاء.' },
+      { german: 'Die Gruppe wartete ungeduldig.', arabic: 'انتظرت المجموعة بنفاد صبر.' },
+      { german: 'Ungeduldige Fragen stören.', arabic: 'الأسئلة المتعجلة تزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt er ungeduldig?',
+      questionArabic: 'هل يبقى نفد صبره؟',
+      answerGerman: 'Nein, nach der Pause ist er geduldig.',
+      answerArabic: 'لا، بعد الاستراحة يصبح صبوراً.'
+    }
+  },
+  {
+    id: 641,
+    level: 'B1',
+    german1: 'großzügig',
+    arabic1: 'كريم / سخي',
+    german2: 'geizig',
+    arabic2: 'بخيل',
+    sentences1: [
+      { german: 'Großzügige Spenden helfen vielen.', arabic: 'التبرعات السخية تساعد كثيرين.' },
+      { german: 'Er gibt großzügig Tipps weiter.', arabic: 'يشارك النصائح بكرم.' },
+      { german: 'Eine großzügige Frist entlastet.', arabic: 'المهلة السخية تخفف الضغط.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Budget großzügig?',
+      questionArabic: 'هل الميزانية سخية؟',
+      answerGerman: 'Nein, sie ist ziemlich geizig.',
+      answerArabic: 'لا، بخيلة إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Geizige Kürzungen schaden Qualität.', arabic: 'التخفيضات البخيلة تضر الجودة.' },
+      { german: 'Er spart manchmal geizig.', arabic: 'يدخر أحياناً ببخل.' },
+      { german: 'Geizige Antworten helfen kaum.', arabic: 'الإجابات البخيلة لا تكاد تفيد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Rahmen geizig?',
+      questionArabic: 'هل يبقى الإطار بخيلاً؟',
+      answerGerman: 'Nein, bei Erfolg wird er großzügig.',
+      answerArabic: 'لا، عند النجاح يصبح سخياً.'
+    }
+  },
+  {
+    id: 642,
+    level: 'B1',
+    german1: 'anstrengend',
+    arabic1: 'مرهق / شاق',
+    german2: 'erholsam',
+    arabic2: 'مريح / مجدد للنشاط',
+    sentences1: [
+      { german: 'Der Arbeitstag war anstrengend.', arabic: 'كان يوم العمل مرهقاً.' },
+      { german: 'Anstrengende Touren brauchen Wasser.', arabic: 'الجولات الشاقة تحتاج ماءً.' },
+      { german: 'Die Debatte wirkte anstrengend.', arabic: 'بدا النقاش مرهقاً.' }
+    ],
+    question1: {
+      questionGerman: 'War das Wochenende anstrengend?',
+      questionArabic: 'هل كانت عطلة نهاية الأسبوع مرهقة؟',
+      answerGerman: 'Nein, der Urlaub war erholsam.',
+      answerArabic: 'لا، الإجازة كانت مريحة.'
+    },
+    sentences2: [
+      { german: 'Ein erholsamer Schlaf hilft sofort.', arabic: 'النوم المريح يساعد فوراً.' },
+      { german: 'Erholsame Pausen klären den Kopf.', arabic: 'الاستراحات المريحة تصفي الذهن.' },
+      { german: 'Der Abend verlief erholsam.', arabic: 'مرت الأمسية بهدوء وراحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Pause erholsam?',
+      questionArabic: 'هل تبقى الاستراحة مريحة؟',
+      answerGerman: 'Nein, bei Lärm wird sie anstrengend.',
+      answerArabic: 'لا، مع الضجيج تصبح مرهقة.'
+    }
+  },
+  {
+    id: 643,
+    level: 'B1',
+    german1: 'ordentlich',
+    arabic1: 'مرتب / منظم',
+    german2: 'chaotisch',
+    arabic2: 'فوضوي',
+    sentences1: [
+      { german: 'Dein Schreibtisch ist sehr ordentlich.', arabic: 'مكتبك مرتب جداً.' },
+      { german: 'Ordentliche Ordner sparen Zeit.', arabic: 'الملفات المرتبة توفر الوقت.' },
+      { german: 'Sie führt ihre Notizen ordentlich.', arabic: 'تنظم ملاحظاتها بترتيب.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Ablauf ordentlich?',
+      questionArabic: 'هل السير مرتب؟',
+      answerGerman: 'Nein, ohne Plan ist er chaotisch.',
+      answerArabic: 'لا، بدون خطة يكون فوضوياً.'
+    },
+    sentences2: [
+      { german: 'Chaotische Ordner erschweren die Suche.', arabic: 'الملفات الفوضوية تصعّب البحث.' },
+      { german: 'Der Start verlief chaotisch.', arabic: 'سارت البداية بشكل فوضوي.' },
+      { german: 'Chaotische Mails gehen unter.', arabic: 'الرسائل الفوضوية تضيع.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Archiv chaotisch?',
+      questionArabic: 'هل يبقى الأرشيف فوضوياً؟',
+      answerGerman: 'Nein, wir machen es ordentlich.',
+      answerArabic: 'لا، سنرتبه.'
+    }
+  },
+  {
+    id: 644,
+    level: 'B1',
+    german1: 'pünktlich',
+    arabic1: 'ملتزم بالمواعيد',
+    german2: 'unpünktlich',
+    arabic2: 'غير ملتزم بالمواعيد',
+    sentences1: [
+      { german: 'Der Zug fährt heute pünktlich.', arabic: 'القطار يتحرك اليوم في موعده.' },
+      { german: 'Pünktliche Gäste zeigen Respekt.', arabic: 'الضيوف الملتزمون يظهرون احتراماً.' },
+      { german: 'Sie kommt immer pünktlich.', arabic: 'تأتي دائماً في الموعد.' }
+    ],
+    question1: {
+      questionGerman: 'War der Bus pünktlich?',
+      questionArabic: 'هل كانت الحافلة في موعدها؟',
+      answerGerman: 'Nein, wegen Stau war er unpünktlich.',
+      answerArabic: 'لا، بسبب الزحام تأخرت.'
+    },
+    sentences2: [
+      { german: 'Unpünktliche Meldungen stören.', arabic: 'البلاغات المتأخرة تزعج.' },
+      { german: 'Er war gestern unpünktlich.', arabic: 'كان متأخراً بالأمس.' },
+      { german: 'Unpünktliche Züge nerven Pendler.', arabic: 'القطارات المتأخرة تزعج المسافرين.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Lieferung unpünktlich?',
+      questionArabic: 'هل يبقى التوصيل متأخراً؟',
+      answerGerman: 'Nein, ab Montag ist sie pünktlich.',
+      answerArabic: 'لا، من الاثنين يكون في موعده.'
+    }
+  },
+  {
+    id: 645,
+    level: 'B1',
+    german1: 'aufmerksam',
+    arabic1: 'منتبه / يقظ',
+    german2: 'unaufmerksam',
+    arabic2: 'غافل / غير منتبه',
+    sentences1: [
+      { german: 'Aufmerksame Leser bemerken Details.', arabic: 'القراء المنتبهون يلاحظون التفاصيل.' },
+      { german: 'Er hört sehr aufmerksam zu.', arabic: 'يستمع بانتباه شديد.' },
+      { german: 'Eine aufmerksame Frage hilft.', arabic: 'السؤال اليقظ يساعد.' }
+    ],
+    question1: {
+      questionGerman: 'War die Gruppe aufmerksam?',
+      questionArabic: 'هل كانت المجموعة منتبهة؟',
+      answerGerman: 'Nein, einige wirkten unaufmerksam.',
+      answerArabic: 'لا، بدا البعض غير منتبه.'
+    },
+    sentences2: [
+      { german: 'Unaufmerksames Lesen führt zu Fehlern.', arabic: 'القراءة الغافلة تؤدي لأخطاء.' },
+      { german: 'Sie klickte unaufmerksam weiter.', arabic: 'تابعت النقر دون انتباه.' },
+      { german: 'Unaufmerksame Fahrer übersehen Schilder.', arabic: 'السائقون الغافلون يتجاهلون اللافتات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt er unaufmerksam?',
+      questionArabic: 'هل يبقى غير منتبه؟',
+      answerGerman: 'Nein, mit Notizen wird er aufmerksam.',
+      answerArabic: 'لا، بالملاحظات يصبح منتبهاً.'
+    }
+  },
+  {
+    id: 646,
+    level: 'B1',
+    german1: 'optimistisch',
+    arabic1: 'متفائل',
+    german2: 'pessimistisch',
+    arabic2: 'متشائم',
+    sentences1: [
+      { german: 'Optimistische Pläne wecken Mut.', arabic: 'الخطط المتفائلة تبعث الشجاعة.' },
+      { german: 'Wir bleiben optimistisch.', arabic: 'نبقى متفائلين.' },
+      { german: 'Eine optimistische Schätzung hilft.', arabic: 'التقدير المتفائل يساعد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Prognose optimistisch?',
+      questionArabic: 'هل التوقع متفائل؟',
+      answerGerman: 'Nein, der Bericht ist pessimistisch.',
+      answerArabic: 'لا، التقرير متشائم.'
+    },
+    sentences2: [
+      { german: 'Pessimistische Töne bremsen oft.', arabic: 'النبرة المتشائمة غالباً ما تعيق.' },
+      { german: 'Er klingt heute pessimistisch.', arabic: 'يبدو متشائماً اليوم.' },
+      { german: 'Pessimistische Annahmen prüfen wir.', arabic: 'نفحص الافتراضات المتشائمة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Blick pessimistisch?',
+      questionArabic: 'هل تبقى النظرة متشائمة؟',
+      answerGerman: 'Nein, bei Erfolgen wird er optimistisch.',
+      answerArabic: 'لا، بالنجاحات تصبح متفائلة.'
+    }
+  },
+  {
+    id: 647,
+    level: 'B1',
+    german1: 'aggressiv',
+    arabic1: 'عدواني',
+    german2: 'friedfertig',
+    arabic2: 'مسالم / وديع',
+    sentences1: [
+      { german: 'Aggressiver Ton schadet Gesprächen.', arabic: 'النبرة العدوانية تضر الحوار.' },
+      { german: 'Die Werbung wirkt aggressiv.', arabic: 'الإعلان يبدو عدوانياً.' },
+      { german: 'Aggressive Werbung schreckt ab.', arabic: 'الإعلانات العدوانية تنفِّر.' }
+    ],
+    question1: {
+      questionGerman: 'War die Debatte aggressiv?',
+      questionArabic: 'هل كان النقاش عدوانياً؟',
+      answerGerman: 'Nein, alle blieben friedfertig.',
+      answerArabic: 'لا، بقي الجميع مسالمين.'
+    },
+    sentences2: [
+      { german: 'Friedfertige Lösungen halten länger.', arabic: 'الحلول المسالمة تدوم أطول.' },
+      { german: 'Der Ton blieb friedfertig.', arabic: 'ظلت النبرة مسالمة.' },
+      { german: 'Friedfertige Nachbarn helfen gern.', arabic: 'الجيران المسالمون يساعدون برحابة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Runde friedfertig?',
+      questionArabic: 'هل تبقى الجلسة مسالمة؟',
+      answerGerman: 'Nein, bei Streit wird sie aggressiv.',
+      answerArabic: 'لا، عند الخلاف تصبح عدوانية.'
+    }
+  },
+  {
+    id: 648,
+    level: 'B1',
+    german1: 'fair',
+    arabic1: 'عادل ومنصف',
+    german2: 'unfair',
+    arabic2: 'غير منصف',
+    sentences1: [
+      { german: 'Ein fairer Preis überzeugt Kunden.', arabic: 'السعر العادل يقنع العملاء.' },
+      { german: 'Die Regeln sind fair.', arabic: 'القواعد عادلة.' },
+      { german: 'Faire Kritik hilft beim Wachsen.', arabic: 'النقد العادل يساعد على النمو.' }
+    ],
+    question1: {
+      questionGerman: 'War die Bewertung fair?',
+      questionArabic: 'هل كان التقييم عادلاً؟',
+      answerGerman: 'Nein, der Vergleich war unfair.',
+      answerArabic: 'لا، المقارنة كانت غير منصفة.'
+    },
+    sentences2: [
+      { german: 'Unfaire Bedingungen lehnen wir ab.', arabic: 'نرفض الشروط غير المنصفة.' },
+      { german: 'Der Kommentar wirkte unfair.', arabic: 'بدا التعليق غير منصف.' },
+      { german: 'Unfaire Vergleiche verzerren.', arabic: 'المقارنات غير المنصفة تشوِّه.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Note unfair?',
+      questionArabic: 'هل تبقى الدرجة غير منصفة؟',
+      answerGerman: 'Nein, nach Prüfung ist sie fair.',
+      answerArabic: 'لا، بعد المراجعة تصبح عادلة.'
+    }
+  },
+  {
+    id: 649,
+    level: 'B1',
+    german1: 'sparsam',
+    arabic1: 'مقتصد / موفر',
+    german2: 'verschwenderisch',
+    arabic2: 'مسرف / مبذر',
+    sentences1: [
+      { german: 'Sparsamer Verbrauch schont das Netz.', arabic: 'الاستهلاك المقتصد يريح الشبكة.' },
+      { german: 'Sie geht sparsam mit Zeit um.', arabic: 'تتعامل باقتصاد مع الوقت.' },
+      { german: 'Ein sparsamer Modus verlängert Akku.', arabic: 'الوضع المقتصد يطيل عمر البطارية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Umgang sparsam?',
+      questionArabic: 'هل التعامل مقتصد؟',
+      answerGerman: 'Nein, er ist oft verschwenderisch.',
+      answerArabic: 'لا، غالباً ما يكون مسرفاً.'
+    },
+    sentences2: [
+      { german: 'Verschwenderische Kopien kosten viel.', arabic: 'النسخ المسرفة تكلف كثيراً.' },
+      { german: 'Der Verbrauch war verschwenderisch.', arabic: 'كان الاستهلاك مبذراً.' },
+      { german: 'Verschwenderische Pläne kürzen wir.', arabic: 'نختصر الخطط المسرفة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Modus verschwenderisch?',
+      questionArabic: 'هل يبقى الوضع مسرفاً؟',
+      answerGerman: 'Nein, ab heute ist er sparsam.',
+      answerArabic: 'لا، من اليوم يصبح مقتصداً.'
+    }
+  },
+  {
+    id: 688,
+    level: 'B1',
+    german1: 'stolz',
+    arabic1: 'فخور',
+    german2: 'bescheiden',
+    arabic2: 'متواضع',
+    sentences1: [
+      { german: 'Wir sind stolz auf das Team.', arabic: 'نحن فخورون بالفريق.' },
+      { german: 'Stolze Ergebnisse zählen.', arabic: 'النتائج المشرفة تُحسب.' },
+      { german: 'Er wirkt stolz.', arabic: 'يبدو فخوراً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Antwort stolz?',
+      questionArabic: 'هل الإجابة متعالية فخورة؟',
+      answerGerman: 'Nein, eher bescheiden.',
+      answerArabic: 'لا، متواضعة نسبياً.'
+    },
+    sentences2: [
+      { german: 'Bescheidene Ziele sind realistisch.', arabic: 'الأهداف المتواضعة واقعية.' },
+      { german: 'Sie bleibt bescheiden.', arabic: 'تبقى متواضعة.' },
+      { german: 'Bescheidene Wünsche helfen.', arabic: 'الرغبات المتواضعة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ton bescheiden?',
+      questionArabic: 'هل تبقى النبرة متواضعة؟',
+      answerGerman: 'Nein, bei Erfolg wird er stolz.',
+      answerArabic: 'لا، عند النجاح تصبح فخورة.'
+    }
+  },
+  {
+    id: 689,
+    level: 'B1',
+    german1: 'ehrgeizig',
+    arabic1: 'طموح',
+    german2: 'antriebslos',
+    arabic2: 'فاقد الدافع / فاتر',
+    sentences1: [
+      { german: 'Ehrgeizige Ziele brauchen Plan.', arabic: 'الأهداف الطموحة تحتاج خطة.' },
+      { german: 'Sie lernt ehrgeizig Deutsch.', arabic: 'تتعلم الألمانية بطموح.' },
+      { german: 'Der Plan ist ehrgeizig.', arabic: 'الخطة طموحة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Gruppe ehrgeizig?',
+      questionArabic: 'هل المجموعة طموحة؟',
+      answerGerman: 'Nein, heute antriebslos.',
+      answerArabic: 'لا، اليوم فاقدة للدافع.'
+    },
+    sentences2: [
+      { german: 'Antriebslose Tage kennen alle.', arabic: 'الأيام الفاترة يعرفها الجميع.' },
+      { german: 'Er wirkte antriebslos.', arabic: 'بدا فاتر الهمة.' },
+      { german: 'Antriebslose Phasen vergehen.', arabic: 'المراحل الفاترة تمر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Start antriebslos?',
+      questionArabic: 'هل تبقى البداية فاترة؟',
+      answerGerman: 'Nein, bald wird er ehrgeizig.',
+      answerArabic: 'لا، قريباً تصبح طموحة.'
+    }
+  },
+  {
+    id: 690,
+    level: 'B1',
+    german1: 'treu',
+    arabic1: 'وفي / مخلص',
+    german2: 'untreu',
+    arabic2: 'غير وفي / خائن للعهد',
+    sentences1: [
+      { german: 'Treue Kunden schätzen Service.', arabic: 'العملاء الأوفياء يقدرون الخدمة.' },
+      { german: 'Er bleibt seinem Plan treu.', arabic: 'يبقى وفياً لخطته.' },
+      { german: 'Treue Freunde helfen.', arabic: 'الأصدقاء الأوفياء يساعدون.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Linie treu?',
+      questionArabic: 'هل الخط ثابت وفي؟',
+      answerGerman: 'Nein, manchmal untreu.',
+      answerArabic: 'لا، أحياناً غير ثابت.'
+    },
+    sentences2: [
+      { german: 'Untreue Zusagen schaden.', arabic: 'الوعود غير الوفية تضر.' },
+      { german: 'Die Angabe war untreu.', arabic: 'البيان لم يكن دقيقاً.' },
+      { german: 'Untreues Handeln kostet Vertrauen.', arabic: 'التصرف غير الوفي يكلف الثقة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Quelle untreu?',
+      questionArabic: 'هل يبقى المصدر غير موفٍ؟',
+      answerGerman: 'Nein, sie wird wieder treu.',
+      answerArabic: 'لا، يعود موفياً.'
+    }
+  },
+  {
+    id: 691,
+    level: 'B1',
+    german1: 'frech',
+    arabic1: 'وقح / جريء بوقاحة',
+    german2: 'zurückhaltend',
+    arabic2: 'متحفظ',
+    sentences1: [
+      { german: 'Ein frecher Spruch störte.', arabic: 'تعليق وقح أزعج.' },
+      { german: 'Freche Werbung nervt.', arabic: 'الإعلانات الوقحة تزعج.' },
+      { german: 'Er antwortete frech.', arabic: 'أجاب بوقاحة.' }
+    ],
+    question1: {
+      questionGerman: 'War der Ton frech?',
+      questionArabic: 'هل كانت النبرة وقحة؟',
+      answerGerman: 'Nein, sehr zurückhaltend.',
+      answerArabic: 'لا، متحفظة جداً.'
+    },
+    sentences2: [
+      { german: 'Zurückhaltende Gäste prüfen erst.', arabic: 'الضيوف المتحفظون يفحصون أولاً.' },
+      { german: 'Sie blieb zurückhaltend.', arabic: 'بقيت متحفظة.' },
+      { german: 'Zurückhaltende Kritik hilft.', arabic: 'النقد المتحفظ يساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Antwort zurückhaltend?',
+      questionArabic: 'هل تبقى الإجابة متحفظة؟',
+      answerGerman: 'Nein, im Dialog wird sie frech.',
+      answerArabic: 'لا، في الحوار تصبح جريئة.'
+    }
+  },
+  {
+    id: 692,
+    level: 'B1',
+    german1: 'weise',
+    arabic1: 'حكيم',
+    german2: 'töricht',
+    arabic2: 'أحمق / طائش',
+    sentences1: [
+      { german: 'Eine weise Entscheidung spart Leid.', arabic: 'القرار الحكيم يوفر المتاعب.' },
+      { german: 'Weise Worte bleiben.', arabic: 'الكلمات الحكيمة تبقى.' },
+      { german: 'Er reagierte weise.', arabic: 'تصرف بحكمة.' }
+    ],
+    question1: {
+      questionGerman: 'War der Schritt weise?',
+      questionArabic: 'هل كانت الخطوة حكيمة؟',
+      answerGerman: 'Nein, ziemlich töricht.',
+      answerArabic: 'لا، طائشة إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Törichte Wetten vermeiden wir.', arabic: 'نتجنب الرهانات الطائشة.' },
+      { german: 'Der Einwand war töricht.', arabic: 'الاعتراض كان أحمق.' },
+      { german: 'Törichte Eile schadet.', arabic: 'العجلة الطائشة تضر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Plan töricht?',
+      questionArabic: 'هل تبقى الخطة طائشة؟',
+      answerGerman: 'Nein, nach Prüfung wird er weise.',
+      answerArabic: 'لا، بعد المراجعة تصبح حكيمة.'
+    }
+  },
+  {
+    id: 693,
+    level: 'B1',
+    german1: 'humorvoll',
+    arabic1: 'مرح / فكاهي',
+    german2: 'humorlos',
+    arabic2: 'جاد بلا روح دعابة',
+    sentences1: [
+      { german: 'Humorvolle Texte lesen sich leicht.', arabic: 'النصوص المرحة تُقرأ بسهولة.' },
+      { german: 'Sie erklärt humorvoll.', arabic: 'تشرح بروح مرحة.' },
+      { german: 'Ein humorvoller Ton hilft.', arabic: 'النبرة المرحة تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'War die Rede humorvoll?',
+      questionArabic: 'هل كانت الكلمة مرحة؟',
+      answerGerman: 'Nein, völlig humorlos.',
+      answerArabic: 'لا، خالية من الدعابة تماماً.'
+    },
+    sentences2: [
+      { german: 'Humorlose Regeln wirken steif.', arabic: 'القواعد الجافة تبدو جامدة.' },
+      { german: 'Der Kommentar war humorlos.', arabic: 'التعليق كان بلا دعابة.' },
+      { german: 'Humorlose Debatten ermüden.', arabic: 'النقاشات الجافة ترهق.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Runde humorlos?',
+      questionArabic: 'هل تبقى الجلسة جافة؟',
+      answerGerman: 'Nein, später wird sie humorvoll.',
+      answerArabic: 'لا، لاحقاً تصبح مرحة.'
+    }
+  },
+  {
+    id: 694,
+    level: 'B1',
+    german1: 'sympathisch',
+    arabic1: 'محبوب / لطيف المعشر',
+    german2: 'unsympathisch',
+    arabic2: 'غير محبوب / منفر',
+    sentences1: [
+      { german: 'Die Stimme klingt sympathisch.', arabic: 'الصوت يبدو محبوباً.' },
+      { german: 'Sympathische Teams arbeiten gern.', arabic: 'الفرق المحبوبة تعمل برغبة.' },
+      { german: 'Er wirkte sympathisch.', arabic: 'بدا لطيف المعشر.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Vorschlag sympathisch?',
+      questionArabic: 'هل المقترح محبوب؟',
+      answerGerman: 'Nein, eher unsympathisch.',
+      answerArabic: 'لا، غير محبوب نسبياً.'
+    },
+    sentences2: [
+      { german: 'Unsympathische Werbung meiden wir.', arabic: 'نتجنب الإعلانات المنفِّرة.' },
+      { german: 'Der Ton war unsympathisch.', arabic: 'النبرة كانت منفِّرة.' },
+      { german: 'Unsympathische Gesten stören.', arabic: 'الإيماءات المنفِّرة تزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Eindruck unsympathisch?',
+      questionArabic: 'هل يبقى الانطباع منفِّراً؟',
+      answerGerman: 'Nein, im Gespräch wird er sympathisch.',
+      answerArabic: 'لا، في الحديث يصبح محبوباً.'
+    }
+  },
+  {
+    id: 695,
+    level: 'B1',
+    german1: 'eifersüchtig',
+    arabic1: 'غيور',
+    german2: 'missgünstig',
+    arabic2: 'حسود / حاقد على النجاح',
+    sentences1: [
+      { german: 'Eifersüchtige Reaktionen stören.', arabic: 'ردود الفعل الغيورة تزعج.' },
+      { german: 'Er wirkte eifersüchtig.', arabic: 'بدا غيوراً.' },
+      { german: 'Eifersüchtige Blicke helfen nicht.', arabic: 'النظرات الغيورة لا تفيد.' }
+    ],
+    question1: {
+      questionGerman: 'War die Kritik eifersüchtig?',
+      questionArabic: 'هل كان النقد بدافع الغيرة؟',
+      answerGerman: 'Nein, eher missgünstig.',
+      answerArabic: 'لا، بدافع الحسد نسبياً.'
+    },
+    sentences2: [
+      { german: 'Missgünstige Kommentare ignorieren wir.', arabic: 'نتجاهل التعليقات الحسودة.' },
+      { german: 'Der Ton war missgünstig.', arabic: 'النبرة كانت حسودة.' },
+      { german: 'Missgünstige Haltungen schaden.', arabic: 'المواقف الحسودة تضر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Haltung missgünstig?',
+      questionArabic: 'هل يبقى الموقف حسوداً؟',
+      answerGerman: 'Nein, mit Fairness wird sie offen.',
+      answerArabic: 'لا، بالإنصاف يصبح منفتحاً.'
+    }
+  },
+  {
+    id: 713,
+    level: 'B1',
+    german1: 'verwirrt',
+    arabic1: 'مرتبك',
+    german2: 'orientiert',
+    arabic2: 'واضح الرؤية / مدرك',
+    sentences1: [
+      { german: 'Nach der Änderung war er verwirrt.', arabic: 'بعد التغيير كان مرتبكاً.' },
+      { german: 'Verwirrte Nutzer suchen Hilfe.', arabic: 'المستخدمون المرتبكون يطلبون مساعدة.' },
+      { german: 'Die Nachricht wirkte verwirrt.', arabic: 'بدت الرسالة مشوشة.' }
+    ],
+    question1: {
+      questionGerman: 'Bleibt das Team verwirrt?',
+      questionArabic: 'هل يبقى الفريق مرتبكاً؟',
+      answerGerman: 'Nein, mit Plan orientiert.',
+      answerArabic: 'لا، بالخطة يصبح واضح الرؤية.'
+    },
+    sentences2: [
+      { german: 'Gut orientierte Teams handeln.', arabic: 'الفرق الواضحة تتصرف بدقة.' },
+      { german: 'Wir sind gut orientiert.', arabic: 'نحن ملمون بالاتجاه.' },
+      { german: 'Orientierte Ziele helfen.', arabic: 'الأهداف الموجهة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Ist die Gruppe orientiert?',
+      questionArabic: 'هل المجموعة مدركة؟',
+      answerGerman: 'Nein, noch verwirrt.',
+      answerArabic: 'لا، ما زالت مرتبكة.'
+    }
+  },
+  {
+    id: 714,
+    level: 'B1',
+    german1: 'beleidigt',
+    arabic1: 'مستاء / مجروح الشعور',
+    german2: 'versöhnlich',
+    arabic2: 'تصالحِي / متسامح',
+    sentences1: [
+      { german: 'Er reagierte beleidigt auf den Scherz.', arabic: 'تفاعل باستياء مع المزحة.' },
+      { german: 'Beleidigte Töne bremsen.', arabic: 'النبرة المستاءة تعيق.' },
+      { german: 'Sie wirkte beleidigt.', arabic: 'بدت مستاءة.' }
+    ],
+    question1: {
+      questionGerman: 'War der Schluss beleidigt?',
+      questionArabic: 'هل كانت الخاتمة مستاءة؟',
+      answerGerman: 'Nein, sehr versöhnlich.',
+      answerArabic: 'لا، تصالحية جداً.'
+    },
+    sentences2: [
+      { german: 'Versöhnliche Worte klären viel.', arabic: 'الكلمات المتسامحة تحل الكثير.' },
+      { german: 'Der Ton blieb versöhnlich.', arabic: 'ظلت النبرة متسامحة.' },
+      { german: 'Versöhnliche Lösungen halten.', arabic: 'الحلول التوافقية تدوم.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Runde versöhnlich?',
+      questionArabic: 'هل تبقى الجلسة متسامحة؟',
+      answerGerman: 'Nein, bei Streit beleidigt.',
+      answerArabic: 'لا، عند الخلاف تصبح مستاءة.'
+    }
+  },
+  {
+    id: 715,
+    level: 'B1',
+    german1: 'verzweifelt',
+    arabic1: 'يائس',
+    german2: 'hoffnungsvoll',
+    arabic2: 'متفائل / مفعم بالأمل',
+    sentences1: [
+      { german: 'Verzweifelte Suchen kosten Kraft.', arabic: 'البحث اليائس يستنزف القوة.' },
+      { german: 'Er klang verzweifelt.', arabic: 'بدا يائساً.' },
+      { german: 'Verzweifelte Versuche helfen kaum.', arabic: 'المحاولات اليائسة لا تكاد تفيد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Lage verzweifelt?',
+      questionArabic: 'هل الوضع يائس؟',
+      answerGerman: 'Nein, wir blicken hoffnungsvoll.',
+      answerArabic: 'لا، ننظر بتفاؤل.'
+    },
+    sentences2: [
+      { german: 'Hoffnungsvolle Pläne motivieren.', arabic: 'الخطط المفعمة بالأمل تحفز.' },
+      { german: 'Sie startete hoffnungsvoll.', arabic: 'بدأت متفائلة.' },
+      { german: 'Hoffnungsvolle Signale zeigen sich.', arabic: 'إشارات الأمل تظهر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Blick hoffnungsvoll?',
+      questionArabic: 'هل تبقى النظرة متفائلة؟',
+      answerGerman: 'Nein, ohne Plan verzweifelt.',
+      answerArabic: 'لا، بدون خطة تصبح يائسة.'
+    }
+  },
+  {
+    id: 716,
+    level: 'B1',
+    german1: 'begeistert',
+    arabic1: 'مبهور / متحمس بشدة',
+    german2: 'unterkühlt',
+    arabic2: 'فاتر / بارد العاطفة',
+    sentences1: [
+      { german: 'Alle waren vom Projekt begeistert.', arabic: 'انبهر الجميع بالمشروع.' },
+      { german: 'Begeisterte Leser teilen Links.', arabic: 'القراء المتحمسون يشاركون الروابط.' },
+      { german: 'Sie klingt begeistert.', arabic: 'تبدو متحمسة.' }
+    ],
+    question1: {
+      questionGerman: 'War die Aufnahme begeistert?',
+      questionArabic: 'هل كان الاستقبال حماسياً؟',
+      answerGerman: 'Nein, ziemlich unterkühlt.',
+      answerArabic: 'لا، فاتراً إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Unterkühlte Reaktionen bremsen.', arabic: 'ردود الفعل الباردة تعيق.' },
+      { german: 'Der Ton war unterkühlt.', arabic: 'النبرة كانت فاترة.' },
+      { german: 'Unterkühlte Gespräche dauern.', arabic: 'الحوارات الباردة تستغرق وقتاً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ton unterkühlt?',
+      questionArabic: 'هل تبقى النبرة فاترة؟',
+      answerGerman: 'Nein, bald begeistert.',
+      answerArabic: 'لا، قريباً تصبح حماسية.'
+    }
+  },
+  {
+    id: 717,
+    level: 'B1',
+    german1: 'beschämt',
+    arabic1: 'خجلان / محرج',
+    german2: 'unbeschwert',
+    arabic2: 'متحرّر من الحرج / خفيف البال',
+    sentences1: [
+      { german: 'Er senkte beschämt den Blick.', arabic: 'خفض نظره خجلاً.' },
+      { german: 'Beschämte Pausen sind kurz.', arabic: 'لحظات الإحراج قصيرة.' },
+      { german: 'Sie wirkte beschämt.', arabic: 'بدت محرجة.' }
+    ],
+    question1: {
+      questionGerman: 'Bleibt die Stimmung beschämt?',
+      questionArabic: 'هل يبقى الجو محرجاً؟',
+      answerGerman: 'Nein, bald unbeschwert.',
+      answerArabic: 'لا، قريباً يصبح خفيفاً.'
+    },
+    sentences2: [
+      { german: 'Unbeschwerte Gespräche helfen.', arabic: 'الأحاديث العفوية تساعد.' },
+      { german: 'Wir lachen unbeschwert.', arabic: 'نضحك بلا تكلف.' },
+      { german: 'Unbeschwerte Tage erholen.', arabic: 'الأيام الخفيفة تريح.' }
+    ],
+    question2: {
+      questionGerman: 'Ist der Start unbeschwert?',
+      questionArabic: 'هل البداية بلا تكلف؟',
+      answerGerman: 'Nein, am Anfang beschämt.',
+      answerArabic: 'لا، في البداية محرجة.'
+    }
+  },
+  {
+    id: 718,
+    level: 'B1',
+    german1: 'angenehm',
+    arabic1: 'ممتع / لطيف',
+    german2: 'unangenehm',
+    arabic2: 'غير سار / مزعج',
+    sentences1: [
+      { german: 'Das Klima ist sehr angenehm.', arabic: 'المناخ لطيف جداً.' },
+      { german: 'Angenehme Töne beruhigen.', arabic: 'النغمات اللطيفة تهدئ.' },
+      { german: 'Der Abend war angenehm.', arabic: 'الأمسية كانت ممتعة.' }
+    ],
+    question1: {
+      questionGerman: 'War die Frage angenehm?',
+      questionArabic: 'هل كان السؤال لطيفاً؟',
+      answerGerman: 'Nein, ziemlich unangenehm.',
+      answerArabic: 'لا، مزعجاً إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Unangenehme Themen klären wir.', arabic: 'نحسم المواضيع غير السارة.' },
+      { german: 'Der Geruch war unangenehm.', arabic: 'الرائحة كانت كريهة.' },
+      { german: 'Unangenehme Pflichten erledigen wir.', arabic: 'ننجز الواجبات المزعجة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Lage unangenehm?',
+      questionArabic: 'هل يبقى الوضع مزعجاً؟',
+      answerGerman: 'Nein, bald angenehm.',
+      answerArabic: 'لا، قريباً يصبح لطيفاً.'
+    }
+  },
+  {
+    id: 719,
+    level: 'B1',
+    german1: 'bewusst',
+    arabic1: 'واعٍ / متعمد',
+    german2: 'unbewusst',
+    arabic2: 'لا واعٍ / غير مقصود',
+    sentences1: [
+      { german: 'Eine bewusste Wahl spart Zeit.', arabic: 'الاختيار الواعي يوفر الوقت.' },
+      { german: 'Er handelt bewusst ruhig.', arabic: 'يتصرف بهدوء عن وعي.' },
+      { german: 'Bewusste Pausen helfen.', arabic: 'الاستراحات الواعية تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'War der Fehler bewusst?',
+      questionArabic: 'هل كان الخطأ متعمداً؟',
+      answerGerman: 'Nein, völlig unbewusst.',
+      answerArabic: 'لا، غير مقصود تماماً.'
+    },
+    sentences2: [
+      { german: 'Unbewusste Gewohnheiten prägen.', arabic: 'العادات اللاواعية تؤثر.' },
+      { german: 'Sie nickte unbewusst.', arabic: 'أومأت دون وعي.' },
+      { german: 'Unbewusste Muster prüfen wir.', arabic: 'نفحص الأنماط غير المقصودة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Reaktion unbewusst?',
+      questionArabic: 'هل يبقى رد الفعل غير مقصود؟',
+      answerGerman: 'Nein, mit Training bewusst.',
+      answerArabic: 'لا، بالتدريب يصبح واعياً.'
+    }
+  },
+  {
+    id: 720,
+    level: 'B1',
+    german1: 'deutlich',
+    arabic1: 'واضح / جلي',
+    german2: 'undeutlich',
+    arabic2: 'غير واضح / مبهم',
+    sentences1: [
+      { german: 'Die Schrift ist sehr deutlich.', arabic: 'الخط واضح جداً.' },
+      { german: 'Deutliche Signale helfen.', arabic: 'الإشارات الواضحة تساعد.' },
+      { german: 'Er spricht deutlich.', arabic: 'يتحدث بوضوح.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Foto deutlich?',
+      questionArabic: 'هل الصورة واضحة؟',
+      answerGerman: 'Nein, noch undeutlich.',
+      answerArabic: 'لا، ما زالت غير واضحة.'
+    },
+    sentences2: [
+      { german: 'Undeutliche Angaben prüfen wir.', arabic: 'نفحص البيانات المبهمة.' },
+      { german: 'Der Ton war undeutlich.', arabic: 'الصوت كان غير واضح.' },
+      { german: 'Undeutliche Regeln klären wir.', arabic: 'نوضح القواعد المبهمة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Rand undeutlich?',
+      questionArabic: 'هل تبقى الحافة مبهمة؟',
+      answerGerman: 'Nein, nach Schärfen deutlich.',
+      answerArabic: 'لا، بعد الضبط تصبح واضحة.'
+    }
+  },
+  {
+    id: 721,
+    level: 'B1',
+    german1: 'gefährlich',
+    arabic1: 'خطير',
+    german2: 'ungefährlich',
+    arabic2: 'غير خطير / مأمون',
+    sentences1: [
+      { german: 'Gefährliche Wege sperren wir.', arabic: 'نغلق الطرق الخطيرة.' },
+      { german: 'Das Manöver ist gefährlich.', arabic: 'المناورة خطيرة.' },
+      { german: 'Gefährliche Links meiden wir.', arabic: 'نتجنب الروابط الخطيرة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Stoff gefährlich?',
+      questionArabic: 'هل المادة خطيرة؟',
+      answerGerman: 'Nein, völlig ungefährlich.',
+      answerArabic: 'لا، مأمونة تماماً.'
+    },
+    sentences2: [
+      { german: 'Ungefährliche Tests laufen oft.', arabic: 'الاختبارات المأمونة تعمل كثيراً.' },
+      { german: 'Der Fehler ist ungefährlich.', arabic: 'الخطأ غير خطير.' },
+      { german: 'Ungefährliche Tipps helfen.', arabic: 'النصائح المأمونة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Lage ungefährlich?',
+      questionArabic: 'هل يبقى الوضع مأموناً؟',
+      answerGerman: 'Nein, bei Sturm gefährlich.',
+      answerArabic: 'لا، في العاصفة يصبح خطيراً.'
+    }
+  },
+  {
+    id: 722,
+    level: 'B1',
+    german1: 'gewöhnlich',
+    arabic1: 'معتاد / عادي',
+    german2: 'ungewöhnlich',
+    arabic2: 'غير مألوف / استثنائي',
+    sentences1: [
+      { german: 'Ein gewöhnlicher Tag beginnt.', arabic: 'يوم معتاد يبدأ.' },
+      { german: 'Gewöhnliche Preise gelten.', arabic: 'الأسعار المعتادة سارية.' },
+      { german: 'Das ist gewöhnlich.', arabic: 'هذا معتاد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Muster gewöhnlich?',
+      questionArabic: 'هل النمط معتاد؟',
+      answerGerman: 'Nein, ziemlich ungewöhnlich.',
+      answerArabic: 'لا، غير مألوف إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Ungewöhnliche Ideen fallen auf.', arabic: 'الأفكار غير المألوفة تلفت النظر.' },
+      { german: 'Der Fall war ungewöhnlich.', arabic: 'الحالة كانت استثنائية.' },
+      { german: 'Ungewöhnliche Werte prüfen wir.', arabic: 'نفحص القيم غير المألوفة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Fund ungewöhnlich?',
+      questionArabic: 'هل يبقى الاكتشاف غير مألوف؟',
+      answerGerman: 'Nein, bald gewöhnlich.',
+      answerArabic: 'لا، قريباً يصبح معتاداً.'
+    }
+  },
+  {
+    id: 723,
+    level: 'B1',
+    german1: 'sinnvoll',
+    arabic1: 'ذي جدوى / هادف',
+    german2: 'sinnlos',
+    arabic2: 'عبثي / بلا جدوى',
+    sentences1: [
+      { german: 'Sinnvolle Schritte sparen Zeit.', arabic: 'الخطوات الهادفة توفر الوقت.' },
+      { german: 'Der Plan ist sinnvoll.', arabic: 'الخطة ذات جدوى.' },
+      { german: 'Sinnvolle Pausen helfen.', arabic: 'الاستراحات الهادفة تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Streit sinnvoll?',
+      questionArabic: 'هل هذا الجدال ذو جدوى؟',
+      answerGerman: 'Nein, völlig sinnlos.',
+      answerArabic: 'لا، عبثي تماماً.'
+    },
+    sentences2: [
+      { german: 'Sinnlose Klicks vermeiden wir.', arabic: 'نتجنب النقرات العبثية.' },
+      { german: 'Der Versuch war sinnlos.', arabic: 'المحاولة كانت بلا جدوى.' },
+      { german: 'Sinnlose Kopien löschen wir.', arabic: 'نحذف النسخ غير المجدية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Aufgabe sinnlos?',
+      questionArabic: 'هل تبقى المهمة بلا جدوى؟',
+      answerGerman: 'Nein, mit Ziel sinnvoll.',
+      answerArabic: 'لا، بهدف تصبح مجدية.'
+    }
+  },
+  {
+    id: 743,
+    level: 'B1',
+    german1: 'vollständig',
+    arabic1: 'كامل / مكتمل',
+    german2: 'unvollständig',
+    arabic2: 'ناقص / غير مكتمل',
+    sentences1: [
+      { german: 'Die Liste ist jetzt vollständig.', arabic: 'القائمة الآن مكتملة.' },
+      { german: 'Vollständige Daten sparen Rückfragen.', arabic: 'البيانات الكاملة توفر الاستفسارات.' },
+      { german: 'Der Bericht ist vollständig.', arabic: 'التقرير كامل.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Datei vollständig?',
+      questionArabic: 'هل الملف مكتمل؟',
+      answerGerman: 'Nein, noch unvollständig.',
+      answerArabic: 'لا، ما زال ناقصاً.'
+    },
+    sentences2: [
+      { german: 'Unvollständige Einträge markieren wir.', arabic: 'نعلِّم الإدخالات الناقصة.' },
+      { german: 'Der Entwurf war unvollständig.', arabic: 'المسودة كانت ناقصة.' },
+      { german: 'Unvollständige Listen prüfen wir.', arabic: 'نفحص القوائم الناقصة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Satz unvollständig?',
+      questionArabic: 'هل تبقى الجملة ناقصة؟',
+      answerGerman: 'Nein, nach Ergänzung vollständig.',
+      answerArabic: 'لا، بعد الإضافة تصبح كاملة.'
+    }
+  },
+  {
+    id: 744,
+    level: 'B1',
+    german1: 'verfügbar',
+    arabic1: 'متاح / متوفر',
+    german2: 'ausverkauft',
+    arabic2: 'نفدت الكمية',
+    sentences1: [
+      { german: 'Das Update ist verfügbar.', arabic: 'التحديث متاح.' },
+      { german: 'Verfügbare Plätze zeigen wir an.', arabic: 'نعرض المقاعد المتاحة.' },
+      { german: 'Der Termin ist verfügbar.', arabic: 'الموعد متاح.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Buch verfügbar?',
+      questionArabic: 'هل الكتاب متوفر؟',
+      answerGerman: 'Nein, leider ausverkauft.',
+      answerArabic: 'لا، للأسف نفدت الكمية.'
+    },
+    sentences2: [
+      { german: 'Ausverkaufte Tickets warten auf Nachschub.', arabic: 'التذاكر المنتهية تنتظر دفعة جديدة.' },
+      { german: 'Der Artikel ist ausverkauft.', arabic: 'المنتج نفد.' },
+      { german: 'Ausverkaufte Größen blenden wir aus.', arabic: 'نخفي المقاسات المنتهية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Ware ausverkauft?',
+      questionArabic: 'هل تبقى السلعة غير متوفرة؟',
+      answerGerman: 'Nein, morgen verfügbar.',
+      answerArabic: 'لا، غداً متاحة.'
+    }
+  },
+  {
+    id: 745,
+    level: 'B1',
+    german1: 'dringend',
+    arabic1: 'عاجل / ملح',
+    german2: 'aufschiebbar',
+    arabic2: 'قابل للتأجيل',
+    sentences1: [
+      { german: 'Wir brauchen dringend Hilfe.', arabic: 'نحتاج مساعدة عاجلة.' },
+      { german: 'Dringende Mails lesen wir zuerst.', arabic: 'نقرأ الرسائل العاجلة أولاً.' },
+      { german: 'Der Fall ist dringend.', arabic: 'الحالة عاجلة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Aufgabe dringend?',
+      questionArabic: 'هل هذه المهمة عاجلة؟',
+      answerGerman: 'Nein, sie ist aufschiebbar.',
+      answerArabic: 'لا، قابلة للتأجيل.'
+    },
+    sentences2: [
+      { german: 'Aufschiebbare Punkte warten bis Freitag.', arabic: 'النقاط القابلة للتأجيل تنتظر للجمعة.' },
+      { german: 'Der Wunsch ist aufschiebbar.', arabic: 'الطلب قابل للتأجيل.' },
+      { german: 'Aufschiebbare Tests planen wir später.', arabic: 'نخطط للاختبارات المؤجلة لاحقاً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Schritt aufschiebbar?',
+      questionArabic: 'هل تبقى الخطوة قابلة للتأجيل؟',
+      answerGerman: 'Nein, bald dringend.',
+      answerArabic: 'لا، قريباً تصبح عاجلة.'
+    }
+  },
+  {
+    id: 746,
+    level: 'B1',
+    german1: 'regelmäßig',
+    arabic1: 'منتظم',
+    german2: 'unregelmäßig',
+    arabic2: 'غير منتظم',
+    sentences1: [
+      { german: 'Regelmäßiges Üben bringt Erfolg.', arabic: 'التدريب المنتظم يحقق النجاح.' },
+      { german: 'Sie schreibt regelmäßig.', arabic: 'تكتب بانتظام.' },
+      { german: 'Regelmäßige Pausen helfen.', arabic: 'الاستراحات المنتظمة تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'Kommt der Bus regelmäßig?',
+      questionArabic: 'هل تأتي الحافلة بانتظام؟',
+      answerGerman: 'Nein, sonntags unregelmäßig.',
+      answerArabic: 'لا، أيام الأحد غير منتظمة.'
+    },
+    sentences2: [
+      { german: 'Unregelmäßige Verben lernen wir extra.', arabic: 'الأفعال غير المنتظمة نذاكرها بشكل خاص.' },
+      { german: 'Der Takt war unregelmäßig.', arabic: 'الإيقاع كان غير منتظم.' },
+      { german: 'Unregelmäßige Updates nerven.', arabic: 'التحديثات غير المنتظمة تزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Takt unregelmäßig?',
+      questionArabic: 'هل يبقى النسق غير منتظم؟',
+      answerGerman: 'Nein, ab Montag regelmäßig.',
+      answerArabic: 'لا، من الاثنين منتظم.'
+    }
+  },
+  {
+    id: 747,
+    level: 'B1',
+    german1: 'täglich',
+    arabic1: 'يومي',
+    german2: 'selten',
+    arabic2: 'نادر',
+    sentences1: [
+      { german: 'Tägliches Lesen stärkt Wortschatz.', arabic: 'القراءة اليومية تقوي المفردات.' },
+      { german: 'Wir prüfen das täglich.', arabic: 'نفحص ذلك يومياً.' },
+      { german: 'Tägliche Ziele sind klein.', arabic: 'الأهداف اليومية صغيرة.' }
+    ],
+    question1: {
+      questionGerman: 'Passieren solche Fehler täglich?',
+      questionArabic: 'هل تحدث مثل هذه الأخطاء يومياً؟',
+      answerGerman: 'Nein, zum Glück selten.',
+      answerArabic: 'لا، لحسن الحظ نادراً.'
+    },
+    sentences2: [
+      { german: 'Seltene Fälle dokumentieren wir.', arabic: 'الحالات النادرة نوثقها.' },
+      { german: 'Der Besuch war selten.', arabic: 'الزيارة كانت نادرة.' },
+      { german: 'Seltene Wörter markieren wir.', arabic: 'الكلمات النادرة نعلّمها.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Fund selten?',
+      questionArabic: 'هل يبقى الاكتشاف نادراً؟',
+      answerGerman: 'Nein, später täglich.',
+      answerArabic: 'لا، لاحقاً يصبح يومياً.'
+    }
+  },
+  {
+    id: 748,
+    level: 'B1',
+    german1: 'gleichzeitig',
+    arabic1: 'متزامن',
+    german2: 'nacheinander',
+    arabic2: 'متتابع / واحداً تلو الآخر',
+    sentences1: [
+      { german: 'Zwei Tests laufen gleichzeitig.', arabic: 'اختباران يعملان في الوقت نفسه.' },
+      { german: 'Gleichzeitige Klicks vermeiden wir.', arabic: 'نتجنب النقرات المتزامنة.' },
+      { german: 'Sie starten gleichzeitig.', arabic: 'يبدآن معاً.' }
+    ],
+    question1: {
+      questionGerman: 'Laden wir alle Bilder gleichzeitig?',
+      questionArabic: 'هل نحمّل كل الصور في وقت واحد؟',
+      answerGerman: 'Nein, lieber nacheinander.',
+      answerArabic: 'لا، الأفضل بالتتابع.'
+    },
+    sentences2: [
+      { german: 'Wir prüfen die Schritte nacheinander.', arabic: 'نفحص الخطوات واحدة تلو الأخرى.' },
+      { german: 'Die Module folgen nacheinander.', arabic: 'الوحدات تتوالى تباعاً.' },
+      { german: 'Nacheinander klappt es stabil.', arabic: 'بالتتابع يتم الأمر بثبات.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ablauf nacheinander?',
+      questionArabic: 'هل يبقى التسلسل متتابعاً؟',
+      answerGerman: 'Nein, im Batch gleichzeitig.',
+      answerArabic: 'لا، في الدفعة متزامناً.'
+    }
+  },
+  {
+    id: 749,
+    level: 'B1',
+    german1: 'ähnlich',
+    arabic1: 'متشابه',
+    german2: 'unähnlich',
+    arabic2: 'غير متشابه',
+    sentences1: [
+      { german: 'Die beiden Entwürfe sind ähnlich.', arabic: 'المسودتان متشابهتان.' },
+      { german: 'Ähnliche Begriffe verwechselt man.', arabic: 'المصطلحات المتشابهة تُخلط أحياناً.' },
+      { german: 'Das klingt ähnlich.', arabic: 'هذا يبدو مشابهاً.' }
+    ],
+    question1: {
+      questionGerman: 'Sind die Texte ähnlich?',
+      questionArabic: 'هل النصوص متشابهة؟',
+      answerGerman: 'Nein, ziemlich unähnlich.',
+      answerArabic: 'لا، مختلفة جداً.'
+    },
+    sentences2: [
+      { german: 'Unähnliche Ziele trennen wir.', arabic: 'الأهداف غير المتشابهة نفصلها.' },
+      { german: 'Die Ergebnisse waren unähnlich.', arabic: 'النتائج لم تكن متشابهة.' },
+      { german: 'Unähnliche Formen fallen auf.', arabic: 'الأشكال المختلفة تلفت النظر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Stil unähnlich?',
+      questionArabic: 'هل يبقى الأسلوب مختلفاً؟',
+      answerGerman: 'Nein, nach Umbau ähnlich.',
+      answerArabic: 'لا، بعد التعديل يصبح مشابهاً.'
+    }
+  },
+  {
+    id: 750,
+    level: 'B1',
+    german1: 'verständlich',
+    arabic1: 'مفهوم',
+    german2: 'unverständlich',
+    arabic2: 'غير مفهوم',
+    sentences1: [
+      { german: 'Die Erklärung ist verständlich.', arabic: 'الشرح مفهوم.' },
+      { german: 'Verständliche Beispiele helfen.', arabic: 'الأمثلة المفهومة تساعد.' },
+      { german: 'Er schreibt verständlich.', arabic: 'يكتب بوضوح.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Meldung verständlich?',
+      questionArabic: 'هل الرسالة مفهومة؟',
+      answerGerman: 'Nein, völlig unverständlich.',
+      answerArabic: 'لا، غير مفهومة تماماً.'
+    },
+    sentences2: [
+      { german: 'Unverständliche Texte kürzen wir.', arabic: 'نختصر النصوص غير المفهومة.' },
+      { german: 'Der Hinweis war unverständlich.', arabic: 'التنويه كان غير مفهوم.' },
+      { german: 'Unverständliche Fehler erklären wir.', arabic: 'الأخطاء غير المفهومة نشرحها.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Satz unverständlich?',
+      questionArabic: 'هل تبقى الجملة غير مفهومة؟',
+      answerGerman: 'Nein, mit Übersetzung verständlich.',
+      answerArabic: 'لا، بالترجمة تصبح مفهومة.'
+    }
+  },
+  {
+    id: 751,
+    level: 'B1',
+    german1: 'schriftlich',
+    arabic1: 'كتابي',
+    german2: 'mündlich',
+    arabic2: 'شفهي',
+    sentences1: [
+      { german: 'Wir brauchen eine schriftliche Zusage.', arabic: 'نحتاج تأكيداً كتابياً.' },
+      { german: 'Schriftliche Notizen bleiben.', arabic: 'الملاحظات الكتابية تبقى.' },
+      { german: 'Die Antwort kam schriftlich.', arabic: 'جاء الرد كتابياً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Prüfung schriftlich?',
+      questionArabic: 'هل الامتحان كتابي؟',
+      answerGerman: 'Nein, der Teil ist mündlich.',
+      answerArabic: 'لا، هذا الجزء شفهي.'
+    },
+    sentences2: [
+      { german: 'Mündliche Übungen trainieren Sprechen.', arabic: 'التمارين الشفهية تدرب على التحدث.' },
+      { german: 'Der Test war mündlich.', arabic: 'الاختبار كان شفهياً.' },
+      { german: 'Mündliche Zusagen sichern wir ab.', arabic: 'الوعود الشفهية نوثقها.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Rückmeldung mündlich?',
+      questionArabic: 'هل يبقى الرد شفهياً؟',
+      answerGerman: 'Nein, später schriftlich.',
+      answerArabic: 'لا، لاحقاً يصبح كتابياً.'
+    }
+  },
+  {
+    id: 752,
+    level: 'B1',
+    german1: 'spontan',
+    arabic1: 'عفوي',
+    german2: 'geplant',
+    arabic2: 'مخطط له',
+    sentences1: [
+      { german: 'Wir hatten eine spontane Idee.', arabic: 'كانت لدينا فكرة عفوية.' },
+      { german: 'Spontane Treffen machen Spaß.', arabic: 'اللقاءات العفوية ممتعة.' },
+      { german: 'Er antwortete spontan.', arabic: 'أجاب بعفوية.' }
+    ],
+    question1: {
+      questionGerman: 'War die Reise spontan?',
+      questionArabic: 'هل كانت الرحلة عفوية؟',
+      answerGerman: 'Nein, lange geplant.',
+      answerArabic: 'لا، مخطط لها منذ فترة.'
+    },
+    sentences2: [
+      { german: 'Geplante Schritte sparen Zeit.', arabic: 'الخطوات المخططة توفر الوقت.' },
+      { german: 'Der Start ist geplant.', arabic: 'البداية مخطط لها.' },
+      { german: 'Geplante Pausen helfen.', arabic: 'الاستراحات المخططة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Termin geplant?',
+      questionArabic: 'هل يبقى الموعد مخططاً له؟',
+      answerGerman: 'Nein, manchmal spontan.',
+      answerArabic: 'لا، أحياناً يصبح عفوياً.'
+    }
   }
 ,
   {
@@ -14307,6 +17458,1056 @@ export const adjectivesFirst50 = [
       questionArabic: 'هل تبقى الإدارة متشككة؟',
       answerGerman: 'Nein, sie ist zuversichtlich.',
       answerArabic: 'لا، إنها متفائلة.'
+    }
+  },
+  {
+    id: 650,
+    level: 'B2',
+    german1: 'anspruchsvoll',
+    arabic1: 'متطلب مستوىً عالياً',
+    german2: 'anspruchslos',
+    arabic2: 'قليل المتطلبات / بسيط',
+    sentences1: [
+      { german: 'Anspruchsvolle Texte brauchen Ruhe.', arabic: 'النصوص المتطلبة تحتاج هدوءاً.' },
+      { german: 'Die Aufgabe ist anspruchsvoll.', arabic: 'المهمة متطلبة لمستوى عالٍ.' },
+      { german: 'Anspruchsvolle Kunden prüfen genau.', arabic: 'العملاء المتطلبون يفحصون بدقة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Modul anspruchsvoll?',
+      questionArabic: 'هل الوحدة متطلبة؟',
+      answerGerman: 'Nein, der Einstieg ist anspruchslos.',
+      answerArabic: 'لا، البداية بسيطة قليلة المتطلبات.'
+    },
+    sentences2: [
+      { german: 'Anspruchslose Tools laufen überall.', arabic: 'الأدوات البسيطة تعمل في كل مكان.' },
+      { german: 'Die Lösung blieb anspruchslos.', arabic: 'ظل الحل بسيطاً.' },
+      { german: 'Anspruchslose Tests reichen kaum.', arabic: 'الاختبارات البسيطة لا تكاد تكفي.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Aufgabe anspruchslos?',
+      questionArabic: 'هل تبقى المهمة بسيطة؟',
+      answerGerman: 'Nein, im Test wird sie anspruchsvoll.',
+      answerArabic: 'لا، في الاختبار تصبح متطلبة.'
+    }
+  },
+  {
+    id: 651,
+    level: 'B2',
+    german1: 'überzeugend',
+    arabic1: 'مقنع',
+    german2: 'unüberzeugend',
+    arabic2: 'غير مقنع',
+    sentences1: [
+      { german: 'Überzeugende Argumente gewinnen.', arabic: 'الحجج المقنعة تكسب.' },
+      { german: 'Die Begründung klang überzeugend.', arabic: 'بدت الحجة مقنعة.' },
+      { german: 'Überzeugende Beispiele helfen.', arabic: 'الأمثلة المقنعة تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'War der Vortrag überzeugend?',
+      questionArabic: 'هل كان العرض مقنعاً؟',
+      answerGerman: 'Nein, der Schluss war unüberzeugend.',
+      answerArabic: 'لا، الخاتمة كانت غير مقنعة.'
+    },
+    sentences2: [
+      { german: 'Unüberzeugende Antworten wecken Zweifel.', arabic: 'الإجابات غير المقنعة تثير الشك.' },
+      { german: 'Der Entwurf blieb unüberzeugend.', arabic: 'ظلت المسودة غير مقنعة.' },
+      { german: 'Unüberzeugende Belege streichen wir.', arabic: 'نحذف الأدلة غير المقنعة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die These unüberzeugend?',
+      questionArabic: 'هل تبقى الأطروحة غير مقنعة؟',
+      answerGerman: 'Nein, mit Daten wird sie überzeugend.',
+      answerArabic: 'لا، بالبيانات تصبح مقنعة.'
+    }
+  },
+  {
+    id: 652,
+    level: 'B2',
+    german1: 'bedeutend',
+    arabic1: 'ذو أهمية كبيرة / بارز',
+    german2: 'unbedeutend',
+    arabic2: 'غير ذي أهمية / ضئيل',
+    sentences1: [
+      { german: 'Eine bedeutende Studie erschien.', arabic: 'صدرت دراسة بارزة.' },
+      { german: 'Der Fund ist bedeutend.', arabic: 'الاكتشاف ذو أهمية كبيرة.' },
+      { german: 'Bedeutende Schritte dauern länger.', arabic: 'الخطوات المهمة تستغرق وقتاً أطول.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Abweichung bedeutend?',
+      questionArabic: 'هل الانحراف مهم؟',
+      answerGerman: 'Nein, sie ist unbedeutend.',
+      answerArabic: 'لا، غير ذي أهمية.'
+    },
+    sentences2: [
+      { german: 'Unbedeutende Fehler korrigieren wir.', arabic: 'نصحح الأخطاء الطفيفة.' },
+      { german: 'Der Punkt blieb unbedeutend.', arabic: 'بقي البند ضئيلاً.' },
+      { german: 'Unbedeutende Details kürzen wir.', arabic: 'نختصر التفاصيل غير المهمة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Faktor unbedeutend?',
+      questionArabic: 'هل يبقى العامل ضئيلاً؟',
+      answerGerman: 'Nein, im Fazit wird er bedeutend.',
+      answerArabic: 'لا، في الخلاصة يصبح مهماً.'
+    }
+  },
+  {
+    id: 653,
+    level: 'B2',
+    german1: 'umfangreich',
+    arabic1: 'شامل / واسع النطاق',
+    german2: 'knapp',
+    arabic2: 'موجز / محدود',
+    sentences1: [
+      { german: 'Ein umfangreicher Bericht liegt vor.', arabic: 'تقرير شامل متوفر.' },
+      { german: 'Umfangreiche Tests sichern Qualität.', arabic: 'الاختبارات الشاملة تضمن الجودة.' },
+      { german: 'Die Sammlung ist umfangreich.', arabic: 'المجموعة واسعة النطاق.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Zusammenfassung umfangreich?',
+      questionArabic: 'هل الملخص شامل؟',
+      answerGerman: 'Nein, sie ist bewusst knapp.',
+      answerArabic: 'لا، موجز عن قصد.'
+    },
+    sentences2: [
+      { german: 'Knappe Notizen reichen für den Start.', arabic: 'الملاحظات الموجزة تكفي للبداية.' },
+      { german: 'Die Zeit blieb knapp.', arabic: 'بقي الوقت محدوداً.' },
+      { german: 'Knappe Antworten sparen Raum.', arabic: 'الإجابات الموجزة توفر مساحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Leitfaden knapp?',
+      questionArabic: 'هل يبقى الدليل موجزاً؟',
+      answerGerman: 'Nein, in Version 2 wird er umfangreich.',
+      answerArabic: 'لا، في النسخة الثانية يصبح شاملاً.'
+    }
+  },
+  {
+    id: 654,
+    level: 'B2',
+    german1: 'erheblich',
+    arabic1: 'كبير / ملحوظ',
+    german2: 'geringfügig',
+    arabic2: 'طفيف / طفيف الأثر',
+    sentences1: [
+      { german: 'Erhebliche Kosten fallen an.', arabic: 'تترتب تكاليف ملحوظة.' },
+      { german: 'Der Fortschritt ist erheblich.', arabic: 'التقدم ملحوظ.' },
+      { german: 'Erhebliche Änderungen prüfen wir.', arabic: 'نفحص التغييرات الكبيرة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Schaden erheblich?',
+      questionArabic: 'هل الضرر كبير؟',
+      answerGerman: 'Nein, er ist nur geringfügig.',
+      answerArabic: 'لا، طفيف فقط.'
+    },
+    sentences2: [
+      { german: 'Geringfügige Mängel beheben wir.', arabic: 'نعالج العيوب الطفيفة.' },
+      { german: 'Die Änderung blieb geringfügig.', arabic: 'بقي التعديل طفيفاً.' },
+      { german: 'Geringfügige Abweichungen stören kaum.', arabic: 'الانحرافات الطفيفة لا تكاد تزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Wert geringfügig?',
+      questionArabic: 'هل تبقى القيمة طفيفة؟',
+      answerGerman: 'Nein, im Trend wird er erheblich.',
+      answerArabic: 'لا، في الاتجاه تصبح ملحوظة.'
+    }
+  },
+  {
+    id: 655,
+    level: 'B2',
+    german1: 'offensichtlich',
+    arabic1: 'واضح / جلي',
+    german2: 'verborgen',
+    arabic2: 'خفي / مستور',
+    sentences1: [
+      { german: 'Der Fehler ist offensichtlich.', arabic: 'الخطأ واضح وجلي.' },
+      { german: 'Offensichtliche Gründe helfen.', arabic: 'الأسباب الواضحة تساعد.' },
+      { german: 'Sie erkannte es offensichtlich.', arabic: 'أدركته بوضوح.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Zusammenhang offensichtlich?',
+      questionArabic: 'هل الصلة واضحة؟',
+      answerGerman: 'Nein, er bleibt noch verborgen.',
+      answerArabic: 'لا، ما زالت خفية.'
+    },
+    sentences2: [
+      { german: 'Verborgene Muster zeigen Daten.', arabic: 'البيانات تكشف الأنماط الخفية.' },
+      { german: 'Die Ursache lag verborgen.', arabic: 'كان السبب مستوراً.' },
+      { german: 'Verborgene Risiken prüfen wir.', arabic: 'نفحص المخاطر الخفية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Detail verborgen?',
+      questionArabic: 'هل يبقى التفصيل خفياً؟',
+      answerGerman: 'Nein, nach Analyse wird es offensichtlich.',
+      answerArabic: 'لا، بعد التحليل يصبح واضحاً.'
+    }
+  },
+  {
+    id: 656,
+    level: 'B2',
+    german1: 'vermutlich',
+    arabic1: 'محتمل / مرجح',
+    german2: 'sicherlich',
+    arabic2: 'بالتأكيد / مؤكد',
+    sentences1: [
+      { german: 'Vermutlich kommt der Bus später.', arabic: 'من المحتمل أن تصل الحافلة لاحقاً.' },
+      { german: 'Die vermutliche Ursache testen wir.', arabic: 'نختبر السبب المرجح.' },
+      { german: 'Vermutliche Werte markieren wir.', arabic: 'نعلِّم القيم المحتملة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Termin nur vermutlich?',
+      questionArabic: 'هل الموعد محتمل فقط؟',
+      answerGerman: 'Nein, er steht sicherlich fest.',
+      answerArabic: 'لا، مؤكد بالتأكيد.'
+    },
+    sentences2: [
+      { german: 'Das klappt sicherlich gut.', arabic: 'هذا ينجح بالتأكيد بشكل جيد.' },
+      { german: 'Sicherliche Angaben sind markiert.', arabic: 'البيانات المؤكدة محددة.' },
+      { german: 'Wir treffen uns sicherlich.', arabic: 'نلتقي بالتأكيد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Zusage sicherlich?',
+      questionArabic: 'هل يبقى التأكيد قطعياً؟',
+      answerGerman: 'Nein, ohne Beleg bleibt sie vermutlich.',
+      answerArabic: 'لا، بدون دليل يبقى محتملاً.'
+    }
+  },
+  {
+    id: 657,
+    level: 'B2',
+    german1: 'grundsätzlich',
+    arabic1: 'جوهري / مبدئي',
+    german2: 'ausnahmsweise',
+    arabic2: 'استثنائياً',
+    sentences1: [
+      { german: 'Grundsätzliche Fragen klären wir zuerst.', arabic: 'الأسئلة الجوهرية نحسمها أولاً.' },
+      { german: 'Das gilt grundsätzlich für alle.', arabic: 'هذا يسري مبدئياً على الجميع.' },
+      { german: 'Grundsätzliche Regeln schützen.', arabic: 'القواعد الأساسية تحمي.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Änderung grundsätzlich?',
+      questionArabic: 'هل التغيير مبدئي؟',
+      answerGerman: 'Nein, das gilt ausnahmsweise.',
+      answerArabic: 'لا، هذا يسري استثنائياً.'
+    },
+    sentences2: [
+      { german: 'Ausnahmsweise öffnen wir früher.', arabic: 'استثنائياً نفتح أبكر.' },
+      { german: 'Ausnahmsweise Regeln begründen wir.', arabic: 'القواعد الاستثنائية نبررها.' },
+      { german: 'Das klappt heute ausnahmsweise.', arabic: 'هذا ينجح اليوم استثنائياً.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Regel ausnahmsweise?',
+      questionArabic: 'هل تبقى القاعدة استثنائية؟',
+      answerGerman: 'Nein, später wird sie grundsätzlich.',
+      answerArabic: 'لا، لاحقاً تصبح مبدئية.'
+    }
+  },
+  {
+    id: 658,
+    level: 'B2',
+    german1: 'wesentlich',
+    arabic1: 'أساسي / جوهري',
+    german2: 'nebensächlich',
+    arabic2: 'ثانوي',
+    sentences1: [
+      { german: 'Der wesentliche Punkt steht oben.', arabic: 'النقطة الأساسية في الأعلى.' },
+      { german: 'Wesentliche Daten sichern wir.', arabic: 'نؤمِّن البيانات الجوهرية.' },
+      { german: 'Das ist wesentlich für den Plan.', arabic: 'هذا أساسي للخطة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Teil wesentlich?',
+      questionArabic: 'هل هذا الجزء أساسي؟',
+      answerGerman: 'Nein, er ist nebensächlich.',
+      answerArabic: 'لا، ثانوي.'
+    },
+    sentences2: [
+      { german: 'Nebensächliche Details kürzen wir.', arabic: 'نختصر التفاصيل الثانوية.' },
+      { german: 'Der Hinweis blieb nebensächlich.', arabic: 'بقي التنويه ثانوياً.' },
+      { german: 'Nebensächliche Fragen warten.', arabic: 'الأسئلة الثانوية تنتظر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Aspekt nebensächlich?',
+      questionArabic: 'هل يبقى الجانب ثانوياً؟',
+      answerGerman: 'Nein, im Test wird er wesentlich.',
+      answerArabic: 'لا، في الاختبار يصبح أساسياً.'
+    }
+  },
+  {
+    id: 659,
+    level: 'B2',
+    german1: 'vielfältig',
+    arabic1: 'متنوع / متعدد الأوجه',
+    german2: 'einförmig',
+    arabic2: 'أحادي النمط / رتيب',
+    sentences1: [
+      { german: 'Vielfältige Aufgaben fördern Lernen.', arabic: 'المهام المتنوعة تعزز التعلم.' },
+      { german: 'Die Auswahl ist vielfältig.', arabic: 'الاختيارات متنوعة.' },
+      { german: 'Vielfältige Quellen helfen.', arabic: 'المصادر المتنوعة تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist das Programm vielfältig?',
+      questionArabic: 'هل البرنامج متنوع؟',
+      answerGerman: 'Nein, der Ablauf ist einförmig.',
+      answerArabic: 'لا، السير أحادي النمط.'
+    },
+    sentences2: [
+      { german: 'Einförmige Seiten ermüden schnell.', arabic: 'الصفحات الرتيبة ترهق سريعاً.' },
+      { german: 'Der Ton wirkte einförmig.', arabic: 'بدت النبرة رتيبة.' },
+      { german: 'Einförmige Übungen ändern wir.', arabic: 'نغير التمارين الرتيبة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Liste einförmig?',
+      questionArabic: 'هل تبقى القائمة رتيبة؟',
+      answerGerman: 'Nein, mit Themen wird sie vielfältig.',
+      answerArabic: 'لا، بالمواضيع تصبح متنوعة.'
+    }
+  },
+  {
+    id: 660,
+    level: 'B2',
+    german1: 'nachhaltig',
+    arabic1: 'مستدام',
+    german2: 'kurzlebig',
+    arabic2: 'قصير العمر / زائل',
+    sentences1: [
+      { german: 'Nachhaltige Lösungen sparen Kosten.', arabic: 'الحلول المستدامة توفر التكاليف.' },
+      { german: 'Nachhaltiges Lernen bleibt haften.', arabic: 'التعلم المستدام يبقى راسخاً.' },
+      { german: 'Die Wirkung ist nachhaltig.', arabic: 'الأثر مستدام.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Effekt nachhaltig?',
+      questionArabic: 'هل الأثر مستدام؟',
+      answerGerman: 'Nein, der Hype war kurzlebig.',
+      answerArabic: 'لا، الضجة كانت قصيرة العمر.'
+    },
+    sentences2: [
+      { german: 'Kurzlebige Trends wechseln oft.', arabic: 'الاتجاهات الزائلة تتغير كثيراً.' },
+      { german: 'Der Erfolg blieb kurzlebig.', arabic: 'بقي النجاح مؤقتاً.' },
+      { german: 'Kurzlebige Tipps helfen kaum.', arabic: 'النصائح المؤقتة لا تكاد تفيد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Trend kurzlebig?',
+      questionArabic: 'هل يبقى الاتجاه مؤقتاً؟',
+      answerGerman: 'Nein, mit Pflege wird er nachhaltig.',
+      answerArabic: 'لا، بالرعاية يصبح مستداماً.'
+    }
+  },
+  {
+    id: 661,
+    level: 'B2',
+    german1: 'umweltfreundlich',
+    arabic1: 'صديق للبيئة',
+    german2: 'umweltschädlich',
+    arabic2: 'ضار بالبيئة',
+    sentences1: [
+      { german: 'Umweltfreundliche Verpackung spart Müll.', arabic: 'التغليف الصديق للبيئة يقلل النفايات.' },
+      { german: 'Der Weg ist umweltfreundlich.', arabic: 'الطريق صديق للبيئة.' },
+      { german: 'Umweltfreundliche Stoffe nutzen wir.', arabic: 'نستخدم مواد صديقة للبيئة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Stoff umweltfreundlich?',
+      questionArabic: 'هل المادة صديقة للبيئة؟',
+      answerGerman: 'Nein, der Abfall ist umweltschädlich.',
+      answerArabic: 'لا، المخلفات ضارة بالبيئة.'
+    },
+    sentences2: [
+      { german: 'Umweltschädliche Stoffe vermeiden wir.', arabic: 'نتجنب المواد الضارة بالبيئة.' },
+      { german: 'Die Methode gilt als umweltschädlich.', arabic: 'الطريقة تُعد ضارة بالبيئة.' },
+      { german: 'Umweltschädliche Reste entsorgen wir.', arabic: 'نتخلص من البقايا الضارة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Prozess umweltschädlich?',
+      questionArabic: 'هل تبقى العملية ضارة بالبيئة؟',
+      answerGerman: 'Nein, nach Umbau ist er umweltfreundlich.',
+      answerArabic: 'لا، بعد التعديل تصبح صديقة للبيئة.'
+    }
+  },
+  {
+    id: 662,
+    level: 'B2',
+    german1: 'objektiv',
+    arabic1: 'موضوعي',
+    german2: 'subjektiv',
+    arabic2: 'ذاتي',
+    sentences1: [
+      { german: 'Objektive Kriterien sind fair.', arabic: 'المعايير الموضوعية عادلة.' },
+      { german: 'Die Messung bleibt objektiv.', arabic: 'القياس يبقى موضوعياً.' },
+      { german: 'Objektive Berichte helfen.', arabic: 'التقارير الموضوعية تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Eindruck objektiv?',
+      questionArabic: 'هل الانطباع موضوعي؟',
+      answerGerman: 'Nein, die Bewertung ist subjektiv.',
+      answerArabic: 'لا، التقييم ذاتي.'
+    },
+    sentences2: [
+      { german: 'Subjektive Eindrücke variieren.', arabic: 'الانطباعات الذاتية تختلف.' },
+      { german: 'Der Kommentar klang subjektiv.', arabic: 'بدا التعليق ذاتياً.' },
+      { german: 'Subjektive Ziele sind erlaubt.', arabic: 'الأهداف الذاتية مسموحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Sicht subjektiv?',
+      questionArabic: 'هل تبقى الرؤية ذاتية؟',
+      answerGerman: 'Nein, mit Zahlen wird sie objektiv.',
+      answerArabic: 'لا، بالأرقام تصبح موضوعية.'
+    }
+  },
+  {
+    id: 663,
+    level: 'B2',
+    german1: 'langfristig',
+    arabic1: 'طويل الأمد',
+    german2: 'kurzfristig',
+    arabic2: 'قصير الأمد',
+    sentences1: [
+      { german: 'Langfristige Ziele brauchen Geduld.', arabic: 'الأهداف طويلة الأمد تحتاج صبراً.' },
+      { german: 'Die Planung ist langfristig.', arabic: 'التخطيط طويل الأمد.' },
+      { german: 'Langfristige Pflege lohnt sich.', arabic: 'العناية طويلة الأمد مجدية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Änderung langfristig?',
+      questionArabic: 'هل التغيير طويل الأمد؟',
+      answerGerman: 'Nein, sie gilt nur kurzfristig.',
+      answerArabic: 'لا، يسري على المدى القصير فقط.'
+    },
+    sentences2: [
+      { german: 'Kurzfristige Hilfen überbrücken.', arabic: 'المساعدات قصيرة الأمد تسد الفجوة.' },
+      { german: 'Der Termin fiel kurzfristig.', arabic: 'الموعد جاء متأخراً بشكل مفاجئ.' },
+      { german: 'Kurzfristige Ziele sind klar.', arabic: 'الأهداف قصيرة الأمد واضحة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Plan kurzfristig?',
+      questionArabic: 'هل تبقى الخطة قصيرة الأمد؟',
+      answerGerman: 'Nein, später wird er langfristig.',
+      answerArabic: 'لا، لاحقاً تصبح طويلة الأمد.'
+    }
+  },
+  {
+    id: 664,
+    level: 'B2',
+    german1: 'angemessen',
+    arabic1: 'مناسب / ملائم',
+    german2: 'unangemessen',
+    arabic2: 'غير مناسب / غير ملائم',
+    sentences1: [
+      { german: 'Ein angemessener Ton hilft.', arabic: 'النبرة المناسبة تساعد.' },
+      { german: 'Die Reaktion war angemessen.', arabic: 'رد الفعل كان مناسباً.' },
+      { german: 'Angemessene Preise überzeugen.', arabic: 'الأسعار المناسبة تقنع.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Antwort angemessen?',
+      questionArabic: 'هل الإجابة مناسبة؟',
+      answerGerman: 'Nein, der Ton war unangemessen.',
+      answerArabic: 'لا، النبرة كانت غير مناسبة.'
+    },
+    sentences2: [
+      { german: 'Unangemessene Fragen vermeiden wir.', arabic: 'نتجنب الأسئلة غير المناسبة.' },
+      { german: 'Das Tempo wirkte unangemessen.', arabic: 'السرعة بدت غير مناسبة.' },
+      { german: 'Unangemessene Kritik schadet.', arabic: 'النقد غير المناسب يضر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Vorschlag unangemessen?',
+      questionArabic: 'هل يبقى المقترح غير مناسب؟',
+      answerGerman: 'Nein, nach Kürzung ist er angemessen.',
+      answerArabic: 'لا، بعد الاختصار يصبح مناسباً.'
+    }
+  },
+  {
+    id: 665,
+    level: 'B2',
+    german1: 'entscheidend',
+    arabic1: 'حاسم',
+    german2: 'unentscheidend',
+    arabic2: 'غير حاسم',
+    sentences1: [
+      { german: 'Der letzte Test ist entscheidend.', arabic: 'الاختبار الأخير حاسم.' },
+      { german: 'Entscheidende Fragen klären wir.', arabic: 'الأسئلة الحاسمة نحسمها.' },
+      { german: 'Das Tor war entscheidend.', arabic: 'الهدف كان حاسماً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Schritt entscheidend?',
+      questionArabic: 'هل هذه الخطوة حاسمة؟',
+      answerGerman: 'Nein, für den Sieg ist er unentscheidend.',
+      answerArabic: 'لا، للفوز غير حاسمة.'
+    },
+    sentences2: [
+      { german: 'Unentscheidende Details warten.', arabic: 'التفاصيل غير الحاسمة تنتظر.' },
+      { german: 'Die Runde blieb unentscheidend.', arabic: 'بقيت الجولة غير حاسمة.' },
+      { german: 'Unentscheidende Faktoren zählen kaum.', arabic: 'العوامل غير الحاسمة لا تكاد تُحسب.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Faktor unentscheidend?',
+      questionArabic: 'هل يبقى العامل غير حاسم؟',
+      answerGerman: 'Nein, im Finale wird er entscheidend.',
+      answerArabic: 'لا، في النهائي يصبح حاسماً.'
+    }
+  },
+  {
+    id: 696,
+    level: 'B2',
+    german1: 'arrogant',
+    arabic1: 'متكبر / متعجرف',
+    german2: 'demütig',
+    arabic2: 'متواضع بخشوع',
+    sentences1: [
+      { german: 'Arrogante Antworten schaden Teams.', arabic: 'الإجابات المتكبرة تضر الفرق.' },
+      { german: 'Der Ton wirkte arrogant.', arabic: 'بدت النبرة متعجرفة.' },
+      { german: 'Arrogante Haltungen blockieren.', arabic: 'المواقف المتكبرة تعيق.' }
+    ],
+    question1: {
+      questionGerman: 'Klang die Antwort arrogant?',
+      questionArabic: 'هل بدت الإجابة متكبرة؟',
+      answerGerman: 'Nein, erstaunlich demütig.',
+      answerArabic: 'لا، متواضعة بشكل لافت.'
+    },
+    sentences2: [
+      { german: 'Demütige Haltung öffnet Lernen.', arabic: 'الموقف المتواضع يفتح باب التعلم.' },
+      { german: 'Sie blieb demütig.', arabic: 'بقيت متواضعة.' },
+      { german: 'Demütige Worte wirken echt.', arabic: 'الكلمات المتواضعة تبدو صادقة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Haltung demütig?',
+      questionArabic: 'هل يبقى الموقف متواضعاً؟',
+      answerGerman: 'Nein, bei Macht wird sie arrogant.',
+      answerArabic: 'لا، عند النفوذ يصبح متكبراً.'
+    }
+  },
+  {
+    id: 697,
+    level: 'B2',
+    german1: 'gemein',
+    arabic1: 'خبيث / لئيم',
+    german2: 'edel',
+    arabic2: 'نبيل / كريم الخلق',
+    sentences1: [
+      { german: 'Ein gemeiner Trick zerstört Vertrauen.', arabic: 'الحيلة اللئيمة تدمر الثقة.' },
+      { german: 'Gemeine Bemerkungen verletzen.', arabic: 'الملاحظات الخبيثة تجرح.' },
+      { german: 'Die Tat war gemein.', arabic: 'الفعل كان لئيماً.' }
+    ],
+    question1: {
+      questionGerman: 'War die Geste gemein?',
+      questionArabic: 'هل كانت البادرة لئيمة؟',
+      answerGerman: 'Nein, das Motiv war edel.',
+      answerArabic: 'لا، الدافع كان نبيلاً.'
+    },
+    sentences2: [
+      { german: 'Edle Ziele prägen die Arbeit.', arabic: 'الأهداف النبيلة تطبع العمل.' },
+      { german: 'Eine edle Geste hilft.', arabic: 'البادرة النبيلة تساعد.' },
+      { german: 'Edle Absichten zählen.', arabic: 'النوايا النبيلة تُحسب.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Motiv edel?',
+      questionArabic: 'هل يبقى الدافع نبيلاً؟',
+      answerGerman: 'Nein, im Streit wird es gemein.',
+      answerArabic: 'لا، في الخلاف يصبح لئيماً.'
+    }
+  },
+  {
+    id: 724,
+    level: 'B2',
+    german1: 'demokratisch',
+    arabic1: 'ديمقراطي',
+    german2: 'diktatorisch',
+    arabic2: 'ديكتاتوري / استبدادي',
+    sentences1: [
+      { german: 'Demokratische Runden hören alle.', arabic: 'الجلسات الديمقراطية تسمع الجميع.' },
+      { german: 'Die Wahl verlief demokratisch.', arabic: 'سار الاختيار ديمقراطياً.' },
+      { german: 'Demokratische Regeln schützen.', arabic: 'القواعد الديمقراطية تحمي.' }
+    ],
+    question1: {
+      questionGerman: 'War der Beschluss demokratisch?',
+      questionArabic: 'هل كان القرار ديمقراطياً؟',
+      answerGerman: 'Nein, eher diktatorisch.',
+      answerArabic: 'لا، استبدادياً نسبياً.'
+    },
+    sentences2: [
+      { german: 'Diktatorische Vorgaben bremsen.', arabic: 'الإملاءات الاستبدادية تعيق.' },
+      { german: 'Der Ton wirkte diktatorisch.', arabic: 'بدت النبرة استبدادية.' },
+      { german: 'Diktatorische Macht weckt Widerstand.', arabic: 'السلطة الاستبدادية تثير الرفض.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Stil diktatorisch?',
+      questionArabic: 'هل يبقى الأسلوب استبدادياً؟',
+      answerGerman: 'Nein, bald demokratisch.',
+      answerArabic: 'لا، قريباً يصبح ديمقراطياً.'
+    }
+  },
+  {
+    id: 725,
+    level: 'B2',
+    german1: 'legal',
+    arabic1: 'قانوني / مشروع',
+    german2: 'illegal',
+    arabic2: 'غير قانوني / مخالف',
+    sentences1: [
+      { german: 'Legale Wege sichern Rechte.', arabic: 'الطرق القانونية تحفظ الحقوق.' },
+      { german: 'Die Nutzung ist legal.', arabic: 'الاستخدام قانوني.' },
+      { german: 'Legale Kopien reichen.', arabic: 'النسخ القانونية تكفي.' }
+    ],
+    question1: {
+      questionGerman: 'Ist diese Quelle legal?',
+      questionArabic: 'هل هذا المصدر قانوني؟',
+      answerGerman: 'Nein, sie ist illegal.',
+      answerArabic: 'لا، غير قانوني.'
+    },
+    sentences2: [
+      { german: 'Illegale Schritte vermeiden wir.', arabic: 'نتجنب الخطوات غير القانونية.' },
+      { german: 'Der Download war illegal.', arabic: 'التحميل كان مخالفاً.' },
+      { german: 'Illegale Dateien löschen wir.', arabic: 'نحذف الملفات المخالفة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Aktion illegal?',
+      questionArabic: 'هل يبقى الإجراء مخالفاً؟',
+      answerGerman: 'Nein, mit Lizenz legal.',
+      answerArabic: 'لا، بترخيص يصبح قانونياً.'
+    }
+  },
+  {
+    id: 726,
+    level: 'B2',
+    german1: 'logisch',
+    arabic1: 'منطقي',
+    german2: 'unlogisch',
+    arabic2: 'غير منطقي',
+    sentences1: [
+      { german: 'Logische Schritte helfen schnell.', arabic: 'الخطوات المنطقية تساعد سريعاً.' },
+      { german: 'Der Aufbau ist logisch.', arabic: 'البناء منطقي.' },
+      { german: 'Logische Folgen prüfen wir.', arabic: 'نفحص النتائج المنطقية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Schlussfolgerung logisch?',
+      questionArabic: 'هل الاستنتاج منطقي؟',
+      answerGerman: 'Nein, völlig unlogisch.',
+      answerArabic: 'لا، غير منطقي تماماً.'
+    },
+    sentences2: [
+      { german: 'Unlogische Sprünge verwirren.', arabic: 'القفزات غير المنطقية تربك.' },
+      { german: 'Die Antwort war unlogisch.', arabic: 'الإجابة كانت غير منطقية.' },
+      { german: 'Unlogische Regeln ändern wir.', arabic: 'نغير القواعد غير المنطقية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ablauf unlogisch?',
+      questionArabic: 'هل يبقى التسلسل غير منطقي؟',
+      answerGerman: 'Nein, nach Umbau logisch.',
+      answerArabic: 'لا، بعد التعديل يصبح منطقياً.'
+    }
+  },
+  {
+    id: 727,
+    level: 'B2',
+    german1: 'sachlich',
+    arabic1: 'موضوعي / عملي',
+    german2: 'unsachlich',
+    arabic2: 'غير موضوعي / انفعالي',
+    sentences1: [
+      { german: 'Sachliche Kritik bringt weiter.', arabic: 'النقد الموضوعي يأخذنا أبعد.' },
+      { german: 'Der Bericht bleibt sachlich.', arabic: 'التقرير يبقى موضوعياً.' },
+      { german: 'Sachliche Fragen helfen.', arabic: 'الأسئلة العملية تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'War die Debatte sachlich?',
+      questionArabic: 'هل كان النقاش موضوعياً؟',
+      answerGerman: 'Nein, ziemlich unsachlich.',
+      answerArabic: 'لا، انفعالياً إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Unsachliche Angriffe schaden.', arabic: 'الهجمات غير الموضوعية تضر.' },
+      { german: 'Der Ton war unsachlich.', arabic: 'النبرة كانت غير موضوعية.' },
+      { german: 'Unsachliche Punkte streichen wir.', arabic: 'نحذف النقاط غير العملية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Ton unsachlich?',
+      questionArabic: 'هل تبقى النبرة غير موضوعية؟',
+      answerGerman: 'Nein, bald sachlich.',
+      answerArabic: 'لا، قريباً تصبح موضوعية.'
+    }
+  },
+  {
+    id: 728,
+    level: 'B2',
+    german1: 'veraltet',
+    arabic1: 'متقادم / قديم العهد',
+    german2: 'aktuell',
+    arabic2: 'محدّث / حالي',
+    sentences1: [
+      { german: 'Veraltete Links führen ins Leere.', arabic: 'الروابط المتقادمة تؤدي للا شيء.' },
+      { german: 'Die Liste ist veraltet.', arabic: 'القائمة متقادمة.' },
+      { german: 'Veraltete Daten ersetzen wir.', arabic: 'نستبدل البيانات القديمة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist dieser Stand veraltet?',
+      questionArabic: 'هل هذا الوضع متقادم؟',
+      answerGerman: 'Nein, völlig aktuell.',
+      answerArabic: 'لا، محدّث تماماً.'
+    },
+    sentences2: [
+      { german: 'Aktuelle Quellen prüfen wir.', arabic: 'نفحص المصادر الحالية.' },
+      { german: 'Der Plan ist aktuell.', arabic: 'الخطة حالية.' },
+      { german: 'Aktuelle Trends helfen.', arabic: 'الاتجاهات الحالية تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Info aktuell?',
+      questionArabic: 'هل تبقى المعلومة محدّثة؟',
+      answerGerman: 'Nein, ohne Update veraltet.',
+      answerArabic: 'لا، بدون تحديث تتقادم.'
+    }
+  },
+  {
+    id: 729,
+    level: 'B2',
+    german1: 'vernünftig',
+    arabic1: 'عاقل / منطقي',
+    german2: 'unvernünftig',
+    arabic2: 'غير عقلاني / طائش',
+    sentences1: [
+      { german: 'Vernünftige Ziele sind machbar.', arabic: 'الأهداف العقلانية قابلة للتنفيذ.' },
+      { german: 'Er handelt vernünftig.', arabic: 'يتصرف بعقلانية.' },
+      { german: 'Vernünftige Pausen schützen.', arabic: 'الاستراحات العقلانية تحمي.' }
+    ],
+    question1: {
+      questionGerman: 'War der Kauf vernünftig?',
+      questionArabic: 'هل كان الشراء عقلانياً؟',
+      answerGerman: 'Nein, ziemlich unvernünftig.',
+      answerArabic: 'لا، طائشاً إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Unvernünftige Risiken meiden wir.', arabic: 'نتجنب المخاطر غير العقلانية.' },
+      { german: 'Der Plan war unvernünftig.', arabic: 'الخطة كانت غير عقلانية.' },
+      { german: 'Unvernünftige Eile schadet.', arabic: 'العجلة الطائشة تضر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Schritt unvernünftig?',
+      questionArabic: 'هل تبقى الخطوة غير عقلانية؟',
+      answerGerman: 'Nein, nach Pause vernünftig.',
+      answerArabic: 'لا، بعد التمهل تصبح عقلانية.'
+    }
+  },
+  {
+    id: 730,
+    level: 'B2',
+    german1: 'vertrauenswürdig',
+    arabic1: 'جدير بالثقة',
+    german2: 'fragwürdig',
+    arabic2: 'مشكوك فيه / محل تساؤل',
+    sentences1: [
+      { german: 'Vertrauenswürdige Quellen zählen.', arabic: 'المصادر الجديرة بالثقة تُحسب.' },
+      { german: 'Der Bericht ist vertrauenswürdig.', arabic: 'التقرير جدير بالثقة.' },
+      { german: 'Vertrauenswürdige Daten helfen.', arabic: 'البيانات الموثوقة تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Behauptung vertrauenswürdig?',
+      questionArabic: 'هل الادعاء جدير بالثقة؟',
+      answerGerman: 'Nein, eher fragwürdig.',
+      answerArabic: 'لا، مشكوك فيه نسبياً.'
+    },
+    sentences2: [
+      { german: 'Fragwürdige Links öffnen wir nicht.', arabic: 'لا نفتح الروابط المشكوك فيها.' },
+      { german: 'Die Methode war fragwürdig.', arabic: 'الطريقة كانت محل تساؤل.' },
+      { german: 'Fragwürdige Belege prüfen wir.', arabic: 'نفحص الأدلة المشكوك فيها.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Quelle fragwürdig?',
+      questionArabic: 'هل يبقى المصدر مشكوكاً فيه؟',
+      answerGerman: 'Nein, nach Beleg vertrauenswürdig.',
+      answerArabic: 'لا، بعد الدليل يصبح موثوقاً.'
+    }
+  },
+  {
+    id: 731,
+    level: 'B2',
+    german1: 'wackelig',
+    arabic1: 'متزعزع / غير ثابت',
+    german2: 'stabil',
+    arabic2: 'ثابت / مستقر',
+    sentences1: [
+      { german: 'Der Tisch steht wackelig.', arabic: 'الطاولة تقف متزعزعة.' },
+      { german: 'Wackelige Netze stören.', arabic: 'الشبكات غير الثابتة تزعج.' },
+      { german: 'Die Verbindung war wackelig.', arabic: 'الاتصال كان متزعزعاً.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Basis wackelig?',
+      questionArabic: 'هل القاعدة متزعزعة؟',
+      answerGerman: 'Nein, sehr stabil.',
+      answerArabic: 'لا، ثابتة جداً.'
+    },
+    sentences2: [
+      { german: 'Stabile Systeme laufen ruhig.', arabic: 'الأنظمة المستقرة تعمل بسلاسة.' },
+      { german: 'Der Plan ist stabil.', arabic: 'الخطة مستقرة.' },
+      { german: 'Stabile Werte helfen.', arabic: 'القيم المستقرة تساعد.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Netz stabil?',
+      questionArabic: 'هل تبقى الشبكة مستقرة؟',
+      answerGerman: 'Nein, bei Sturm wackelig.',
+      answerArabic: 'لا، في العاصفة تتزعزع.'
+    }
+  },
+  {
+    id: 732,
+    level: 'B2',
+    german1: 'süß',
+    arabic1: 'حلو',
+    german2: 'sauer',
+    arabic2: 'حامض',
+    sentences1: [
+      { german: 'Der Kuchen schmeckt süß.', arabic: 'الكعكة مذاقها حلو.' },
+      { german: 'Süße Früchte sind beliebt.', arabic: 'الفواكه الحلوة محبوبة.' },
+      { german: 'Der Tee ist süß.', arabic: 'الشاي حلو.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Zitrone süß?',
+      questionArabic: 'هل الليمونة حلوة؟',
+      answerGerman: 'Nein, ziemlich sauer.',
+      answerArabic: 'لا، حامضة إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Saure Soßen passen gut.', arabic: 'الصلصات الحامضة تناسب جيداً.' },
+      { german: 'Die Milch ist sauer.', arabic: 'الحليب حامض.' },
+      { german: 'Saure Noten nerven.', arabic: 'النغمات الحادة تزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Frucht sauer?',
+      questionArabic: 'هل تبقى الثمرة حامضة؟',
+      answerGerman: 'Nein, reif wird sie süß.',
+      answerArabic: 'لا، عندما تنضج تصبح حلوة.'
+    }
+  },
+  {
+    id: 753,
+    level: 'B2',
+    german1: 'eindeutig',
+    arabic1: 'واضح لا لبس فيه',
+    german2: 'mehrdeutig',
+    arabic2: 'متعدد المعاني / غامض',
+    sentences1: [
+      { german: 'Die Regel ist eindeutig.', arabic: 'القاعدة واضحة لا لبس فيها.' },
+      { german: 'Eindeutige Belege helfen.', arabic: 'الأدلة القاطعة تساعد.' },
+      { german: 'Das Ergebnis war eindeutig.', arabic: 'النتيجة كانت حاسمة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Begriff eindeutig?',
+      questionArabic: 'هل المصطلح واضح لا لبس فيه؟',
+      answerGerman: 'Nein, eher mehrdeutig.',
+      answerArabic: 'لا، يحتمل أكثر من معنى.'
+    },
+    sentences2: [
+      { german: 'Mehrdeutige Wörter prüfen wir im Kontext.', arabic: 'نفحص الكلمات متعددة المعاني في السياق.' },
+      { german: 'Der Satz klang mehrdeutig.', arabic: 'بدت الجملة غامضة.' },
+      { german: 'Mehrdeutige Titel vermeiden wir.', arabic: 'نتجنب العناوين الملتبسة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Aussage mehrdeutig?',
+      questionArabic: 'هل يبقى التصريح غامضاً؟',
+      answerGerman: 'Nein, nach Präzisierung eindeutig.',
+      answerArabic: 'لا، بعد التحديد يصبح واضحاً.'
+    }
+  },
+  {
+    id: 754,
+    level: 'B2',
+    german1: 'unzureichend',
+    arabic1: 'غير كافٍ',
+    german2: 'ausreichend',
+    arabic2: 'كافٍ',
+    sentences1: [
+      { german: 'Die Zeit war unzureichend.', arabic: 'الوقت كان غير كافٍ.' },
+      { german: 'Unzureichende Tests verdecken Fehler.', arabic: 'الاختبارات غير الكافية تخفي الأخطاء.' },
+      { german: 'Der Beleg ist unzureichend.', arabic: 'الدليل غير كافٍ.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Speicher unzureichend?',
+      questionArabic: 'هل المساحة غير كافية؟',
+      answerGerman: 'Nein, völlig ausreichend.',
+      answerArabic: 'لا، كافية تماماً.'
+    },
+    sentences2: [
+      { german: 'Ausreichende Pausen schützen.', arabic: 'الاستراحات الكافية تحمي.' },
+      { german: 'Die Info ist ausreichend.', arabic: 'المعلومة كافية.' },
+      { german: 'Ausreichende Mittel sichern den Start.', arabic: 'الإمكانات الكافية تضمن البداية.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Menge ausreichend?',
+      questionArabic: 'هل تبقى الكمية كافية؟',
+      answerGerman: 'Nein, bei Wachstum unzureichend.',
+      answerArabic: 'لا، مع التوسع تصبح غير كافية.'
+    }
+  },
+  {
+    id: 755,
+    level: 'B2',
+    german1: 'widerspruchsfrei',
+    arabic1: 'خالٍ من التناقض',
+    german2: 'widersprüchlich',
+    arabic2: 'متناقض',
+    sentences1: [
+      { german: 'Das Konzept ist widerspruchsfrei.', arabic: 'المفهوم خالٍ من التناقض.' },
+      { german: 'Widerspruchsfreie Regeln helfen.', arabic: 'القواعد المتسقة تساعد.' },
+      { german: 'Der Plan wirkt widerspruchsfrei.', arabic: 'تبدو الخطة متماسكة.' }
+    ],
+    question1: {
+      questionGerman: 'Sind die Angaben widerspruchsfrei?',
+      questionArabic: 'هل البيانات خالية من التناقض؟',
+      answerGerman: 'Nein, teilweise widersprüchlich.',
+      answerArabic: 'لا، متناقضة جزئياً.'
+    },
+    sentences2: [
+      { german: 'Widersprüchliche Quellen klären wir.', arabic: 'نحسم المصادر المتناقضة.' },
+      { german: 'Der Bericht war widersprüchlich.', arabic: 'التقرير كان متناقضاً.' },
+      { german: 'Widersprüchliche Werte fallen auf.', arabic: 'القيم المتناقضة تلفت النظر.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Aussage widersprüchlich?',
+      questionArabic: 'هل يبقى التصريح متناقضاً؟',
+      answerGerman: 'Nein, nach Abgleich widerspruchsfrei.',
+      answerArabic: 'لا، بعد المطابقة يصبح متسقاً.'
+    }
+  },
+  {
+    id: 756,
+    level: 'B2',
+    german1: 'bemerkenswert',
+    arabic1: 'جدير بالملاحظة',
+    german2: 'unauffällig',
+    arabic2: 'غير ملفت للنظر',
+    sentences1: [
+      { german: 'Ein bemerkenswerter Fortschritt.', arabic: 'تقدم جدير بالملاحظة.' },
+      { german: 'Bemerkenswerte Details notieren wir.', arabic: 'ندوّن التفاصيل اللافتة.' },
+      { german: 'Das Ergebnis ist bemerkenswert.', arabic: 'النتيجة لافتة.' }
+    ],
+    question1: {
+      questionGerman: 'War die Änderung bemerkenswert?',
+      questionArabic: 'هل كان التغيير لافتاً؟',
+      answerGerman: 'Nein, ziemlich unauffällig.',
+      answerArabic: 'لا، غير ملفت إلى حد ما.'
+    },
+    sentences2: [
+      { german: 'Unauffällige Änderungen stören nicht.', arabic: 'التعديلات غير اللافتة لا تزعج.' },
+      { german: 'Der Ton blieb unauffällig.', arabic: 'ظلت النبرة هادئة غير لافتة.' },
+      { german: 'Unauffällige Muster prüfen wir.', arabic: 'نفحص الأنماط غير الظاهرة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Eintrag unauffällig?',
+      questionArabic: 'هل يبقى الإدخال غير ملفت؟',
+      answerGerman: 'Nein, im Test bemerkenswert.',
+      answerArabic: 'لا، في الاختبار يصبح لافتاً.'
+    }
+  },
+  {
+    id: 757,
+    level: 'B2',
+    german1: 'beständig',
+    arabic1: 'ثابت / مستمر',
+    german2: 'schwankend',
+    arabic2: 'متذبذب',
+    sentences1: [
+      { german: 'Beständige Arbeit zahlt sich aus.', arabic: 'العمل المستمر يؤتي ثماره.' },
+      { german: 'Die Nachfrage ist beständig.', arabic: 'الطلب مستقر.' },
+      { german: 'Beständige Werte helfen.', arabic: 'القيم الثابتة تساعد.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Qualität beständig?',
+      questionArabic: 'هل الجودة ثابتة؟',
+      answerGerman: 'Nein, aktuell schwankend.',
+      answerArabic: 'لا، حالياً متذبذبة.'
+    },
+    sentences2: [
+      { german: 'Schwankende Preise erschweren Pläne.', arabic: 'الأسعار المتذبذبة تصعّب الخطط.' },
+      { german: 'Die Werte waren schwankend.', arabic: 'القيم كانت متذبذبة.' },
+      { german: 'Schwankende Netze nerven.', arabic: 'الشبكات المتذبذبة تزعج.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt der Trend schwankend?',
+      questionArabic: 'هل يبقى الاتجاه متذبذباً؟',
+      answerGerman: 'Nein, bald beständig.',
+      answerArabic: 'لا، قريباً يصبح ثابتاً.'
+    }
+  },
+  {
+    id: 758,
+    level: 'B2',
+    german1: 'einseitig',
+    arabic1: 'أحادي الجانب',
+    german2: 'ausgewogen',
+    arabic2: 'متوازن / شامل للطرفين',
+    sentences1: [
+      { german: 'Einseitige Berichte wirken eng.', arabic: 'التقارير أحادية الجانب تبدو ضيقة.' },
+      { german: 'Die Kritik war einseitig.', arabic: 'النقد كان أحادي الجانب.' },
+      { german: 'Einseitige Sichtweisen prüfen wir.', arabic: 'نفحص وجهات النظر الأحادية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Darstellung einseitig?',
+      questionArabic: 'هل العرض أحادي الجانب؟',
+      answerGerman: 'Nein, sehr ausgewogen.',
+      answerArabic: 'لا، متوازن جداً.'
+    },
+    sentences2: [
+      { german: 'Ausgewogene Quellen überzeugen.', arabic: 'المصادر المتوازنة تقنع.' },
+      { german: 'Der Mix ist ausgewogen.', arabic: 'المزيج متوازن.' },
+      { german: 'Ausgewogene Pläne halten länger.', arabic: 'الخطط المتوازنة تدوم أطول.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Sicht ausgewogen?',
+      questionArabic: 'هل تبقى الرؤية متوازنة؟',
+      answerGerman: 'Nein, bei Streit einseitig.',
+      answerArabic: 'لا، عند الخلاف تصبح أحادية.'
+    }
+  },
+  {
+    id: 759,
+    level: 'B2',
+    german1: 'maßvoll',
+    arabic1: 'معتدل',
+    german2: 'übermäßig',
+    arabic2: 'مفرط / زائد عن الحد',
+    sentences1: [
+      { german: 'Maßvolles Tempo schützt.', arabic: 'الوتيرة المعتدلة تحمي.' },
+      { german: 'Er nutzt Tools maßvoll.', arabic: 'يستخدم الأدوات باعتدال.' },
+      { german: 'Maßvolle Ziele sind realistisch.', arabic: 'الأهداف المعتدلة واقعية.' }
+    ],
+    question1: {
+      questionGerman: 'Ist der Verbrauch maßvoll?',
+      questionArabic: 'هل الاستهلاك معتدل؟',
+      answerGerman: 'Nein, eher übermäßig.',
+      answerArabic: 'لا، مفرط نسبياً.'
+    },
+    sentences2: [
+      { german: 'Übermäßige Kosten bremsen.', arabic: 'التكاليف المفرطة تعيق.' },
+      { german: 'Der Einsatz war übermäßig.', arabic: 'الاستخدام كان مفرطاً.' },
+      { german: 'Übermäßige Details kürzen wir.', arabic: 'نختصر التفاصيل الزائدة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt die Menge übermäßig?',
+      questionArabic: 'هل تبقى الكمية مفرطة؟',
+      answerGerman: 'Nein, bald maßvoll.',
+      answerArabic: 'لا، قريباً تصبح معتدلة.'
+    }
+  },
+  {
+    id: 760,
+    level: 'B2',
+    german1: 'giftig',
+    arabic1: 'سام',
+    german2: 'ungiftig',
+    arabic2: 'غير سام',
+    sentences1: [
+      { german: 'Giftige Stoffe meiden wir.', arabic: 'نتجنب المواد السامة.' },
+      { german: 'Die Pflanze ist giftig.', arabic: 'النبات سام.' },
+      { german: 'Giftige Dämpfe sind gefährlich.', arabic: 'الأبخرة السامة خطيرة.' }
+    ],
+    question1: {
+      questionGerman: 'Ist die Farbe giftig?',
+      questionArabic: 'هل الطلاء سام؟',
+      answerGerman: 'Nein, völlig ungiftig.',
+      answerArabic: 'لا، غير سام تماماً.'
+    },
+    sentences2: [
+      { german: 'Ungiftige Mittel sind sicherer.', arabic: 'المواد غير السامة أكثر أماناً.' },
+      { german: 'Der Stoff ist ungiftig.', arabic: 'المادة غير سامة.' },
+      { german: 'Ungiftige Farben nutzen wir.', arabic: 'نستخدم ألواناً غير سامة.' }
+    ],
+    question2: {
+      questionGerman: 'Bleibt das Mittel ungiftig?',
+      questionArabic: 'هل تبقى المادة غير سامة؟',
+      answerGerman: 'Nein, bei Erhitzen giftig.',
+      answerArabic: 'لا، عند التسخين تصبح سامة.'
     }
   }
 ,
@@ -19756,7 +23957,7 @@ export default function AllAdjectivesPage() {
   return (
     <div className="page-shell" style={{ color: 'inherit', background: 'transparent' }}>
       <style>{stylesCss}</style>
-      <h1 className="page-title">قائمة المتضادات (1 - 500)</h1>
+      <h1 className="page-title">قائمة المتضادات (1 - 760)</h1>
 
       <div className="search-container">
         <input
