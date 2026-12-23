@@ -8426,6 +8426,40 @@ export const adjectivesFirst50 = [
       answerGerman: 'Nein, mit Kräutern lecker.',
       answerArabic: 'لا، بالأعشاب يصبح لذيذاً.'
     }
+  },
+  {
+    id: 753,
+    level: 'A2',
+    german1: 'komisch',
+    arabic1: 'غريب / مضحك',
+    german2: 'ernst',
+    arabic2: 'جاد / خطير',
+    sentences1: [
+      { german: 'Das ist komisch.', arabic: 'هذا غريب.' },
+      { german: 'Der Film ist komisch.', arabic: 'الفيلم مضحك.' },
+      { german: 'Es klingt komisch.', arabic: 'يبدو ذلك غريباً.' },
+      { german: 'Eine komische Geschichte brachte alle zum Lachen.', arabic: 'أضحكت قصة طريفة الجميع.' },
+      { german: 'Das Verhalten wirkte heute ziemlich komisch.', arabic: 'بدا التصرف اليوم غريباً إلى حد ما.' }
+    ],
+    question1: {
+      questionGerman: 'War die Situation komisch?',
+      questionArabic: 'هل كان الموقف مضحكاً أو غريباً؟',
+      answerGerman: 'Nein, das Thema war sehr ernst.',
+      answerArabic: 'لا، كان الموضوع جاداً جداً.'
+    },
+    sentences2: [
+      { german: 'Das ist ernst.', arabic: 'هذا جاد.' },
+      { german: 'Die Lage ist ernst.', arabic: 'الوضع خطير.' },
+      { german: 'Er ist ernst.', arabic: 'هو جاد.' },
+      { german: 'Ernst gemeinte Fragen brauchen klare Antworten.', arabic: 'تحتاج الأسئلة الجادة إلى إجابات واضحة.' },
+      { german: 'Nach dem Bericht blieb die Runde ernst.', arabic: 'بقيت الجلسة جادة بعد التقرير.' }
+    ],
+    question2: {
+      questionGerman: 'Ist die Warnung ernst?',
+      questionArabic: 'هل التحذير جاد؟',
+      answerGerman: 'Nein, am Anfang klang sie komisch.',
+      answerArabic: 'لا، في البداية بدا غريباً.'
+    }
   }
 
 ,
