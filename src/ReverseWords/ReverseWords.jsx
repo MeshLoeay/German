@@ -3402,66 +3402,66 @@ export const adjectivesFirst50 = [
       answerArabic: 'لا، لقد أصبح جاهزاً بالكامل.'
     }
   },
-  {
-    id: 621,
-    level: 'A1',
-    german1: 'schön',
-    arabic1: 'جميل',
-    german2: 'hässlich',
-    arabic2: 'قبيح',
-    sentences1: [
-      { german: 'Das Wetter heute ist sehr schön.', arabic: 'الطقس اليوم جميل جداً.' },
-      { german: 'Sie hat eine schöne Wohnung.', arabic: 'لديها شقة جميلة.' },
-      { german: 'Ein schönes Bild hängt an der Wand.', arabic: 'لوحة جميلة معلقة على الحائط.' }
-    ],
-    question1: {
-      questionGerman: 'Ist das Gebäude schön?',
-      questionArabic: 'هل المبنى جميل؟',
-      answerGerman: 'Nein, es sieht ziemlich hässlich aus.',
-      answerArabic: 'لا، يبدو قبيحاً إلى حد ما.'
-    },
-    sentences2: [
-      { german: 'Der alte Zaun wirkt hässlich.', arabic: 'يبدو السياج القديم قبيحاً.' },
-      { german: 'Hässliche Flecken lassen sich entfernen.', arabic: 'يمكن إزالة البقع القبيحة.' },
-      { german: 'Niemand mag hässliche Kommentare.', arabic: 'لا أحد يحب التعليقات القبيحة.' }
-    ],
-    question2: {
-      questionGerman: 'Bleibt die Fassade hässlich?',
-      questionArabic: 'هل تبقى الواجهة قبيحة؟',
-      answerGerman: 'Nein, nach dem Streichen wird sie schön.',
-      answerArabic: 'لا، بعد الدهان تصبح جميلة.'
-    }
-  },
-  {
-    id: 622,
-    level: 'A1',
-    german1: 'sauber',
-    arabic1: 'نظيف',
-    german2: 'schmutzig',
-    arabic2: 'متسخ',
-    sentences1: [
-      { german: 'Die Küche ist nach dem Kochen sauber.', arabic: 'المطبخ نظيف بعد الطبخ.' },
-      { german: 'Saubere Hände sind wichtig.', arabic: 'الأيدي النظيفة مهمة.' },
-      { german: 'Das Zimmer sieht sauber aus.', arabic: 'الغرفة تبدو نظيفة.' }
-    ],
-    question1: {
-      questionGerman: 'Ist dein Auto sauber?',
-      questionArabic: 'هل سيارتك نظيفة؟',
-      answerGerman: 'Nein, nach dem Regen ist sie schmutzig.',
-      answerArabic: 'لا، بعد المطر أصبحت متسخة.'
-    },
-    sentences2: [
-      { german: 'Schmutzige Schuhe bleiben vor der Tür.', arabic: 'الأحذية المتسخة تبقى خارج الباب.' },
-      { german: 'Er wäscht die schmutzige Jacke.', arabic: 'هو يغسل الجاكيت المتسخ.' },
-      { german: 'Schmutziges Wasser darf man nicht trinken.', arabic: 'لا يجوز شرب الماء المتسخ.' }
-    ],
-    question2: {
-      questionGerman: 'Bleibt der Boden schmutzig?',
-      questionArabic: 'هل تبقى الأرضية متسخة؟',
-      answerGerman: 'Nein, wir machen ihn gleich sauber.',
-      answerArabic: 'لا، سننظفها حالاً.'
-    }
-  },
+  // {
+  //   id: 621,
+  //   level: 'A1',
+  //   german1: 'schön',
+  //   arabic1: 'جميل',
+  //   german2: 'hässlich',
+  //   arabic2: 'قبيح',
+  //   sentences1: [
+  //     { german: 'Das Wetter heute ist sehr schön.', arabic: 'الطقس اليوم جميل جداً.' },
+  //     { german: 'Sie hat eine schöne Wohnung.', arabic: 'لديها شقة جميلة.' },
+  //     { german: 'Ein schönes Bild hängt an der Wand.', arabic: 'لوحة جميلة معلقة على الحائط.' }
+  //   ],
+  //   question1: {
+  //     questionGerman: 'Ist das Gebäude schön?',
+  //     questionArabic: 'هل المبنى جميل؟',
+  //     answerGerman: 'Nein, es sieht ziemlich hässlich aus.',
+  //     answerArabic: 'لا، يبدو قبيحاً إلى حد ما.'
+  //   },
+  //   sentences2: [
+  //     { german: 'Der alte Zaun wirkt hässlich.', arabic: 'يبدو السياج القديم قبيحاً.' },
+  //     { german: 'Hässliche Flecken lassen sich entfernen.', arabic: 'يمكن إزالة البقع القبيحة.' },
+  //     { german: 'Niemand mag hässliche Kommentare.', arabic: 'لا أحد يحب التعليقات القبيحة.' }
+  //   ],
+  //   question2: {
+  //     questionGerman: 'Bleibt die Fassade hässlich?',
+  //     questionArabic: 'هل تبقى الواجهة قبيحة؟',
+  //     answerGerman: 'Nein, nach dem Streichen wird sie schön.',
+  //     answerArabic: 'لا، بعد الدهان تصبح جميلة.'
+  //   }
+  // },
+  // {
+  //   id: 622,
+  //   level: 'A1',
+  //   german1: 'sauber',
+  //   arabic1: 'نظيف',
+  //   german2: 'schmutzig',
+  //   arabic2: 'متسخ',
+  //   sentences1: [
+  //     { german: 'Die Küche ist nach dem Kochen sauber.', arabic: 'المطبخ نظيف بعد الطبخ.' },
+  //     { german: 'Saubere Hände sind wichtig.', arabic: 'الأيدي النظيفة مهمة.' },
+  //     { german: 'Das Zimmer sieht sauber aus.', arabic: 'الغرفة تبدو نظيفة.' }
+  //   ],
+  //   question1: {
+  //     questionGerman: 'Ist dein Auto sauber?',
+  //     questionArabic: 'هل سيارتك نظيفة؟',
+  //     answerGerman: 'Nein, nach dem Regen ist sie schmutzig.',
+  //     answerArabic: 'لا، بعد المطر أصبحت متسخة.'
+  //   },
+  //   sentences2: [
+  //     { german: 'Schmutzige Schuhe bleiben vor der Tür.', arabic: 'الأحذية المتسخة تبقى خارج الباب.' },
+  //     { german: 'Er wäscht die schmutzige Jacke.', arabic: 'هو يغسل الجاكيت المتسخ.' },
+  //     { german: 'Schmutziges Wasser darf man nicht trinken.', arabic: 'لا يجوز شرب الماء المتسخ.' }
+  //   ],
+  //   question2: {
+  //     questionGerman: 'Bleibt der Boden schmutzig?',
+  //     questionArabic: 'هل تبقى الأرضية متسخة؟',
+  //     answerGerman: 'Nein, wir machen ihn gleich sauber.',
+  //     answerArabic: 'لا، سننظفها حالاً.'
+  //   }
+  // },
   {
     id: 623,
     level: 'A1',
@@ -3492,36 +3492,36 @@ export const adjectivesFirst50 = [
       answerArabic: 'لا، بالتدريب يصبح سهلاً.'
     }
   },
-  {
-    id: 624,
-    level: 'A1',
-    german1: 'gesund',
-    arabic1: 'صحي / سليم',
-    german2: 'ungesund',
-    arabic2: 'غير صحي',
-    sentences1: [
-      { german: 'Frisches Gemüse ist sehr gesund.', arabic: 'الخضار الطازجة صحية جداً.' },
-      { german: 'Er fühlt sich wieder gesund.', arabic: 'يشعر أنه بصحة جيدة مجدداً.' },
-      { german: 'Gesunder Schlaf stärkt den Körper.', arabic: 'النوم الصحي يقوي الجسم.' }
-    ],
-    question1: {
-      questionGerman: 'Ist Fast Food jeden Tag gesund?',
-      questionArabic: 'هل الوجبات السريعة كل يوم صحية؟',
-      answerGerman: 'Nein, das ist ungesund.',
-      answerArabic: 'لا، هذا غير صحي.'
-    },
-    sentences2: [
-      { german: 'Zu viel Zucker ist ungesund.', arabic: 'السكر الزائد غير صحي.' },
-      { german: 'Ungesunde Gewohnheiten ändern wir.', arabic: 'نحن نغير العادات غير الصحية.' },
-      { german: 'Die Luft hier wirkt ungesund.', arabic: 'الهواء هنا يبدو غير صحي.' }
-    ],
-    question2: {
-      questionGerman: 'Bleibt der Plan ungesund?',
-      questionArabic: 'هل تبقى الخطة غير صحية؟',
-      answerGerman: 'Nein, wir essen jetzt gesünder.',
-      answerArabic: 'لا، نأكل الآن بشكل أصح.'
-    }
-  },
+  // {
+  //   id: 624,
+  //   level: 'A1',
+  //   german1: 'gesund',
+  //   arabic1: 'صحي / سليم',
+  //   german2: 'ungesund',
+  //   arabic2: 'غير صحي',
+  //   sentences1: [
+  //     { german: 'Frisches Gemüse ist sehr gesund.', arabic: 'الخضار الطازجة صحية جداً.' },
+  //     { german: 'Er fühlt sich wieder gesund.', arabic: 'يشعر أنه بصحة جيدة مجدداً.' },
+  //     { german: 'Gesunder Schlaf stärkt den Körper.', arabic: 'النوم الصحي يقوي الجسم.' }
+  //   ],
+  //   question1: {
+  //     questionGerman: 'Ist Fast Food jeden Tag gesund?',
+  //     questionArabic: 'هل الوجبات السريعة كل يوم صحية؟',
+  //     answerGerman: 'Nein, das ist ungesund.',
+  //     answerArabic: 'لا، هذا غير صحي.'
+  //   },
+  //   sentences2: [
+  //     { german: 'Zu viel Zucker ist ungesund.', arabic: 'السكر الزائد غير صحي.' },
+  //     { german: 'Ungesunde Gewohnheiten ändern wir.', arabic: 'نحن نغير العادات غير الصحية.' },
+  //     { german: 'Die Luft hier wirkt ungesund.', arabic: 'الهواء هنا يبدو غير صحي.' }
+  //   ],
+  //   question2: {
+  //     questionGerman: 'Bleibt der Plan ungesund?',
+  //     questionArabic: 'هل تبقى الخطة غير صحية؟',
+  //     answerGerman: 'Nein, wir essen jetzt gesünder.',
+  //     answerArabic: 'لا، نأكل الآن بشكل أصح.'
+  //   }
+  // },
   {
     id: 666,
     level: 'A1',
@@ -3582,36 +3582,36 @@ export const adjectivesFirst50 = [
       answerArabic: 'لا، في التاسعة يُفتح.'
     }
   },
-  {
-    id: 668,
-    level: 'A1',
-    german1: 'früh',
-    arabic1: 'مبكر',
-    german2: 'spät',
-    arabic2: 'متأخر',
-    sentences1: [
-      { german: 'Ich stehe morgens früh auf.', arabic: 'أستيقظ صباحاً مبكراً.' },
-      { german: 'Der frühe Zug ist leer.', arabic: 'القطار المبكر فارغ.' },
-      { german: 'Wir kommen früh an.', arabic: 'نصل مبكراً.' }
-    ],
-    question1: {
-      questionGerman: 'Ist es noch früh?',
-      questionArabic: 'هل الوقت ما زال مبكراً؟',
-      answerGerman: 'Nein, schon ziemlich spät.',
-      answerArabic: 'لا، متأخر إلى حد ما.'
-    },
-    sentences2: [
-      { german: 'Heute Abend wird es spät.', arabic: 'هذا المساء سيصبح متأخراً.' },
-      { german: 'Der späte Bus fährt um elf.', arabic: 'الحافلة المتأخرة تتحرك في الحادية عشرة.' },
-      { german: 'Entschuldige, ich bin spät.', arabic: 'عذراً، أنا متأخر.' }
-    ],
-    question2: {
-      questionGerman: 'Bleibt der Termin spät?',
-      questionArabic: 'هل يبقى الموعد متأخراً؟',
-      answerGerman: 'Nein, wir legen ihn früh.',
-      answerArabic: 'لا، نجعله مبكراً.'
-    }
-  },
+  // {
+  //   id: 668,
+  //   level: 'A1',
+  //   german1: 'früh',
+  //   arabic1: 'مبكر',
+  //   german2: 'spät',
+  //   arabic2: 'متأخر',
+  //   sentences1: [
+  //     { german: 'Ich stehe morgens früh auf.', arabic: 'أستيقظ صباحاً مبكراً.' },
+  //     { german: 'Der frühe Zug ist leer.', arabic: 'القطار المبكر فارغ.' },
+  //     { german: 'Wir kommen früh an.', arabic: 'نصل مبكراً.' }
+  //   ],
+  //   question1: {
+  //     questionGerman: 'Ist es noch früh?',
+  //     questionArabic: 'هل الوقت ما زال مبكراً؟',
+  //     answerGerman: 'Nein, schon ziemlich spät.',
+  //     answerArabic: 'لا، متأخر إلى حد ما.'
+  //   },
+  //   sentences2: [
+  //     { german: 'Heute Abend wird es spät.', arabic: 'هذا المساء سيصبح متأخراً.' },
+  //     { german: 'Der späte Bus fährt um elf.', arabic: 'الحافلة المتأخرة تتحرك في الحادية عشرة.' },
+  //     { german: 'Entschuldige, ich bin spät.', arabic: 'عذراً، أنا متأخر.' }
+  //   ],
+  //   question2: {
+  //     questionGerman: 'Bleibt der Termin spät?',
+  //     questionArabic: 'هل يبقى الموعد متأخراً؟',
+  //     answerGerman: 'Nein, wir legen ihn früh.',
+  //     answerArabic: 'لا، نجعله مبكراً.'
+  //   }
+  // },
   {
     id: 669,
     level: 'A1',
@@ -4032,66 +4032,8 @@ export const adjectivesFirst50 = [
       answerArabic: 'لا، في الاختبار يصبح مهماً.'
     }
   },
-  {
-    id: 699,
-    level: 'A1',
-    german1: 'richtig',
-    arabic1: 'صحيح',
-    german2: 'falsch',
-    arabic2: 'خاطئ',
-    sentences1: [
-      { german: 'Die Antwort ist richtig.', arabic: 'الإجابة صحيحة.' },
-      { german: 'Richtige Daten helfen allen.', arabic: 'البيانات الصحيحة تساعد الجميع.' },
-      { german: 'Wir nehmen den richtigen Weg.', arabic: 'نسلك الطريق الصحيح.' }
-    ],
-    question1: {
-      questionGerman: 'Ist diese Zahl richtig?',
-      questionArabic: 'هل هذا الرقم صحيح؟',
-      answerGerman: 'Nein, sie ist falsch.',
-      answerArabic: 'لا، خاطئ.'
-    },
-    sentences2: [
-      { german: 'Falsche Links melden wir.', arabic: 'نبلّغ عن الروابط الخاطئة.' },
-      { german: 'Der Satz war falsch.', arabic: 'الجملة كانت خاطئة.' },
-      { german: 'Falsche Eingaben blockieren.', arabic: 'الإدخالات الخاطئة تمنع التقدم.' }
-    ],
-    question2: {
-      questionGerman: 'Bleibt die Kopie falsch?',
-      questionArabic: 'هل تبقى النسخة خاطئة؟',
-      answerGerman: 'Nein, nach Korrektur ist sie richtig.',
-      answerArabic: 'لا، بعد التصحيح تصبح صحيحة.'
-    }
-  },
-  {
-    id: 700,
-    level: 'A1',
-    german1: 'teuer',
-    arabic1: 'غالٍ',
-    german2: 'billig',
-    arabic2: 'رخيص',
-    sentences1: [
-      { german: 'Die Wohnung ist zu teuer.', arabic: 'الشقة غالية جداً.' },
-      { german: 'Teure Geräte prüfen wir gut.', arabic: 'نفحص الأجهزة الغالية جيداً.' },
-      { german: 'Der Kaffee war teuer.', arabic: 'القهوة كانت غالية.' }
-    ],
-    question1: {
-      questionGerman: 'Ist das Ticket teuer?',
-      questionArabic: 'هل التذكرة غالية؟',
-      answerGerman: 'Nein, heute ist sie billig.',
-      answerArabic: 'لا، اليوم رخيصة.'
-    },
-    sentences2: [
-      { german: 'Billige Kabel halten oft kurz.', arabic: 'الكابلات الرخيصة غالباً لا تدوم.' },
-      { german: 'Das Heft war billig.', arabic: 'الدفتر كان رخيصاً.' },
-      { german: 'Billige Angebote vergleichen wir.', arabic: 'نقارن العروض الرخيصة.' }
-    ],
-    question2: {
-      questionGerman: 'Bleibt der Preis billig?',
-      questionArabic: 'هل يبقى السعر رخيصاً؟',
-      answerGerman: 'Nein, nach Aktion wird er teuer.',
-      answerArabic: 'لا، بعد العرض يصبح غالياً.'
-    }
-  },
+
+
   {
     id: 701,
     level: 'A1',
@@ -4242,36 +4184,7 @@ export const adjectivesFirst50 = [
       answerArabic: 'لا، لاحقاً يصبح كثيراً.'
     }
   },
-  {
-    id: 734,
-    level: 'A1',
-    german1: 'nah',
-    arabic1: 'قريب',
-    german2: 'fern',
-    arabic2: 'بعيد',
-    sentences1: [
-      { german: 'Der Bahnhof ist ganz nah.', arabic: 'المحطة قريبة جداً.' },
-      { german: 'Nahe Ziele erreichen wir schnell.', arabic: 'الأهداف القريبة نصل إليها سريعاً.' },
-      { german: 'Die Schule liegt nah.', arabic: 'المدرسة تقع قريباً.' }
-    ],
-    question1: {
-      questionGerman: 'Ist das Ziel nah?',
-      questionArabic: 'هل الهدف قريب؟',
-      answerGerman: 'Nein, es liegt ziemlich fern.',
-      answerArabic: 'لا، يقع بعيداً إلى حد ما.'
-    },
-    sentences2: [
-      { german: 'Ferne Länder interessieren uns.', arabic: 'البلاد البعيدة تثير اهتمامنا.' },
-      { german: 'Das Dorf ist fern.', arabic: 'القرية بعيدة.' },
-      { german: 'Ferne Pläne warten noch.', arabic: 'الخطط البعيدة تنتظر بعد.' }
-    ],
-    question2: {
-      questionGerman: 'Bleibt der Ort fern?',
-      questionArabic: 'هل يبقى المكان بعيداً؟',
-      answerGerman: 'Nein, mit Zug ist er nah.',
-      answerArabic: 'لا، بالقطار يصبح قريباً.'
-    }
-  },
+
   {
     id: 735,
     level: 'A1',
@@ -18240,36 +18153,36 @@ export const adjectivesFirst50 = [
       answerArabic: 'لا، في العاصفة تتزعزع.'
     }
   },
-  {
-    id: 732,
-    level: 'B2',
-    german1: 'süß',
-    arabic1: 'حلو',
-    german2: 'sauer',
-    arabic2: 'حامض',
-    sentences1: [
-      { german: 'Der Kuchen schmeckt süß.', arabic: 'الكعكة مذاقها حلو.' },
-      { german: 'Süße Früchte sind beliebt.', arabic: 'الفواكه الحلوة محبوبة.' },
-      { german: 'Der Tee ist süß.', arabic: 'الشاي حلو.' }
-    ],
-    question1: {
-      questionGerman: 'Ist die Zitrone süß?',
-      questionArabic: 'هل الليمونة حلوة؟',
-      answerGerman: 'Nein, ziemlich sauer.',
-      answerArabic: 'لا، حامضة إلى حد ما.'
-    },
-    sentences2: [
-      { german: 'Saure Soßen passen gut.', arabic: 'الصلصات الحامضة تناسب جيداً.' },
-      { german: 'Die Milch ist sauer.', arabic: 'الحليب حامض.' },
-      { german: 'Saure Noten nerven.', arabic: 'النغمات الحادة تزعج.' }
-    ],
-    question2: {
-      questionGerman: 'Bleibt die Frucht sauer?',
-      questionArabic: 'هل تبقى الثمرة حامضة؟',
-      answerGerman: 'Nein, reif wird sie süß.',
-      answerArabic: 'لا، عندما تنضج تصبح حلوة.'
-    }
-  },
+  // {
+  //   id: 732,
+  //   level: 'B2',
+  //   german1: 'süß',
+  //   arabic1: 'حلو',
+  //   german2: 'sauer',
+  //   arabic2: 'حامض',
+  //   sentences1: [
+  //     { german: 'Der Kuchen schmeckt süß.', arabic: 'الكعكة مذاقها حلو.' },
+  //     { german: 'Süße Früchte sind beliebt.', arabic: 'الفواكه الحلوة محبوبة.' },
+  //     { german: 'Der Tee ist süß.', arabic: 'الشاي حلو.' }
+  //   ],
+  //   question1: {
+  //     questionGerman: 'Ist die Zitrone süß?',
+  //     questionArabic: 'هل الليمونة حلوة؟',
+  //     answerGerman: 'Nein, ziemlich sauer.',
+  //     answerArabic: 'لا، حامضة إلى حد ما.'
+  //   },
+  //   sentences2: [
+  //     { german: 'Saure Soßen passen gut.', arabic: 'الصلصات الحامضة تناسب جيداً.' },
+  //     { german: 'Die Milch ist sauer.', arabic: 'الحليب حامض.' },
+  //     { german: 'Saure Noten nerven.', arabic: 'النغمات الحادة تزعج.' }
+  //   ],
+  //   question2: {
+  //     questionGerman: 'Bleibt die Frucht sauer?',
+  //     questionArabic: 'هل تبقى الثمرة حامضة؟',
+  //     answerGerman: 'Nein, reif wird sie süß.',
+  //     answerArabic: 'لا، عندما تنضج تصبح حلوة.'
+  //   }
+  // },
   {
     id: 753,
     level: 'B2',
@@ -23957,7 +23870,7 @@ export default function AllAdjectivesPage() {
   return (
     <div className="page-shell" style={{ color: 'inherit', background: 'transparent' }}>
       <style>{stylesCss}</style>
-      <h1 className="page-title">قائمة المتضادات (1 - 760)</h1>
+      <h1 className="page-title">قائمة المتضادات (1 - 752)</h1>
 
       <div className="search-container">
         <input
