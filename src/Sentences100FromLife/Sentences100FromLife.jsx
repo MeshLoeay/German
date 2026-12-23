@@ -23,7 +23,7 @@ const categoriesData = [
     sentences: [
       { german: "Wie heißt du?", arabic: "ما اسمك؟" },
       { german: "Ich heiße ...", arabic: "اسمي ..." },
-      { german: "Ich heiße Ahmed", arabic: "اسمي أحمد" },
+      { german: "Ich heiße Loeay", arabic: "اسمي لؤى" },
       { german: "Freut mich", arabic: "سعدت بلقائك" },
       { german: "Woher kommst du?", arabic: "من أين أنت؟" },
       { german: "Ich komme aus Ägypten", arabic: "أنا من مصر" },
