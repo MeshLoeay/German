@@ -18,7 +18,7 @@ export default function HausHome() {
         label: "جمل على المنزل",
       },
       {
-        to: "/NewTopic1/Haus/FamilyConversation",
+        to: "/NewTopic1/Family/FamilyAboutConversation",
         label: "محادثات داخل المنزل",
       },
       {
