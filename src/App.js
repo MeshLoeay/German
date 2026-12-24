@@ -209,6 +209,7 @@ import EtgahWeWazn from './AllTopic/EtgahWeWazn';
 import NewTopic1 from './NewTopic1/NewTopic1';
 import Haus from './NewTopic1/Haus';
 import HausQuestion from './NewTopic1/HausQuestion';
+import HausConversation from './NewTopic1/HausConversation';
 
 import Family from './NewTopic1/Family';
 import FamilyQuestion from './NewTopic1/FamilyQuestion';
@@ -1551,6 +1552,7 @@ function App() {
 
         <Route path="/NewTopic1/Haus" element={<Haus />} />
         <Route path="/NewTopic1/HausQuestion" element={<HausQuestion />} />
+        <Route path="/NewTopic1/HausConversation" element={<HausConversation />} />
 
         <Route path="/NewTopic1/Family" element={<Family />} />
         <Route path="/NewTopic1/FamilyQuestion" element={<FamilyQuestion />} />

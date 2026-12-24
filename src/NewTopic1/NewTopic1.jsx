@@ -8,7 +8,7 @@ export default function AllTopic() {
     [
       {
         to: "/NewTopic1/Haus",
-        label: "المنزل و السكن ومستلزماته : كلمات - جمل",
+        label: "المنزل و السكن ومستلزماته",
       },
       {
         to: "/NewTopic1/HausQuestion",
@@ -17,6 +17,10 @@ export default function AllTopic() {
       {
         to: "/NewTopic1/FamilyConversation",
         label: "محادثات داخل المنزل",
+      },
+      {
+        to: "/NewTopic1/HausConversation",
+        label: "محادثات عن المنزل و السكن",
       },
     ],
 
