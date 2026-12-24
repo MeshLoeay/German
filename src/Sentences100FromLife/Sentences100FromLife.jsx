@@ -41,7 +41,6 @@ const categoriesData = [
       { german: "Wie heißt du?", arabic: "ما اسمك؟ (غير رسمي)" },
       { german: "Ich heiße Loeay", arabic: "اسمي لؤى" },
       { german: "Ich heiße ...", arabic: "اسمي ..." },
-      { german: "Ich heiße Ahmed", arabic: "اسمي أحمد" },
       { german: "Freut mich", arabic: "سعدت بلقائك / تشرفنا" },
       { german: "Woher kommen Sie?", arabic: "من أين تأتي حضرتك؟" },
       { german: "Woher kommst du?", arabic: "من أين أنت؟" },
@@ -60,12 +59,15 @@ const categoriesData = [
       { german: "Ich bin ledig", arabic: "أنا أعزب" },
       { german: "Hast du Kinder?", arabic: "هل لديك أطفال؟" },
       { german: "Was machen Sie beruflich?", arabic: "ماذا تعمل حضرتك؟" },
+      { german: "Was arbeitest du? / Arbeitest du?", arabic: "ماذا تعمل؟ / هل تعمل؟" },
+      { german: "Ich arbeite nicht.", arabic: "أنا لا أعمل" },
       { german: "Ich suche Arbeit", arabic: "أنا أبحث عن عمل" },
-      { german: "Was arbeitest du?", arabic: "ماذا تعمل؟" },
-      { german: "Ich bin Lehrer", arabic: "أنا مدرس" },
       { german: "Ich bin Krankenpfleger.", arabic: "أنا ممرض" },
-      { german: "Ich bin Student", arabic: "أنا طالب" },
+      { german: "Ich bin Lehrer", arabic: "أنا مدرس" },
       { german: "Ich arbeite in einer Firma", arabic: "أعمل في شركة" },
+      { german: "Bist du Student?", arabic: "هل أنت طالب؟" },
+      { german: "Ich bin Student", arabic: "أنا طالب" },
+      { german: "Ich bin kein Student.", arabic: "أنا مش طالب" },
       { german: "Was ist dein Hobby?", arabic: "ما هوايتك؟" },
       { german: "Ich mag Fußball", arabic: "أحب كرة القدم" }
     ]
@@ -107,19 +109,28 @@ const categoriesData = [
       { german: "Wie geht's?", arabic: "كيف حالك؟ (غير رسمي)" },
       { german: "Wie geht es dir?", arabic: "كيف حالك؟" },
       { german: "Mir geht es gut, danke", arabic: "أنا بخير، شكرًا" },
+      { german: "Mir geht es gut.", arabic: "أنا كويس / بخير" },
       { german: "Ziemlich gut", arabic: "جيد جدًا" },
       { german: "Wie war dein Tag?", arabic: "كيف كان يومك؟" },
       { german: "Wie läuft's?", arabic: "ما الجديد؟ / ما الأخبار؟" },
       { german: "Wie war es in letzter Zeit?", arabic: "كيف الحال؟" },
+      { german: "Bist du glücklich?", arabic: "هل أنت سعيد؟" },
       { german: "Ich bin heute glücklich", arabic: "أنا سعيد اليوم" },
       { german: "Ich bin sehr glücklich", arabic: "أنا سعيد جدًا" },
       { german: "Ich bin froh darüber.", arabic: "أنا سعيد بشأن ذلك." },
+      { german: "Bist du traurig?", arabic: "هل أنت حزين؟" },
       { german: "Ich bin sehr traurig", arabic: "أنا حزين جدًا" },
+      { german: "Bist du müde?", arabic: "هل أنت متعب؟" },
       { german: "Ich bin müde", arabic: "أنا متعب" },
       { german: "Ich bin völlig fertig", arabic: "أنا متعب جدًا" },
       { german: "Ich fühle mich heute nicht so gut", arabic: "أشعر بتعب أو عدم راحة" },
+      { german: "Hast du Hunger?", arabic: "هل أنت جائع؟" },
       { german: "Ich habe Hunger", arabic: "أنا جائع" },
+      { german: "Ich bin satt.", arabic: "أنا شبعان" },
+      { german: "Hast du Durst?", arabic: "هل أنت عطشان؟" },
       { german: "Ich habe Durst", arabic: "أنا عطشان" },
+      { german: "Ich habe schon getrunken.", arabic: "لقد شربت بالفعل" },
+      { german: "Bist du beschäftigt?", arabic: "هل أنت مشغول؟" },
       { german: "Ich bin beschäftigt", arabic: "أنا مشغول" },
       { german: "Ich habe jetzt Zeit", arabic: "أنا متفرغ الآن" },
       { german: "Ich habe keine Lust auf die Arbeit.", arabic: "ليس لديّ رغبة في العمل." },
@@ -130,8 +141,10 @@ const categoriesData = [
       { german: "Das ist toll", arabic: "هذا رائع" },
       { german: "Das klingt super", arabic: "يبدو رائعًا" },
       { german: "Das ist eine gute Idee", arabic: "إنها فكرة جيدة" },
+      { german: "Ist das teuer?", arabic: "هل هذا غالٍ؟" },
       { german: "Das ist zu teuer", arabic: "إنه غالٍ جدًا" },
       { german: "Das ist mir zu teuer.", arabic: "هذا غالٍ بالنسبة لي." },
+      { german: "Das ist günstig.", arabic: "هذا رخيص" },
       { german: "Das bedeutet mir viel", arabic: "يعني الكثير" },
       { german: "Die Welt ist klein", arabic: "العالم صغير" },
       { german: "Ich bin gereizt / sauer", arabic: "غاضب أو مستاء" }
@@ -146,8 +159,10 @@ const categoriesData = [
       { german: "Vielleicht!", arabic: "ربما!" },
       { german: "Natürlich", arabic: "بالطبع" },
       { german: "Auf jeden Fall", arabic: "بالتأكيد" },
+      { german: "Stimmt das?", arabic: "هل هذا صحيح؟" },
       { german: "Das stimmt", arabic: "هذا صحيح" },
       { german: "Das ist falsch", arabic: "هذا خطأ" },
+      { german: "Stimmst du zu?", arabic: "هل توافق؟" },
       { german: "Ich stimme zu", arabic: "أوافق" },
       { german: "Ich stimme dir zu", arabic: "أتفق معك" },
       { german: "Ich stimme nicht zu", arabic: "لا أتفق" },
@@ -165,7 +180,9 @@ const categoriesData = [
       { german: "Verstehst du?", arabic: "هل تفهم؟" },
       { german: "Hast du verstanden, was ich meine?", arabic: "هل فهمت قصدي؟" },
       { german: "Was meinst du?", arabic: "ماذا تقصد؟" },
+      { german: "Bist du daran interessiert?", arabic: "هل أنت مهتم بهذا؟" },
       { german: "Ich bin daran interessiert.", arabic: "أنا مهتم بذلك." },
+      { german: "Ich bin nicht daran interessiert.", arabic: "أنا غير مهتم بهذا." },
       { german: "Das ist nicht mein Fall.", arabic: "هذا ليس من شأني." },
       { german: "Das geht mich nichts an.", arabic: "هذا لا يعنيني." },
       { german: "Das hat nichts mit mir zu tun.", arabic: "هذا ليس له علاقة بي." },
@@ -211,7 +228,9 @@ const categoriesData = [
     title: 'الوقت والحركة والأوامر اليومية',
     sentences: [
       { german: "Wie spät ist es?", arabic: "كم الساعة الآن؟" },
+      { german: "Ist es spät?", arabic: "هل الوقت متأخر؟" },
       { german: "Es ist spät.", arabic: "الوقت متأخر." },
+      { german: "Es ist noch früh.", arabic: "الوقت لسه بدري." },
       { german: "Es ist früh.", arabic: "الوقت مبكر." },
       { german: "Es ist fünf Uhr", arabic: "الساعة الخامسة" },
       { german: "Ich komme zu spät", arabic: "لقد تأخرت" },
@@ -224,10 +243,15 @@ const categoriesData = [
       { german: "Gehen wir", arabic: "هيا بنا / لنذهب" },
       { german: "Lass uns gehen", arabic: "هيا بنا" },
       { german: "Komm schon", arabic: "هيا" },
-      { german: "Ich gehe nach Hause.", arabic: "أنا ذاهب إلى المنزل" },
+      { german: "Gehst du zur Arbeit?", arabic: "هل أنت ذاهب إلى العمل؟" },
       { german: "Ich gehe zur Arbeit.", arabic: "أنا ذاهب إلى العمل" },
+      { german: "Ich gehe nach Hause.", arabic: "أنا ذاهب إلى المنزل" },
+      { german: "Ich bleibe zu Hause.", arabic: "أنا قاعد في البيت" },
       { german: "Ich muss gehen", arabic: "يجب أن أذهب" },
+      { german: "Kommst du mit?", arabic: "هل ستأتي معي؟" },
+      { german: "Ich komme mit.", arabic: "أنا جاي معاك" },
       { german: "Ich komme nicht mit.", arabic: "لا أستطيع المجيء معكم." },
+      { german: "Kommst du?", arabic: "هل أنت قادم؟" },
       { german: "Ich komme zurück", arabic: "سأعود" },
       { german: "Ich bin gleich da", arabic: "أنا في الطريق" },
       { german: "Komm her", arabic: "تعال هنا" },
@@ -310,6 +334,7 @@ const categoriesData = [
       { german: "Es ist sehr heiß", arabic: "الجو حار جدًا" },
       { german: "Es ist heute kalt", arabic: "الجو بارد اليوم" },
       { german: "Es ist sehr kalt", arabic: "الجو بارد جدًا" },
+      { german: "Regnet es?", arabic: "هل الجو ممطر؟" },
       { german: "Es regnet", arabic: "إنها تمطر" }
     ]
   }
@@ -318,7 +343,7 @@ const categoriesData = [
 export default function TopSentencesCombined() {
   const [searchTerm, setSearchTerm] = useState('');
 
-  // ترقيم تسلسلي موحد بدون تكرار
+  // ترقيم تسلسلي موحد لجميع الجمل
   let runningId = 0;
   const numberedCategories = categoriesData.map((cat) => ({
     ...cat,
@@ -333,7 +358,8 @@ export default function TopSentencesCombined() {
   const speakGerman = (text) => {
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(text);
+      const firstPart = text.split('/')[0].trim();
+      const utterance = new SpeechSynthesisUtterance(firstPart);
       utterance.lang = 'de-DE';
       utterance.rate = 0.9;
       window.speechSynthesis.speak(utterance);
