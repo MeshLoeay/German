@@ -42,24 +42,24 @@ const categoriesData = [
       { german: "Ich heiße Loeay", arabic: "اسمي لؤى" },
       { german: "Ich heiße ...", arabic: "اسمي ..." },
       { german: "Freut mich", arabic: "سعدت بلقائك / تشرفنا" },
-      { german: "Woher kommen Sie?", arabic: "من أين تأتي حضرتك؟" },
-      { german: "Woher kommst du?", arabic: "من أين أنت؟" },
+      { german: "Woher kommen Sie?", arabic: "من أين تأتي حضرتك؟ (رسمي)" },
+      { german: "Woher kommst du?", arabic: "من أين أنت؟ (غير رسمي)" },
       { german: "Ich komme aus...", arabic: "أنا من ... / آتي من ..." },
       { german: "Ich komme aus Ägypten", arabic: "أنا من مصر" },
-      { german: "Wo wohnen Sie?", arabic: "أين تسكن حضرتك؟" },
+      { german: "Wo wohnen Sie?", arabic: "أين تسكن حضرتك؟ (رسمي)" },
       { german: "Ich wohne in...", arabic: "أنا أسكن في ..." },
-      { german: "Wo wohnst du?", arabic: "أين تعيش؟" },
+      { german: "Wo wohnst du?", arabic: "أين تعيش؟ (غير رسمي)" },
       { german: "Ich wohne in Kairo", arabic: "أعيش في القاهرة" },
-      { german: "Wie alt sind Sie?", arabic: "كم عمر حضرتك؟" },
+      { german: "Wie alt sind Sie?", arabic: "كم عمر حضرتك؟ (رسمي)" },
       { german: "Ich bin ... Jahre alt", arabic: "عمري ... عامًا" },
-      { german: "Wie alt bist du?", arabic: "كم عمرك؟" },
+      { german: "Wie alt bist du?", arabic: "كم عمرك؟ (غير رسمي)" },
       { german: "Ich bin 20 Jahre alt", arabic: "عمري 20 سنة" },
       { german: "Bist du verheiratet?", arabic: "هل أنت متزوج؟" },
       { german: "Ich bin verheiratet", arabic: "أنا متزوج" },
       { german: "Ich bin ledig", arabic: "أنا أعزب" },
       { german: "Hast du Kinder?", arabic: "هل لديك أطفال؟" },
-      { german: "Was machen Sie beruflich?", arabic: "ماذا تعمل حضرتك؟" },
-      { german: "Was arbeitest du? / Arbeitest du?", arabic: "ماذا تعمل؟ / هل تعمل؟" },
+      { german: "Was machen Sie beruflich?", arabic: "ماذا تعمل حضرتك؟ (رسمي)" },
+      { german: "Was arbeitest du? / Arbeitest du?", arabic: "ماذا تعمل؟ / هل تعمل؟ (غير رسمي)" },
       { german: "Ich arbeite nicht.", arabic: "أنا لا أعمل" },
       { german: "Ich suche Arbeit", arabic: "أنا أبحث عن عمل" },
       { german: "Ich bin Krankenpfleger.", arabic: "أنا ممرض" },
@@ -107,7 +107,7 @@ const categoriesData = [
     sentences: [
       { german: "Wie geht es Ihnen?", arabic: "كيف حال حضرتك؟ (رسمي)" },
       { german: "Wie geht's?", arabic: "كيف حالك؟ (غير رسمي)" },
-      { german: "Wie geht es dir?", arabic: "كيف حالك؟" },
+      { german: "Wie geht es dir?", arabic: "كيف حالك؟ (غير رسمي)" },
       { german: "Mir geht es gut, danke", arabic: "أنا بخير، شكرًا" },
       { german: "Mir geht es gut.", arabic: "أنا كويس / بخير" },
       { german: "Ziemlich gut", arabic: "جيد جدًا" },
@@ -132,6 +132,7 @@ const categoriesData = [
       { german: "Ich habe schon getrunken.", arabic: "لقد شربت بالفعل" },
       { german: "Bist du beschäftigt?", arabic: "هل أنت مشغول؟" },
       { german: "Ich bin beschäftigt", arabic: "أنا مشغول" },
+      { german: "Hast du jetzt Zeit?", arabic: "هل لديك وقت الآن؟" },
       { german: "Ich habe jetzt Zeit", arabic: "أنا متفرغ الآن" },
       { german: "Ich habe keine Lust auf die Arbeit.", arabic: "ليس لديّ رغبة في العمل." },
       { german: "Das gefällt mir", arabic: "يعجبني هذا" },
@@ -197,10 +198,10 @@ const categoriesData = [
     id: 'help-requests',
     title: 'المساعدة والتواصل والتسوق',
     sentences: [
-      { german: "Sprechen Sie Deutsch?", arabic: "هل تتحدث الألمانية؟" },
+      { german: "Sprechen Sie Deutsch?", arabic: "هل تتحدث حضرتك الألمانية؟ (رسمي)" },
+      { german: "Sprichst du Deutsch?", arabic: "هل تتحدث الألمانية؟ (غير رسمي)" },
       { german: "Ich spreche ein bisschen", arabic: "أتحدث قليلًا" },
-      { german: "Können Sie mir helfen?", arabic: "هل يمكنك مساعدتي؟" },
-      { german: "Kannst du mir helfen?", arabic: "هل يمكنك مساعدتي؟" },
+      { german: "Können Sie mir helfen?", arabic: "هل حضرتك ممكن تساعدنى" },
       { german: "Kannst du mir helfen, bitte?", arabic: "هل يمكنك مساعدتي، من فضلك؟" },
       { german: "Ich brauche Hilfe", arabic: "أحتاج إلى مساعدة" },
       { german: "Hilf mir", arabic: "ساعدني" },
@@ -358,8 +359,8 @@ export default function TopSentencesCombined() {
   const speakGerman = (text) => {
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
-      const firstPart = text.split('/')[0].trim();
-      const utterance = new SpeechSynthesisUtterance(firstPart);
+      const fullText = text.replace(/\s*\/\s*/g, '. ').trim();
+      const utterance = new SpeechSynthesisUtterance(fullText);
       utterance.lang = 'de-DE';
       utterance.rate = 0.9;
       window.speechSynthesis.speak(utterance);
