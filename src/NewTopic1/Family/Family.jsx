@@ -648,7 +648,7 @@ const familyPeopleData = [
   {
     id: 47,
     article: 'die',
-    word: 'Muttersschwester',
+    word: 'Mutterschwester',
     pronunciation: 'دي موترسشفستر',
     arabic: 'خالة الأم',
     sentences: [

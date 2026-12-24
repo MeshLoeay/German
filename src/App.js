@@ -207,17 +207,21 @@ import EtgahWeWazn from './AllTopic/EtgahWeWazn';
 
 //
 import NewTopic1 from './NewTopic1/NewTopic1';
-import Haus from './NewTopic1/Haus';
-import HausQuestion from './NewTopic1/HausQuestion';
-import HausConversation from './NewTopic1/HausConversation';
 
-import Family from './NewTopic1/Family';
-import FamilyQuestion from './NewTopic1/FamilyQuestion';
-import FamilySentences from './NewTopic1/FamilySentences';
-import FamilyConversation from './NewTopic1/FamilyConversation';
-import FamilyStory from './NewTopic1/FamilyStory';
-import FamilyWifeConversation from './NewTopic1/FamilyWifeConversation';
-import FamilyAboutConversation from './NewTopic1/FamilyAboutConversation';
+import HausHome from './NewTopic1/Haus/HausHome';
+import Haus from './NewTopic1/Haus/Haus';
+import HausQuestion from './NewTopic1/Haus/HausQuestion';
+import HausConversation from './NewTopic1/Haus/HausConversation';
+import HausSentences from './NewTopic1/Haus/HausSentences';
+
+import FamilyHome from './NewTopic1/Family/FamilyHome';
+import Family from './NewTopic1/Family/Family';
+import FamilyQuestion from './NewTopic1/Family/FamilyQuestion';
+import FamilySentences from './NewTopic1/Family/FamilySentences';
+import FamilyConversation from './NewTopic1/Family/FamilyConversation';
+import FamilyStory from './NewTopic1/Family/FamilyStory';
+import FamilyWifeConversation from './NewTopic1/Family/FamilyWifeConversation';
+import FamilyAboutConversation from './NewTopic1/Family/FamilyAboutConversation';
 
 //
 import './style.css';
@@ -1550,17 +1554,21 @@ function App() {
         {/*  */}
         <Route path="/NewTopic1" element={<NewTopic1 />} />
 
-        <Route path="/NewTopic1/Haus" element={<Haus />} />
-        <Route path="/NewTopic1/HausQuestion" element={<HausQuestion />} />
-        <Route path="/NewTopic1/HausConversation" element={<HausConversation />} />
 
-        <Route path="/NewTopic1/Family" element={<Family />} />
-        <Route path="/NewTopic1/FamilyQuestion" element={<FamilyQuestion />} />
-        <Route path="/NewTopic1/FamilySentences" element={<FamilySentences />} />
-        <Route path="/NewTopic1/FamilyConversation" element={<FamilyConversation />} />
-        <Route path="/NewTopic1/FamilyWifeConversation" element={<FamilyWifeConversation />} />
-        <Route path="/NewTopic1/FamilyStory" element={<FamilyStory />} />
-        <Route path="/NewTopic1/FamilyAboutConversation" element={<FamilyAboutConversation />} />
+        <Route path="/NewTopic1/HausHome" element={<HausHome />} />
+        <Route path="/NewTopic1/Haus/Haus" element={<Haus />} />
+        <Route path="/NewTopic1/Haus/HausQuestion" element={<HausQuestion />} />
+        <Route path="/NewTopic1/Haus/HausConversation" element={<HausConversation />} />
+        <Route path="/NewTopic1/Haus/HausSentences" element={<HausSentences />} />
+
+        <Route path="/NewTopic1/FamilyHome" element={<FamilyHome />} />
+        <Route path="/NewTopic1/Family/Family" element={<Family />} />
+        <Route path="/NewTopic1/Family/FamilyQuestion" element={<FamilyQuestion />} />
+        <Route path="/NewTopic1/Family/FamilySentences" element={<FamilySentences />} />
+        <Route path="/NewTopic1/Family/FamilyConversation" element={<FamilyConversation />} />
+        <Route path="/NewTopic1/Family/FamilyWifeConversation" element={<FamilyWifeConversation />} />
+        <Route path="/NewTopic1/Family/FamilyStory" element={<FamilyStory />} />
+        <Route path="/NewTopic1/Family/FamilyAboutConversation" element={<FamilyAboutConversation />} />
 
 
 {/*  */}
