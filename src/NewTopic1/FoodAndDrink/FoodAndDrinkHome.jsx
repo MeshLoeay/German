@@ -6,12 +6,64 @@ export default function HausHome() {
     // مجموعة المنزل لوحدها
     [
       {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkAf3aal",
+        label: "أفعال الطعام",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkSefat",
+        label: "الصفات و حالات الطعام و الطعم",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkHangry",
+        label: "الوجبات و الجوع و العطش",
+      },
+      {
         to: "/NewTopic1/FoodAndDrink/FoodAndDrinkFruit",
         label: "الفاكهه",
       },
       {
         to: "/NewTopic1/FoodAndDrink/FoodAndDrinkVegetables",
         label: "الخضراوات",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkMksarat",
+        label: "المكسرات و البذور",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkRooz",
+        label: "الارز و المكرونه",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkM5bozat",
+        label: "الخبز و المخبوزات",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkGbna",
+        label: "الالبان و الاجبان و انواع البيض",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkL7maa",
+        label: "اللحوم و الدواجن و مصنعات اللحوم",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkFish",
+        label: "الاسماك و المأكولات البحريه",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkBokoloyat",
+        label: "البقوليات و الاعشاب و النكهات",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkZayoot",
+        label: "الزيوت و الصلصات و الخل",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrink3sal",
+        label: "العسل و المربى و الحلويات",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkMshrobat",
+        label: "المشروبات البارده و الساخنه",
       },
       {
         to: "/NewTopic1/FoodAndDrink/FoodAndDrinkSentences",

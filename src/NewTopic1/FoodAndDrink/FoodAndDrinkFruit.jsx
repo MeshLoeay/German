@@ -113,7 +113,7 @@ const fruitsSentencesData = [
       { german: 'Wir pressen die Orangen für Saft.', arabic: 'نعصر البرتقال للعصير.' }
     ]
   },
-  {
+{
     id: 9,
     categoryNum: 3,
     categoryTitle: 'الفاكهة — Obst (die)',
@@ -121,7 +121,7 @@ const fruitsSentencesData = [
     pluralWord: 'die Zitronen',
     arabic: 'الليمون / ليمونة',
     sentences: [
-      { german: 'Die Zitrone schmeckt süß.', arabic: 'الليمونة طعمها حلو.' },
+      { german: 'Die Zitrone schmeckt sauer.', arabic: 'الليمونة طعمها مزز / حامض.' },
       { german: 'Ich trinke gern Zitronensaft.', arabic: 'أحب شرب عصير الليمون.' },
       { german: 'Ich gebe etwas Zitrone in den Tee.', arabic: 'أضيف قليلًا من الليمون إلى الشاي.' }
     ]
@@ -552,6 +552,32 @@ const fruitsSentencesData = [
     sentences: [
       { german: 'Die Erdnuss schmeckt süß.', arabic: 'الفول السوداني طعمه حلو.' },
       { german: 'Er kauft eine Tüte Erdnüsse.', arabic: 'هو يشتري كيس فول سوداني.' }
+    ]
+  },
+  {
+    id: 44,
+    categoryNum: 3,
+    categoryTitle: 'الفاكهة — Obst (die)',
+    german: 'die Clementine',
+    pluralWord: 'die Clementinen',
+    arabic: 'الكليمنتين',
+    sentences: [
+      { german: 'Die Clementine schmeckt süß.', arabic: 'الكليمنتين طعمه حلو.' },
+      { german: 'Ich trinke gern Clementinensaft.', arabic: 'أحب شرب عصير الكليمنتين.' },
+      { german: 'Ich schäle die Clementine leicht.', arabic: 'أقشّر الكليمنتين بسهولة.' }
+    ]
+  },
+  {
+    id: 45,
+    categoryNum: 3,
+    categoryTitle: 'الفاكهة — Obst (die)',
+    german: 'die Nektarine',
+    pluralWord: 'die Nektarinen',
+    arabic: 'النكتارين',
+    sentences: [
+      { german: 'Die Nektarine schmeckt süß.', arabic: 'النكتارين طعمه حلو.' },
+      { german: 'Ich trinke gern Nektarinensaft.', arabic: 'أحب شرب عصير النكتارين.' },
+      { german: 'Die Nektarine hat eine glatte Schale.', arabic: 'النكتارين قشرته ناعمة.' }
     ]
   }
 ];

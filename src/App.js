@@ -232,10 +232,23 @@ import FamilyCelebrations from './NewTopic1/Family/FamilyCelebrations';
 import FamilyProblems from './NewTopic1/Family/FamilyProblems';
 
 import FoodAndDrinkHome from './NewTopic1/FoodAndDrink/FoodAndDrinkHome';
+import FoodAndDrinkAf3aal from './NewTopic1/FoodAndDrink/FoodAndDrinkAf3aal';
+import FoodAndDrinkSefat from './NewTopic1/FoodAndDrink/FoodAndDrinkSefat';
+import FoodAndDrinkHangry from './NewTopic1/FoodAndDrink/FoodAndDrinkHangry';
 import FoodAndDrinkFruit from './NewTopic1/FoodAndDrink/FoodAndDrinkFruit';
 import FoodAndDrinkVegetables from './NewTopic1/FoodAndDrink/FoodAndDrinkVegetables';
 import FoodAndDrinkFruitAndVeg from './NewTopic1/FoodAndDrink/FoodAndDrinkFruitAndVeg';
 import FoodAndDrinkSentences from './NewTopic1/FoodAndDrink/FoodAndDrinkSentences';
+import FoodAndDrinkMksarat from './NewTopic1/FoodAndDrink/FoodAndDrinkMksarat';
+import FoodAndDrinkBokoloyat from './NewTopic1/FoodAndDrink/FoodAndDrinkBokoloyat';
+import FoodAndDrinkM5bozat from './NewTopic1/FoodAndDrink/FoodAndDrinkM5bozat';
+import FoodAndDrinkRooz from './NewTopic1/FoodAndDrink/FoodAndDrinkRooz';
+import FoodAndDrinkGbna from './NewTopic1/FoodAndDrink/FoodAndDrinkGbna';
+import FoodAndDrinkL7maa from './NewTopic1/FoodAndDrink/FoodAndDrinkL7maa';
+import FoodAndDrinkFish from './NewTopic1/FoodAndDrink/FoodAndDrinkFish';
+import FoodAndDrinkZayoot from './NewTopic1/FoodAndDrink/FoodAndDrinkZayoot';
+import FoodAndDrink3sal from './NewTopic1/FoodAndDrink/FoodAndDrink3sal';
+import FoodAndDrinkMshrobat from './NewTopic1/FoodAndDrink/FoodAndDrinkMshrobat';
 
 import SuperMarktHome from './NewTopic1/SuperMarkt/SuperMarktHome';
 import SuperMarktSentences from './NewTopic1/SuperMarkt/SuperMarktSentences';
@@ -1597,10 +1610,23 @@ function App() {
         <Route path="/NewTopic1/Family/FamilyProblems" element={<FamilyProblems />} />
 
         <Route path="/NewTopic1/FoodAndDrinkHome" element={<FoodAndDrinkHome />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkAf3aal" element={<FoodAndDrinkAf3aal />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkSefat" element={<FoodAndDrinkSefat />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkHangry" element={<FoodAndDrinkHangry />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkFruit" element={<FoodAndDrinkFruit />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkVegetables" element={<FoodAndDrinkVegetables />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkFruitAndVeg" element={<FoodAndDrinkFruitAndVeg />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkSentences" element={<FoodAndDrinkSentences />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkMksarat" element={<FoodAndDrinkMksarat />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkBokoloyat" element={<FoodAndDrinkBokoloyat />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkM5bozat" element={<FoodAndDrinkM5bozat />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkRooz" element={<FoodAndDrinkRooz />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkGbna" element={<FoodAndDrinkGbna />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkL7maa" element={<FoodAndDrinkL7maa />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkFish" element={<FoodAndDrinkFish />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkZayoot" element={<FoodAndDrinkZayoot />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrink3sal" element={<FoodAndDrink3sal />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkMshrobat" element={<FoodAndDrinkMshrobat />} />
 
         <Route path="/NewTopic1/SuperMarktHome" element={<SuperMarktHome />} />
         <Route path="/NewTopic1/SuperMarkt/SuperMarktSentences" element={<SuperMarktSentences />} />
