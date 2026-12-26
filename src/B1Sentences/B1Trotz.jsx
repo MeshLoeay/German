@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'trotz-sentences',
     title: 'جمل حرف الجر (trotz) - رغم',
     sentences: [
-      // الجمل المستخرجة من الصورة
-      { id: 1, german: "Trotz des Regens fand das Konzert statt.", arabic: "رغم المطر أُقيم الحفل الموسيقي." },
-      { id: 2, german: "Trotz seiner Erkältung spielte er Fußball.", arabic: "رغم نزلة البرد التي لديه لعب كرة القدم." },
-      { id: 3, german: "Trotz vieler Fehler bestand er die Prüfung.", arabic: "رغم الأخطاء الكثيرة اجتاز الامتحان." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Trotz des Regens fand das Konzert statt.", arabic: "رغم المطر أُقيم الحفل الموسيقي." },
+      { id: 2, level: "A1", german: "Trotz seiner Erkältung spielte er Fußball.", arabic: "رغم نزلة البرد التي لديه لعب كرة القدم." },
+      { id: 3, level: "A1", german: "Trotz vieler Fehler bestand er die Prüfung.", arabic: "رغم الأخطاء الكثيرة اجتاز الامتحان." },
+      { id: 4, level: "A1", german: "Trotz der Kälte gehen wir im Park spazieren.", arabic: "رغم البرد نذهب للتنزه في الحديقة." },
+      { id: 5, level: "A1", german: "Trotz des Lärms konnte ich gut schlafen.", arabic: "رغم الضوضاء استطعت النوم جيدًا." },
+      { id: 6, level: "A1", german: "Trotz wenig Zeit hilft er seinen Freunden.", arabic: "رغم قلة الوقت يساعد أصدقاءه." },
+      { id: 7, level: "A1", german: "Trotz des Staus kamen wir pünktlich an.", arabic: "رغم الازدحام المروري وصلنا في الموعد." },
+      { id: 8, level: "A1", german: "Trotz der Müdigkeit lernt sie noch Deutsch.", arabic: "رغم التعب ما زالت تتعلم الألمانية." },
+      { id: 9, level: "A1", german: "Trotz des hohen Preises kaufte er das Handy.", arabic: "رغم السعر المرتفع اشترى الهاتف." },
+      { id: 10, level: "A1", german: "Trotz schlechten Wetters war der Ausflug schön.", arabic: "رغم الطقس السيئ كانت الرحلة جميلة." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 4, german: "Trotz der Kälte gehen wir im Park spazieren.", arabic: "رغم البرد نذهب للتنزه في الحديقة." },
-      { id: 5, german: "Trotz des Lärms konnte ich gut schlafen.", arabic: "رغم الضوضاء استطعت النوم جيدًا." },
-      { id: 6, german: "Trotz wenig Zeit hilft er seinen Freunden.", arabic: "رغم قلة الوقت يساعد أصدقاءه." },
-      { id: 7, german: "Trotz des Staus kamen wir pünktlich an.", arabic: "رغم الازدحام المروري وصلنا في الموعد." },
-      { id: 8, german: "Trotz der Müdigkeit lernt sie noch Deutsch.", arabic: "رغم التعب ما زالت تتعلم الألمانية." },
-      { id: 9, german: "Trotz des hohen Preises kaufte er das Handy.", arabic: "رغم السعر المرتفع اشترى الهاتف." },
-      { id: 10, german: "Trotz schlechten Wetters war der Ausflug schön.", arabic: "رغم الطقس السيئ كانت الرحلة جميلة." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Trotz der steigenden Nachfrage blieben die Preise im Vertrag stabil.", arabic: "رغم ارتفاع الطلب بقيت الأسعار في العقد مستقرة." },
+      { id: 12, level: "B1", german: "Trotz fehlender Unterlagen wurde der Antrag vorläufig angenommen.", arabic: "رغم نقص المستندات تم قبول الطلب مبدئيًا." },
+      { id: 13, level: "B1", german: "Trotz der kurzfristigen Verschiebung nahmen alle Beteiligten teil.", arabic: "رغم التأجيل المفاجئ شارك جميع المعنيين." },
+      { id: 14, level: "B1", german: "Trotz strenger Bedingungen unterschrieb sie die Vereinbarung.", arabic: "رغم الشروط الصارمة وقّعت الاتفاقية." },
+      { id: 15, level: "B1", german: "Trotz einer instabilen Verbindung verlief die Besprechung erfolgreich.", arabic: "رغم عدم استقرار الاتصال سار الاجتماع بنجاح." },
+      { id: 16, level: "B1", german: "Trotz erheblicher Bedenken wurde die Maßnahme umgesetzt.", arabic: "رغم التحفظات الكبيرة تم تنفيذ الإجراء." },
+      { id: 17, level: "B1", german: "Trotz knapper Fristen lieferte das Team alle Ergebnisse pünktlich.", arabic: "رغم ضيق المواعيد النهائية سلّم الفريق جميع النتائج في الموعد." },
+      { id: 18, level: "B1", german: "Trotz mangelnder Erfahrung übernahm er die Verantwortung für das Projekt.", arabic: "رغم قلة الخبرة تولى مسؤولية المشروع." },
+      { id: 19, level: "B1", german: "Trotz hoher Anfangsinvestitionen lohnt sich die neue Anlage.", arabic: "رغم الاستثمارات الأولية المرتفعة يُعد النظام الجديد مجديًا." },
+      { id: 20, level: "B1", german: "Trotz mehrerer Rückschläge hielt die Gruppe an ihrem Ziel fest.", arabic: "رغم عدة انتكاسات تمسكت المجموعة بهدفها." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenTrotz() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenTrotz() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenTrotz() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

@@ -217,6 +217,14 @@ export default function NewTopic1() {
         to: "/NewTopic1/FamilyHome",
         label: "العائله",
       },
+      {
+        to: "/NewTopic1/FoodAndDrinkHome",
+        label: "دلع كرشك - الطعام و الشراب",
+      },
+      {
+        to: "/NewTopic1/SuperMarktHome",
+        label: "السوبر ماركت",
+      },
 
     ],
   ];

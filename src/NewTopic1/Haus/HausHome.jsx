@@ -18,7 +18,19 @@ export default function HausHome() {
         label: "جمل على المنزل",
       },
       {
-        to: "/NewTopic1/Family/FamilyAboutConversation",
+        to: "/NewTopic1/Haus/HausRooms",
+        label: "جمل - المنزل و السكن و الغرف",
+      },
+      {
+        to: "/NewTopic1/Haus/HausClean",
+        label: "جمل - الاعمال المنزليه و النظافه",
+      },
+      {
+        to: "/NewTopic1/Haus/HausNaber",
+        label: "جمل - الجيران و الحياه فى المبنى",
+      },
+      {
+        to: "/NewTopic1/Family/FamilyConversation",
         label: "محادثات داخل المنزل",
       },
       {

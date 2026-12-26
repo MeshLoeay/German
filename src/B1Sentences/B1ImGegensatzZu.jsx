@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'im-gegensatz-zu-sentences',
     title: 'جمل الصيغة (im Gegensatz zu) - على عكس / مقارنة بـ',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Im Gegensatz zu meinem Bruder trinke ich gern Kaffee.", arabic: "على عكس أخي، أحب أنا شرب القهوة." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Im Gegensatz zu meinem Bruder trinke ich gern Kaffee.", arabic: "على عكس أخي، أحب أنا شرب القهوة." },
+      { id: 2, level: "A1", german: "Im Gegensatz zu der Stadt ist das Dorf sehr ruhig.", arabic: "على عكس المدينة، القرية هادئة جدًا." },
+      { id: 3, level: "A1", german: "Im Gegensatz zu mir lernt er sehr schnell.", arabic: "على عكسي، هو يتعلم بسرعة جدًا." },
+      { id: 4, level: "A1", german: "Im Gegensatz zu heute war es gestern warm.", arabic: "على عكس اليوم، كان الجو دافئًا أمس." },
+      { id: 5, level: "A1", german: "Im Gegensatz zu dem Zug ist das Auto flexibel.", arabic: "على عكس القطار، السيارة مرنة." },
+      { id: 6, level: "A1", german: "Im Gegensatz zu seiner Schwester isst er gern Fleisch.", arabic: "على عكس أخته، هو يحب أكل اللحوم." },
+      { id: 7, level: "A1", german: "Im Gegensatz zu dem Film ist das Buch kurz.", arabic: "على عكس الفيلم، الكتاب قصير." },
+      { id: 8, level: "A1", german: "Im Gegensatz zu den Ferien haben wir jetzt viel Arbeit.", arabic: "على عكس الإجازة، لدينا الآن عمل كثير." },
+      { id: 9, level: "A1", german: "Im Gegensatz zu meinem Freund gehe ich früh schlafen.", arabic: "على عكس صديقي، أذهب للنوم مبكرًا." },
+      { id: 10, level: "A1", german: "Im Gegensatz zu dem alten Handy ist das neue schnell.", arabic: "على عكس الهاتف القديم، الجديد سريع." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Im Gegensatz zu der Stadt ist das Dorf sehr ruhig.", arabic: "على عكس المدينة، القرية هادئة جدًا." },
-      { id: 3, german: "Im Gegensatz zu mir lernt er sehr schnell.", arabic: "على عكسِ، هو يتعلم بسرعة جدًا." },
-      { id: 4, german: "Im Gegensatz zu heute war es gestern warm.", arabic: "على عكس اليوم، كان الجو دافئًا أمس." },
-      { id: 5, german: "Im Gegensatz zu dem Zug ist das Auto flexibel.", arabic: "على عكس القطار، السيارة مرنة." },
-      { id: 6, german: "Im Gegensatz zu seiner Schwester isst er gern Fleisch.", arabic: "على عكس أخته، هو يحب أكل اللحوم." },
-      { id: 7, german: "Im Gegensatz zu dem Film ist das Buch kurz.", arabic: "على عكس الفيلم، الكتاب قصير." },
-      { id: 8, german: "Im Gegensatz zu den Ferien haben wir jetzt viel Arbeit.", arabic: "على عكس الإجازة، لدينا الآن عمل كثير." },
-      { id: 9, german: "Im Gegensatz zu meinem Freund gehe ich früh schlafen.", arabic: "على عكس صديقي، أذهب للنوم مبكرًا." },
-      { id: 10, german: "Im Gegensatz zu dem alten Handy ist das neue schnell.", arabic: "على عكس الهاتف القديم، الجديد سريع." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Im Gegensatz zu den Vorjahren ist die Nachfrage deutlich gestiegen.", arabic: "على عكس السنوات السابقة، ارتفع الطلب بشكل ملحوظ." },
+      { id: 12, level: "B1", german: "Im Gegensatz zu dem ersten Entwurf enthält dieser Vertrag klare Regelungen.", arabic: "على عكس المسودة الأولى، يحتوي هذا العقد على بنود واضحة." },
+      { id: 13, level: "B1", german: "Im Gegensatz zu vielen Kollegen arbeitet sie lieber im Büro.", arabic: "على عكس كثير من الزملاء، تفضل هي العمل في المكتب." },
+      { id: 14, level: "B1", german: "Im Gegensatz zu der alten Software läuft das neue System stabil.", arabic: "على عكس البرنامج القديم، يعمل النظام الجديد باستقرار." },
+      { id: 15, level: "B1", german: "Im Gegensatz zu einer mündlichen Zusage ist ein schriftlicher Nachweis verbindlich.", arabic: "على عكس الوعد الشفهي، يُعد الإثبات المكتوب ملزمًا." },
+      { id: 16, level: "B1", german: "Im Gegensatz zu den Erwartungen verlief die Besprechung sehr konstruktiv.", arabic: "على عكس التوقعات، سار الاجتماع بشكل بنّاء للغاية." },
+      { id: 17, level: "B1", german: "Im Gegensatz zu den Fixkosten lassen sich die Ausgaben leichter anpassen.", arabic: "على عكس التكاليف الثابتة، يسهل تعديل النفقات." },
+      { id: 18, level: "B1", german: "Im Gegensatz zu dem ursprünglichen Plan wurde die Frist verlängert.", arabic: "على عكس الخطة الأصلية، تم تمديد المهلة." },
+      { id: 19, level: "B1", german: "Im Gegensatz zu anderen Bewerbern bringt er langjährige Erfahrung mit.", arabic: "على عكس المتقدمين الآخرين، يمتلك خبرة طويلة." },
+      { id: 20, level: "B1", german: "Im Gegensatz zu einer schnellen Lösung ist diese Maßnahme nachhaltig.", arabic: "على عكس الحل السريع، يُعد هذا الإجراء مستدامًا." }
     ]
   }
 ];
@@ -83,6 +93,12 @@ export default function KonnektorenImGegensatzZu() {
     });
   };
 
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
+  };
+
   return (
     <div style={{ padding: '15px 10px 40px 10px', color: 'inherit', background: 'transparent', width: '100%', boxSizing: 'border-box' }}>
       <style>{`
@@ -145,6 +161,22 @@ export default function KonnektorenImGegensatzZu() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -212,6 +244,14 @@ export default function KonnektorenImGegensatzZu() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

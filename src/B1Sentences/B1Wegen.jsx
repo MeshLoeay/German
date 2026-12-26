@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'wegen-sentences',
     title: 'جمل حرف الجر (wegen) - بسبب',
     sentences: [
-      // الجمل المستخرجة من الصورة
-      { id: 1, german: "Wegen des Wetters fällt das Spiel aus.", arabic: "بسبب الطقس تم إلغاء المباراة." },
-      { id: 2, german: "Wegen eines Unfalls gab es Stau.", arabic: "بسبب حادث كان هناك ازدحام مروري." },
-      { id: 3, german: "Wegen der Bauarbeiten ist die Straße gesperrt.", arabic: "بسبب أعمال البناء الطريق مغلق." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Wegen des Wetters fällt das Spiel aus.", arabic: "بسبب الطقس تم إلغاء المباراة." },
+      { id: 2, level: "A1", german: "Wegen eines Unfalls gab es Stau.", arabic: "بسبب حادث كان هناك ازدحام مروري." },
+      { id: 3, level: "A1", german: "Wegen der Bauarbeiten ist die Straße gesperrt.", arabic: "بسبب أعمال البناء الطريق مغلق." },
+      { id: 4, level: "A1", german: "Wegen des Regens bleiben wir zu Hause.", arabic: "بسبب المطر نبقى في المنزل." },
+      { id: 5, level: "A1", german: "Wegen meiner Arbeit habe ich wenig Zeit.", arabic: "بسبب عملي لديّ وقت قليل." },
+      { id: 6, level: "A1", german: "Wegen der Prüfung lerne ich heute viel.", arabic: "بسبب الامتحان أذاكر كثيرًا اليوم." },
+      { id: 7, level: "A1", german: "Wegen einer Erkältung geht er zum Arzt.", arabic: "بسبب نزلة برد يذهب إلى الطبيب." },
+      { id: 8, level: "A1", german: "Wegen des Lärms kann ich nicht schlafen.", arabic: "بسبب الضوضاء لا أستطيع النوم." },
+      { id: 9, level: "A1", german: "Wegen des Staus komme ich etwas später.", arabic: "بسبب الزحام سآتي متأخرًا قليلًا." },
+      { id: 10, level: "A1", german: "Wegen der Hitze trinken wir viel Wasser.", arabic: "بسبب الحر نشرب الكثير من الماء." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 4, german: "Wegen des Regens bleiben wir zu Hause.", arabic: "بسبب المطر نبقى في المنزل." },
-      { id: 5, german: "Wegen meiner Arbeit habe ich wenig Zeit.", arabic: "بسبب عملي لديّ وقت قليل." },
-      { id: 6, german: "Wegen der Prüfung lerne ich heute viel.", arabic: "بسبب الامتحان أذاكر كثيرًا اليوم." },
-      { id: 7, german: "Wegen einer Erkältung geht er zum Arzt.", arabic: "بسبب نزلة برد يذهب إلى الطبيب." },
-      { id: 8, german: "Wegen des Lärms kann ich nicht schlafen.", arabic: "بسبب الضوضاء لا أستطيع النوم." },
-      { id: 9, german: "Wegen des Staus komme ich etwas später.", arabic: "بسبب الزحام سآتي متأخرًا قليلًا." },
-      { id: 10, german: "Wegen der Hitze trinken wir viel Wasser.", arabic: "بسبب الحر نشرب الكثير من الماء." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Wegen der steigenden Nachfrage mussten wir die Kapazität erweitern.", arabic: "بسبب ارتفاع الطلب اضطررنا لتوسيع الطاقة الاستيعابية." },
+      { id: 12, level: "B1", german: "Wegen fehlender Unterlagen verzögert sich die Bearbeitung des Antrags.", arabic: "بسبب نقص المستندات تتأخر معالجة الطلب." },
+      { id: 13, level: "B1", german: "Wegen einer kurzfristigen Verschiebung wurden alle Teilnehmer informiert.", arabic: "بسبب تأجيل في اللحظة الأخيرة تم إبلاغ جميع المشاركين." },
+      { id: 14, level: "B1", german: "Wegen der neuen Vorschriften müssen wir den Vertrag anpassen.", arabic: "بسبب اللوائح الجديدة يجب علينا تعديل العقد." },
+      { id: 15, level: "B1", german: "Wegen einer technischen Störung fiel der Online-Dienst vorübergehend aus.", arabic: "بسبب عطل تقني توقفت الخدمة الإلكترونية مؤقتًا." },
+      { id: 16, level: "B1", german: "Wegen hoher Kosten prüft das Team derzeit alternative Angebote.", arabic: "بسبب التكاليف المرتفعة يراجع الفريق حاليًا عروضًا بديلة." },
+      { id: 17, level: "B1", german: "Wegen unklarer Formulierungen kam es bei der Umsetzung zu Rückfragen.", arabic: "بسبب صياغات غير واضحة ظهرت استفسارات أثناء التنفيذ." },
+      { id: 18, level: "B1", german: "Wegen der knappen Frist konnten wir keine weiteren Änderungen vornehmen.", arabic: "بسبب ضيق المهلة لم نتمكن من إجراء تعديلات إضافية." },
+      { id: 19, level: "B1", german: "Wegen mehrerer Ausfälle wurde der Zeitplan neu abgestimmt.", arabic: "بسبب عدة أعطال تمت إعادة تنسيق الجدول الزمني." },
+      { id: 20, level: "B1", german: "Wegen der positiven Rückmeldungen wird das Projekt fortgesetzt.", arabic: "بسبب التقييمات الإيجابية سيتم الاستمرار في المشروع." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenWegen() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenWegen() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenWegen() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

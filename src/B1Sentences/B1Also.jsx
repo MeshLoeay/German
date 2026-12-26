@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'also-sentences',
     title: 'جمل أداة الربط (also) - إذن / لذلك',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Ich wohne nah, also brauche ich kein Auto.", arabic: "أنا أسكن قريبًا، إذن لا أحتاج إلى سيارة." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Ich wohne nah, also brauche ich kein Auto.", arabic: "أنا أسكن قريبًا، إذن لا أحتاج إلى سيارة." },
+      { id: 2, level: "A1", german: "Es regnet, also bleiben wir zu Hause.", arabic: "إنها تمطر، إذن نبقى في المنزل." },
+      { id: 3, level: "A1", german: "Ich habe Hunger, also esse ich ein Brot.", arabic: "أنا جائع، إذن آكل خبزًا." },
+      { id: 4, level: "A1", german: "Er ist müde, also geht er früh schlafen.", arabic: "هو متعب، إذن يذهب للنوم مبكرًا." },
+      { id: 5, level: "A1", german: "Wir haben Zeit, also trinken wir einen Kaffee.", arabic: "لدينا وقت، إذن نشرب قهوة." },
+      { id: 6, level: "A1", german: "Der Zug ist weg, also nehmen wir den Bus.", arabic: "القطار رحل، إذن نأخذ الحافلة." },
+      { id: 7, level: "A1", german: "Sie hat heute frei, also lernt sie Deutsch.", arabic: "هي لديها إجازة اليوم، إذن تتعلم الألمانية." },
+      { id: 8, level: "A1", german: "Das Wetter ist schön, also gehen wir spazieren.", arabic: "الطقس جميل، إذن نذهب للتنزه." },
+      { id: 9, level: "A1", german: "Ich habe Durst, also trinke ich Wasser.", arabic: "أنا عطشان، إذن أشرب ماءً." },
+      { id: 10, level: "A1", german: "Morgen ist Prüfung, also übe ich heute.", arabic: "غدًا يوجد امتحان، إذن أتدرب اليوم." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Es regnet, also bleiben wir zu Hause.", arabic: "إنها تمطر، إذن نبقى في المنزل." },
-      { id: 3, german: "Ich habe Hunger, also esse ich ein Brot.", arabic: "أنا جائع، إذن آكل خبزًا." },
-      { id: 4, german: "Er ist müde, also geht er früh schlafen.", arabic: "هو متعب، إذن يذهب للنوم مبكرًا." },
-      { id: 5, german: "Wir haben Zeit, also trinken wir einen Kaffee.", arabic: "لدينا وقت، إذن نشرب قهوة." },
-      { id: 6, german: "Der Zug ist weg, also nehmen wir den Bus.", arabic: "القطار رحل، إذن نأخذ الحافلة." },
-      { id: 7, german: "Sie hat heute frei, also lernt sie Deutsch.", arabic: "هي لديها إجازة اليوم، إذن تتعلم الألمانية." },
-      { id: 8, german: "Das Wetter ist schön, also gehen wir spazieren.", arabic: "الطقس جميل، إذن نذهب للتنزه." },
-      { id: 9, german: "Ich habe Durst, also trinke ich Wasser.", arabic: "أنا عطشان، إذن أشرب ماءً." },
-      { id: 10, german: "Morgen ist Prüfung, also übe ich heute.", arabic: "غدًا يوجد امتحان، إذن أتدرب اليوم." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Die Nachfrage ist gestiegen, also erhöhen wir die Kapazität.", arabic: "ارتفع الطلب، إذن نزيد الطاقة الاستيعابية." },
+      { id: 12, level: "B1", german: "Alle Unterlagen sind vollständig, also können wir den Antrag einreichen.", arabic: "جميع المستندات مكتملة، إذن يمكننا تقديم الطلب." },
+      { id: 13, level: "B1", german: "Die Bedingungen haben sich geändert, also müssen wir den Vertrag anpassen.", arabic: "تغيرت الشروط، إذن يجب علينا تعديل العقد." },
+      { id: 14, level: "B1", german: "Der Termin wurde abgesagt, also verschieben wir die Besprechung.", arabic: "تم إلغاء الموعد، إذن نؤجل الاجتماع." },
+      { id: 15, level: "B1", german: "Die Kosten überschreiten das Budget, also suchen wir nach Alternativen.", arabic: "تتجاوز التكاليف الميزانية، إذن نبحث عن بدائل." },
+      { id: 16, level: "B1", german: "Er hat die Voraussetzungen erfüllt, also wurde er eingestellt.", arabic: "استوفى الشروط، إذن تم تعيينه." },
+      { id: 17, level: "B1", german: "Die Verbindung war unterbrochen, also speichern wir die Daten lokal.", arabic: "انقطع الاتصال، إذن نحفظ البيانات محليًا." },
+      { id: 18, level: "B1", german: "Die Ergebnisse sind eindeutig, also entscheiden wir uns für diese Lösung.", arabic: "النتائج واضحة تمامًا، إذن نختار هذا الحل." },
+      { id: 19, level: "B1", german: "Es fehlen noch Nachweise, also verzögert sich die Genehmigung.", arabic: "لا تزال هناك إثباتات ناقصة، إذن تتأخر الموافقة." },
+      { id: 20, level: "B1", german: "Die Rückmeldungen waren positiv, also führen wir das Projekt fort.", arabic: "كانت الردود إيجابية، إذن نواصل المشروع." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenAlso() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenAlso() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenAlso() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

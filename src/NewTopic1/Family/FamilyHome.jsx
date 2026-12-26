@@ -18,6 +18,26 @@ export default function FamilyHome() {
         label: "جمل على العائله",
       },
       {
+        to: "/NewTopic1/Family/FamilyMareg",
+        label: "جمل - الزواج و العلاقات",
+      },
+      {
+        to: "/NewTopic1/Family/FamilyFriends",
+        label: "جمل - الاصدقاء و الزيارات و الدعوات",
+      },
+      {
+        to: "/NewTopic1/Family/FamilyChild",
+        label: "جمل - الاطفال و التربيه",
+      },
+      {
+        to: "/NewTopic1/Family/FamilyCelebrations",
+        label: "جمل - المناسبات العائليه و الاحتفالات",
+      },
+      {
+        to: "/NewTopic1/Family/FamilyProblems",
+        label: "جمل - المشكلات العائليه و المشاعر",
+      },
+      {
         to: "/NewTopic1/Family/FamilyWifeConversation",
         label: "محادثات مضحكه مع الزوجه",
       },

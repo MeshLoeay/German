@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'waehrend-sentences',
     title: 'جمل أداة الربط (während) - بينما',
     sentences: [
-      // الجمل المستخرجة من الصورة
-      { id: 1, german: "Ich arbeite gern früh, während mein Mann lange schläft.", arabic: "أحب العمل مبكرًا، بينما ينام زوجي طويلًا." },
-      { id: 2, german: "Während es hier regnet, scheint dort die Sonne.", arabic: "بينما تمطر هنا، تشرق الشمس هناك." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Ich arbeite gern früh, während mein Mann lange schläft.", arabic: "أحب العمل مبكرًا، بينما ينام زوجي طويلًا." },
+      { id: 2, level: "A1", german: "Während es hier regnet, scheint dort die Sonne.", arabic: "بينما تمطر هنا، تشرق الشمس هناك." },
+      { id: 3, level: "A1", german: "Ich lerne Deutsch, während ich Musik höre.", arabic: "أتعلم الألمانية، بينما أستمع إلى الموسيقى." },
+      { id: 4, level: "A1", german: "Er kocht das Essen, während sie den Tisch deckt.", arabic: "هو يطبخ الطعام، بينما تجهز هي المائدة." },
+      { id: 5, level: "A1", german: "Während ich warte, lese ich ein Buch.", arabic: "بينما أنتظر، أقرأ كتابًا." },
+      { id: 6, level: "A1", german: "Die Kinder spielen im Park, während die Eltern Kaffee trinken.", arabic: "يلعب الأطفال في الحديقة، بينما يشرب الوالدان القهوة." },
+      { id: 7, level: "A1", german: "Ich schreibe Notizen, während der Lehrer erklärt.", arabic: "أكتب ملاحظات، بينما يشرح المعلم." },
+      { id: 8, level: "A1", german: "Während es draußen kalt ist, ist es drinnen warm.", arabic: "بينما الجو بارد في الخارج، يكون دافئًا في الداخل." },
+      { id: 9, level: "A1", german: "Er fährt mit dem Fahrrad, während ich zu Fuß gehe.", arabic: "هو يذهب بالدراجة، بينما أمشي أنا على الأقدام." },
+      { id: 10, level: "A1", german: "Wir machen Hausaufgaben, während der Fernseher aus ist.", arabic: "نحن نحل الواجبات، بينما التلفاز مغلق." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 3, german: "Ich lerne Deutsch, während ich Musik höre.", arabic: "أتعلم الألمانية، بينما أستمع إلى الموسيقى." },
-      { id: 4, german: "Er kocht das Essen, während sie den Tisch deckt.", arabic: "هو يطبخ الطعام، بينما تجهز هي المائدة." },
-      { id: 5, german: "Während ich warte, lese ich ein Buch.", arabic: "بينما أنتظر، أقرأ كتابًا." },
-      { id: 6, german: "Die Kinder spielen im Park, während die Eltern Kaffee trinken.", arabic: "يلعب الأطفال في الحديقة، بينما يشرب الوالدان القهوة." },
-      { id: 7, german: "Ich schreibe Notizen, während der Lehrer erklärt.", arabic: "أكتب ملاحظات، بينما يشرح المعلم." },
-      { id: 8, german: "Während es draußen kalt ist, ist es drinnen warm.", arabic: "بينما الجو بارد في الخارج، يكون دافئًا في الداخل." },
-      { id: 9, german: "Er fährt mit dem Fahrrad, während ich zu Fuß gehe.", arabic: "هو يذهب بالدراجة، بينما أمشي أنا على الأقدام." },
-      { id: 10, german: "Wir machen Hausaufgaben, während der Fernseher aus ist.", arabic: "نحن نحل الواجبات، بينما التلفاز مغلق." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Während die Nachfrage stark steigt, bleiben die Produktionskosten relativ stabil.", arabic: "بينما يرتفع الطلب بشدة، تظل تكاليف الإنتاج مستقرة نسبيًا." },
+      { id: 12, level: "B1", german: "Das Team prüft bereits die Angebote, während die Genehmigung noch aussteht.", arabic: "يفحص الفريق العروض بالفعل، بينما لا تزال الموافقة معلقة." },
+      { id: 13, level: "B1", german: "Während einige Kollegen Homeoffice bevorzugen, arbeiten andere lieber vor Ort.", arabic: "بينما يفضل بعض الزملاء العمل عن بُعد، يفضل آخرون العمل في الموقع." },
+      { id: 14, level: "B1", german: "Ich habe die Unterlagen sortiert, während mein Kollege den Termin verschoben hat.", arabic: "رتبت المستندات، بينما قام زميلي بتأجيل الموعد." },
+      { id: 15, level: "B1", german: "Während der erste Entwurf abgelehnt wurde, fand die neue Fassung Zustimmung.", arabic: "بينما تم رفض المسودة الأولى، حظيت النسخة الجديدة بالموافقة." },
+      { id: 16, level: "B1", german: "Wir sammeln bereits Rückmeldungen, während die Maßnahme noch läuft.", arabic: "نجمع التقييمات بالفعل، بينما لا يزال الإجراء قائمًا." },
+      { id: 17, level: "B1", german: "Während die Fixkosten kaum sinken, lassen sich variable Ausgaben reduzieren.", arabic: "بينما بالكاد تنخفض التكاليف الثابتة، يمكن تقليل النفقات المتغيرة." },
+      { id: 18, level: "B1", german: "Sie notierte wichtige Punkte, während der Vortrag übertragen wurde.", arabic: "دوّنت النقاط المهمة، بينما كان يتم بث المحاضرة." },
+      { id: 19, level: "B1", german: "Während die Strecke gesperrt war, nutzten viele Fahrer eine Umleitung.", arabic: "بينما كان الطريق مغلقًا، استخدم كثير من السائقين طريقًا بديلًا." },
+      { id: 20, level: "B1", german: "Die Beratung dauert meist länger, während die Anmeldung online schnell klappt.", arabic: "تستغرق الاستشارة وقتًا أطول غالبًا، بينما يتم التسجيل عبر الإنترنت بسرعة." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenWaehrend() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenWaehrend() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenWaehrend() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

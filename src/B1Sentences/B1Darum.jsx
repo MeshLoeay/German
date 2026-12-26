@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'darum-sentences',
     title: 'جمل أداة الربط (darum) - لذلك / لهذا السبب',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Ich hatte wenig Zeit, darum habe ich nur kurz angerufen.", arabic: "كان لديّ وقت قليل، لذلك اتصلتُ لفترة قصيرة فقط." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Ich hatte wenig Zeit, darum habe ich nur kurz angerufen.", arabic: "كان لديّ وقت قليل، لذلك اتصلتُ لفترة قصيرة فقط." },
+      { id: 2, level: "A1", german: "Es ist heute sehr warm. Darum trinken wir viel Wasser.", arabic: "الجو اليوم حار جدًا، لذلك نشرب ماءً كثيرًا." },
+      { id: 3, level: "A1", german: "Ich bin müde. Darum mache ich jetzt eine Pause.", arabic: "أنا متعب، لذلك آخذ استراحة الآن." },
+      { id: 4, level: "A1", german: "Der Kaffee ist kalt. Darum trinke ich Tee.", arabic: "القهوة باردة، لذلك أشرب شايًا." },
+      { id: 5, level: "A1", german: "Er hat heute frei. Darum schläft er lange.", arabic: "هو إجازة اليوم، لذلك ينام طويلًا." },
+      { id: 6, level: "A1", german: "Das Buch ist spannend. Darum lese ich weiter.", arabic: "الكتاب مشوق، لذلك أكمل القراءة." },
+      { id: 7, level: "A1", german: "Wir haben keinen Zucker. Darum gehen wir einkaufen.", arabic: "ليس لدينا سكر، لذلك نذهب للتسوق." },
+      { id: 8, level: "A1", german: "Sie spricht gut Deutsch. Darum hilft sie mir gern.", arabic: "هي تتحدث الألمانية جيدًا، لذلك تساعدني بكل سرور." },
+      { id: 9, level: "A1", german: "Es regnet. Darum bleiben wir im Zimmer.", arabic: "تمطر، لذلك نبقى في الغرفة." },
+      { id: 10, level: "A1", german: "Ich möchte früh aufstehen. Darum gehe ich zeitig ins Bett.", arabic: "أريد الاستيقاظ مبكرًا، لذلك أذهب إلى السرير باكرًا." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Es ist heute sehr warm. Darum trinken wir viel Wasser.", arabic: "الجو اليوم حار جدًا، لذلك نشرب ماءً كثيرًا." },
-      { id: 3, german: "Ich bin müde. Darum mache ich jetzt eine Pause.", arabic: "أنا متعب، لذلك آخذ استراحة الآن." },
-      { id: 4, german: "Der Kaffee ist kalt. Darum trinke ich Tee.", arabic: "القهوة باردة، لذلك أشرب شايًا." },
-      { id: 5, german: "Er hat heute frei. Darum schläft er lange.", arabic: "هو إجازة اليوم، لذلك ينام طويلًا." },
-      { id: 6, german: "Das Buch ist spannend. Darum lese ich weiter.", arabic: "الكتاب مشوق، لذلك أكمل القراءة." },
-      { id: 7, german: "Wir haben keinen Zucker. Darum gehen wir einkaufen.", arabic: "ليس لدينا سكر، لذلك نذهب للتسوق." },
-      { id: 8, german: "Sie spricht gut Deutsch. Darum hilft sie mir gern.", arabic: "هي تتحدث الألمانية جيدًا، لذلك تساعدني بكل سرور." },
-      { id: 9, german: "Es regnet. Darum bleiben wir im Zimmer.", arabic: "تمطر، لذلك نبقى في الغرفة." },
-      { id: 10, german: "Ich möchte früh aufstehen. Darum gehe ich zeitig ins Bett.", arabic: "أريد الاستيقاظ مبكرًا، لذلك أذهب إلى السرير باكرًا." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Die Nachfrage ist deutlich gestiegen. Darum erhöhen wir die Kapazität.", arabic: "ارتفع الطلب بشكل واضح، لذلك نزيد الطاقة الاستيعابية." },
+      { id: 12, level: "B1", german: "Einige Unterlagen waren unvollständig. Darum verzögert sich die Bearbeitung.", arabic: "كانت بعض المستندات غير مكتملة، لذلك تتأخر المعالجة." },
+      { id: 13, level: "B1", german: "Die Kosten überschreiten das Budget. Darum suchen wir nach Alternativen.", arabic: "تتجاوز التكاليف الميزانية، لذلك نبحث عن بدائل." },
+      { id: 14, level: "B1", german: "Der Termin wurde kurzfristig verschoben. Darum informieren wir alle Beteiligten.", arabic: "تم تأجيل الموعد في اللحظة الأخيرة، لذلك نبلغ جميع المعنيين." },
+      { id: 15, level: "B1", german: "Die Verbindung war häufig instabil. Darum speichern wir die Daten lokal.", arabic: "كان الاتصال غير مستقر كثيرًا، لذلك نحفظ البيانات محليًا." },
+      { id: 16, level: "B1", german: "Er verfügt über viel Erfahrung. Darum wurde ihm die Leitung übertragen.", arabic: "يمتلك خبرة واسعة، لذلك أُسندت إليه الإدارة." },
+      { id: 17, level: "B1", german: "Die Vorschriften haben sich geändert. Darum müssen wir den Vertrag anpassen.", arabic: "تغيرت اللوائح، لذلك يجب علينا تعديل العقد." },
+      { id: 18, level: "B1", german: "Die Rückmeldungen waren überwiegend positiv. Darum führen wir das Projekt fort.", arabic: "كانت الردود إيجابية في الغالب، لذلك نواصل المشروع." },
+      { id: 19, level: "B1", german: "Auf der Strecke gab es eine Störung. Darum nahmen wir den Ersatzbus.", arabic: "كان هناك عطل على المسار، لذلك استقللنا الحافلة البديلة." },
+      { id: 20, level: "B1", german: "Die Argumente waren überzeugend. Darum stimmte das Team dem Vorschlag zu.", arabic: "كانت الحجج مقنعة، لذلك وافق الفريق على الاقتراح." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenDarum() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenDarum() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenDarum() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

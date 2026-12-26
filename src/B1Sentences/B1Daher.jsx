@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'daher-sentences',
     title: 'جمل أداة الربط (daher) - لذلك / لهذا السبب',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Es regnet stark. Daher bleiben wir zu Hause.", arabic: "تمطر بغزارة، لذلك نبقى في المنزل." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Es regnet stark. Daher bleiben wir zu Hause.", arabic: "تمطر بغزارة، لذلك نبقى في المنزل." },
+      { id: 2, level: "A1", german: "Ich bin müde. Daher gehe ich früh schlafen.", arabic: "أنا متعب، لذلك أذهب للنوم مبكرًا." },
+      { id: 3, level: "A1", german: "Er hat keine Zeit. Daher kommt er heute nicht.", arabic: "ليس لديه وقت، لذلك لن يأتي اليوم." },
+      { id: 4, level: "A1", german: "Das Essen ist sehr lecker. Daher essen wir hier gern.", arabic: "الطعام لذيذ جدًا، لذلك نحب أن نأكل هنا." },
+      { id: 5, level: "A1", german: "Ich lerne viel Deutsch. Daher spreche ich schon besser.", arabic: "أذاكر الألمانية كثيرًا، لذلك أتحدث بشكل أفضل بالفعل." },
+      { id: 6, level: "A1", german: "Der Bus kommt zu spät. Daher nehme ich ein Taxi.", arabic: "الحافلة متأخرة، لذلك آخذ سيارة أجرة." },
+      { id: 7, level: "A1", german: "Sie ist krank. Daher geht sie heute zum Arzt.", arabic: "هي مريضة، لذلك تذهب اليوم إلى الطبيب." },
+      { id: 8, level: "A1", german: "Wir haben wenig Geld. Daher kaufen wir heute nichts.", arabic: "معنا مال قليل، لذلك لا نشتري شيئًا اليوم." },
+      { id: 9, level: "A1", german: "Das Wetter ist schön. Daher machen wir ein Picknick.", arabic: "الطقس جميل، لذلك نقوم بنزهة." },
+      { id: 10, level: "A1", german: "Er hat gut geübt. Daher besteht er die Prüfung.", arabic: "لقد تدرب جيدًا، لذلك ينجح في الامتحان." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Ich bin müde. Daher gehe ich früh schlafen.", arabic: "أنا متعب، لذلك أذهب للنوم مبكرًا." },
-      { id: 3, german: "Er hat keine Zeit. Daher kommt er heute nicht.", arabic: "ليس لديه وقت، لذلك لن يأتي اليوم." },
-      { id: 4, german: "Das Essen ist sehr lecker. Daher essen wir hier gern.", arabic: "الطعام لذيذ جدًا، لذلك نحب أن نأكل هنا." },
-      { id: 5, german: "Ich lerne viel Deutsch. Daher spreche ich schon besser.", arabic: "أذاكر الألمانية كثيرًا، لذلك أتحدث بشكل أفضل بالفعل." },
-      { id: 6, german: "Der Bus kommt zu spät. Daher nehme ich ein Taxi.", arabic: "الحافلة متأخرة، لذلك آخذ سيارة أجرة." },
-      { id: 7, german: "Sie ist krank. Daher geht sie heute zum Arzt.", arabic: "هي مريضة، لذلك تذهب اليوم إلى الطبيب." },
-      { id: 8, german: "Wir haben wenig Geld. Daher kaufen wir heute nichts.", arabic: "معنا مال قليل، لذلك لا نشتري شيئًا اليوم." },
-      { id: 9, german: "Das Wetter ist schön. Daher machen wir ein Picknick.", arabic: "الطقس جميل، لذلك نقوم بنزهة." },
-      { id: 10, german: "Er hat gut geübt. Daher besteht er die Prüfung.", arabic: "لقد تدرب جيدًا، لذلك ينجح في الامتحان." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Die Nachfrage ist deutlich gestiegen. Daher erhöhen wir unsere Produktion.", arabic: "ارتفع الطلب بشكل واضح، لذلك نزيد إنتاجنا." },
+      { id: 12, level: "B1", german: "Einige Unterlagen waren unvollständig. Daher verzögert sich die Bearbeitung.", arabic: "كانت بعض المستندات غير مكتملة، لذلك تتأخر المعالجة." },
+      { id: 13, level: "B1", german: "Die Kosten überschreiten das Budget. Daher suchen wir nach einer günstigeren Lösung.", arabic: "تتجاوز التكاليف الميزانية، لذلك نبحث عن حل أرخص." },
+      { id: 14, level: "B1", german: "Der Termin wurde kurzfristig verschoben. Daher informieren wir alle Teilnehmer.", arabic: "تم تأجيل الموعد في اللحظة الأخيرة، لذلك نبلغ جميع المشاركين." },
+      { id: 15, level: "B1", german: "Die Verbindung war häufig unterbrochen. Daher speichern wir die Daten nun lokal.", arabic: "كان الاتصال ينقطع كثيرًا، لذلك نحفظ البيانات الآن محليًا." },
+      { id: 16, level: "B1", german: "Er verfügt über viel Berufserfahrung. Daher wurde ihm die Projektleitung übertragen.", arabic: "يمتلك خبرة مهنية واسعة، لذلك أُسندت إليه إدارة المشروع." },
+      { id: 17, level: "B1", german: "Die Vorschriften haben sich geändert. Daher müssen wir den Vertrag überarbeiten.", arabic: "تغيرت اللوائح، لذلك يجب علينا مراجعة العقد." },
+      { id: 18, level: "B1", german: "Die Kundenbewertungen fielen überwiegend positiv aus. Daher empfehlen viele den Service.", arabic: "جاءت تقييمات العملاء إيجابية في الغالب، لذلك يوصي كثيرون بالخدمة." },
+      { id: 19, level: "B1", german: "Auf der Autobahn gab es eine Sperrung. Daher erreichten wir das Ziel verspätet.", arabic: "كان هناك إغلاق على الطريق السريع، لذلك وصلنا إلى الوجهة متأخرين." },
+      { id: 20, level: "B1", german: "Die Argumente klangen sehr überzeugend. Daher stimmte das Team dem Vorschlag zu.", arabic: "بدت الحجج مقنعة جدًا، لذلك وافق الفريق على الاقتراح." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenDaher() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenDaher() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenDaher() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'sodass-sentences',
     title: 'جمل أداة الربط (sodass) - بحيث إن / لدرجة أن',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Er war krank, sodass er absagen musste.", arabic: "كان مريضًا، لدرجة أنه اضطر للاعتذار." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Er war krank, sodass er absagen musste.", arabic: "كان مريضًا، لدرجة أنه اضطر للاعتذار." },
+      { id: 2, level: "A1", german: "Es regnete stark, sodass wir zu Hause blieben.", arabic: "كانت تمطر بغزارة، بحيث إننا بقينا في المنزل." },
+      { id: 3, level: "A1", german: "Ich war sehr müde, sodass ich früh schlafen ging.", arabic: "كنت متعبًا جدًا، لدرجة أنني ذهبت للنوم مبكرًا." },
+      { id: 4, level: "A1", german: "Der Film war langweilig, sodass viele gingen.", arabic: "كان الفيلم مملًا، لدرجة أن كثيرين رحلوا." },
+      { id: 5, level: "A1", german: "Er hat viel gelernt, sodass er die Prüfung bestand.", arabic: "لقد ذاكر كثيرًا، بحيث إنه اجتاز الامتحان." },
+      { id: 6, level: "A1", german: "Das Wetter war schön, sodass wir lange spazierten.", arabic: "كان الطقس جميلًا، لدرجة أننا تنزهنا طويلًا." },
+      { id: 7, level: "A1", german: "Sie hatte keine Zeit, sodass sie nicht kam.", arabic: "لم يكن لديها وقت، بحيث إنها لم تأتِ." },
+      { id: 8, level: "A1", german: "Der Kaffee war zu heiß, sodass ich warten musste.", arabic: "كانت القهوة ساخنة جدًا، لدرجة أنني اضطررت للانتظار." },
+      { id: 9, level: "A1", german: "Es gab starken Stau, sodass wir zu spät kamen.", arabic: "كان هناك ازدحام مروري شديد، بحيث إننا وصلنا متأخرين." },
+      { id: 10, level: "A1", german: "Ich habe gut geübt, sodass ich jetzt besser spreche.", arabic: "لقد تدربت جيدًا، بحيث إنني الآن أتحدث بشكل أفضل." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Es regnete stark, sodass wir zu Hause blieben.", arabic: "كانت تمطر بغزارة، بحيث إننا بقينا في المنزل." },
-      { id: 3, german: "Ich war sehr müde, sodass ich früh schlafen ging.", arabic: "كنت متعبًا جدًا، لدرجة أنني ذهبت للنوم مبكرًا." },
-      { id: 4, german: "Der Film war langweilig, sodass viele gingen.", arabic: "كان الفيلم مملًا، لدرجة أن كثيرين رحلوا." },
-      { id: 5, german: "Er hat viel gelernt, sodass er die Prüfung bestand.", arabic: "لقد ذاكر كثيرًا، بحيث إنه اجتاز الامتحان." },
-      { id: 6, german: "Das Wetter war schön, sodass wir lange spazierten.", arabic: "كان الطقس جميلًا، لدرجة أننا تنزهنا طويلًا." },
-      { id: 7, german: "Sie hatte keine Zeit, sodass sie nicht kam.", arabic: "لم يكن لديها وقت، بحيث إنها لم تأتِ." },
-      { id: 8, german: "Der Kaffee war zu heiß, sodass ich warten musste.", arabic: "كانت القهوة ساخنة جدًا، لدرجة أنني اضطررت للانتظار." },
-      { id: 9, german: "Es gab starken Stau, sodass wir zu spät kamen.", arabic: "كان هناك ازدحام مروري شديد، بحيث إننا وصلنا متأخرين." },
-      { id: 10, german: "Ich habe gut geübt, sodass ich jetzt besser spreche.", arabic: "لقد تدربت جيدًا، بحيث إنني الآن أتحدث بشكل أفضل." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Die Nachfrage ist stark gestiegen, sodass wir die Kapazität erhöhen mussten.", arabic: "ارتفع الطلب بشكل كبير، بحيث إننا اضطررنا لزيادة الطاقة الاستيعابية." },
+      { id: 12, level: "B1", german: "Einige Unterlagen fehlten noch, sodass sich die Bearbeitung verzögerte.", arabic: "كانت بعض المستندات لا تزال ناقصة، لدرجة أن المعالجة تأخرت." },
+      { id: 13, level: "B1", german: "Die Kosten überschritten das Budget, sodass wir Alternativen prüfen mussten.", arabic: "تجاوزت التكاليف الميزانية، بحيث إننا اضطررنا لفحص بدائل." },
+      { id: 14, level: "B1", german: "Der Termin wurde kurzfristig verschoben, sodass alle Teilnehmer informiert wurden.", arabic: "تم تأجيل الموعد في اللحظة الأخيرة، لدرجة أنه تم إبلاغ جميع المشاركين." },
+      { id: 15, level: "B1", german: "Die Verbindung war häufig instabil, sodass wir die Daten lokal speicherten.", arabic: "كان الاتصال غير مستقر كثيرًا، بحيث إننا حفظنا البيانات محليًا." },
+      { id: 16, level: "B1", german: "Die Maßnahme zeigte schnelle Erfolge, sodass sie ausgeweitet wurde.", arabic: "أظهر الإجراء نجاحات سريعة، لدرجة أنه تم توسيعه." },
+      { id: 17, level: "B1", german: "Die Regeln waren klar formuliert, sodass kaum Missverständnisse entstanden.", arabic: "كانت القواعد مصاغة بوضوح، بحيث إنه بالكاد نشأ سوء تفاهم." },
+      { id: 18, level: "B1", german: "Er bereitete sich gründlich vor, sodass die Präsentation überzeugend war.", arabic: "استعد بشكل شامل، لدرجة أن العرض التقديمي كان مقنعًا." },
+      { id: 19, level: "B1", german: "Die Strecke war teilweise gesperrt, sodass wir eine Umleitung nahmen.", arabic: "كان المسار مغلقًا جزئيًا، بحيث إننا سلكنا طريقًا بديلًا." },
+      { id: 20, level: "B1", german: "Die Anforderungen sind gestiegen, sodass eine Weiterbildung sinnvoll ist.", arabic: "ارتفعت المتطلبات، لدرجة أن التدريب المستمر أصبح مفيدًا." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenSodass() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenSodass() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenSodass() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

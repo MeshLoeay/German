@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'jedoch-sentences',
     title: 'جمل أداة الربط (jedoch) - ولكن / ومع ذلك',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Das Wetter war schlecht. Jedoch blieben wir optimistisch.", arabic: "كان الطقس سيئًا، ومع ذلك بقينا متفائلين." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Das Wetter war schlecht. Jedoch blieben wir optimistisch.", arabic: "كان الطقس سيئًا، ومع ذلك بقينا متفائلين." },
+      { id: 2, level: "A1", german: "Ich bin müde. Jedoch lerne ich heute noch.", arabic: "أنا متعب، ومع ذلك أذاكر اليوم أيضًا." },
+      { id: 3, level: "A1", german: "Das Essen ist teuer. Jedoch schmeckt es sehr gut.", arabic: "الطعام غالٍ، ومع ذلك طعمه لذيذ جدًا." },
+      { id: 4, level: "A1", german: "Er hat wenig Zeit. Jedoch hilft er seinen Freunden.", arabic: "لديه وقت قليل، ومع ذلك يساعد أصدقاءه." },
+      { id: 5, level: "A1", german: "Die Wohnung ist klein. Jedoch gefällt sie uns gut.", arabic: "الشقة صغيرة، ومع ذلك تعجبنا كثيرًا." },
+      { id: 6, level: "A1", german: "Es regnet draußen. Jedoch gehen wir spazieren.", arabic: "تمطر في الخارج، ومع ذلك نذهب للتنزه." },
+      { id: 7, level: "A1", german: "Deutsch ist am Anfang schwer. Jedoch macht es Spaß.", arabic: "الألمانية صعبة في البداية، ومع ذلك هي ممتعة." },
+      { id: 8, level: "A1", german: "Ich habe keinen Hunger. Jedoch esse ich ein Brot.", arabic: "لست جائعًا، ومع ذلك آكل خبزًا." },
+      { id: 9, level: "A1", german: "Der Film ist lang. Jedoch ist er sehr spannend.", arabic: "الفيلم طويل، ومع ذلك هو مشوق جدًا." },
+      { id: 10, level: "A1", german: "Sie ist noch jung. Jedoch arbeitet sie sehr fleißig.", arabic: "هي ما زالت صغيرة في السن، ومع ذلك تعمل بجد شديد." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Ich bin müde. Jedoch lerne ich heute noch.", arabic: "أنا متعب، ومع ذلك أذاكر اليوم أيضًا." },
-      { id: 3, german: "Das Essen ist teuer. Jedoch schmeckt es sehr gut.", arabic: "الطعام غالٍ، ومع ذلك طعمه لذيذ جدًا." },
-      { id: 4, german: "Er hat wenig Zeit. Jedoch hilft er seinen Freunden.", arabic: "لديه وقت قليل، ومع ذلك يساعد أصدقاءه." },
-      { id: 5, german: "Die Wohnung ist klein. Jedoch gefällt sie uns gut.", arabic: "الشقة صغيرة، ومع ذلك تعجبنا كثيرًا." },
-      { id: 6, german: "Es regnet draußen. Jedoch gehen wir spazieren.", arabic: "تمطر في الخارج، ومع ذلك نذهب للتنزه." },
-      { id: 7, german: "Deutsch ist am Anfang schwer. Jedoch macht es Spaß.", arabic: "الألمانية صعبة في البداية، ومع ذلك هي ممتعة." },
-      { id: 8, german: "Ich habe keinen Hunger. Jedoch esse ich ein Brot.", arabic: "لست جائعًا، ومع ذلك آكل خبزًا." },
-      { id: 9, german: "Der Film ist lang. Jedoch ist er sehr spannend.", arabic: "الفيلم طويل، ومع ذلك هو مشوق جدًا." },
-      { id: 10, german: "Sie ist noch jung. Jedoch arbeitet sie sehr fleißig.", arabic: "هي ما زالت صغيرة في السن، ومع ذلك تعمل بجد شديد." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Die Bewerbung enthielt viele Qualifikationen. Jedoch entschied sich das Unternehmen für eine andere Person.", arabic: "احتوى طلب التقديم على مؤهلات كثيرة، ومع ذلك اختارت الشركة شخصًا آخر." },
+      { id: 12, level: "B1", german: "Wir hatten den Zeitplan sorgfältig erstellt. Jedoch kam es durch Lieferengpässe zu Verzögerungen.", arabic: "أعددنا الجدول الزمني بعناية، ومع ذلك حدثت تأخيرات بسبب نقص التوريد." },
+      { id: 13, level: "B1", german: "Der Vorschlag klang zunächst überzeugend. Jedoch fehlten konkrete Nachweise für die Finanzierung.", arabic: "بدا الاقتراح مقنعًا في البداية، ومع ذلك افتقر إلى إثباتات واضحة للتمويل." },
+      { id: 14, level: "B1", german: "Die Nachfrage nach dem Produkt stieg deutlich. Jedoch blieben die Margen aufgrund hoher Kosten gering.", arabic: "ارتفع الطلب على المنتج بشكل واضح، ومع ذلك بقيت الهوامش منخفضة بسبب التكاليف العالية." },
+      { id: 15, level: "B1", german: "Die Bedingungen wurden mehrfach erläutert. Jedoch bestanden bei einigen Teilnehmern weiterhin Unklarheiten.", arabic: "تم توضيح الشروط عدة مرات، ومع ذلك استمرت بعض الغموض لدى المشاركين." },
+      { id: 16, level: "B1", german: "Er hat die Prüfung knapp bestanden. Jedoch empfiehlt der Dozent eine Wiederholung der Grundlagen.", arabic: "اجتاز الامتحان بصعوبة، ومع ذلك يوصي المحاضر بإعادة مراجعة الأساسيات." },
+      { id: 17, level: "B1", german: "Die neue Software spart im Alltag Zeit. Jedoch erfordert die Umstellung eine längere Einarbeitung.", arabic: "يوفر البرنامج الجديد الوقت في الحياة اليومية، ومع ذلك يتطلب التحول فترة تدريب أطول." },
+      { id: 18, level: "B1", german: "Viele Kollegen bevorzugten den Online-Termin. Jedoch hielt die Leitung an einem Treffen vor Ort fest.", arabic: "فضل كثير من الزملاء الموعد الإلكتروني، ومع ذلك تمسكت الإدارة باجتماع حضوري." },
+      { id: 19, level: "B1", german: "Die Maßnahme löst das kurzfristige Problem. Jedoch bietet sie keine dauerhafte Lösung.", arabic: "يحل الإجراء المشكلة قصيرة المدى، ومع ذلك لا يقدم حلًا دائمًا." },
+      { id: 20, level: "B1", german: "Der Vertrag war bereits vorbereitet. Jedoch verzögerte sich die Unterzeichnung wegen offener Fragen.", arabic: "كان العقد جاهزًا بالفعل، ومع ذلك تأخر التوقيع بسبب أسئلة عالقة." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenJedoch() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenJedoch() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenJedoch() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

@@ -213,6 +213,9 @@ import Haus from './NewTopic1/Haus/Haus';
 import HausQuestion from './NewTopic1/Haus/HausQuestion';
 import HausConversation from './NewTopic1/Haus/HausConversation';
 import HausSentences from './NewTopic1/Haus/HausSentences';
+import HausRooms from './NewTopic1/Haus/HausRooms';
+import HausClean from './NewTopic1/Haus/HausClean';
+import HausNaber from './NewTopic1/Haus/HausNaber';
 
 import FamilyHome from './NewTopic1/Family/FamilyHome';
 import Family from './NewTopic1/Family/Family';
@@ -222,6 +225,21 @@ import FamilyConversation from './NewTopic1/Family/FamilyConversation';
 import FamilyStory from './NewTopic1/Family/FamilyStory';
 import FamilyWifeConversation from './NewTopic1/Family/FamilyWifeConversation';
 import FamilyAboutConversation from './NewTopic1/Family/FamilyAboutConversation';
+import FamilyMareg from './NewTopic1/Family/FamilyMareg';
+import FamilyFriends from './NewTopic1/Family/FamilyFriends';
+import FamilyChild from './NewTopic1/Family/FamilyChild';
+import FamilyCelebrations from './NewTopic1/Family/FamilyCelebrations';
+import FamilyProblems from './NewTopic1/Family/FamilyProblems';
+
+import FoodAndDrinkHome from './NewTopic1/FoodAndDrink/FoodAndDrinkHome';
+import FoodAndDrinkFruit from './NewTopic1/FoodAndDrink/FoodAndDrinkFruit';
+import FoodAndDrinkVegetables from './NewTopic1/FoodAndDrink/FoodAndDrinkVegetables';
+import FoodAndDrinkFruitAndVeg from './NewTopic1/FoodAndDrink/FoodAndDrinkFruitAndVeg';
+import FoodAndDrinkSentences from './NewTopic1/FoodAndDrink/FoodAndDrinkSentences';
+
+import SuperMarktHome from './NewTopic1/SuperMarkt/SuperMarktHome';
+import SuperMarktSentences from './NewTopic1/SuperMarkt/SuperMarktSentences';
+
 
 //
 import './style.css';
@@ -679,7 +697,7 @@ function App() {
                 <h1 style={{
                   margin: 0,
                   fontSize: '32px',
-                  fontWeight: '900',
+                  fontWeight: '700',
                   letterSpacing: '1px',
                   background: 'linear-gradient(135deg, #f838c8 0%, #818cf8 100%)',
                   WebkitBackgroundClip: 'text',
@@ -1560,6 +1578,9 @@ function App() {
         <Route path="/NewTopic1/Haus/HausQuestion" element={<HausQuestion />} />
         <Route path="/NewTopic1/Haus/HausConversation" element={<HausConversation />} />
         <Route path="/NewTopic1/Haus/HausSentences" element={<HausSentences />} />
+        <Route path="/NewTopic1/Haus/HausRooms" element={<HausRooms />} />
+        <Route path="/NewTopic1/Haus/HausClean" element={<HausClean />} />
+        <Route path="/NewTopic1/Haus/HausNaber" element={<HausNaber />} />
 
         <Route path="/NewTopic1/FamilyHome" element={<FamilyHome />} />
         <Route path="/NewTopic1/Family/Family" element={<Family />} />
@@ -1569,6 +1590,20 @@ function App() {
         <Route path="/NewTopic1/Family/FamilyWifeConversation" element={<FamilyWifeConversation />} />
         <Route path="/NewTopic1/Family/FamilyStory" element={<FamilyStory />} />
         <Route path="/NewTopic1/Family/FamilyAboutConversation" element={<FamilyAboutConversation />} />
+        <Route path="/NewTopic1/Family/FamilyMareg" element={<FamilyMareg />} />
+        <Route path="/NewTopic1/Family/FamilyFriends" element={<FamilyFriends />} />
+        <Route path="/NewTopic1/Family/FamilyChild" element={<FamilyChild />} />
+        <Route path="/NewTopic1/Family/FamilyCelebrations" element={<FamilyCelebrations />} />
+        <Route path="/NewTopic1/Family/FamilyProblems" element={<FamilyProblems />} />
+
+        <Route path="/NewTopic1/FoodAndDrinkHome" element={<FoodAndDrinkHome />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkFruit" element={<FoodAndDrinkFruit />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkVegetables" element={<FoodAndDrinkVegetables />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkFruitAndVeg" element={<FoodAndDrinkFruitAndVeg />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkSentences" element={<FoodAndDrinkSentences />} />
+
+        <Route path="/NewTopic1/SuperMarktHome" element={<SuperMarktHome />} />
+        <Route path="/NewTopic1/SuperMarkt/SuperMarktSentences" element={<SuperMarktSentences />} />
 
 
 {/*  */}

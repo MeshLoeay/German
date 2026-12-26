@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'obwohl-sentences',
     title: 'جمل أداة الربط (obwohl) - على الرغم من',
     sentences: [
-      // الجمل المستخرجة من الصورة
-      { id: 1, german: "Obwohl ich müde bin, gehe ich zum Sport.", arabic: "على الرغم من أنني متعب، أذهب لممارسة الرياضة." },
-      { id: 2, german: "Er kam, obwohl er keine Zeit hatte.", arabic: "لقد جاء على الرغم من أنه لم يكن لديه وقت." },
-      { id: 3, german: "Obwohl die Wohnung klein ist, gefällt sie mir.", arabic: "على الرغم من أن الشقة صغيرة، إلا أنها تعجبني." },
-      { id: 4, german: "Obwohl sie lange gelernt hat, ist sie nervös.", arabic: "على الرغم من أنها ذاكرت طويلًا، إلا أنها متوترة." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Obwohl ich müde bin, gehe ich zum Sport.", arabic: "على الرغم من أنني متعب، أذهب لممارسة الرياضة." },
+      { id: 2, level: "A1", german: "Er kam, obwohl er keine Zeit hatte.", arabic: "لقد جاء على الرغم من أنه لم يكن لديه وقت." },
+      { id: 3, level: "A1", german: "Obwohl die Wohnung klein ist, gefällt sie mir.", arabic: "على الرغم من أن الشقة صغيرة، إلا أنها تعجبني." },
+      { id: 4, level: "A1", german: "Obwohl sie lange gelernt hat, ist sie nervös.", arabic: "على الرغم من أنها ذاكرت طويلًا، إلا أنها متوترة." },
+      { id: 5, level: "A1", german: "Sie lächelte, obwohl sie traurig war.", arabic: "ابتسمت على الرغم من أنها كانت حزينة." },
+      { id: 6, level: "A1", german: "Wir gehen spazieren, obwohl es regnet.", arabic: "نذهب للتنزه على الرغم من أنها تمطر." },
+      { id: 7, level: "A1", german: "Obwohl das Essen teuer ist, schmeckt es nicht gut.", arabic: "على الرغم من أن الطعام غالٍ، إلا أن طعمه ليس جيدًا." },
+      { id: 8, level: "A1", german: "Er arbeitet heute, obwohl er krank ist.", arabic: "هو يعمل اليوم على الرغم من أنه مريض." },
+      { id: 9, level: "A1", german: "Obwohl ich wenig Geld habe, bin ich glücklich.", arabic: "على الرغم من أن معي مالًا قليلًا، إلا أنني سعيد." },
+      { id: 10, level: "A1", german: "Ich lerne weiter, obwohl es schon spät ist.", arabic: "أواصل المذاكرة على الرغم من أن الوقت أصبح متأخرًا." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 5, german: "Sie lächelte, obwohl sie traurig war.", arabic: "ابتسمت على الرغم من أنها كانت حزينة." },
-      { id: 6, german: "Wir gehen spazieren, obwohl es regnet.", arabic: "نذهب للتنزه على الرغم من أنها تمطر." },
-      { id: 7, german: "Obwohl das Essen teuer ist, schmeckt es nicht gut.", arabic: "على الرغم من أن الطعام غالٍ، إلا أن طعمه ليس جيدًا." },
-      { id: 8, german: "Er arbeitet heute, obwohl er krank ist.", arabic: "هو يعمل اليوم على الرغم من أنه مريض." },
-      { id: 9, german: "Obwohl ich wenig Geld habe, bin ich glücklich.", arabic: "على الرغم من أن معي مالًا قليلًا، إلا أنني سعيد." },
-      { id: 10, german: "Ich lerne weiter, obwohl es schon spät ist.", arabic: "أواصل المذاكرة على الرغم من أن الوقت أصبح متأخرًا." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Obwohl die Nachfrage stark gestiegen ist, bleiben die Preise stabil.", arabic: "على الرغم من أن الطلب ارتفع بشدة، تظل الأسعار مستقرة." },
+      { id: 12, level: "B1", german: "Wir führen das Projekt durch, obwohl einige Unterlagen noch fehlen.", arabic: "ننفذ المشروع على الرغم من أن بعض المستندات لا تزال ناقصة." },
+      { id: 13, level: "B1", german: "Obwohl der Termin verschoben wurde, nahmen alle Kollegen teil.", arabic: "على الرغم من تأجيل الموعد، شارك جميع الزملاء." },
+      { id: 14, level: "B1", german: "Sie hat den Vertrag unterschrieben, obwohl die Bedingungen streng sind.", arabic: "وقّعت العقد على الرغم من أن الشروط صارمة." },
+      { id: 15, level: "B1", german: "Obwohl die Verbindung instabil war, verlief die Besprechung erfolgreich.", arabic: "على الرغم من أن الاتصال كان غير مستقر، سار الاجتماع بنجاح." },
+      { id: 16, level: "B1", german: "Der Vorschlag wurde abgelehnt, obwohl er viele Vorteile bietet.", arabic: "تم رفض الاقتراح على الرغم من أنه يقدم مزايا كثيرة." },
+      { id: 17, level: "B1", german: "Obwohl die Frist knapp war, reichten wir den Antrag pünktlich ein.", arabic: "على الرغم من أن المهلة كانت ضيقة، قدمنا الطلب في الموعد." },
+      { id: 18, level: "B1", german: "Er übernahm die Leitung, obwohl ihm noch Erfahrung fehlte.", arabic: "تولى الإدارة على الرغم من أن الخبرة كانت لا تزال تنقصه." },
+      { id: 19, level: "B1", german: "Obwohl die Maßnahme Kosten verursacht, lohnt sie sich langfristig.", arabic: "على الرغم من أن الإجراء يسبب تكاليف، إلا أنه مجدٍ على المدى الطويل." },
+      { id: 20, level: "B1", german: "Wir empfehlen diese Lösung, obwohl eine Umstellung nötig ist.", arabic: "نوصي بهذا الحل على الرغم من أن التغيير ضروري." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenObwohl() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenObwohl() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenObwohl() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'allerdings-sentences',
     title: 'جمل أداة الربط (allerdings) - ولكن / ومع ذلك',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Das Essen war gut, allerdings etwas teuer.", arabic: "كان الطعام جيدًا، ولكن غاليًا بعض الشيء." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Das Essen war gut, allerdings etwas teuer.", arabic: "كان الطعام جيدًا، ولكن غاليًا بعض الشيء." },
+      { id: 2, level: "A1", german: "Ich gehe gern spazieren, allerdings nicht bei Regen.", arabic: "أحب الذهاب للتنزه، ولكن ليس وقت المطر." },
+      { id: 3, level: "A1", german: "Der Film ist interessant, allerdings sehr lang.", arabic: "الفيلم شيق، ولكن طويل جدًا." },
+      { id: 4, level: "A1", german: "Wir können heute kommen, allerdings erst abends.", arabic: "يمكننا المجيء اليوم، ولكن في المساء فقط." },
+      { id: 5, level: "A1", german: "Das Zimmer ist schön, allerdings ziemlich klein.", arabic: "الغرفة جميلة، ولكن صغيرة جدًا." },
+      { id: 6, level: "A1", german: "Ich habe heute Zeit, allerdings nur eine Stunde.", arabic: "لديّ وقت اليوم، ولكن ساعة واحدة فقط." },
+      { id: 7, level: "A1", german: "Deutsch ist hilfreich, allerdings am Anfang schwer.", arabic: "الألمانية مفيدة، ولكن صعبة في البداية." },
+      { id: 8, level: "A1", german: "Er spricht gut Englisch, allerdings etwas langsam.", arabic: "هو يتحدث الإنجليزية جيدًا، ولكن ببطء قليلًا." },
+      { id: 9, level: "A1", german: "Die Tasche gefällt mir, allerdings ist sie zu teuer.", arabic: "الحقيبة تعجبني، ولكنها غالية جدًا." },
+      { id: 10, level: "A1", german: "Ich möchte mitfahren, allerdings habe ich kein Ticket.", arabic: "أريد السفر معكم، ولكن ليس معي تذكرة." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Ich gehe gern spazieren, allerdings nicht bei Regen.", arabic: "أحب الذهاب للتنزه، ولكن ليس وقت المطر." },
-      { id: 3, german: "Der Film ist interessant, allerdings sehr lang.", arabic: "الفيلم شيق، ولكن طويل جدًا." },
-      { id: 4, german: "Wir können heute kommen, allerdings erst abends.", arabic: "يمكننا المجيء اليوم، ولكن في المساء فقط." },
-      { id: 5, german: "Das Zimmer ist schön, allerdings ziemlich klein.", arabic: "الغرفة جميلة، ولكن صغيرة جدًا." },
-      { id: 6, german: "Ich habe heute Zeit, allerdings nur eine Stunde.", arabic: "لديّ وقت اليوم، ولكن ساعة واحدة فقط." },
-      { id: 7, german: "Deutsch ist hilfreich, allerdings am Anfang schwer.", arabic: "الألمانية مفيدة، ولكن صعبة في البداية." },
-      { id: 8, german: "Er spricht gut Englisch, allerdings etwas langsam.", arabic: "هو يتحدث الإنجليزية جيدًا، ولكن ببطء قليلًا." },
-      { id: 9, german: "Die Tasche gefällt mir, allerdings ist sie zu teuer.", arabic: "الحقيبة تعجبني، ولكنها غالية جدًا." },
-      { id: 10, german: "Ich möchte mitfahren, allerdings habe ich kein Ticket.", arabic: "أريد السفر معكم، ولكن ليس معي تذكرة." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Das Angebot klingt attraktiv, allerdings sind die Bedingungen sehr streng.", arabic: "العرض يبدو جذابًا، ومع ذلك فإن الشروط صارمة جدًا." },
+      { id: 12, level: "B1", german: "Wir unterstützen den Vorschlag, allerdings müssen wir die Kosten genau kalkulieren.", arabic: "ندعم الاقتراح، ومع ذلك يجب علينا حساب التكاليف بدقة." },
+      { id: 13, level: "B1", german: "Die neue Software ist effizient, allerdings erfordert sie eine gründliche Einarbeitung.", arabic: "البرنامج الجديد فعّال، ومع ذلك يتطلب تدريبًا شاملًا." },
+      { id: 14, level: "B1", german: "Er hat die Prüfung bestanden, allerdings war sein Ergebnis knapper als erwartet.", arabic: "اجتاز الامتحان، ومع ذلك كانت نتيجته أضعف من المتوقع." },
+      { id: 15, level: "B1", german: "Die Wohnung liegt zentral, allerdings ist die Umgebung nachts ziemlich laut.", arabic: "الشقة تقع في وسط المدينة، ومع ذلك فإن المنطقة صاخبة جدًا ليلًا." },
+      { id: 16, level: "B1", german: "Die Maßnahme zeigt erste Erfolge, allerdings bleibt noch viel zu tun.", arabic: "الإجراء يُظهر نجاحات أولية، ومع ذلك لا يزال هناك الكثير للقيام به." },
+      { id: 17, level: "B1", german: "Sie war für die Aufgabe geeignet, allerdings fehlte ihr die notwendige Erfahrung.", arabic: "كانت مناسبة للمهمة، ومع ذلك كانت تنقصها الخبرة اللازمة." },
+      { id: 18, level: "B1", german: "Der Vertrag wurde verlängert, allerdings gelten ab sofort neue Regeln.", arabic: "تم تمديد العقد، ومع ذلك تسري قواعد جديدة اعتبارًا من الآن." },
+      { id: 19, level: "B1", german: "Ich teile deine Meinung, allerdings sehe ich das Risiko etwas größer.", arabic: "أشاركك الرأي، ومع ذلك أرى المخاطرة أكبر قليلًا." },
+      { id: 20, level: "B1", german: "Das Gerät funktioniert zuverlässig, allerdings verbraucht es viel Strom.", arabic: "الجهاز يعمل بموثوقية، ومع ذلك يستهلك كهرباء كثيرة." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenAllerdings() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenAllerdings() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenAllerdings() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

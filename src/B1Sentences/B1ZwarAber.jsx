@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'zwar-aber-sentences',
     title: 'جمل أداة الربط (zwar ... aber) - صحيح أن ... ولكن ...',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Das Handy ist zwar teuer, aber es ist sehr gut.", arabic: "صحيح أن الهاتف غالٍ، ولكن هو جيد جدًا." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Das Handy ist zwar teuer, aber es ist sehr gut.", arabic: "صحيح أن الهاتف غالٍ، ولكن هو جيد جدًا." },
+      { id: 2, level: "A1", german: "Ich bin zwar müde, aber ich lerne noch.", arabic: "صحيح أنني متعب، ولكن ما زلت أذاكر." },
+      { id: 3, level: "A1", german: "Das Wetter ist zwar kalt, aber die Sonne scheint.", arabic: "صحيح أن الطقس بارد، ولكن الشمس تشرق." },
+      { id: 4, level: "A1", german: "Er hat zwar wenig Zeit, aber er hilft gern.", arabic: "صحيح أن لديه وقتًا قليلًا، ولكن يساعد بكل سرور." },
+      { id: 5, level: "A1", german: "Die Wohnung ist zwar klein, aber sie ist schön.", arabic: "صحيح أن الشقة صغيرة، ولكن هي جميلة." },
+      { id: 6, level: "A1", german: "Deutsch ist zwar schwer, aber es macht Spaß.", arabic: "صحيح أن الألمانية صعبة، ولكن هي ممتعة." },
+      { id: 7, level: "A1", german: "Ich habe zwar keinen Hunger, aber ich esse etwas.", arabic: "صحيح أنني لست جائعًا، ولكن آكل شيئًا." },
+      { id: 8, level: "A1", german: "Der Film ist zwar lang, aber er ist spannend.", arabic: "صحيح أن الفيلم طويل، ولكن هو مشوق." },
+      { id: 9, level: "A1", german: "Sie spricht zwar langsam, aber man versteht sie gut.", arabic: "صحيح أنها تتحدث ببطء، ولكن نفهمها جيدًا." },
+      { id: 10, level: "A1", german: "Wir haben zwar wenig Geld, aber wir sind zufrieden.", arabic: "صحيح أن معنا مالًا قليلًا، ولكن نحن راضون." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Ich bin zwar müde, aber ich lerne noch.", arabic: "صحيح أنني متعب، ولكن ما زلت أذاكر." },
-      { id: 3, german: "Das Wetter ist zwar kalt, aber die Sonne scheint.", arabic: "صحيح أن الطقس بارد، ولكن الشمس تشرق." },
-      { id: 4, german: "Er hat zwar wenig Zeit, aber er hilft gern.", arabic: "صحيح أن لديه وقتًا قليلًا، ولكن يساعد بكل سرور." },
-      { id: 5, german: "Die Wohnung ist zwar klein, aber sie ist schön.", arabic: "صحيح أن الشقة صغيرة، ولكن هي جميلة." },
-      { id: 6, german: "Deutsch ist zwar schwer, aber es macht Spaß.", arabic: "صحيح أن الألمانية صعبة، ولكن هي ممتعة." },
-      { id: 7, german: "Ich habe zwar keinen Hunger, aber ich esse etwas.", arabic: "صحيح أنني لست جائعًا، ولكن آكل شيئًا." },
-      { id: 8, german: "Der Film ist zwar lang, aber er ist spannend.", arabic: "صحيح أن الفيلم طويل، ولكن هو مشوق." },
-      { id: 9, german: "Sie spricht zwar langsam, aber man versteht sie gut.", arabic: "صحيح أنها تتحدث ببطء، ولكن نفهمها جيدًا." },
-      { id: 10, german: "Wir haben zwar wenig Geld, aber wir sind zufrieden.", arabic: "صحيح أن معنا مالًا قليلًا، ولكن نحن راضون." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Die Nachfrage ist zwar gestiegen, aber die Margen bleiben gering.", arabic: "صحيح أن الطلب ارتفع، ولكن الهوامش تظل منخفضة." },
+      { id: 12, level: "B1", german: "Der Vorschlag klingt zwar überzeugend, aber es fehlen noch Nachweise.", arabic: "صحيح أن الاقتراح يبدو مقنعًا، ولكن لا تزال هناك إثباتات ناقصة." },
+      { id: 13, level: "B1", german: "Die Kosten wurden zwar gesenkt, aber die Lieferzeiten sind länger.", arabic: "صحيح أنه تم خفض التكاليف، ولكن مدد التسليم أطول." },
+      { id: 14, level: "B1", german: "Der Termin wurde zwar verschoben, aber alle Teilnehmer wurden informiert.", arabic: "صحيح أنه تم تأجيل الموعد، ولكن تم إبلاغ جميع المشاركين." },
+      { id: 15, level: "B1", german: "Die Maßnahme entlastet zwar kurzfristig, aber sie löst das Problem nicht dauerhaft.", arabic: "صحيح أن الإجراء يخفف على المدى القصير، ولكن لا يحل المشكلة بشكل دائم." },
+      { id: 16, level: "B1", german: "Die neue Software spart zwar Zeit, aber die Umstellung erfordert Aufwand.", arabic: "صحيح أن البرنامج الجديد يوفر الوقت، ولكن التحول يتطلب جهدًا." },
+      { id: 17, level: "B1", german: "Viele Kollegen bevorzugen zwar Homeoffice, aber einige arbeiten lieber vor Ort.", arabic: "صحيح أن كثيرًا من الزملاء يفضلون العمل عن بُعد، ولكن البعض يفضل العمل في الموقع." },
+      { id: 18, level: "B1", german: "Der Vertrag war zwar vorbereitet, aber die Unterzeichnung verzögerte sich.", arabic: "صحيح أن العقد كان جاهزًا، ولكن التوقيع تأخر." },
+      { id: 19, level: "B1", german: "Die Prüfung fiel zwar anspruchsvoll aus, aber die meisten bestanden sie.", arabic: "صحيح أن الامتحان جاء متطلبًا، ولكن الأغلبية اجتازته." },
+      { id: 20, level: "B1", german: "Die Unterlagen sind zwar vollständig, aber die Genehmigung steht noch aus.", arabic: "صحيح أن المستندات مكتملة، ولكن الموافقة لا تزال معلقة." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenZwarAber() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenZwarAber() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenZwarAber() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

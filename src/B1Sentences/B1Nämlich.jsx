@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'naemlich-sentences',
     title: 'جمل أداة الربط (nämlich) - أصل / في الحقيقة',
     sentences: [
-      // الجمل المستخرجة من الصورة
-      { id: 1, german: "Ich helfe gern, ich habe nämlich heute frei.", arabic: "أساعد بكل سرور، أصل أنا إجازة اليوم." },
-      { id: 2, german: "Sie kann nicht kommen, sie ist nämlich im Urlaub.", arabic: "هي لا تستطيع أن تأتي، أصل هي في إجازة." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Ich helfe gern, ich habe nämlich heute frei.", arabic: "أساعد بكل سرور، أصل أنا إجازة اليوم." },
+      { id: 2, level: "A1", german: "Sie kann nicht kommen, sie ist nämlich im Urlaub.", arabic: "هي لا تستطيع أن تأتي، أصل هي في إجازة." },
+      { id: 3, level: "A1", german: "Ich gehe früh schlafen, ich bin nämlich sehr müde.", arabic: "أذهب للنوم مبكرًا، أصل أنا متعب جدًا." },
+      { id: 4, level: "A1", german: "Wir essen heute zu Hause, wir haben nämlich wenig Geld.", arabic: "نأكل اليوم في المنزل، أصل معنا مال قليل." },
+      { id: 5, level: "A1", german: "Er nimmt einen Regenschirm, es regnet nämlich draußen.", arabic: "هو يأخذ مظلة، أصل الدنيا تمطر في الخارج." },
+      { id: 6, level: "A1", german: "Ich trinke Tee, ich mag nämlich keinen Kaffee.", arabic: "أشرب شايًا، أصل أنا لا أحب القهوة." },
+      { id: 7, level: "A1", german: "Sie lernt viel Deutsch, sie möchte nämlich in Deutschland arbeiten.", arabic: "هي تذاكر ألماني كثيرًا، أصل هي تريد العمل في ألمانيا." },
+      { id: 8, level: "A1", german: "Wir fahren mit dem Zug, unser Auto ist nämlich kaputt.", arabic: "نسافر بالقطار، أصل سيارتنا معطلة." },
+      { id: 9, level: "A1", german: "Er kommt heute nicht, er hat nämlich eine Prüfung.", arabic: "هو لن يأتي اليوم، أصل لديه امتحان." },
+      { id: 10, level: "A1", german: "Ich bleibe heute hier, ich habe nämlich noch Arbeit.", arabic: "أبقى اليوم هنا، أصل ما زال لديّ عمل." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 3, german: "Ich gehe früh schlafen, ich bin nämlich sehr müde.", arabic: "أذهب للنوم مبكرًا، أصل أنا متعب جدًا." },
-      { id: 4, german: "Wir essen heute zu Hause, wir haben nämlich wenig Geld.", arabic: "نأكل اليوم في المنزل، أصل معنا مال قليل." },
-      { id: 5, german: "Er nimmt einen Regenschirm, es regnet nämlich draußen.", arabic: "هو يأخذ مظلة، أصل الدنيا تمطر في الخارج." },
-      { id: 6, german: "Ich trinke Tee, ich mag nämlich keinen Kaffee.", arabic: "أشرب شايًا، أصل أنا لا أحب القهوة." },
-      { id: 7, german: "Sie lernt viel Deutsch, sie möchte nämlich in Deutschland arbeiten.", arabic: "هي تذاكر ألماني كثيرًا، أصل هي تريد العمل في ألمانيا." },
-      { id: 8, german: "Wir fahren mit dem Zug, unser Auto ist nämlich kaputt.", arabic: "نسافر بالقطار، أصل سيارتنا معطلة." },
-      { id: 9, german: "Er kommt heute nicht, er hat nämlich eine Prüfung.", arabic: "هو لن يأتي اليوم، أصل لديه امتحان." },
-      { id: 10, german: "Ich bleibe heute hier, ich habe nämlich noch Arbeit.", arabic: "أبقى اليوم هنا، أصل ما زال لديّ عمل." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Wir müssen den Termin verschieben, es fehlen nämlich noch wichtige Unterlagen.", arabic: "يجب علينا تأجيل الموعد، أصل لا تزال هناك مستندات مهمة ناقصة." },
+      { id: 12, level: "B1", german: "Der Antrag wurde abgelehnt, die Frist war nämlich bereits abgelaufen.", arabic: "تم رفض الطلب، أصل المهلة كانت قد انتهت بالفعل." },
+      { id: 13, level: "B1", german: "Ich empfehle diese Software, sie spart nämlich im Alltag viel Zeit.", arabic: "أنصح بهذا البرنامج، أصل هو يوفر وقتًا كثيرًا في الحياة اليومية." },
+      { id: 14, level: "B1", german: "Die Besprechung dauert länger, wir haben nämlich viele offene Fragen geklärt.", arabic: "الاجتماع يستغرق وقتًا أطول، أصل حسمنا أسئلة عالقة كثيرة." },
+      { id: 15, level: "B1", german: "Er konnte am Projekt nicht teilnehmen, er hatte nämlich eine andere Verpflichtung.", arabic: "لم يستطع المشاركة في المشروع، أصل كان لديه التزام آخر." },
+      { id: 16, level: "B1", german: "Wir prüfen die Angebote erneut, die Preise haben nämlich deutlich geschwankt.", arabic: "نراجع العروض من جديد، أصل الأسعار تقلبت بشكل واضح." },
+      { id: 17, level: "B1", german: "Die Verbindung war instabil, wir haben nämlich lokal gearbeitet.", arabic: "كان الاتصال غير مستقر، أصل عملنا محليًا." },
+      { id: 18, level: "B1", german: "Sie hat die Stelle angenommen, die Bedingungen sind nämlich sehr fair.", arabic: "قبلت الوظيفة، أصل الشروط عادلة جدًا." },
+      { id: 19, level: "B1", german: "Die Maßnahme zeigt Wirkung, die Beschwerden sind nämlich zurückgegangen.", arabic: "الإجراء يُظهر أثره، أصل الشكاوى تراجعت." },
+      { id: 20, level: "B1", german: "Wir brauchen eine klare Regelung, es gab nämlich bereits Missverständnisse.", arabic: "نحتاج إلى لائحة واضحة، أصل حدثت سوء تفاهم بالفعل." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenNaemlich() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenNaemlich() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenNaemlich() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

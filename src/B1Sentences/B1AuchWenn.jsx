@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'auch-wenn-sentences',
     title: 'جمل أداة الربط (auch wenn) - حتى لو',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Ich kaufe das Buch, auch wenn es teuer ist.", arabic: "سأشتري الكتاب حتى لو كان غاليًا." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Ich kaufe das Buch, auch wenn es teuer ist.", arabic: "سأشتري الكتاب حتى لو كان غاليًا." },
+      { id: 2, level: "A1", german: "Wir gehen spazieren, auch wenn es regnet.", arabic: "نذهب للتنزه حتى لو كانت تمطر." },
+      { id: 3, level: "A1", german: "Ich lerne heute, auch wenn ich müde bin.", arabic: "أذاكر اليوم حتى لو كنت متعبًا." },
+      { id: 4, level: "A1", german: "Er kommt mit, auch wenn er wenig Zeit hat.", arabic: "سيأتي معنا حتى لو كان لديه وقت قليل." },
+      { id: 5, level: "A1", german: "Sie geht zur Arbeit, auch wenn sie krank ist.", arabic: "تذهب إلى العمل حتى لو كانت مريضة." },
+      { id: 6, level: "A1", german: "Wir fahren los, auch wenn es kalt ist.", arabic: "ننطلق حتى لو كان الجو باردًا." },
+      { id: 7, level: "A1", german: "Ich probiere das Essen, auch wenn ich keinen Hunger habe.", arabic: "أجرب الطعام حتى لو لم أكن جائعًا." },
+      { id: 8, level: "A1", german: "Er spricht Deutsch, auch wenn er noch Fehler macht.", arabic: "يتحدث الألمانية حتى لو كان ما زال يرتكب أخطاء." },
+      { id: 9, level: "A1", german: "Wir bleiben hier, auch wenn es spät wird.", arabic: "نبقى هنا حتى لو تأخر الوقت." },
+      { id: 10, level: "A1", german: "Ich helfe dir, auch wenn ich viel Arbeit habe.", arabic: "أساعدك حتى لو كان لديّ عمل كثير." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Wir gehen spazieren, auch wenn es regnet.", arabic: "نذهب للتنزه حتى لو كانت تمطر." },
-      { id: 3, german: "Ich lerne heute, auch wenn ich müde bin.", arabic: "أذاكر اليوم حتى لو كنت متعبًا." },
-      { id: 4, german: "Er kommt mit, auch wenn er wenig Zeit hat.", arabic: "سيأتي معنا حتى لو كان لديه وقت قليل." },
-      { id: 5, german: "Sie geht zur Arbeit, auch wenn sie krank ist.", arabic: "تذهب إلى العمل حتى لو كانت مريضة." },
-      { id: 6, german: "Wir fahren los, auch wenn es kalt ist.", arabic: "ننطلق حتى لو كان الجو باردًا." },
-      { id: 7, german: "Ich probiere das Essen, auch wenn ich keinen Hunger habe.", arabic: "أجرب الطعام حتى لو لم أكن جائعًا." },
-      { id: 8, german: "Er spricht Deutsch, auch wenn er noch Fehler macht.", arabic: "يتحدث الألمانية حتى لو كان ما زال يرتكب أخطاء." },
-      { id: 9, german: "Wir bleiben hier, auch wenn es spät wird.", arabic: "نبقى هنا حتى لو تأخر الوقت." },
-      { id: 10, german: "Ich helfe dir, auch wenn ich viel Arbeit habe.", arabic: "أساعدك حتى لو كان لديّ عمل كثير." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Wir führen das Projekt durch, auch wenn die Bedingungen schwierig sind.", arabic: "ننفذ المشروع حتى لو كانت الظروف صعبة." },
+      { id: 12, level: "B1", german: "Er lehnt das Angebot nicht ab, auch wenn die Frist knapp ist.", arabic: "هو لا يرفض العرض حتى لو كانت المهلة ضيقة." },
+      { id: 13, level: "B1", german: "Sie nimmt an der Besprechung teil, auch wenn der Termin verschoben wurde.", arabic: "تشارك في الاجتماع حتى لو تم تأجيل الموعد." },
+      { id: 14, level: "B1", german: "Wir halten an dem Plan fest, auch wenn sich die Kosten erhöhen.", arabic: "نتمسك بالخطة حتى لو ارتفعت التكاليف." },
+      { id: 15, level: "B1", german: "Ich unterschreibe den Vertrag erst, auch wenn der Druck groß ist.", arabic: "لا أوقع العقد إلا بعد مراجعة، حتى لو كان الضغط كبيرًا." },
+      { id: 16, level: "B1", german: "Die Maßnahme wird umgesetzt, auch wenn noch Zweifel bestehen.", arabic: "يتم تنفيذ الإجراء حتى لو كانت لا تزال هناك شكوك." },
+      { id: 17, level: "B1", german: "Er bleibt sachlich, auch wenn die Kritik scharf formuliert ist.", arabic: "يبقى موضوعيًا حتى لو صيغ النقد بشكل حاد." },
+      { id: 18, level: "B1", german: "Wir nutzen diese Lösung, auch wenn sie eine Umstellung erfordert.", arabic: "نستخدم هذا الحل حتى لو تطلب تغييرًا في النظام." },
+      { id: 19, level: "B1", german: "Sie erklärt die Regel geduldig, auch wenn sie mehrfach nachgefragt wird.", arabic: "تشرح القاعدة بصبر حتى لو تم السؤال عنها عدة مرات." },
+      { id: 20, level: "B1", german: "Ich empfehle den Kurs weiter, auch wenn die Anforderungen hoch sind.", arabic: "أوصي بالكورس حتى لو كانت المتطلبات مرتفعة." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenAuchWenn() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenAuchWenn() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenAuchWenn() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

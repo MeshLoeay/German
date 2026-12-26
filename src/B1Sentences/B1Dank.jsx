@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'dank-sentences',
     title: 'جمل حرف الجر (dank) - بفضل',
     sentences: [
-      // الجملة المستخرجة من الصورة
-      { id: 1, german: "Dank deiner Hilfe habe ich die Prüfung bestanden.", arabic: "بفضل مساعدتك نجحتُ في الامتحان." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Dank deiner Hilfe habe ich die Prüfung bestanden.", arabic: "بفضل مساعدتك نجحتُ في الامتحان." },
+      { id: 2, level: "A1", german: "Dank des guten Wetters gehen wir heute spazieren.", arabic: "بفضل الطقس الجيد نذهب اليوم للتنزه." },
+      { id: 3, level: "A1", german: "Dank meines Lehrers verstehe ich Grammatik jetzt gut.", arabic: "بفضل معلمي أفهم القواعد الآن جيدًا." },
+      { id: 4, level: "A1", german: "Dank der schnellen Bahn kommen wir pünktlich an.", arabic: "بفضل القطار السريع نصل في الموعد." },
+      { id: 5, level: "A1", german: "Dank deiner Tipps lerne ich schneller Deutsch.", arabic: "بفضل نصائحك أتعلم الألمانية بشكل أسرع." },
+      { id: 6, level: "A1", german: "Dank des neuen Handys mache ich gute Fotos.", arabic: "بفضل الهاتف الجديد ألتقط صورًا جيدة." },
+      { id: 7, level: "A1", german: "Dank guter Vorbereitung bin ich heute ruhig.", arabic: "بفضل التحضير الجيد أنا هادئ اليوم." },
+      { id: 8, level: "A1", german: "Dank seiner Unterstützung finden wir schnell eine Wohnung.", arabic: "بفضل دعمه نجد شقة بسرعة." },
+      { id: 9, level: "A1", german: "Dank der Pause habe ich jetzt wieder Energie.", arabic: "بفضل الاستراحة لديّ الآن طاقة من جديد." },
+      { id: 10, level: "A1", german: "Dank deiner Einladung kommen wir gern.", arabic: "بفضل دعوتك نأتي بكل سرور." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 2, german: "Dank des guten Wetters gehen wir heute spazieren.", arabic: "بفضل الطقس الجيد نذهب اليوم للتنزه." },
-      { id: 3, german: "Dank meines Lehrers verstehe ich Grammatik jetzt gut.", arabic: "بفضل معلمي أفهم القواعد الآن جيدًا." },
-      { id: 4, german: "Dank der schnellen Bahn kommen wir pünktlich an.", arabic: "بفضل القطار السريع نصل في الموعد." },
-      { id: 5, german: "Dank deiner Tipps lerne ich schneller Deutsch.", arabic: "بفضل نصائحك أتعلم الألمانية بشكل أسرع." },
-      { id: 6, german: "Dank des neuen Handys mache ich gute Fotos.", arabic: "بفضل الهاتف الجديد ألتقط صورًا جيدة." },
-      { id: 7, german: "Dank guter Vorbereitung bin ich heute ruhig.", arabic: "بفضل التحضير الجيد أنا هادئ اليوم." },
-      { id: 8, german: "Dank seiner Unterstützung finden wir schnell eine Wohnung.", arabic: "بفضل دعمه نجد شقة بسرعة." },
-      { id: 9, german: "Dank der Pause habe ich jetzt wieder Energie.", arabic: "بفضل الاستراحة لديّ الآن طاقة من جديد." },
-      { id: 10, german: "Dank deiner Einladung kommen wir gern.", arabic: "بفضل دعوتك نأتي بكل سرور." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Dank der gründlichen Einarbeitung konnte sie die Aufgabe schnell übernehmen.", arabic: "بفضل التدريب الشامل استطاعت تولي المهمة بسرعة." },
+      { id: 12, level: "B1", german: "Dank einer stabilen Internetverbindung verlief die Besprechung ohne Störungen.", arabic: "بفضل اتصال إنترنت مستقر سار الاجتماع دون انقطاع." },
+      { id: 13, level: "B1", german: "Dank Ihres Hinweises haben wir den Fehler im Vertrag rechtzeitig korrigiert.", arabic: "بفضل ملاحظتكم صححنا الخطأ في العقد في الوقت المناسب." },
+      { id: 14, level: "B1", german: "Dank der effizienten Planung hielten wir alle Fristen problemlos ein.", arabic: "بفضل التخطيط الفعّال التزمنا بجميع المواعيد النهائية دون مشاكل." },
+      { id: 15, level: "B1", german: "Dank seiner langjährigen Erfahrung fand er sofort eine passende Lösung.", arabic: "بفضل خبرته الطويلة وجد فورًا حلًا مناسبًا." },
+      { id: 16, level: "B1", german: "Dank der neuen Software sparen wir bei der täglichen Arbeit viel Zeit.", arabic: "بفضل البرنامج الجديد نوفر الكثير من الوقت في العمل اليومي." },
+      { id: 17, level: "B1", german: "Dank der guten Zusammenarbeit im Team erreichten wir unser Ziel schneller.", arabic: "بفضل التعاون الجيد داخل الفريق حققنا هدفنا بشكل أسرع." },
+      { id: 18, level: "B1", german: "Dank eindeutiger Ergebnisse wurde der Vorschlag ohne Einwände angenommen.", arabic: "بفضل النتائج الواضحة تم قبول الاقتراح دون اعتراضات." },
+      { id: 19, level: "B1", german: "Dank regelmäßiger Rückmeldungen konnten wir den Service deutlich verbessern.", arabic: "بفضل التقييمات المنتظمة استطعنا تحسين الخدمة بشكل ملحوظ." },
+      { id: 20, level: "B1", german: "Dank Ihrer Geduld und Unterstützung fühle ich mich deutlich sicherer.", arabic: "بفضل صبركم ودعمكم أشعر بثقة أكبر بكثير." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenDank() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenDank() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenDank() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>

@@ -5,19 +5,29 @@ const categoriesData = [
     id: 'doch-sentences',
     title: 'جمل أداة الربط (doch) - ولكن',
     sentences: [
-      // الجمل المستخرجة من الصورة
-      { id: 1, german: "Er redet viel, doch er tut wenig.", arabic: "هو يتحدث كثيرًا، ولكن يفعل القليل." },
-      { id: 2, german: "Ich dachte, er kommt, doch er blieb zu Hause.", arabic: "ظننت أنه سيأتي، ولكن بقي في المنزل." },
+      // 10 جمل مستوى A1
+      { id: 1, level: "A1", german: "Er redet viel, doch er tut wenig.", arabic: "هو يتحدث كثيرًا، ولكن يفعل القليل." },
+      { id: 2, level: "A1", german: "Ich dachte, er kommt, doch er blieb zu Hause.", arabic: "ظننت أنه سيأتي، ولكن بقي في المنزل." },
+      { id: 3, level: "A1", german: "Ich bin müde, doch ich lerne noch.", arabic: "أنا متعب، ولكن ما زلت أذاكر." },
+      { id: 4, level: "A1", german: "Es regnet, doch wir gehen spazieren.", arabic: "إنها تمطر، ولكن نذهب للتنزه." },
+      { id: 5, level: "A1", german: "Das Essen ist teuer, doch es schmeckt gut.", arabic: "الطعام غالٍ، ولكن طعمه جيد." },
+      { id: 6, level: "A1", german: "Er hat wenig Zeit, doch er hilft gern.", arabic: "ليس لديه وقت كثير، ولكن يساعد بكل سرور." },
+      { id: 7, level: "A1", german: "Sie ist jung, doch sie arbeitet sehr fleißig.", arabic: "هي صغيرة في السن، ولكن تعمل بجد شديد." },
+      { id: 8, level: "A1", german: "Ich habe keinen Hunger, doch ich esse ein Brot.", arabic: "لست جائعًا، ولكن آكل خبزًا." },
+      { id: 9, level: "A1", german: "Der Film ist lang, doch er ist spannend.", arabic: "الفيلم طويل، ولكن هو مشوق." },
+      { id: 10, level: "A1", german: "Wir wollen kommen, doch wir haben heute keine Zeit.", arabic: "نريد أن نأتي، ولكن ليس لدينا وقت اليوم." },
 
-      // جمل إضافية بسيطة ومفيدة على نفس النمط
-      { id: 3, german: "Ich bin müde, doch ich lerne noch.", arabic: "أنا متعب، ولكن ما زلت أذاكر." },
-      { id: 4, german: "Es regnet, doch wir gehen spazieren.", arabic: "إنها تمطر، ولكن نذهب للتنزه." },
-      { id: 5, german: "Das Essen ist teuer, doch es schmeckt gut.", arabic: "الطعام غالٍ، ولكن طعمه جيد." },
-      { id: 6, german: "Er hat wenig Zeit, doch er hilft gern.", arabic: "ليس لديه وقت كثير، ولكن يساعد بكل سرور." },
-      { id: 7, german: "Sie ist jung, doch sie arbeitet sehr fleißig.", arabic: "هي صغيرة في السن، ولكن تعمل بجد شديد." },
-      { id: 8, german: "Ich habe keinen Hunger, doch ich esse ein Brot.", arabic: "لست جائعًا، ولكن آكل خبزًا." },
-      { id: 9, german: "Der Film ist lang, doch er ist spannend.", arabic: "الفيلم طويل، ولكن هو مشوق." },
-      { id: 10, german: "Wir wollen kommen, doch wir haben heute keine Zeit.", arabic: "نريد أن نأتي، ولكن ليس لدينا وقت اليوم." }
+      // 10 جمل مستوى B1
+      { id: 11, level: "B1", german: "Die Bewerbung enthielt viele Details, doch die Entscheidung fiel gegen ihn.", arabic: "احتوى طلب التقديم على تفاصيل كثيرة، ولكن القرار جاء ضده." },
+      { id: 12, level: "B1", german: "Wir hatten den Termin früh vereinbart, doch er wurde kurzfristig abgesagt.", arabic: "كنا قد اتفقنا على الموعد مبكرًا، ولكن تم إلغاؤه في اللحظة الأخيرة." },
+      { id: 13, level: "B1", german: "Der Vorschlag klang zunächst logisch, doch bei genauer Prüfung zeigten sich Lücken.", arabic: "بدا الاقتراح منطقيًا في البداية، ولكن عند الفحص الدقيق ظهرت ثغرات." },
+      { id: 14, level: "B1", german: "Die Kosten wurden deutlich gesenkt, doch die Qualität blieb auf hohem Niveau.", arabic: "تم خفض التكاليف بشكل ملحوظ، ولكن الجودة بقيت على مستوى مرتفع." },
+      { id: 15, level: "B1", german: "Sie wollte den Vertrag sofort unterschreiben, doch ihr fehlten noch Nachweise.", arabic: "أرادت توقيع العقد فورًا، ولكن كانت تنقصها إثباتات." },
+      { id: 16, level: "B1", german: "Die Maßnahme sollte den Verkehr entlasten, doch im Berufsverkehr kam es zu Staus.", arabic: "كان من المفترض أن يخفف الإجراء من الحركة، ولكن حدثت اختناقات في ساعة الذروة." },
+      { id: 17, level: "B1", german: "Er hat sich intensiv auf das Gespräch vorbereitet, doch er wirkte anfangs nervös.", arabic: "استعد للمقابلة بشكل مكثف، ولكن بدا متوترًا في البداية." },
+      { id: 18, level: "B1", german: "Die Verbindung war kaum stabil, doch wir konnten die Besprechung abschließen.", arabic: "كان الاتصال بالكاد مستقرًا، ولكن تمكنا من إنهاء الاجتماع." },
+      { id: 19, level: "B1", german: "Viele Kollegen lehnten die Änderung ab, doch die Mehrheit stimmte zu.", arabic: "رفض كثير من الزملاء التغيير، ولكن الأغلبية وافقت." },
+      { id: 20, level: "B1", german: "Die Unterlagen lagen vollständig vor, doch die Genehmigung verzögerte sich.", arabic: "كانت المستندات متوفرة بالكامل، ولكن الموافقة تأخرت." }
     ]
   }
 ];
@@ -78,6 +88,12 @@ export default function KonnektorenDoch() {
         </React.Fragment>
       );
     });
+  };
+
+  const getLevelBadgeColor = (level) => {
+    if (level === 'B1') return '#a855f7';
+    if (level === 'A2') return '#00bfff';
+    return '#22c55e';
   };
 
   return (
@@ -142,6 +158,22 @@ export default function KonnektorenDoch() {
           justify-content: center;
           font-size: 0.7rem;
           font-weight: bold;
+          z-index: 2;
+        }
+        .item-level {
+          position: absolute;
+          top: -11px;
+          right: 20px;
+          height: 22px;
+          padding: 0 8px;
+          border-radius: 12px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.7rem;
+          font-weight: bold;
+          direction: rtl;
           z-index: 2;
         }
         .audio-icon {
@@ -209,6 +241,14 @@ export default function KonnektorenDoch() {
                 >
                   <div className="item-number">{item.id}</div>
                   <div className="audio-icon">🔊</div>
+                  <div
+                    className="item-level"
+                    style={{
+                      backgroundColor: getLevelBadgeColor(item.level),
+                    }}
+                  >
+                    كلمات {item.level}
+                  </div>
                   <div className="sentence-row">
                     <div className="arabic-sentence">{item.arabic}</div>
                     <div className="german-sentence">{renderStyledGermanSentence(item.german)}</div>
