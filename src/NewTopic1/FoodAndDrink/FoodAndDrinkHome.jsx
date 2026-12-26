@@ -39,7 +39,7 @@ export default function HausHome() {
       },
       {
         to: "/NewTopic1/FoodAndDrink/FoodAndDrinkGbna",
-        label: "الالبان و الاجبان و انواع البيض",
+        label: "الالبان و الجبن و انواع البيض",
       },
       {
         to: "/NewTopic1/FoodAndDrink/FoodAndDrinkL7maa",
