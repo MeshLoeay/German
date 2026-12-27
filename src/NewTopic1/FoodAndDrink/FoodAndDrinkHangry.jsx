@@ -7,7 +7,7 @@ const mealsAndHungerSentencesData = [
     categoryNum: 1,
     categoryTitle: 'الوجبات والجوع والعطش — Mahlzeiten',
     german: 'das Essen',
-    pluralWord: 'die Essen',
+    pluralWord: '',
     arabic: 'الطعام / الأكل',
     sentences: [
       { german: 'Das Essen schmeckt sehr lecker.', arabic: 'الطعام طعمه لذيذ جدًا.' },
@@ -19,7 +19,7 @@ const mealsAndHungerSentencesData = [
     categoryNum: 1,
     categoryTitle: 'الوجبات والجوع والعطش — Mahlzeiten',
     german: 'das Frühstück',
-    pluralWord: 'die Frühstücke',
+    pluralWord: '',
     arabic: 'الفطور',
     sentences: [
       { german: 'Ich esse Frühstück um acht Uhr.', arabic: 'آكل الفطور الساعة الثامنة.' },
@@ -31,7 +31,7 @@ const mealsAndHungerSentencesData = [
     categoryNum: 1,
     categoryTitle: 'الوجبات والجوع والعطش — Mahlzeiten',
     german: 'das Mittagessen',
-    pluralWord: 'die Mittagessen',
+    pluralWord: '',
     arabic: 'الغداء',
     sentences: [
       { german: 'Wir essen Mittagessen in der Mensa.', arabic: 'نتناول الغداء في المقصف.' },
@@ -43,7 +43,7 @@ const mealsAndHungerSentencesData = [
     categoryNum: 1,
     categoryTitle: 'الوجبات والجوع والعطش — Mahlzeiten',
     german: 'das Abendessen',
-    pluralWord: 'die Abendessen',
+    pluralWord: '',
     arabic: 'العشاء',
     sentences: [
       { german: 'Das Abendessen ist meistens leicht.', arabic: 'العشاء يكون غالبًا خفيفًا.' },
@@ -172,7 +172,7 @@ const mealsAndHungerSentencesData = [
     categoryNum: 2,
     categoryTitle: 'إضافات الوجبات والتغذية — Zusätze',
     german: 'der Geschmack',
-    pluralWord: 'die Geschmäcker',
+    pluralWord: '',
     arabic: 'الطعم / النكهة',
     sentences: [
       { german: 'Der Geschmack ist mild und angenehm.', arabic: 'الطعم خفيف ومقبول.' }
