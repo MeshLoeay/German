@@ -6,6 +6,18 @@ export default function HausHome() {
     // مجموعة المنزل لوحدها
     [
       {
+        to: "/NewTopic1/Kitchen/KitchenAdawat",
+        label: "أدوات المطبخ",
+      },
+      {
+        to: "/NewTopic1/Kitchen/KitchenAghezaa",
+        label: "أجهزه المطبخ",
+      },
+      {
+        to: "/NewTopic1/Kitchen/KitchenMostalzamaat",
+        label: "مستلزمات المطبخ",
+      },
+      {
         to: "/NewTopic1/Kitchen/KitchenMatba5",
         label: "جمل - الطهى فى المطبخ",
       },

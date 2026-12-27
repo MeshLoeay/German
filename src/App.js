@@ -264,6 +264,9 @@ import SuperMarktSentences from './NewTopic1/SuperMarkt/SuperMarktSentences';
 
 import KitchenHome from './NewTopic1/Kitchen/KitchenHome';
 import KitchenMatba5 from './NewTopic1/Kitchen/KitchenMatba5';
+import KitchenAdawat from './NewTopic1/Kitchen/KitchenAdawat';
+import KitchenAghezaa from './NewTopic1/Kitchen/KitchenAghezaa';
+import KitchenMostalzamaat from './NewTopic1/Kitchen/KitchenMostalzamaat';
 
 
 import RestaurantHome from './NewTopic1/Restaurant/RestaurantHome';
@@ -1260,7 +1263,7 @@ function App() {
                     animation: 'glowAnimation 1.5s infinite alternate'
                   }}
                 >
-                  بنك المواضيع 2 : كلمات - جمل - أسئله
+                 بنك المواضيع - 7 موضوعات
                 </Link>
 
                 {[
@@ -1663,6 +1666,9 @@ function App() {
 
         <Route path="/NewTopic1/KitchenHome" element={<KitchenHome />} />
         <Route path="/NewTopic1/Kitchen/KitchenMatba5" element={<KitchenMatba5 />} />
+        <Route path="/NewTopic1/Kitchen/KitchenAdawat" element={<KitchenAdawat />} />
+        <Route path="/NewTopic1/Kitchen/KitchenAghezaa" element={<KitchenAghezaa />} />
+        <Route path="/NewTopic1/Kitchen/KitchenMostalzamaat" element={<KitchenMostalzamaat />} />
 
 
         <Route path="/NewTopic1/RestaurantHome" element={<RestaurantHome />} />
