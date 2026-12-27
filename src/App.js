@@ -251,7 +251,19 @@ import FoodAndDrink3sal from './NewTopic1/FoodAndDrink/FoodAndDrink3sal';
 import FoodAndDrinkMshrobat from './NewTopic1/FoodAndDrink/FoodAndDrinkMshrobat';
 
 import SuperMarktHome from './NewTopic1/SuperMarkt/SuperMarktHome';
+import SuperMarkt from './NewTopic1/SuperMarkt/SuperMarkt';
 import SuperMarktSentences from './NewTopic1/SuperMarkt/SuperMarktSentences';
+
+
+import KitchenHome from './NewTopic1/Kitchen/KitchenHome';
+import KitchenMatba5 from './NewTopic1/Kitchen/KitchenMatba5';
+
+
+import RestaurantHome from './NewTopic1/Restaurant/RestaurantHome';
+import RestaurantInside from './NewTopic1/Restaurant/RestaurantInside';
+import RestaurantCaffee from './NewTopic1/Restaurant/RestaurantCaffee';
+import RestaurantTalabaat from './NewTopic1/Restaurant/RestaurantTalabaat';
+import RestaurantNezaam from './NewTopic1/Restaurant/RestaurantNezaam';
 
 
 //
@@ -1629,7 +1641,19 @@ function App() {
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkMshrobat" element={<FoodAndDrinkMshrobat />} />
 
         <Route path="/NewTopic1/SuperMarktHome" element={<SuperMarktHome />} />
+        <Route path="/NewTopic1/SuperMarkt/SuperMarkt" element={<SuperMarkt />} />
         <Route path="/NewTopic1/SuperMarkt/SuperMarktSentences" element={<SuperMarktSentences />} />
+
+
+        <Route path="/NewTopic1/KitchenHome" element={<KitchenHome />} />
+        <Route path="/NewTopic1/Kitchen/KitchenMatba5" element={<KitchenMatba5 />} />
+
+
+        <Route path="/NewTopic1/RestaurantHome" element={<RestaurantHome />} />
+        <Route path="/NewTopic1/Restaurant/RestaurantInside" element={<RestaurantInside />} />
+        <Route path="/NewTopic1/Restaurant/RestaurantCaffee" element={<RestaurantCaffee />} />
+        <Route path="/NewTopic1/Restaurant/RestaurantTalabaat" element={<RestaurantTalabaat />} />
+        <Route path="/NewTopic1/Restaurant/RestaurantNezaam" element={<RestaurantNezaam />} />
 
 
 {/*  */}

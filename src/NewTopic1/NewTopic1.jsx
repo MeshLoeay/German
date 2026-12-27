@@ -222,6 +222,14 @@ export default function NewTopic1() {
         label: "دلع كرشك - الطعام و الشراب",
       },
       {
+        to: "/NewTopic1/KitchenHome",
+        label: "المطبخ",
+      },
+      {
+        to: "/NewTopic1/RestaurantHome",
+        label: "المطعم و المقهى",
+      },
+      {
         to: "/NewTopic1/SuperMarktHome",
         label: "السوبر ماركت",
       },

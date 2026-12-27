@@ -6,8 +6,12 @@ export default function HausHome() {
     // مجموعة المنزل لوحدها
     [
       {
+        to: "/NewTopic1/SuperMarkt/SuperMarkt",
+        label: "كلمات فى السوبر ماركت",
+      },
+      {
         to: "/NewTopic1/SuperMarkt/SuperMarktSentences",
-        label: "جمل فى السوبر ماركت",
+        label: "جمل - فى السوبر ماركت",
       },
 
     ],
