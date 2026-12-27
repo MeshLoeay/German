@@ -13,10 +13,10 @@ const fridgeItemsData = [
   // ثانياً: منتجات الألبان والأجبان والبيض
   { id: 8, german: "die Milch", arabic: "حليب", img: "https://png.pngtree.com/png-clipart/20230923/original/pngtree-a-truetolife-glass-of-milk-casts-shadow-against-a-white-background-png-image_12666904.png" },
   { id: 9, german: "die Butter", arabic: "زبدة", img: "https://cdn.mafrservices.com/sys-master-root/haf/hc2/9342285905950/512684_main.jpg" },
-  { id: 10, german: "der Käse", plural: "die Käse", arabic: "جبن أصفر", img: "https://cdn.mafrservices.com/sys-master-root/h30/ha5/9342441848862/361279_main.jpg?im=Resize=480" },
+  { id: 10, german: "der Käse", arabic: "جبن أصفر", img: "https://cdn.mafrservices.com/sys-master-root/h30/ha5/9342441848862/361279_main.jpg?im=Resize=480" },
   { id: 11, german: "der Frischkäse", arabic: "جبن كريمي", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9uxrK8Sswo2pnBSiiI50RGpFN__AizRZQ_KXYK8bCBg&s" },
   { id: 12, german: "der Quark", arabic: "جبن أبيض كريمي (قريش)", img: "https://cdn.mafrservices.com/sys-master-root/h3b/hef/30100589412382/327039_main.jpg" },
-  { id: 13, german: "der Yogurt", plural: "die Yogurts", arabic: "زبادي", img: "https://upload.wikimedia.org/wikipedia/commons/2/23/Cacik-1.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original" },
+  { id: 13, german: "der Yogurt", arabic: "زبادي", img: "https://upload.wikimedia.org/wikipedia/commons/2/23/Cacik-1.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original" },
   { id: 14, german: "das Ei", plural: "die Eier", arabic: "بيضة / بيض", img: "https://png.pngtree.com/png-clipart/20250501/original/pngtree-clean-egg-image-with-shine-realistic-and-fresh-kitchen-visual-png-image_20913885.png" },
   { id: 15, german: "die Sahne", arabic: "كريمة طازجة / قشطة", img: "https://www.yenersway.com/wp-content/uploads/2026/09/rich-cream-20260925164109.jpg" },
 
@@ -31,34 +31,34 @@ const fridgeItemsData = [
   { id: 26, german: "die Zwiebel", plural: "die Zwiebeln", arabic: "بصل", img: "https://mozare3.net/wp-content/uploads/2024/04/Red-Onion.jpg" },
   { id: 27, german: "die Zucchini", plural: "die Zucchinis", arabic: "كوسة", img: "https://png.pngtree.com/png-vector/20241219/ourlarge/pngtree-zucchini-vegetable-3d-clipart-png-image_14814185.png" },
   { id: 28, german: "die Aubergine", plural: "die Auberginen", arabic: "باذنجان", img: "https://kumquaty.com/public/uploads/all/6sjUgfAB8mDOjn7KqDtrWWjBq9GKPynkzsN4KRhD.jpg" },
-  // { id: 29, german: "der Brokkoli", plural: "die Brokkolis", arabic: "بروكلي", img: "https://i.ebayimg.com/images/g/kGAAAOSwGUlm7DIT/s-l1600.webp" },
+  // { id: 29, german: "der Brokkoli", arabic: "بروكلي", img: "https://i.ebayimg.com/images/g/kGAAAOSwGUlm7DIT/s-l1600.webp" },
   { id: 30, german: "der Spinat", arabic: "سبانخ", img: "https://images.matjrah.online/1404/image/cache/catalog/1751117359-%D8%B3%D8%A8%D8%A7%D9%86%D8%AE-1100x1100.png" },
 
   // رابعاً: الفواكه وعصائرها والمربى
   { id: 69, german: "das Obst", arabic: "فواكه", img: "https://i.ebayimg.com/images/g/hdUAAOSwZWVm7yhO/s-l960.webp" },
-  { id: 66, german: "der Obstsaft", plural: "die Obstsäfte", arabic: "عصير فواكه", img: "https://png.pngtree.com/png-clipart/20240403/original/pngtree-fruit-smoothie-glass-with-some-fruits-of-cocktail-berries-and-png-image_14745306.png" },
+  { id: 66, german: "der Obstsaft", arabic: "عصير فواكه", img: "https://png.pngtree.com/png-clipart/20240403/original/pngtree-fruit-smoothie-glass-with-some-fruits-of-cocktail-berries-and-png-image_14745306.png" },
   { id: 16, german: "der Apfel", plural: "die Äpfel", arabic: "تفاحة", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5X7UOE_VSok4cFejjVF6G9vCZRY3_e1Try0yx_pFQzA&s" },
-  { id: 57, german: "der Apfelsaft", plural: "die Apfelsäfte", arabic: "عصير تفاح", img: "https://png.pngtree.com/png-vector/20251101/ourmid/pngtree-fresh-apple-juice-a-refreshing-and-healthy-drink-transparent-background-png-image_17863196.webp" },
+  { id: 57, german: "der Apfelsaft", arabic: "عصير تفاح", img: "https://png.pngtree.com/png-vector/20251101/ourmid/pngtree-fresh-apple-juice-a-refreshing-and-healthy-drink-transparent-background-png-image_17863196.webp" },
   { id: 58, german: "die Mango", plural: "die Mangos", arabic: "مانجو", img: "https://egyptianwatermelon.com/wp-content/uploads/2026/01/%D9%85%D8%A7%D9%86%D8%AC%D9%88-%D9%86%D8%B9%D9%88%D9%85%D9%8A.webp" },
-  { id: 60, german: "der Mangosaft", plural: "die Mangosäfte", arabic: "عصير مانجو", img: "https://png.pngtree.com/png-vector/20260330/ourmid/pngtree-mango-juice-drink-png-image_19004105.webp" },
+  { id: 60, german: "der Mangosaft", arabic: "عصير مانجو", img: "https://png.pngtree.com/png-vector/20260330/ourmid/pngtree-mango-juice-drink-png-image_19004105.webp" },
   { id: 59, german: "die Zitrone", plural: "die Zitronen", arabic: "ليمون", img: "https://www.justfood.tv/UserFiles/t-3-4-7-2016.jpg" },
-  { id: 61, german: "der Zitronensaft", plural: "die Zitronensäfte", arabic: "عصير ليمون", img: "https://png.pngtree.com/png-clipart/20240612/original/pngtree-delicious-lemon-juice-in-summer-png-image_15305892.png" },
+  { id: 61, german: "der Zitronensaft", arabic: "عصير ليمون", img: "https://png.pngtree.com/png-clipart/20240612/original/pngtree-delicious-lemon-juice-in-summer-png-image_15305892.png" },
   { id: 17, german: "die Banane", plural: "die Bananen", arabic: "موزة", img: "https://q8eg.com/wp-content/uploads/2022/08/20246.imgcache.jpg" },
   { id: 18, german: "die Orange", plural: "die Orangen", arabic: "برتقالة", img: "https://png.pngtree.com/png-clipart/20190515/original/pngtree-orange-png-png-image_3619070.jpg" },
   { id: 56, german: "die Erdbeere", plural: "die Erdbeeren", arabic: "فراولة", img: "https://png.pngtree.com/png-clipart/20250105/original/pngtree-red-strawberry-graphic-with-shiny-details-png-image_18768074.png" },
-  { id: 55, german: "die Erdbeermarmelade", plural: "die Erdbeermarmeladen", arabic: "مربى فراولة", img: "https://cdn.salla.sa/vXbQgz/7dcc08df-ec2a-4dfe-a772-4cdbea802481-875x1000-xXnkrWD7QOmTOAM2aUxwXEwzhukFvZHfvjbKNFC4.webp" },
-  { id: 62, german: "die Ananas", plural: "die Ananas", arabic: "أناناس", img: "https://www.kumquaty.com/public/uploads/all/m19DsPrMfdiPZi8SnFTWbhnijpDOVE2AN9bdCxWt.jpg" },
+  { id: 55, german: "die Erdbeermarmelade", arabic: "مربى فراولة", img: "https://cdn.salla.sa/vXbQgz/7dcc08df-ec2a-4dfe-a772-4cdbea802481-875x1000-xXnkrWD7QOmTOAM2aUxwXEwzhukFvZHfvjbKNFC4.webp" },
+  { id: 62, german: "die Ananas", arabic: "أناناس", img: "https://www.kumquaty.com/public/uploads/all/m19DsPrMfdiPZi8SnFTWbhnijpDOVE2AN9bdCxWt.jpg" },
   { id: 63, german: "die Kiwi", plural: "die Kiwis", arabic: "كيوي", img: "https://www.elsupplier.com/_next/image?url=https%3A%2F%2Fportal.elsupplier.com%2Fbackend%2Fpublic%2Fstorage%2Fproducts%2F1581326065.jpeg&w=640&q=50" },
   { id: 64, german: "die Guave", plural: "die Guaven", arabic: "جوافة", img: "https://alahmadiashop.com/eg/wp-content/uploads/2019/11/082-guava.jpg" },
   { id: 65, german: "der Granatapfel", plural: "die Granatäpfel", arabic: "رمان", img: "https://png.pngtree.com/background/20250120/original/pngtree-ripe-pomegranate-fruit-fresh-picture-image_15405041.jpg" },
-  { id: 70, german: "die Marmelade", plural: "die Marmeladen", arabic: "مربى", img: "https://cdn.mafrservices.com/pim-content/UAE/media/product/1268112/1777971000/1268112_main.jpg" },
+  { id: 70, german: "die Marmelade", arabic: "مربى", img: "https://cdn.mafrservices.com/pim-content/UAE/media/product/1268112/1777971000/1268112_main.jpg" },
 
   // خامساً: المشروبات والعصائر العامة
   { id: 45, german: "das Wasser", arabic: "ماء بارد", img: "https://png.pngtree.com/png-clipart/20241005/original/pngtree-a-glass-of-water-png-image_16201009.png" },
-  { id: 67, german: "der Tee", plural: "die Tees", arabic: "شاي", img: "https://i.ebayimg.com/images/g/ww4AAOSweY9i5JW3/s-l1600.webp" },
-  { id: 68, german: "der Kaffee", plural: "die Kaffees", arabic: "قهوة", img: "https://i.ebayimg.com/images/g/iuEAAOSwotVkbz8K/s-l1600.webp" },
-  { id: 46, german: "der Saft", plural: "die Säfte", arabic: "عصير", img: "https://png.pngtree.com/png-vector/20260428/ourmid/pngtree-refreshing-layered-strawberry-and-mango-smoothie-with-mint-straw-png-image_19193056.webp" },
-  { id: 47, german: "die Cola", plural: "die Colas", arabic: "مشروب غازي (كولا)", img: "https://png.pngtree.com/png-vector/20240708/ourmid/pngtree-3d-tin-soft-drink-metal-can-on-transparent-background-png-image_13030384.png" },
+  { id: 67, german: "der Tee", arabic: "شاي", img: "https://i.ebayimg.com/images/g/ww4AAOSweY9i5JW3/s-l1600.webp" },
+  { id: 68, german: "der Kaffee", arabic: "قهوة", img: "https://i.ebayimg.com/images/g/iuEAAOSwotVkbz8K/s-l1600.webp" },
+  { id: 46, german: "der Saft", arabic: "عصير", img: "https://png.pngtree.com/png-vector/20260428/ourmid/pngtree-refreshing-layered-strawberry-and-mango-smoothie-with-mint-straw-png-image_19193056.webp" },
+  { id: 47, german: "die Cola", arabic: "مشروب غازي (كولا)", img: "https://png.pngtree.com/png-vector/20240708/ourmid/pngtree-3d-tin-soft-drink-metal-can-on-transparent-background-png-image_13030384.png" },
 
   // سادساً: البقالة، المعلبات والصوصات
   { id: 31, german: "die Schokolade", arabic: "شوكولاتة", img: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Chocolate.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original" },
@@ -74,16 +74,15 @@ const fridgeItemsData = [
   { id: 41, german: "die Dose Bohnen (Fasolias)", plural: "die Dosen Bohnen", arabic: "علبة فاصوليا معلبة", img: "https://png.pngtree.com/png-clipart/20250116/original/pngtree-a-can-of-baked-beans-food-clipart-illustration-png-image_20210644.png" },
   { id: 42, german: "der Dosenmais", arabic: "ذرة حلوة معلبة", img: "https://png.pngtree.com/png-clipart/20250525/original/pngtree-canned-sweet-corn-isolated-on-clean-white-background-png-image_21075288.png" },
   { id: 43, german: "der Dosentunfisch", arabic: "تونة معلبة", img: "https://image.made-in-china.com/2f0j00DbIoAJOPkpue/185g-Easy-Open-Canned-Tuna-Fish-in-Vegetable-Oil-with-Best-Quality.webp" },
-  { id: 44, german: "die Tomatenpaste", plural: "die Tomatenpasten", arabic: "معجون طماطم معلب", img: "https://img.waimaoniu.net/2266/2266-202102250857397424.jpeg?x-oss-process=image/format,webp" },
+  { id: 44, german: "die Tomatenpaste", arabic: "معجون طماطم معلب", img: "https://img.waimaoniu.net/2266/2266-202102250857397424.jpeg?x-oss-process=image/format,webp" },
   { id: 48, german: "die Suppe", plural: "die Suppen", arabic: "شوربة / حساء (جاهز)", img: "https://almmedia.almarai.com/Recipes/Creamy-Chicken-and-Vegetable-Soup321202495757AM.webp" },
-  { id: 49, german: "die Mayonnaise", plural: "die Mayonnaisen", arabic: "مايونيز", img: "https://png.pngtree.com/png-clipart/20241021/original/pngtree-mayonnaise-in-wooden-bowl-png-image_16448314.png" },
-  { id: 50, german: "der Ketchup", plural: "die Ketchups", arabic: "كاتشب", img: "https://png.pngtree.com/png-clipart/20240923/original/pngtree-tomato-ketchup-in-small-bowl-png-image_16070069.png" },
-  { id: 51, german: "der Senf", plural: "die Senfe", arabic: "مستردة / مسطردة", img: "https://thumbs.dreamstime.com/b/png-creamy-mustard-sauce-against-transparent-background-culinary-food-recipe-design-projects-png-creamy-mustard-sauce-381515201.jpg" },
-  { id: 52, german: "die Tomatensoße", plural: "die Tomatensoßen", arabic: "صلصة الطماطم", img: "https://png.pngtree.com/png-clipart/20241208/original/pngtree-ketchup-on-bowl-png-image_17706544.png" },
+  { id: 49, german: "die Mayonnaise", arabic: "مايونيز", img: "https://png.pngtree.com/png-clipart/20241021/original/pngtree-mayonnaise-in-wooden-bowl-png-image_16448314.png" },
+  { id: 50, german: "der Ketchup", arabic: "كاتشب", img: "https://png.pngtree.com/png-clipart/20240923/original/pngtree-tomato-ketchup-in-small-bowl-png-image_16070069.png" },
+  { id: 51, german: "der Senf", arabic: "مستردة / مسطردة", img: "https://thumbs.dreamstime.com/b/png-creamy-mustard-sauce-against-transparent-background-culinary-food-recipe-design-projects-png-creamy-mustard-sauce-381515201.jpg" },
+  { id: 52, german: "die Tomatensoße", arabic: "صلصة الطماطم", img: "https://png.pngtree.com/png-clipart/20241208/original/pngtree-ketchup-on-bowl-png-image_17706544.png" },
   { id: 53, german: "der Honig", arabic: "عسل أبيض", img: "https://png.pngtree.com/png-clipart/20250116/original/pngtree-3d-beeswax-comb-design-on-transparent-background-png-image_19911097.png" },
   { id: 54, german: "der Zuckerrübensirup", arabic: "عسل أسود", img: "https://khayratalreef.com/wp-content/uploads/2024/12/%D8%B9%D8%B3%D9%84-%D8%A7%D8%B3%D9%88%D8%AF.jpg" }
 ];
-
 export default function FridgeItemsPage() {
   const [searchTerm, setSearchTerm] = useState('');
 

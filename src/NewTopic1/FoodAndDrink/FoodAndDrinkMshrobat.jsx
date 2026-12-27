@@ -19,7 +19,7 @@ const drinksData = [
     categoryNum: 1,
     categoryTitle: 'المشروبات الباردة والعصائر — Kalte Getränke & Säfte',
     german: 'das Wasser',
-    pluralWord: 'die Wasser',
+    pluralWord: '',
     arabic: 'الماء',
     sentences: [
       { german: 'Ich trinke jeden Tag genug Wasser.', arabic: 'أشرب ماءً كافيًا كل يوم.' }
@@ -30,7 +30,7 @@ const drinksData = [
     categoryNum: 1,
     categoryTitle: 'المشروبات الباردة والعصائر — Kalte Getränke & Säfte',
     german: 'das Mineralwasser',
-    pluralWord: 'die Mineralwässer',
+    pluralWord: '',
     arabic: 'المياه المعدنية',
     sentences: [
       { german: 'Mineralwasser mit Kohlensäure schmeckt frisch.', arabic: 'المياه المعدنية الغازية طعمها منعش.' }
@@ -63,7 +63,7 @@ const drinksData = [
     categoryNum: 1,
     categoryTitle: 'المشروبات الباردة والعصائر — Kalte Getränke & Säfte',
     german: 'der Orangensaft',
-    pluralWord: 'die Orangensäfte',
+    pluralWord: '',
     arabic: 'عصير البرتقال',
     sentences: [
       { german: 'Ich trinke Orangensaft zum Frühstück.', arabic: 'أشرب عصير البرتقال على الفطار.' }
@@ -74,7 +74,7 @@ const drinksData = [
     categoryNum: 1,
     categoryTitle: 'المشروبات الباردة والعصائر — Kalte Getränke & Säfte',
     german: 'der Apfelsaft',
-    pluralWord: 'die Apfelsäfte',
+    pluralWord: '',
     arabic: 'عصير التفاح',
     sentences: [
       { german: 'Apfelsaft mit Sprudel heißt Apfelschorle.', arabic: 'عصير التفاح مع المياه الغازية يسمى أبفيلشورله.' }
@@ -85,7 +85,7 @@ const drinksData = [
     categoryNum: 1,
     categoryTitle: 'المشروبات الباردة والعصائر — Kalte Getränke & Säfte',
     german: 'der Traubensaft',
-    pluralWord: 'die Traubensäfte',
+    pluralWord: '',
     arabic: 'عصير العنب',
     sentences: [
       { german: 'Traubensaft schmeckt süß und kräftig.', arabic: 'عصير العنب طعمه حلو وقوي.' }
@@ -96,7 +96,7 @@ const drinksData = [
     categoryNum: 1,
     categoryTitle: 'المشروبات الباردة والعصائر — Kalte Getränke & Säfte',
     german: 'der Kirschsaft',
-    pluralWord: 'die Kirschsäfte',
+    pluralWord: '',
     arabic: 'عصير الكرز',
     sentences: [
       { german: 'Kirschsaft passt gut zu Desserts.', arabic: 'عصير الكرز يليق جيدًا مع التحلية.' }
@@ -107,7 +107,7 @@ const drinksData = [
     categoryNum: 1,
     categoryTitle: 'المشروبات الباردة والعصائر — Kalte Getränke & Säfte',
     german: 'der Mangosaft',
-    pluralWord: 'die Mangosäfte',
+    pluralWord: '',
     arabic: 'عصير المانجو',
     sentences: [
       { german: 'Mangosaft ist dickflüssig und aromatisch.', arabic: 'عصير المانجو كثيف القوام وعطري.' }
@@ -217,7 +217,7 @@ const drinksData = [
     categoryNum: 1,
     categoryTitle: 'المشروبات الباردة والعصائر — Kalte Getränke & Säfte',
     german: 'die Kokosmilch',
-    pluralWord: 'die Kokosmilchen',
+    pluralWord: '',
     arabic: 'حليب جوز الهند',
     sentences: [
       { german: 'Kokosmilch wird oft für Suppen genutzt.', arabic: 'يُستخدم حليب جوز الهند كثيرًا في الشوربة.' }
@@ -307,7 +307,7 @@ const drinksData = [
     categoryNum: 2,
     categoryTitle: 'المشروبات الساخنة — Heiße Getränke',
     german: 'der grüne Tee',
-    pluralWord: 'die grünen Tees',
+    pluralWord: '',
     arabic: 'الشاي الأخضر',
     sentences: [
       { german: 'Grüner Tee soll nicht zu heiß ziehen.', arabic: 'الشاي الأخضر لا يُنقع في ماء شديد السخونة.' }
@@ -318,7 +318,7 @@ const drinksData = [
     categoryNum: 2,
     categoryTitle: 'المشروبات الساخنة — Heiße Getränke',
     german: 'der schwarze Tee',
-    pluralWord: 'die schwarzen Tees',
+    pluralWord: '',
     arabic: 'الشاي الأسود',
     sentences: [
       { german: 'Schwarzer Tee mit Zitrone schmeckt gut.', arabic: 'الشاي الأسود بالليمون طعمه جميل.' }
@@ -340,7 +340,7 @@ const drinksData = [
     categoryNum: 2,
     categoryTitle: 'المشروبات الساخنة — Heiße Getränke',
     german: 'der Pfefferminztee',
-    pluralWord: 'die Pfefferminztees',
+    pluralWord: '',
     arabic: 'شاي النعناع',
     sentences: [
       { german: 'Pfefferminztee schmeckt frisch und mild.', arabic: 'شاي النعناع طعمه منعش وخفيف.' }
@@ -351,7 +351,7 @@ const drinksData = [
     categoryNum: 2,
     categoryTitle: 'المشروبات الساخنة — Heiße Getränke',
     german: 'der Kamillentee',
-    pluralWord: 'die Kamillentees',
+    pluralWord: '',
     arabic: 'شاي البابونج',
     sentences: [
       { german: 'Kamillentee trinkt man gern vor dem Schlaf.', arabic: 'يُشرب شاي البابونج كثيرًا قبل النوم.' }
@@ -362,7 +362,7 @@ const drinksData = [
     categoryNum: 2,
     categoryTitle: 'المشروبات الساخنة — Heiße Getränke',
     german: 'der Ingwertee',
-    pluralWord: 'die Ingwertees',
+    pluralWord: '',
     arabic: 'شاي الزنجبيل',
     sentences: [
       { german: 'Ingwertee wärmt bei kaltem Wetter.', arabic: 'شاي الزنجبيل يدفئ في الطقس البارد.' }
@@ -373,7 +373,7 @@ const drinksData = [
     categoryNum: 2,
     categoryTitle: 'المشروبات الساخنة — Heiße Getränke',
     german: 'der Chai-Tee',
-    pluralWord: 'die Chai-Tees',
+    pluralWord: '',
     arabic: 'شاي التوابل (تشاي)',
     sentences: [
       { german: 'Chai-Tee duftet nach Zimt und Kardamom.', arabic: 'شاي التوابل تفوح منه رائحة القرفة والحبهان.' }
@@ -439,7 +439,7 @@ const drinksData = [
     categoryNum: 2,
     categoryTitle: 'المشروبات الساخنة — Heiße Getränke',
     german: 'der Kakao',
-    pluralWord: 'die Kakaos',
+    pluralWord: '',
     arabic: 'الكاكاو',
     sentences: [
       { german: 'Kakao wärmt im Winter sehr gut.', arabic: 'الكاكاو يدفئ جدًا في الشتاء.' }
@@ -461,7 +461,7 @@ const drinksData = [
     categoryNum: 2,
     categoryTitle: 'المشروبات الساخنة — Heiße Getränke',
     german: 'die Heiße Schokolade',
-    pluralWord: 'die Heißen Schokoladen',
+    pluralWord: '',
     arabic: 'الشوكولاتة الساخنة',
     sentences: [
       { german: 'Eine Heiße Schokolade mit Sahne ist lecker.', arabic: 'الشوكولاتة الساخنة بالكريمة لذيذة.' }
