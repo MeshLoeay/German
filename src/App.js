@@ -227,9 +227,16 @@ import FamilyWifeConversation from './NewTopic1/Family/FamilyWifeConversation';
 import FamilyAboutConversation from './NewTopic1/Family/FamilyAboutConversation';
 import FamilyMareg from './NewTopic1/Family/FamilyMareg';
 import FamilyFriends from './NewTopic1/Family/FamilyFriends';
-import FamilyChild from './NewTopic1/Family/FamilyChild';
+// import FamilyChild from './NewTopic1/Family/FamilyChild';
 import FamilyCelebrations from './NewTopic1/Family/FamilyCelebrations';
 import FamilyProblems from './NewTopic1/Family/FamilyProblems';
+
+
+import ChildHome from './NewTopic1/Child/ChildHome';
+import Child from './NewTopic1/Child/Child';
+import ChildClothes from './NewTopic1/Child/ChildClothes';
+import ChildSentences from './NewTopic1/Child/ChildSentences';
+
 
 import FoodAndDrinkHome from './NewTopic1/FoodAndDrink/FoodAndDrinkHome';
 import FoodAndDrinkAf3aal from './NewTopic1/FoodAndDrink/FoodAndDrinkAf3aal';
@@ -1617,9 +1624,18 @@ function App() {
         <Route path="/NewTopic1/Family/FamilyAboutConversation" element={<FamilyAboutConversation />} />
         <Route path="/NewTopic1/Family/FamilyMareg" element={<FamilyMareg />} />
         <Route path="/NewTopic1/Family/FamilyFriends" element={<FamilyFriends />} />
-        <Route path="/NewTopic1/Family/FamilyChild" element={<FamilyChild />} />
+        {/* <Route path="/NewTopic1/Family/FamilyChild" element={<FamilyChild />} /> */}
         <Route path="/NewTopic1/Family/FamilyCelebrations" element={<FamilyCelebrations />} />
         <Route path="/NewTopic1/Family/FamilyProblems" element={<FamilyProblems />} />
+
+
+
+        <Route path="/NewTopic1/ChildHome" element={<ChildHome />} />
+        <Route path="/NewTopic1/Child/Child" element={<Child />} />
+        <Route path="/NewTopic1/Child/ChildClothes" element={<ChildClothes />} />
+        <Route path="/NewTopic1/Child/ChildSentences" element={<ChildSentences />} />
+
+
 
         <Route path="/NewTopic1/FoodAndDrinkHome" element={<FoodAndDrinkHome />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkAf3aal" element={<FoodAndDrinkAf3aal />} />

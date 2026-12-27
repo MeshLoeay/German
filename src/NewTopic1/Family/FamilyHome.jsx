@@ -25,10 +25,10 @@ export default function FamilyHome() {
         to: "/NewTopic1/Family/FamilyFriends",
         label: "جمل - الاصدقاء و الزيارات و الدعوات",
       },
-      {
-        to: "/NewTopic1/Family/FamilyChild",
-        label: "جمل - الاطفال و التربيه",
-      },
+      // {
+      //   to: "/NewTopic1/Family/FamilyChild",
+      //   label: "جمل - الاطفال و التربيه",
+      // },
       {
         to: "/NewTopic1/Family/FamilyCelebrations",
         label: "جمل - المناسبات العائليه و الاحتفالات",

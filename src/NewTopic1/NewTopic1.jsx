@@ -218,6 +218,10 @@ export default function NewTopic1() {
         label: "العائله",
       },
       {
+        to: "/NewTopic1/ChildHome",
+        label: "الاطفال و التربيه",
+      },
+      {
         to: "/NewTopic1/FoodAndDrinkHome",
         label: "دلع كرشك - الطعام و الشراب",
       },
