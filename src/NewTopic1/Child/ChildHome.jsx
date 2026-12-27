@@ -14,7 +14,7 @@ export default function HausHome() {
         label: "كلمات عن الاطفال و التربيه",
       },
       {
-        to: "/NewTopic1/Child/Child",
+        to: "/NewTopic1/Child/ChildSentences",
         label: "جمل - عن الاطفال و التربيه",
       },
 
