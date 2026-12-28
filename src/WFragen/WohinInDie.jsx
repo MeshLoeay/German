@@ -1,141 +1,49 @@
 import React, { useState } from 'react';
 
-// قائمة بيانات Wohin + in die: الكلمات أولاً، ثم "أنا ذاهب إلى / أنا أذهب إلى"، ثم الأسئلة بـ Wohin، ثم لكل كلمة جملها وأسئلتها
+// قائمة بيانات Wohin + in die: كل كلمة ومعاها جملتها وأسئلتها في نفس السطر
 const wohinInData = [
-  // القسم 1: كلمات in die
-  { id: 1, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Küche', isPlural: false, german: 'in die Küche', pronunciation: 'إن دي كوشه', arabic: 'إلى المطبخ', speakText: 'in die Küche' },
-  { id: 2, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schule', isPlural: false, german: 'in die Schule', pronunciation: 'إن دي شوله', arabic: 'إلى المدرسة', speakText: 'in die Schule' },
-  { id: 3, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Türkei', isPlural: false, german: 'in die Türkei', pronunciation: 'إن دي توركاي', arabic: 'إلى تركيا', speakText: 'in die Türkei' },
-  { id: 4, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ukraine', isPlural: false, german: 'in die Ukraine', pronunciation: 'إن دي أوكراينه', arabic: 'إلى أوكرانيا', speakText: 'in die Ukraine' },
-  { id: 5, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die USA', isPlural: true, german: 'in die USA', pronunciation: 'إن دي أو إس آه', arabic: 'إلى الولايات المتحدة الأمريكية', speakText: 'in die USA' },
-  { id: 6, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bank', isPlural: false, german: 'in die Bank', pronunciation: 'إن دي بانك', arabic: 'إلى البنك', speakText: 'in die Bank' },
-  { id: 7, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Berge', isPlural: true, german: 'in die Berge', pronunciation: 'إن دي بيرغه', arabic: 'إلى الجبال', speakText: 'in die Berge' },
-  { id: 8, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bibliothek', isPlural: false, german: 'in die Bibliothek', pronunciation: 'إن دي بيبليوتيك', arabic: 'إلى المكتبة', speakText: 'in die Bibliothek' },
-  { id: 9, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Apotheke', isPlural: false, german: 'in die Apotheke', pronunciation: 'إن دي أبوتيكه', arabic: 'إلى الصيدلية', speakText: 'in die Apotheke' },
-  { id: 10, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Stadt', isPlural: false, german: 'in die Stadt', pronunciation: 'إن دي شتات', arabic: 'إلى المدينة', speakText: 'in die Stadt' },
-  { id: 11, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Firma', isPlural: false, german: 'in die Firma', pronunciation: 'إن دي فيرما', arabic: 'إلى الشركة', speakText: 'in die Firma' },
-  // كلمات إضافية أداتها die مع in die
-  { id: 12, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schweiz', isPlural: false, german: 'in die Schweiz', pronunciation: 'إن دي شفايتس', arabic: 'إلى سويسرا', speakText: 'in die Schweiz' },
-  { id: 13, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Universität', isPlural: false, german: 'in die Universität', pronunciation: 'إن دي أونيفرزيتات', arabic: 'إلى الجامعة', speakText: 'in die Universität' },
-  { id: 14, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Post', isPlural: false, german: 'in die Post', pronunciation: 'إن دي بوست', arabic: 'إلى مكتب البريد', speakText: 'in die Post' },
-  { id: 15, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Insel', isPlural: false, german: 'in die Insel', pronunciation: 'إن دي إنزل', arabic: 'إلى الجزيرة', speakText: 'in die Insel' },
-  { id: 16, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Haltestelle', isPlural: false, german: 'in die Haltestelle', pronunciation: 'إن دي هالته شتيله', arabic: 'إلى محطة التوقف', speakText: 'in die Haltestelle' },
-
-  // القسم 1.5: أنا ذاهب إلى ... / أنا أذهب إلى ... (Ich gehe in die ...)
-  { id: 17, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Küche', isPlural: false, german: 'Ich gehe in die Küche.', pronunciation: 'إيش غيه إن دي كوشه', arabic: 'أنا ذاهب إلى المطبخ.', speakText: 'Ich gehe in die Küche.' },
-  { id: 18, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schule', isPlural: false, german: 'Ich gehe in die Schule.', pronunciation: 'إيش غيه إن دي شوله', arabic: 'أنا ذاهب إلى المدرسة.', speakText: 'Ich gehe in die Schule.' },
-  { id: 19, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Türkei', isPlural: false, german: 'Ich gehe in die Türkei.', pronunciation: 'إيش غيه إن دي توركاي', arabic: 'أنا ذاهب إلى تركيا.', speakText: 'Ich gehe in die Türkei.' },
-  { id: 20, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ukraine', isPlural: false, german: 'Ich gehe in die Ukraine.', pronunciation: 'إيش غيه إن دي أوكراينه', arabic: 'أنا ذاهب إلى أوكرانيا.', speakText: 'Ich gehe in die Ukraine.' },
-  { id: 21, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die USA', isPlural: true, german: 'Ich gehe in die USA.', pronunciation: 'إيش غيه إن دي أو إس آه', arabic: 'أنا ذاهب إلى الولايات المتحدة.', speakText: 'Ich gehe in die USA.' },
-  { id: 22, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bank', isPlural: false, german: 'Ich gehe in die Bank.', pronunciation: 'إيش غيه إن دي بانك', arabic: 'أنا أذهب إلى البنك.', speakText: 'Ich gehe in die Bank.' },
-  { id: 23, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Berge', isPlural: true, german: 'Ich gehe in die Berge.', pronunciation: 'إيش غيه إن دي بيرغه', arabic: 'أنا ذاهب إلى الجبال.', speakText: 'Ich gehe in die Berge.' },
-  { id: 24, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bibliothek', isPlural: false, german: 'Ich gehe in die Bibliothek.', pronunciation: 'إيش غيه إن دي بيبليوتيك', arabic: 'أنا ذاهب إلى المكتبة.', speakText: 'Ich gehe in die Bibliothek.' },
-  { id: 25, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Apotheke', isPlural: false, german: 'Ich gehe in die Apotheke.', pronunciation: 'إيش غيه إن دي أبوتيكه', arabic: 'أنا ذاهب إلى الصيدلية.', speakText: 'Ich gehe in die Apotheke.' },
-  { id: 26, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Stadt', isPlural: false, german: 'Ich gehe in die Stadt.', pronunciation: 'إيش غيه إن دي شتات', arabic: 'أنا ذاهب إلى المدينة.', speakText: 'Ich gehe in die Stadt.' },
-  { id: 27, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Firma', isPlural: false, german: 'Ich gehe in die Firma.', pronunciation: 'إيش غيه إن دي فيرما', arabic: 'أنا أذهب إلى الشركة.', speakText: 'Ich gehe in die Firma.' },
-  { id: 28, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schweiz', isPlural: false, german: 'Ich gehe in die Schweiz.', pronunciation: 'إيش غيه إن دي شفايتس', arabic: 'أنا ذاهب إلى سويسرا.', speakText: 'Ich gehe in die Schweiz.' },
-  { id: 29, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Universität', isPlural: false, german: 'Ich gehe in die Universität.', pronunciation: 'إيش غيه إن دي أونيفرزيتات', arabic: 'أنا ذاهب إلى الجامعة.', speakText: 'Ich gehe in die Universität.' },
-  { id: 30, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Post', isPlural: false, german: 'Ich gehe in die Post.', pronunciation: 'إيش غيه إن دي بوست', arabic: 'أنا أذهب إلى مكتب البريد.', speakText: 'Ich gehe in die Post.' },
-  { id: 31, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Insel', isPlural: false, german: 'Ich gehe in die Insel.', pronunciation: 'إيش غيه إن دي إنزل', arabic: 'أنا ذاهب إلى الجزيرة.', speakText: 'Ich gehe in die Insel.' },
-  { id: 32, categoryNum: 1.5, categoryBadgeNum: 1, categoryTitle: 'أنا ذاهب إلى / أنا أذهب إلى (Ich gehe in die)', categorySubtitle: 'كل كلمة في صياغتها الأنسب مع الكلمة اللي أداتها die', categoryGermanWord: 'die Haltestelle', isPlural: false, german: 'Ich gehe in die Haltestelle.', pronunciation: 'إيش غيه إن دي هالته شتيله', arabic: 'أنا ذاهب إلى محطة التوقف.', speakText: 'Ich gehe in die Haltestelle.' },
-
-  // القسم 2: أسئلة بـ Wohin
-  { id: 33, categoryNum: 2, categoryBadgeNum: 2, categoryTitle: 'أسئلة بـ Wohin', german: 'Wohin gehst du jetzt?', pronunciation: 'فوهين غيست دو يتست', arabic: 'إلى أين تذهب الآن؟', speakText: 'Wohin gehst du jetzt?' },
-  { id: 34, categoryNum: 2, categoryBadgeNum: 2, categoryTitle: 'أسئلة بـ Wohin', german: 'Wohin fliegst du im Urlaub?', pronunciation: 'فوهين فليغست دو إم أورلاوب', arabic: 'إلى أين تسافر بالطائرة في الإجازة؟', speakText: 'Wohin fliegst du im Urlaub?' },
-  { id: 35, categoryNum: 2, categoryBadgeNum: 2, categoryTitle: 'أسئلة بـ Wohin', german: 'Wohin fahrt ihr am Wochenende?', pronunciation: 'فوهين فارت إير أم فوخن إنده', arabic: 'إلى أين تذهبون في عطلة نهاية الأسبوع؟', speakText: 'Wohin fahrt ihr am Wochenende?' },
-  { id: 36, categoryNum: 2, categoryBadgeNum: 2, categoryTitle: 'أسئلة بـ Wohin', german: 'Wohin gehen die Kinder morgens?', pronunciation: 'فوهين غين دي كيندر مورغنس', arabic: 'إلى أين يذهب الأطفال صباحاً؟', speakText: 'Wohin gehen die Kinder morgens?' },
-  { id: 37, categoryNum: 2, categoryBadgeNum: 2, categoryTitle: 'أسئلة بـ Wohin', german: 'Wohin muss dein Vater fahren?', pronunciation: 'فوهين موس داين فاتر فارن', arabic: 'إلى أين يجب أن يذهب والدك؟', speakText: 'Wohin muss dein Vater fahren?' },
-
-  // القسم 3: لكل كلمة جملها وأسئلتها على in die
-  // 1. in die Küche
-  { id: 38, categoryNum: 3, categoryBadgeNum: 1, categoryTitle: '1. in die Küche — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Küche', isPlural: false, german: 'Wohin geht deine Mutter?', pronunciation: 'فوهين غيت داينه موتر', arabic: 'إلى أين تذهب والدتك؟', speakText: 'Wohin geht deine Mutter?' },
-  { id: 39, categoryNum: 3, categoryBadgeNum: 1, categoryTitle: '1. in die Küche — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Küche', isPlural: false, german: 'Meine Mutter geht in die Küche.', pronunciation: 'ماينه موتر غيت إن دي كوشه', arabic: 'والدتي تذهب إلى المطبخ.', speakText: 'Meine Mutter geht in die Küche.' },
-  { id: 40, categoryNum: 3, categoryBadgeNum: 1, categoryTitle: '1. in die Küche — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Küche', isPlural: false, german: 'Wohin stellst du die Tasse?', pronunciation: 'فوهين شتيلست دو دي تاسه', arabic: 'إلى أين تضع الفنجان؟', speakText: 'Wohin stellst du die Tasse?' },
-  { id: 41, categoryNum: 3, categoryBadgeNum: 1, categoryTitle: '1. in die Küche — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Küche', isPlural: false, german: 'Ich stelle die Tasse in die Küche.', pronunciation: 'إيش شتيله دي تاسه إن دي كوشه', arabic: 'أنا أضع الفنجان في المطبخ.', speakText: 'Ich stelle die Tasse in die Küche.' },
-
-  // 2. in die Schule
-  { id: 42, categoryNum: 3, categoryBadgeNum: 2, categoryTitle: '2. in die Schule — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schule', isPlural: false, german: 'Wohin gehen die Kinder?', pronunciation: 'فوهين غين دي كيندر', arabic: 'إلى أين يذهب الأطفال؟', speakText: 'Wohin gehen die Kinder?' },
-  { id: 43, categoryNum: 3, categoryBadgeNum: 2, categoryTitle: '2. in die Schule — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schule', isPlural: false, german: 'Die Kinder gehen in die Schule.', pronunciation: 'دي كيندر غين إن دي شوله', arabic: 'الأطفال يذهبون إلى المدرسة.', speakText: 'Die Kinder gehen in die Schule.' },
-  { id: 44, categoryNum: 3, categoryBadgeNum: 2, categoryTitle: '2. in die Schule — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schule', isPlural: false, german: 'Wohin fährst du um sieben Uhr?', pronunciation: 'فوهين فيرست دو أوم زيبن أور', arabic: 'إلى أين تذهب في الساعة السابعة؟', speakText: 'Wohin fährst du um sieben Uhr?' },
-  { id: 45, categoryNum: 3, categoryBadgeNum: 2, categoryTitle: '2. in die Schule — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schule', isPlural: false, german: 'Ich fahre um sieben Uhr in die Schule.', pronunciation: 'إيش فاره أوم زيبن أور إن دي شوله', arabic: 'أنا أذهب إلى المدرسة في الساعة السابعة.', speakText: 'Ich fahre um sieben Uhr in die Schule.' },
-
-  // 3. in die Türkei
-  { id: 46, categoryNum: 3, categoryBadgeNum: 3, categoryTitle: '3. in die Türkei — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Türkei', isPlural: false, german: 'Wohin fliegt ihr im Sommer?', pronunciation: 'فوهين فليغت إير إم زومر', arabic: 'إلى أين تسافرون بالطائرة في الصيف؟', speakText: 'Wohin fliegt ihr im Sommer?' },
-  { id: 47, categoryNum: 3, categoryBadgeNum: 3, categoryTitle: '3. in die Türkei — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Türkei', isPlural: false, german: 'Wir fliegen im Sommer in die Türkei.', pronunciation: 'فير فليغن إم زومر إن دي توركاي', arabic: 'نحن نسافر بالطائرة إلى تركيا في الصيف.', speakText: 'Wir fliegen im Sommer in die Türkei.' },
-  { id: 48, categoryNum: 3, categoryBadgeNum: 3, categoryTitle: '3. in die Türkei — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Türkei', isPlural: false, german: 'Wohin reist dein Onkel?', pronunciation: 'فوهين رايست داين أونكل', arabic: 'إلى أين يسافر خالك أو عمك؟', speakText: 'Wohin reist dein Onkel?' },
-  { id: 49, categoryNum: 3, categoryBadgeNum: 3, categoryTitle: '3. in die Türkei — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Türkei', isPlural: false, german: 'Mein Onkel reist in die Türkei.', pronunciation: 'ماين أونكل رايست إن دي توركاي', arabic: 'خالي أو عمي يسافر إلى تركيا.', speakText: 'Mein Onkel reist in die Türkei.' },
-
-  // 4. in die Ukraine
-  { id: 50, categoryNum: 3, categoryBadgeNum: 4, categoryTitle: '4. in die Ukraine — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ukraine', isPlural: false, german: 'Wohin fährt der Bus?', pronunciation: 'فوهين فيرت در بوس', arabic: 'إلى أين يتجه الباص؟', speakText: 'Wohin fährt der Bus?' },
-  { id: 51, categoryNum: 3, categoryBadgeNum: 4, categoryTitle: '4. in die Ukraine — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ukraine', isPlural: false, german: 'Der Bus fährt in die Ukraine.', pronunciation: 'در بوس فيرت إن دي أوكراينه', arabic: 'الباص يتجه إلى أوكرانيا.', speakText: 'Der Bus fährt in die Ukraine.' },
-  { id: 52, categoryNum: 3, categoryBadgeNum: 4, categoryTitle: '4. in die Ukraine — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ukraine', isPlural: false, german: 'Wohin reist sie nächste Woche?', pronunciation: 'فوهين رايست زي نيكسته فوخه', arabic: 'إلى أين تسافر هي الأسبوع القادم؟', speakText: 'Wohin reist sie nächste Woche?' },
-  { id: 53, categoryNum: 3, categoryBadgeNum: 4, categoryTitle: '4. in die Ukraine — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ukraine', isPlural: false, german: 'Sie reist nächste Woche in die Ukraine.', pronunciation: 'زي رايست نيكسته فوخه إن دي أوكراينه', arabic: 'هي تسافر إلى أوكرانيا الأسبوع القادم.', speakText: 'Sie reist nächste Woche in die Ukraine.' },
-
-  // 5. in die USA
-  { id: 54, categoryNum: 3, categoryBadgeNum: 5, categoryTitle: '5. in die USA — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die USA', isPlural: true, german: 'Wohin fliegt dein Bruder?', pronunciation: 'فوهين فليغت داين برودر', arabic: 'إلى أين يسافر أخوك بالطائرة؟', speakText: 'Wohin fliegt dein Bruder?' },
-  { id: 55, categoryNum: 3, categoryBadgeNum: 5, categoryTitle: '5. in die USA — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die USA', isPlural: true, german: 'Mein Bruder fliegt in die USA.', pronunciation: 'ماين برودر فليغت إن دي أو إس آه', arabic: 'أخي يسافر بالطائرة إلى الولايات المتحدة.', speakText: 'Mein Bruder fliegt in die USA.' },
-  { id: 56, categoryNum: 3, categoryBadgeNum: 5, categoryTitle: '5. in die USA — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die USA', isPlural: true, german: 'Wohin möchtest du reisen?', pronunciation: 'فوهين موشتست دو رايزن', arabic: 'إلى أين تود السفر؟', speakText: 'Wohin möchtest du reisen?' },
-  { id: 57, categoryNum: 3, categoryBadgeNum: 5, categoryTitle: '5. in die USA — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die USA', isPlural: true, german: 'Ich möchte in die USA reisen.', pronunciation: 'إيش موشته إن دي أو إس آه رايزن', arabic: 'أنا أود السفر إلى الولايات المتحدة.', speakText: 'Ich möchte in die USA reisen.' },
-
-  // 6. in die Bank
-  { id: 58, categoryNum: 3, categoryBadgeNum: 6, categoryTitle: '6. in die Bank — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bank', isPlural: false, german: 'Wohin gehst du jetzt?', pronunciation: 'فوهين غيست دو يتست', arabic: 'إلى أين تذهب الآن؟', speakText: 'Wohin gehst du jetzt?' },
-  { id: 59, categoryNum: 3, categoryBadgeNum: 6, categoryTitle: '6. in die Bank — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bank', isPlural: false, german: 'Ich gehe jetzt in die Bank.', pronunciation: 'إيش غيه يتست إن دي بانك', arabic: 'أنا ذاهب إلى البنك الآن.', speakText: 'Ich gehe jetzt in die Bank.' },
-  { id: 60, categoryNum: 3, categoryBadgeNum: 6, categoryTitle: '6. in die Bank — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bank', isPlural: false, german: 'Wohin muss er heute gehen?', pronunciation: 'فوهين موس إير هويته غين', arabic: 'إلى أين يجب أن يذهب اليوم؟', speakText: 'Wohin muss er heute gehen?' },
-  { id: 61, categoryNum: 3, categoryBadgeNum: 6, categoryTitle: '6. in die Bank — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bank', isPlural: false, german: 'Er muss heute in die Bank gehen.', pronunciation: 'إير موس هويته إن دي بانك غين', arabic: 'هو يجب أن يذهب إلى البنك اليوم.', speakText: 'Er muss heute in die Bank gehen.' },
-
-  // 7. in die Berge
-  { id: 62, categoryNum: 3, categoryBadgeNum: 7, categoryTitle: '7. in die Berge — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Berge', isPlural: true, german: 'Wohin fahrt ihr im Winter?', pronunciation: 'فوهين فارت إير إم فينتر', arabic: 'إلى أين تذهبون في الشتاء؟', speakText: 'Wohin fahrt ihr im Winter?' },
-  { id: 63, categoryNum: 3, categoryBadgeNum: 7, categoryTitle: '7. in die Berge — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Berge', isPlural: true, german: 'Wir fahren im Winter in die Berge.', pronunciation: 'فير فارن إم فينتر إن دي بيرغه', arabic: 'نحن نذهب إلى الجبال في الشتاء.', speakText: 'Wir fahren im Winter in die Berge.' },
-  { id: 64, categoryNum: 3, categoryBadgeNum: 7, categoryTitle: '7. in die Berge — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Berge', isPlural: true, german: 'Wohin wandern sie am Sonntag?', pronunciation: 'فوهين فاندرن زي أم زونتاغ', arabic: 'إلى أين يذهبون للتنزه مشياً يوم الأحد؟', speakText: 'Wohin wandern sie am Sonntag?' },
-  { id: 65, categoryNum: 3, categoryBadgeNum: 7, categoryTitle: '7. in die Berge — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Berge', isPlural: true, german: 'Sie wandern am Sonntag in die Berge.', pronunciation: 'زي فاندرن أم زونتاغ إن دي بيرغه', arabic: 'هم يذهبون للتنزه مشياً في الجبال يوم الأحد.', speakText: 'Sie wandern am Sonntag in die Berge.' },
-
-  // 8. in die Bibliothek
-  { id: 66, categoryNum: 3, categoryBadgeNum: 8, categoryTitle: '8. in die Bibliothek — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bibliothek', isPlural: false, german: 'Wohin gehst du zum Lernen?', pronunciation: 'فوهين غيست دو تسوم ليرنن', arabic: 'إلى أين تذهب للمذاكرة؟', speakText: 'Wohin gehst du zum Lernen?' },
-  { id: 67, categoryNum: 3, categoryBadgeNum: 8, categoryTitle: '8. in die Bibliothek — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bibliothek', isPlural: false, german: 'Ich gehe zum Lernen in die Bibliothek.', pronunciation: 'إيش غيه تسوم ليرنن إن دي بيبليوتيك', arabic: 'أنا أذهب إلى المكتبة للمذاكرة.', speakText: 'Ich gehe zum Lernen in die Bibliothek.' },
-  { id: 68, categoryNum: 3, categoryBadgeNum: 8, categoryTitle: '8. in die Bibliothek — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bibliothek', isPlural: false, german: 'Wohin bringt sie die Bücher?', pronunciation: 'فوهين برينغت زي دي بوشر', arabic: 'إلى أين تأخذ الكتب؟', speakText: 'Wohin bringt sie die Bücher?' },
-  { id: 69, categoryNum: 3, categoryBadgeNum: 8, categoryTitle: '8. in die Bibliothek — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bibliothek', isPlural: false, german: 'Sie bringt die Bücher in die Bibliothek.', pronunciation: 'زي برينغت دي بوشر إن دي بيبليوتيك', arabic: 'هي تأخذ الكتب إلى المكتبة.', speakText: 'Sie bringt die Bücher in die Bibliothek.' },
-
-  // 9. in die Apotheke
-  { id: 70, categoryNum: 3, categoryBadgeNum: 9, categoryTitle: '9. in die Apotheke — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Apotheke', isPlural: false, german: 'Wohin gehst du schnell?', pronunciation: 'فوهين غيست دو شنيل', arabic: 'إلى أين تذهب بسرعة؟', speakText: 'Wohin gehst du schnell?' },
-  { id: 71, categoryNum: 3, categoryBadgeNum: 9, categoryTitle: '9. in die Apotheke — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Apotheke', isPlural: false, german: 'Ich gehe schnell in die Apotheke.', pronunciation: 'إيش غيه شنيل إن دي أبوتيكه', arabic: 'أنا ذاهب إلى الصيدلية بسرعة.', speakText: 'Ich gehe schnell in die Apotheke.' },
-  { id: 72, categoryNum: 3, categoryBadgeNum: 9, categoryTitle: '9. in die Apotheke — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Apotheke', isPlural: false, german: 'Wohin schickst du deinen Sohn?', pronunciation: 'فوهين شيكست دو داينن زون', arabic: 'إلى أين ترسل ابنك؟', speakText: 'Wohin schickst du deinen Sohn?' },
-  { id: 73, categoryNum: 3, categoryBadgeNum: 9, categoryTitle: '9. in die Apotheke — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Apotheke', isPlural: false, german: 'Ich schicke meinen Sohn in die Apotheke.', pronunciation: 'إيش شيكه ماينن زون إن دي أبوتيكه', arabic: 'أنا أرسل ابني إلى الصيدلية.', speakText: 'Ich schicke meinen Sohn in die Apotheke.' },
-
-  // 10. in die Stadt
-  { id: 74, categoryNum: 3, categoryBadgeNum: 10, categoryTitle: '10. in die Stadt — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Stadt', isPlural: false, german: 'Wohin fahrt ihr heute Nachmittag?', pronunciation: 'فوهين فارت إير هويته ناخ ميتاغ', arabic: 'إلى أين تذهبون بعد ظهر اليوم؟', speakText: 'Wohin fahrt ihr heute Nachmittag?' },
-  { id: 75, categoryNum: 3, categoryBadgeNum: 10, categoryTitle: '10. in die Stadt — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Stadt', isPlural: false, german: 'Wir fahren heute Nachmittag in die Stadt.', pronunciation: 'فير فارن هويته ناخ ميتاغ إن دي شتات', arabic: 'نحن نذهب إلى المدينة بعد ظهر اليوم.', speakText: 'Wir fahren heute Nachmittag in die Stadt.' },
-  { id: 76, categoryNum: 3, categoryBadgeNum: 10, categoryTitle: '10. in die Stadt — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Stadt', isPlural: false, german: 'Wohin geht deine Schwester?', pronunciation: 'فوهين غيت داينه شفيستر', arabic: 'إلى أين تذهب أختك؟', speakText: 'Wohin geht deine Schwester?' },
-  { id: 77, categoryNum: 3, categoryBadgeNum: 10, categoryTitle: '10. in die Stadt — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Stadt', isPlural: false, german: 'Meine Schwester geht in die Stadt.', pronunciation: 'ماينه شفيستر غيت إن دي شتات', arabic: 'أختي تذهب إلى المدينة.', speakText: 'Meine Schwester geht in die Stadt.' },
-
-  // 11. in die Firma
-  { id: 78, categoryNum: 3, categoryBadgeNum: 11, categoryTitle: '11. in die Firma — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Firma', isPlural: false, german: 'Wohin fährt dein Vater jeden Morgen?', pronunciation: 'فوهين فيرت داين فاتر يدن مورغن', arabic: 'إلى أين يذهب والدك كل صباح؟', speakText: 'Wohin fährt dein Vater jeden Morgen?' },
-  { id: 79, categoryNum: 3, categoryBadgeNum: 11, categoryTitle: '11. in die Firma — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Firma', isPlural: false, german: 'Mein Vater fährt jeden Morgen in die Firma.', pronunciation: 'ماين فاتر فيرت يدن مورغن إن دي فيرما', arabic: 'والدي يذهب إلى الشركة كل صباح.', speakText: 'Mein Vater fährt jeden Morgen in die Firma.' },
-  { id: 80, categoryNum: 3, categoryBadgeNum: 11, categoryTitle: '11. in die Firma — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Firma', isPlural: false, german: 'Wohin gehst du um acht Uhr?', pronunciation: 'فوهين غيست دو أوم آخت أور', arabic: 'إلى أين تذهب في الساعة الثامنة؟', speakText: 'Wohin gehst du um acht Uhr?' },
-  { id: 81, categoryNum: 3, categoryBadgeNum: 11, categoryTitle: '11. in die Firma — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Firma', isPlural: false, german: 'Ich gehe um acht Uhr in die Firma.', pronunciation: 'إيش غيه أوم آخت أور إن دي فيرما', arabic: 'أنا أذهب إلى الشركة في الساعة الثامنة.', speakText: 'Ich gehe um acht Uhr in die Firma.' },
-
-  // 12. in die Schweiz
-  { id: 82, categoryNum: 3, categoryBadgeNum: 12, categoryTitle: '12. in die Schweiz — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schweiz', isPlural: false, german: 'Wohin fährst du im Urlaub?', pronunciation: 'فوهين فيرست دو إم أورلاوب', arabic: 'إلى أين تسافر في الإجازة؟', speakText: 'Wohin fährst du im Urlaub?' },
-  { id: 83, categoryNum: 3, categoryBadgeNum: 12, categoryTitle: '12. in die Schweiz — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schweiz', isPlural: false, german: 'Ich fahre im Urlaub in die Schweiz.', pronunciation: 'إيش فاره إم أورلاوب إن دي شفايتس', arabic: 'أنا أسافر إلى سويسرا في الإجازة.', speakText: 'Ich fahre im Urlaub in die Schweiz.' },
-
-  // 13. in die Universität
-  { id: 84, categoryNum: 3, categoryBadgeNum: 13, categoryTitle: '13. in die Universität — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Universität', isPlural: false, german: 'Wohin geht dein Freund?', pronunciation: 'فوهين غيت داين فروينت', arabic: 'إلى أين يذهب صديقك؟', speakText: 'Wohin geht dein Freund?' },
-  { id: 85, categoryNum: 3, categoryBadgeNum: 13, categoryTitle: '13. in die Universität — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Universität', isPlural: false, german: 'Er geht in die Universität.', pronunciation: 'إير غيت إن دي أونيفرزيتات', arabic: 'هو ذاهب إلى الجامعة.', speakText: 'Er geht in die Universität.' },
-
-  // 14. in die Post
-  { id: 86, categoryNum: 3, categoryBadgeNum: 14, categoryTitle: '14. in die Post — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Post', isPlural: false, german: 'Wohin bringst du den Brief?', pronunciation: 'فوهين برينغست دو دين بريف', arabic: 'إلى أين تأخذ الخطاب؟', speakText: 'Wohin bringst du den Brief?' },
-  { id: 87, categoryNum: 3, categoryBadgeNum: 14, categoryTitle: '14. in die Post — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Post', isPlural: false, german: 'Ich bringe den Brief in die Post.', pronunciation: 'إيش برينغه دين بريف إن دي بوست', arabic: 'أنا آخذ الخطاب إلى مكتب البريد.', speakText: 'Ich bringe den Brief in die Post.' },
-
-  // 15. in die Insel
-  { id: 88, categoryNum: 3, categoryBadgeNum: 15, categoryTitle: '15. in die Insel — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Insel', isPlural: false, german: 'Wohin fahrt ihr mit dem Boot?', pronunciation: 'فوهين فارت إير ميت ديم بوت', arabic: 'إلى أين تذهبون بالقارب؟', speakText: 'Wohin fahrt ihr mit dem Boot?' },
-  { id: 89, categoryNum: 3, categoryBadgeNum: 15, categoryTitle: '15. in die Insel — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Insel', isPlural: false, german: 'Wir fahren in die Insel.', pronunciation: 'فير فارن إن دي إنزل', arabic: 'نحن نذهب إلى الجزيرة.', speakText: 'Wir fahren in die Insel.' },
-
-  // 16. in die Haltestelle
-  { id: 90, categoryNum: 3, categoryBadgeNum: 16, categoryTitle: '16. in die Haltestelle — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Haltestelle', isPlural: false, german: 'Wohin läufst du jetzt?', pronunciation: 'فوهين لويفست دو يتست', arabic: 'إلى أين تركض الآن؟', speakText: 'Wohin läufst du jetzt?' },
-  { id: 91, categoryNum: 3, categoryBadgeNum: 16, categoryTitle: '16. in die Haltestelle — جمل وأسئلة', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Haltestelle', isPlural: false, german: 'Ich laufe jetzt in die Haltestelle.', pronunciation: 'إيش لاوفه يتست إن دي هالته شتيله', arabic: 'أنا ذاهب إلى محطة التوقف الآن.', speakText: 'Ich laufe jetzt in die Haltestelle.' }
+  // القسم 1: كلمات in die (مؤنث وجمع في حالة المفعول به Akkusativ)
+  { id: 1, categoryNum: 1, categoryBadgeNum: 1, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Küche', isPlural: false, german: 'in die Küche', pronunciation: 'إن دي كوشه', arabic: 'إلى المطبخ', speakText: 'in die Küche', sentence: { german: 'Ich gehe in die Küche.', arabic: 'أنا ذاهب إلى المطبخ.', speakText: 'Ich gehe in die Küche.' }, questions: [{ q: 'Wohin geht deine Mutter?', qa: 'إلى أين تذهب والدتك؟', a: 'Meine Mutter geht in die Küche.', aa: 'والدتي تذهب إلى المطبخ.' }, { q: 'Wohin stellst du die Tasse?', qa: 'إلى أين تضع الفنجان؟', a: 'Ich stelle die Tasse in die Küche.', aa: 'أنا أضع الفنجان في المطبخ.' }] },
+  { id: 2, categoryNum: 1, categoryBadgeNum: 2, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schule', isPlural: false, german: 'in die Schule', pronunciation: 'إن دي شوله', arabic: 'إلى المدرسة', speakText: 'in die Schule', sentence: { german: 'Ich gehe in die Schule.', arabic: 'أنا ذاهب إلى المدرسة.', speakText: 'Ich gehe in die Schule.' }, questions: [{ q: 'Wohin gehen die Kinder?', qa: 'إلى أين يذهب الأطفال؟', a: 'Die Kinder gehen in die Schule.', aa: 'الأطفال يذهبون إلى المدرسة.' }, { q: 'Wohin fährst du um sieben Uhr?', qa: 'إلى أين تذهب في الساعة السابعة؟', a: 'Ich fahre um sieben Uhr in die Schule.', aa: 'أنا أذهب إلى المدرسة في الساعة السابعة.' }] },
+  { id: 3, categoryNum: 1, categoryBadgeNum: 3, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Türkei', isPlural: false, german: 'in die Türkei', pronunciation: 'إن دي توركاي', arabic: 'إلى تركيا', speakText: 'in die Türkei', sentence: { german: 'Ich fliege in die Türkei.', arabic: 'أنا مسافر إلى تركيا.', speakText: 'Ich fliege in die Türkei.' }, questions: [{ q: 'Wohin fliegt ihr im Sommer?', qa: 'إلى أين تسافرون بالطائرة في الصيف؟', a: 'Wir fliegen im Sommer in die Türkei.', aa: 'نحن نسافر بالطائرة إلى تركيا في الصيف.' }, { q: 'Wohin reist dein Onkel?', qa: 'إلى أين يسافر خالك أو عمك؟', a: 'Mein Onkel reist in die Türkei.', aa: 'خالي أو عمي يسافر إلى تركيا.' }] },
+  { id: 4, categoryNum: 1, categoryBadgeNum: 4, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ukraine', isPlural: false, german: 'in die Ukraine', pronunciation: 'إن دي أوكراينه', arabic: 'إلى أوكرانيا', speakText: 'in die Ukraine', sentence: { german: 'Ich fahre in die Ukraine.', arabic: 'أنا متجه إلى أوكرانيا.', speakText: 'Ich fahre in die Ukraine.' }, questions: [{ q: 'Wohin fährt der Bus?', qa: 'إلى أين يتجه الباص؟', a: 'Der Bus fährt in die Ukraine.', aa: 'الباص يتجه إلى أوكرانيا.' }, { q: 'Wohin reist sie nächste Woche?', qa: 'إلى أين تسافر هي الأسبوع القادم؟', a: 'Sie reist nächste Woche in die Ukraine.', aa: 'هي تسافر إلى أوكرانيا الأسبوع القادم.' }] },
+  { id: 5, categoryNum: 1, categoryBadgeNum: 5, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die USA', isPlural: true, german: 'in die USA', pronunciation: 'إن دي أو إس آه', arabic: 'إلى الولايات المتحدة الأمريكية', speakText: 'in die USA', sentence: { german: 'Ich fliege in die USA.', arabic: 'أنا مسافر إلى الولايات المتحدة.', speakText: 'Ich fliege in die USA.' }, questions: [{ q: 'Wohin fliegt dein Bruder?', qa: 'إلى أين يسافر أخوك بالطائرة؟', a: 'Mein Bruder fliegt in die USA.', aa: 'أخي يسافر بالطائرة إلى الولايات المتحدة.' }, { q: 'Wohin möchtest du reisen?', qa: 'إلى أين تود السفر؟', a: 'Ich möchte in die USA reisen.', aa: 'أنا أود السفر إلى الولايات المتحدة.' }] },
+  { id: 6, categoryNum: 1, categoryBadgeNum: 6, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bank', isPlural: false, german: 'in die Bank', pronunciation: 'إن دي بانك', arabic: 'إلى البنك', speakText: 'in die Bank', sentence: { german: 'Ich gehe in die Bank.', arabic: 'أنا أذهب إلى البنك.', speakText: 'Ich gehe in die Bank.' }, questions: [{ q: 'Wohin gehst du jetzt?', qa: 'إلى أين تذهب الآن؟', a: 'Ich gehe jetzt in die Bank.', aa: 'أنا ذاهب إلى البنك الآن.' }, { q: 'Wohin muss er heute gehen?', qa: 'إلى أين يجب أن يذهب اليوم؟', a: 'Er muss heute in die Bank gehen.', aa: 'هو يجب أن يذهب إلى البنك اليوم.' }] },
+  { id: 7, categoryNum: 1, categoryBadgeNum: 7, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Berge', isPlural: true, german: 'in die Berge', pronunciation: 'إن دي بيرغه', arabic: 'إلى الجبال', speakText: 'in die Berge', sentence: { german: 'Ich fahre in die Berge.', arabic: 'أنا ذاهب إلى الجبال.', speakText: 'Ich fahre in die Berge.' }, questions: [{ q: 'Wohin fahrt ihr im Winter?', qa: 'إلى أين تذهبون في الشتاء؟', a: 'Wir fahren im Winter in die Berge.', aa: 'نحن نذهب إلى الجبال في الشتاء.' }, { q: 'Wohin wandern sie am Sonntag?', qa: 'إلى أين يذهبون للتنزه مشياً يوم الأحد؟', a: 'Sie wandern am Sonntag in die Berge.', aa: 'هم يذهبون للتنزه مشياً في الجبال يوم الأحد.' }] },
+  { id: 8, categoryNum: 1, categoryBadgeNum: 8, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bibliothek', isPlural: false, german: 'in die Bibliothek', pronunciation: 'إن دي بيبليوتيك', arabic: 'إلى المكتبة', speakText: 'in die Bibliothek', sentence: { german: 'Ich gehe in die Bibliothek.', arabic: 'أنا أذهب إلى المكتبة.', speakText: 'Ich gehe in die Bibliothek.' }, questions: [{ q: 'Wohin gehst du zum Lernen?', qa: 'إلى أين تذهب للمذاكرة؟', a: 'Ich gehe zum Lernen in die Bibliothek.', aa: 'أنا أذهب إلى المكتبة للمذاكرة.' }, { q: 'Wohin bringt sie die Bücher?', qa: 'إلى أين تأخذ الكتب؟', a: 'Sie bringt die Bücher in die Bibliothek.', aa: 'هي تأخذ الكتب إلى المكتبة.' }] },
+  { id: 9, categoryNum: 1, categoryBadgeNum: 9, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Apotheke', isPlural: false, german: 'in die Apotheke', pronunciation: 'إن دي أبوتيكه', arabic: 'إلى الصيدلية', speakText: 'in die Apotheke', sentence: { german: 'Ich gehe in die Apotheke.', arabic: 'أنا أذهب إلى الصيدلية.', speakText: 'Ich gehe in die Apotheke.' }, questions: [{ q: 'Wohin gehst du schnell?', qa: 'إلى أين تذهب بسرعة؟', a: 'Ich gehe schnell in die Apotheke.', aa: 'أنا ذاهب إلى الصيدلية بسرعة.' }, { q: 'Wohin schickst du deinen Sohn?', qa: 'إلى أين ترسل ابنك؟', a: 'Ich schicke meinen Sohn in die Apotheke.', aa: 'أنا أرسل ابني إلى الصيدلية.' }] },
+  { id: 10, categoryNum: 1, categoryBadgeNum: 10, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Stadt', isPlural: false, german: 'in die Stadt', pronunciation: 'إن دي شتات', arabic: 'إلى المدينة', speakText: 'in die Stadt', sentence: { german: 'Ich gehe in die Stadt.', arabic: 'أنا أذهب إلى المدينة.', speakText: 'Ich gehe in die Stadt.' }, questions: [{ q: 'Wohin fahrt ihr heute Nachmittag?', qa: 'إلى أين تذهبون بعد ظهر اليوم؟', a: 'Wir fahren heute Nachmittag in die Stadt.', aa: 'نحن نذهب إلى المدينة بعد ظهر اليوم.' }, { q: 'Wohin geht deine Schwester?', qa: 'إلى أين تذهب أختك؟', a: 'Meine Schwester geht in die Stadt.', aa: 'أختي تذهب إلى المدينة.' }] },
+  { id: 11, categoryNum: 1, categoryBadgeNum: 11, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Firma', isPlural: false, german: 'in die Firma', pronunciation: 'إن دي فيرما', arabic: 'إلى الشركة', speakText: 'in die Firma', sentence: { german: 'Ich gehe in die Firma.', arabic: 'أنا أذهب إلى الشركة.', speakText: 'Ich gehe in die Firma.' }, questions: [{ q: 'Wohin fährt dein Vater jeden Morgen?', qa: 'إلى أين يذهب والدك كل صباح؟', a: 'Mein Vater fährt jeden Morgen in die Firma.', aa: 'والدي يذهب إلى الشركة كل صباح.' }, { q: 'Wohin gehst du um acht Uhr?', qa: 'إلى أين تذهب في الساعة الثامنة؟', a: 'Ich gehe um acht Uhr in die Firma.', aa: 'أنا أذهب إلى الشركة في الساعة الثامنة.' }] },
+  { id: 12, categoryNum: 1, categoryBadgeNum: 12, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Schweiz', isPlural: false, german: 'in die Schweiz', pronunciation: 'إن دي شفايتس', arabic: 'إلى سويسرا', speakText: 'in die Schweiz', sentence: { german: 'Ich fahre in die Schweiz.', arabic: 'أنا مسافر إلى سويسرا.', speakText: 'Ich fahre in die Schweiz.' }, questions: [{ q: 'Wohin fährst du im Urlaub?', qa: 'إلى أين تسافر في الإجازة؟', a: 'Ich fahre im Urlaub in die Schweiz.', aa: 'أنا أسافر إلى سويسرا في الإجازة.' }] },
+  { id: 13, categoryNum: 1, categoryBadgeNum: 13, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Universität', isPlural: false, german: 'in die Universität', pronunciation: 'إن دي أونيفرزيتات', arabic: 'إلى الجامعة', speakText: 'in die Universität', sentence: { german: 'Ich gehe in die Universität.', arabic: 'أنا أذهب إلى الجامعة.', speakText: 'Ich gehe in die Universität.' }, questions: [{ q: 'Wohin geht dein Freund?', qa: 'إلى أين يذهب صديقك؟', a: 'Er geht in die Universität.', aa: 'هو ذاهب إلى الجامعة.' }] },
+  { id: 14, categoryNum: 1, categoryBadgeNum: 14, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Post', isPlural: false, german: 'in die Post', pronunciation: 'إن دي بوست', arabic: 'إلى مكتب البريد', speakText: 'in die Post', sentence: { german: 'Ich gehe in die Post.', arabic: 'أنا أذهب إلى مكتب البريد.', speakText: 'Ich gehe in die Post.' }, questions: [{ q: 'Wohin bringst du den Brief?', qa: 'إلى أين تأخذ الخطاب؟', a: 'Ich bringe den Brief in die Post.', aa: 'أنا آخذ الخطاب إلى مكتب البريد.' }] },
+  { id: 15, categoryNum: 1, categoryBadgeNum: 15, categoryTitle: 'كلمات auf die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Insel', isPlural: false, german: 'auf die Insel', pronunciation: 'آوف دي إنزل', arabic: 'إلى الجزيرة', speakText: 'auf die Insel', sentence: { german: 'Ich fahre auf die Insel.', arabic: 'أنا ذاهب إلى الجزيرة.', speakText: 'Ich fahre auf die Insel.' }, questions: [{ q: 'Wohin fahrt ihr mit dem Boot?', qa: 'إلى أين تذهبون بالقارب؟', a: 'Wir fahren auf die Insel.', aa: 'نحن نذهب إلى الجزيرة.' }] },
+  { id: 16, categoryNum: 1, categoryBadgeNum: 16, categoryTitle: 'كلمات zur', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Haltestelle', isPlural: false, german: 'zur Haltestelle', pronunciation: 'تسور هالته شتيله', arabic: 'إلى محطة التوقف', speakText: 'zur Haltestelle', sentence: { german: 'Ich gehe zur Haltestelle.', arabic: 'أنا ذاهب إلى محطة التوقف.', speakText: 'Ich gehe zur Haltestelle.' }, questions: [{ q: 'Wohin läufst du jetzt?', qa: 'إلى أين تركض الآن؟', a: 'Ich laufe jetzt zur Haltestelle.', aa: 'أنا ذاهب إلى محطة التوقف الآن.' }] },
+  { id: 17, categoryNum: 1, categoryBadgeNum: 17, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Oper', isPlural: false, german: 'in die Oper', pronunciation: 'إن دي أوبر', arabic: 'إلى الأوبرا', speakText: 'in die Oper', sentence: { german: 'Wir gehen heute Abend in die Oper.', arabic: 'نحن نذهب إلى الأوبرا الليلة.', speakText: 'Wir gehen heute Abend in die Oper.' }, questions: [{ q: 'Wohin geht ihr heute Abend?', qa: 'إلى أين تذهبون الليلة؟', a: 'Wir gehen in die Oper.', aa: 'نحن نذهب إلى الأوبرا.' }] },
+  { id: 18, categoryNum: 1, categoryBadgeNum: 18, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Bäckerei', isPlural: false, german: 'in die Bäckerei', pronunciation: 'إن دي بيكراي', arabic: 'إلى المخبز', speakText: 'in die Bäckerei', sentence: { german: 'Ich gehe morgens in die Bäckerei.', arabic: 'أذهب إلى المخبز صباحاً.', speakText: 'Ich gehe morgens in die Bäckerei.' }, questions: [{ q: 'Wohin gehst du für Brötchen?', qa: 'إلى أين تذهب لشراء الخبز الصغير؟', a: 'Ich gehe in die Bäckerei.', aa: 'أذهب إلى المخبز.' }] },
+  { id: 19, categoryNum: 1, categoryBadgeNum: 19, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Mensa', isPlural: false, german: 'in die Mensa', pronunciation: 'إن دي مينزا', arabic: 'إلى مطعم الجامعة', speakText: 'in die Mensa', sentence: { german: 'Die Studenten gehen mittags in die Mensa.', arabic: 'يذهب الطلاب إلى مطعم الجامعة وقت الظهر.', speakText: 'Die Studenten gehen mittags in die Mensa.' }, questions: [{ q: 'Wohin esst ihr zu Mittag?', qa: 'إلى أين تذهبون لتناول الغداء؟', a: 'Wir gehen in die Mensa.', aa: 'نذهب إلى مطعم الجامعة.' }] },
+  { id: 20, categoryNum: 1, categoryBadgeNum: 20, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Sporthalle', isPlural: false, german: 'in die Sporthalle', pronunciation: 'إن دي شبورت هاله', arabic: 'إلى الصالة الرياضية', speakText: 'in die Sporthalle', sentence: { german: 'Nach der Schule gehen wir in die Sporthalle.', arabic: 'بعد المدرسة نذهب إلى الصالة الرياضية.', speakText: 'Nach der Schule gehen wir in die Sporthalle.' }, questions: [{ q: 'Wohin geht ihr zum Training?', qa: 'إلى أين تذهبون للتدريب؟', a: 'Wir gehen in die Sporthalle.', aa: 'نذهب إلى الصالة الرياضية.' }] },
+  { id: 21, categoryNum: 1, categoryBadgeNum: 21, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ferien', isPlural: true, german: 'in die Ferien', pronunciation: 'إن دي فيرين', arabic: 'إلى العطلة المدرسية', speakText: 'in die Ferien', sentence: { german: 'Im Juli fahren wir in die Ferien.', arabic: 'في يوليو نسافر في العطلة المدرسية.', speakText: 'Im Juli fahren wir in die Ferien.' }, questions: [{ q: 'Wohin fahrt ihr im Sommer?', qa: 'إلى أين تسافرون في الصيف؟', a: 'Wir fahren in die Ferien.', aa: 'نسافر في العطلة.' }] },
+  { id: 22, categoryNum: 1, categoryBadgeNum: 22, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Niederlande', isPlural: true, german: 'in die Niederlande', pronunciation: 'إن دي نيدرلنده', arabic: 'إلى هولندا', speakText: 'in die Niederlande', sentence: { german: 'Mein Kollege fliegt geschäftlich in die Niederlande.', arabic: 'زميلي يسافر إلى هولندا في رحلة عمل.', speakText: 'Mein Kollege fliegt geschäftlich in die Niederlande.' }, questions: [{ q: 'Wohin fliegt dein Kollege?', qa: 'إلى أين يسافر زميلك؟', a: 'Er fliegt in die Niederlande.', aa: 'يسافر إلى هولندا.' }] },
+  { id: 23, categoryNum: 1, categoryBadgeNum: 23, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Disco', isPlural: false, german: 'in die Disco', pronunciation: 'إن دي ديسكو', arabic: 'إلى الديسكو', speakText: 'in die Disco', sentence: { german: 'Ich gehe gern in die Disco.', arabic: 'أحب الذهاب إلى الديسكو.', speakText: 'Ich gehe gern in die Disco.' }, questions: [{ q: 'Wohin geht ihr am Wochenende?', qa: 'إلى أين تذهبون في عطلة نهاية الأسبوع؟', a: 'Wir gehen am Wochenende in die Disco.', aa: 'نحن نذهب إلى الديسكو في عطلة نهاية الأسبوع.' }] },
+  { id: 24, categoryNum: 1, categoryBadgeNum: 24, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Garage', isPlural: false, german: 'in die Garage', pronunciation: 'إن دي غاراج', arabic: 'إلى الجراج', speakText: 'in die Garage', sentence: { german: 'Ich fahre das Auto in die Garage.', arabic: 'أدخل السيارة إلى الجراج.', speakText: 'Ich fahre das Auto in die Garage.' }, questions: [{ q: 'Wohin stellst du das Auto?', qa: 'إلى أين تضع السيارة؟', a: 'Ich stelle es in die Garage.', aa: 'أضعها في الجراج.' }] },
+  { id: 25, categoryNum: 1, categoryBadgeNum: 25, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Metzgerei', isPlural: false, german: 'in die Metzgerei', pronunciation: 'إن دي ميتسغراي', arabic: 'إلى الجزارة', speakText: 'in die Metzgerei', sentence: { german: 'Mein Vater geht für Fleisch in die Metzgerei.', arabic: 'والدي يذهب إلى الجزارة لشراء اللحم.', speakText: 'Mein Vater geht für Fleisch in die Metzgerei.' }, questions: [{ q: 'Wohin geht dein Vater?', qa: 'إلى أين يذهب والدك؟', a: 'Er geht in die Metzgerei.', aa: 'يذهب إلى الجزارة.' }] },
+  { id: 26, categoryNum: 1, categoryBadgeNum: 26, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Wäscherei', isPlural: false, german: 'in die Wäscherei', pronunciation: 'إن دي فيشراي', arabic: 'إلى المغسلة', speakText: 'in die Wäscherei', sentence: { german: 'Ich bringe den Mantel in die Wäscherei.', arabic: 'أذهب بالمعطف إلى المغسلة.', speakText: 'Ich bringe den Mantel in die Wäscherei.' }, questions: [{ q: 'Wohin bringst du den Mantel?', qa: 'إلى أين تأخذ المعطف؟', a: 'Ich bringe ihn in die Wäscherei.', aa: 'أذهب به إلى المغسلة.' }] },
+  { id: 27, categoryNum: 1, categoryBadgeNum: 27, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Pause', isPlural: false, german: 'in die Pause', pronunciation: 'إن دي باوزه', arabic: 'إلى الاستراحة', speakText: 'in die Pause', sentence: { german: 'Um zwölf Uhr gehen wir in die Pause.', arabic: 'في الثانية عشرة نخرج إلى الاستراحة.', speakText: 'Um zwölf Uhr gehen wir in die Pause.' }, questions: [{ q: 'Wohin gehen die Kollegen?', qa: 'إلى أين يذهب الزملاء؟', a: 'Sie gehen in die Pause.', aa: 'يذهبون إلى الاستراحة.' }] },
+  { id: 28, categoryNum: 1, categoryBadgeNum: 28, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Kantine', isPlural: false, german: 'in die Kantine', pronunciation: 'إن دي كانتينه', arabic: 'إلى كافيتيريا العمل', speakText: 'in die Kantine', sentence: { german: 'In der Mittagspause gehe ich in die Kantine.', arabic: 'في استراحة الغداء أذهب إلى كافيتيريا العمل.', speakText: 'In der Mittagspause gehe ich in die Kantine.' }, questions: [{ q: 'Wohin gehst du in der Pause?', qa: 'إلى أين تذهب في الاستراحة؟', a: 'Ich gehe in die Kantine.', aa: 'أذهب إلى كافيتيريا العمل.' }] },
+  { id: 29, categoryNum: 1, categoryBadgeNum: 29, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Wüste', isPlural: false, german: 'in die Wüste', pronunciation: 'إن دي فيوستّه', arabic: 'إلى الصحراء', speakText: 'in die Wüste', sentence: { german: 'Wir machen einen Ausflug in die Wüste.', arabic: 'نقوم برحلة إلى الصحراء.', speakText: 'Wir machen einen Ausflug in die Wüste.' }, questions: [{ q: 'Wohin fahrt ihr mit dem Jeep?', qa: 'إلى أين تذهبون بسيارة الجيب؟', a: 'Wir fahren in die Wüste.', aa: 'نذهب إلى الصحراء.' }] },
+  { id: 30, categoryNum: 1, categoryBadgeNum: 30, categoryTitle: 'كلمات in die', categorySubtitle: 'بتيجي مع الكلمة اللي أداتها die', categoryGermanWord: 'die Ausstellung', isPlural: false, german: 'in die Ausstellung', pronunciation: 'إن دي أوس شتيلونغ', arabic: 'إلى المعرض', speakText: 'in die Ausstellung', sentence: { german: 'Am Sonntag gehen wir in die Ausstellung.', arabic: 'يوم الأحد نذهب إلى المعرض.', speakText: 'Am Sonntag gehen wir in die Ausstellung.' }, questions: [{ q: 'Wohin geht ihr am Sonntag?', qa: 'إلى أين تذهبون يوم الأحد؟', a: 'Wir gehen in die Ausstellung.', aa: 'نذهب إلى المعرض.' }] }
 ].map((item, index) => ({ ...item, id: index + 1 }));
 
-export default function GermanWohinInPage() {
+
+export default function GermanWohinInDiePage() {
   const [searchTerm, setSearchTerm] = useState('');
+  const [openCards, setOpenCards] = useState({});
+
+  const toggleCardSentences = (e, id) => {
+    e.stopPropagation();
+    setOpenCards((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
 
   // دالة تشغيل الصوت عبر متصفح الويب
   const speakGerman = (text) => {
@@ -287,7 +195,7 @@ export default function GermanWohinInPage() {
         .cards-container {
           display: flex;
           flex-direction: column;
-          gap: 25px;
+          gap: 20px;
           align-items: center;
           width: 100%;
         }
@@ -295,9 +203,10 @@ export default function GermanWohinInPage() {
           position: relative;
           width: 90%;
           max-width: 90%;
+          margin-bottom: 25px;
           border: 2px solid currentColor;
           border-radius: 30px 6px;
-          padding: 14px 16px 14px 16px;
+          padding: 20px 16px 26px 16px;
           display: flex;
           flex-direction: column;
           justify-content: center;
@@ -308,7 +217,7 @@ export default function GermanWohinInPage() {
           cursor: pointer;
           user-select: none;
           transition: border-color 0.2s ease;
-          min-height: 55px;
+          min-height: 75px;
         }
         .vocab-card:hover {
           border-color: #00bfff;
@@ -323,54 +232,105 @@ export default function GermanWohinInPage() {
         }
         .item-number {
           position: absolute;
-          top: -10px;
+          top: -11px;
           left: 20px;
-          width: 22px;
-          height: 22px;
+          width: 24px;
+          height: 24px;
           border-radius: 50%;
           background-color: #ff3333;
           color: #ffffff;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 0.65rem;
+          font-size: 0.7rem;
           font-weight: bold;
           z-index: 2;
         }
-        .pronunciation-wrapper {
+        .center-speaker {
           position: absolute;
-          top: -12px;
+          top: 0;
           left: 50%;
-          transform: translateX(-50%);
-          display: flex;
+          transform: translate(-50%, -50%);
+          font-size: 1.15rem;
+          line-height: 1;
+          z-index: 2;
+          display: inline-flex;
           align-items: center;
           justify-content: center;
-          background-color: #ffffff;
-          color: #ff3333;
-          border: 1px solid #ffffff;
-          padding: 2px 14px;
-          border-radius: 14px;
-          font-size: 0.78rem;
+          background: transparent;
+          border: none;
+          padding: 0;
+        }
+        .sentences-section {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+          margin-top: 14px;
+        }
+        .base-sentence-box {
+          border: 1px solid rgba(34, 197, 94, 0.65);
+          border-radius: 22px 6px;
+          padding: 10px 14px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 8px 12px;
+          background: transparent;
+        }
+        .qa-pairs-container {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+        }
+        .qa-pair-box {
+          border: 1px solid rgba(0, 191, 255, 0.55);
+          border-radius: 22px 6px;
+          padding: 10px 14px;
+          display: flex;
+          flex-direction: column;
+          gap: 8px;
+          background: transparent;
+        }
+        .qa-row {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 8px 12px;
+          cursor: pointer;
+        }
+        .qa-row + .qa-row {
+          border-top: 1px dashed rgba(148, 163, 184, 0.4);
+          padding-top: 8px;
+        }
+        .toggle-sentences-btn {
+          position: absolute;
+          bottom: -15px;
+          left: 50%;
+          transform: translateX(-50%);
+          border: none;
+          border-radius: 18px;
+          padding: 5px 22px;
+          font-size: 0.85rem;
           font-weight: 900;
-          z-index: 2;
+          color: #ffffff;
+          cursor: pointer;
+          z-index: 3;
           white-space: nowrap;
-          pointer-events: none;
+          transition: transform 0.15s ease, opacity 0.15s ease;
         }
-        .speaker-left {
-          position: absolute;
-          left: -20px;
-          top: 20%;
-          transform: translateY(-50%) rotate(-130deg);
-          font-size: 0.78rem;
-          display: inline-block;
+        .toggle-sentences-btn.show-btn {
+          background-color: #16a34a;
+          border-radius: 30px 6px;
         }
-        .speaker-right {
-          position: absolute;
-          right: -20px;
-          top: 20%;
-          transform: translateY(-50%) rotate(-50deg);
-          font-size: 0.78rem;
-          display: inline-block;
+        .toggle-sentences-btn.hide-btn {
+          background-color: #ef4444;
+        }
+        .toggle-sentences-btn:hover {
+          transform: translateX(-50%) scale(1.04);
         }
         .arabic-word {
           font-size: 1.05rem;
@@ -411,6 +371,11 @@ export default function GermanWohinInPage() {
           const showHeading = categoryKey !== lastCategoryKey;
           lastCategoryKey = categoryKey;
 
+          const baseSentence = item.sentence || null;
+          const qaPairs = item.questions || [];
+          const hasExtraContent = !!baseSentence || qaPairs.length > 0;
+          const isOpen = !!openCards[item.id];
+
           return (
             <React.Fragment key={item.id}>
               {showHeading && (
@@ -438,18 +403,83 @@ export default function GermanWohinInPage() {
                 {/* رقم الكارت */}
                 <div className="item-number">{item.id}</div>
 
-                {/* شريط النطق */}
-                <div className="pronunciation-wrapper">
-                  <span className="speaker-left">🔊</span>
-                  <span>{item.pronunciation}</span>
-                  <span className="speaker-right">🔊</span>
-                </div>
+                {/* السماعة نصها برّا ونصها جوّا */}
+                <span
+                  className="center-speaker"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    speakGerman(item.speakText);
+                  }}
+                  title="استمع للنطق"
+                >
+                  🔊
+                </span>
 
                 {/* الكلمات */}
                 <div className="vocab-main-row">
                   <div className="arabic-word">{item.arabic}</div>
                   <div className="german-word">{renderColoredGermanWord(item.german)}</div>
                 </div>
+
+                {/* الجملة الخاصة بالكلمة ثم السؤال والإجابة في بوردر واحد */}
+                {hasExtraContent && isOpen && (
+                  <div className="sentences-section">
+                    {baseSentence && (
+                      <div
+                        className="base-sentence-box"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          speakGerman(baseSentence.speakText || baseSentence.german);
+                        }}
+                      >
+                        <div className="arabic-word">{baseSentence.arabic}</div>
+                        <div className="german-word">{renderColoredGermanWord(baseSentence.german)}</div>
+                      </div>
+                    )}
+
+                    {qaPairs.length > 0 && (
+                      <div className="qa-pairs-container">
+                        {qaPairs.map((pair, idx) => (
+                          <div key={idx} className="qa-pair-box">
+                            <div
+                              className="qa-row"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                speakGerman(pair.q);
+                              }}
+                            >
+                              <div className="arabic-word">{pair.qa}</div>
+                              <div className="german-word">{renderColoredGermanWord(pair.q)}</div>
+                            </div>
+                            {pair.a && (
+                              <div
+                                className="qa-row"
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  speakGerman(pair.a);
+                                }}
+                              >
+                                <div className="arabic-word">{pair.aa}</div>
+                                <div className="german-word">{renderColoredGermanWord(pair.a)}</div>
+                              </div>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                {/* زر إظهار / إخفاء الجمل */}
+                {hasExtraContent && (
+                  <button
+                    type="button"
+                    className={`toggle-sentences-btn ${isOpen ? 'hide-btn' : 'show-btn'}`}
+                    onClick={(e) => toggleCardSentences(e, item.id)}
+                  >
+                    {isOpen ? 'إخفاء الجمل' : 'إظهار الجمل'}
+                  </button>
+                )}
               </div>
             </React.Fragment>
           );
