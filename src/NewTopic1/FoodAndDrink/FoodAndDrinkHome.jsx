@@ -6,6 +6,10 @@ export default function HausHome() {
     // مجموعة المنزل لوحدها
     [
       {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkIm",
+        label: "اهم كلمات الطعام",
+      },
+      {
         to: "/NewTopic1/FoodAndDrink/FoodAndDrinkAf3aal",
         label: "أفعال الطعام",
       },
@@ -72,6 +76,10 @@ export default function HausHome() {
       {
         to: "/NewTopic1/FoodAndDrink/FoodAndDrinkFruitAndVeg",
         label: "جمل - الفاكهه و الخضراوات و الاطعمه",
+      },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkQuestion",
+        label: "أسئله - عن الطعام و الشراب",
       },
 
     ],

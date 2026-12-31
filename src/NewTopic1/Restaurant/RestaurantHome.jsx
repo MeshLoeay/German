@@ -6,6 +6,10 @@ export default function HausHome() {
     // مجموعة المنزل لوحدها
     [
       {
+        to: "/NewTopic1/Restaurant/RestaurantMat3am",
+        label: "المطعم و المقهى و طلب الطعام",
+      },
+      {
         to: "/NewTopic1/Restaurant/RestaurantInside",
         label: "جمل - داخل المطعم",
       },
@@ -20,6 +24,10 @@ export default function HausHome() {
       {
         to: "/NewTopic1/Restaurant/RestaurantNezaam",
         label: "جمل - النظام الغذائى و الحساسيه",
+      },
+      {
+        to: "/NewTopic1/Restaurant/RestaurantQuestion",
+        label: "أسئله - عن المطعم و الطعام",
       },
 
 

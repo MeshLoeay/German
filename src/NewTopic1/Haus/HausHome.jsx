@@ -6,16 +6,20 @@ export default function HausHome() {
     // مجموعة المنزل لوحدها
     [
       {
+        to: "/NewTopic1/Haus/HausIm",
+        label: "اهم كلمات المنزل",
+      },
+      {
+        to: "/NewTopic1/Haus/HausAsaas",
+        label: "اهم كلمات الاثاث",
+      },
+      {
         to: "/NewTopic1/Haus/Haus",
         label: "كلمات المنزل و السكن ومستلزماته",
       },
       {
-        to: "/NewTopic1/Haus/HausQuestion",
-        label: "أسئله على المنزل",
-      },
-      {
         to: "/NewTopic1/Haus/HausSentences",
-        label: "جمل على المنزل",
+        label: "جمل - على المنزل",
       },
       {
         to: "/NewTopic1/Haus/HausRooms",
@@ -30,12 +34,20 @@ export default function HausHome() {
         label: "جمل - الجيران و الحياه فى المبنى",
       },
       {
+        to: "/NewTopic1/Haus/HausQuestion",
+        label: "أسئله - على المنزل",
+      },
+      {
+        to: "/NewTopic1/Haus/HausQuestion2",
+        label: "أسئله 2 - على المنزل",
+      },
+      {
         to: "/NewTopic1/Family/FamilyConversation",
-        label: "محادثات داخل المنزل",
+        label: "محادثات - داخل المنزل",
       },
       {
         to: "/NewTopic1/Haus/HausConversation",
-        label: "محادثات عن المنزل و السكن",
+        label: "محادثات - عن المنزل و السكن",
       },
     ],
   ];

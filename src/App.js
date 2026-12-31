@@ -208,18 +208,26 @@ import EtgahWeWazn from './AllTopic/EtgahWeWazn';
 //
 import NewTopic1 from './NewTopic1/NewTopic1';
 
+
+import Ta7eyaaHome from './NewTopic1/Ta7eyaa/Ta7eyaaHome';
+import Ta7eyaaIm from './NewTopic1/Ta7eyaa/Ta7eyaaIm';
+
+
 import HausHome from './NewTopic1/Haus/HausHome';
+import HausIm from './NewTopic1/Haus/HausIm';
+import HausAsaas from './NewTopic1/Haus/HausAsaas';
 import Haus from './NewTopic1/Haus/Haus';
-import HausQuestion from './NewTopic1/Haus/HausQuestion';
 import HausConversation from './NewTopic1/Haus/HausConversation';
 import HausSentences from './NewTopic1/Haus/HausSentences';
 import HausRooms from './NewTopic1/Haus/HausRooms';
 import HausClean from './NewTopic1/Haus/HausClean';
 import HausNaber from './NewTopic1/Haus/HausNaber';
+import HausQuestion from './NewTopic1/Haus/HausQuestion';
+import HausQuestion2 from './NewTopic1/Haus/HausQuestion2';
 
 import FamilyHome from './NewTopic1/Family/FamilyHome';
+import FamilyIm from './NewTopic1/Family/FamilyIm';
 import Family from './NewTopic1/Family/Family';
-import FamilyQuestion from './NewTopic1/Family/FamilyQuestion';
 import FamilySentences from './NewTopic1/Family/FamilySentences';
 import FamilyConversation from './NewTopic1/Family/FamilyConversation';
 import FamilyStory from './NewTopic1/Family/FamilyStory';
@@ -230,15 +238,20 @@ import FamilyFriends from './NewTopic1/Family/FamilyFriends';
 // import FamilyChild from './NewTopic1/Family/FamilyChild';
 import FamilyCelebrations from './NewTopic1/Family/FamilyCelebrations';
 import FamilyProblems from './NewTopic1/Family/FamilyProblems';
+import FamilyQuestion from './NewTopic1/Family/FamilyQuestion';
+import FamilyQuestion2 from './NewTopic1/Family/FamilyQuestion2';
 
 
 import ChildHome from './NewTopic1/Child/ChildHome';
+import ChildKalemat from './NewTopic1/Child/ChildKalemat';
 import Child from './NewTopic1/Child/Child';
 import ChildClothes from './NewTopic1/Child/ChildClothes';
 import ChildSentences from './NewTopic1/Child/ChildSentences';
+import ChildQuestion from './NewTopic1/Child/ChildQuestion';
 
 
 import FoodAndDrinkHome from './NewTopic1/FoodAndDrink/FoodAndDrinkHome';
+import FoodAndDrinkIm from './NewTopic1/FoodAndDrink/FoodAndDrinkIm';
 import FoodAndDrinkAf3aal from './NewTopic1/FoodAndDrink/FoodAndDrinkAf3aal';
 import FoodAndDrinkSefat from './NewTopic1/FoodAndDrink/FoodAndDrinkSefat';
 import FoodAndDrinkHangry from './NewTopic1/FoodAndDrink/FoodAndDrinkHangry';
@@ -256,10 +269,14 @@ import FoodAndDrinkFish from './NewTopic1/FoodAndDrink/FoodAndDrinkFish';
 import FoodAndDrinkZayoot from './NewTopic1/FoodAndDrink/FoodAndDrinkZayoot';
 import FoodAndDrink3sal from './NewTopic1/FoodAndDrink/FoodAndDrink3sal';
 import FoodAndDrinkMshrobat from './NewTopic1/FoodAndDrink/FoodAndDrinkMshrobat';
+import FoodAndDrinkQuestion from './NewTopic1/FoodAndDrink/FoodAndDrinkQuestion';
 
 import SuperMarktHome from './NewTopic1/SuperMarkt/SuperMarktHome';
 import SuperMarkt from './NewTopic1/SuperMarkt/SuperMarkt';
+import SuperMarktBuy from './NewTopic1/SuperMarkt/SuperMarktBuy';
+import SuperMarktKascher from './NewTopic1/SuperMarkt/SuperMarktKascher';
 import SuperMarktSentences from './NewTopic1/SuperMarkt/SuperMarktSentences';
+import SuperMarktQuestion from './NewTopic1/SuperMarkt/SuperMarktQuestion';
 
 
 import KitchenHome from './NewTopic1/Kitchen/KitchenHome';
@@ -267,13 +284,59 @@ import KitchenMatba5 from './NewTopic1/Kitchen/KitchenMatba5';
 import KitchenAdawat from './NewTopic1/Kitchen/KitchenAdawat';
 import KitchenAghezaa from './NewTopic1/Kitchen/KitchenAghezaa';
 import KitchenMostalzamaat from './NewTopic1/Kitchen/KitchenMostalzamaat';
+import KitchenQuestion from './NewTopic1/Kitchen/KitchenQuestion';
+
 
 
 import RestaurantHome from './NewTopic1/Restaurant/RestaurantHome';
+import RestaurantMat3am from './NewTopic1/Restaurant/RestaurantMat3am';
+import RestaurantNezaam from './NewTopic1/Restaurant/RestaurantNezaam';
 import RestaurantInside from './NewTopic1/Restaurant/RestaurantInside';
 import RestaurantCaffee from './NewTopic1/Restaurant/RestaurantCaffee';
 import RestaurantTalabaat from './NewTopic1/Restaurant/RestaurantTalabaat';
-import RestaurantNezaam from './NewTopic1/Restaurant/RestaurantNezaam';
+import RestaurantQuestion from './NewTopic1/Restaurant/RestaurantQuestion';
+
+
+
+import CityAndTransportaHome from './NewTopic1/CityAndTransporta/CityAndTransportaHome';
+import CityAndTransportaAf3al from './NewTopic1/CityAndTransporta/CityAndTransportaAf3al';
+import CityAndTransportaMadena from './NewTopic1/CityAndTransporta/CityAndTransportaMadena';
+import CityAndTransportaMabany from './NewTopic1/CityAndTransporta/CityAndTransportaMabany';
+import CityAndTransportaMwasalat from './NewTopic1/CityAndTransporta/CityAndTransportaMwasalat';
+import CityAndTransportaMror from './NewTopic1/CityAndTransporta/CityAndTransportaMror';
+import CityAndTransporta7orof from './NewTopic1/CityAndTransporta/CityAndTransporta7orof';
+import CityAndTransportaKarat from './NewTopic1/CityAndTransporta/CityAndTransportaKarat';
+import CityAndTransportaTabe3a from './NewTopic1/CityAndTransporta/CityAndTransportaTabe3a';
+import CityAndTransportaWe7dat from './NewTopic1/CityAndTransporta/CityAndTransportaWe7dat';
+import CityAndTransportaMataar from './NewTopic1/CityAndTransporta/CityAndTransportaMataar';
+import CityAndTransportaMetro from './NewTopic1/CityAndTransporta/CityAndTransportaMetro';
+import CityAndTransporta7agz from './NewTopic1/CityAndTransporta/CityAndTransporta7agz';
+import CityAndTransportaWasf from './NewTopic1/CityAndTransporta/CityAndTransportaWasf';
+import CityAndTransportaMaschkelaa from './NewTopic1/CityAndTransporta/CityAndTransportaMaschkelaa';
+import CityAndTransportaQuestion from './NewTopic1/CityAndTransporta/CityAndTransportaQuestion';
+
+
+
+import SafarWaSey7aHome from './NewTopic1/SafarWaSey7a/SafarWaSey7aHome';
+import SafarWaSey7aAf3al from './NewTopic1/SafarWaSey7a/SafarWaSey7aAf3al';
+import SafarWaSey7a from './NewTopic1/SafarWaSey7a/SafarWaSey7a';
+import SafarWaSey7aRe7alat from './NewTopic1/SafarWaSey7a/SafarWaSey7aRe7alat';
+import SafarWaSey7aFanadek from './NewTopic1/SafarWaSey7a/SafarWaSey7aFanadek';
+import SafarWaSey7aMata3em from './NewTopic1/SafarWaSey7a/SafarWaSey7aMata3em';
+import SafarWaSey7aTaks from './NewTopic1/SafarWaSey7a/SafarWaSey7aTaks';
+import SafarWaSey7aTasawok from './NewTopic1/SafarWaSey7a/SafarWaSey7aTasawok';
+import SafarWaSey7aSafar from './NewTopic1/SafarWaSey7a/SafarWaSey7aSafar';
+import SafarWaSey7aMatar from './NewTopic1/SafarWaSey7a/SafarWaSey7aMatar';
+import SafarWaSey7aFondok from './NewTopic1/SafarWaSey7a/SafarWaSey7aFondok';
+import SafarWaSey7aRe7laa from './NewTopic1/SafarWaSey7a/SafarWaSey7aRe7laa';
+import SafarWaSey7aTayaraan from './NewTopic1/SafarWaSey7a/SafarWaSey7aTayaraan';
+import SafarWaSey7aAamaken from './NewTopic1/SafarWaSey7a/SafarWaSey7aAamaken';
+import SafarWaSey7aAmaknSey7a from './NewTopic1/SafarWaSey7a/SafarWaSey7aAmaknSey7a';
+import SafarWaSey7aTaa5eer from './NewTopic1/SafarWaSey7a/SafarWaSey7aTaa5eer';
+import SafarWaSey7aAmaan from './NewTopic1/SafarWaSey7a/SafarWaSey7aAmaan';
+import SafarWaSey7aQuestion from './NewTopic1/SafarWaSey7a/SafarWaSey7aQuestion';
+
+
 
 
 //
@@ -857,6 +920,7 @@ function App() {
               width: '90%', maxWidth: '540px', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center'
             }}>
               <nav className="nav-links-container" style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <h2 style={{fontFamily:'Courgette'}}>Welcome To My World</h2>
                 <Link
                   to="/LoveLife"
                   className="nav-link-item glowing-red-btn"
@@ -1263,7 +1327,7 @@ function App() {
                     animation: 'glowAnimation 1.5s infinite alternate'
                   }}
                 >
-                 بنك المواضيع - 7 موضوعات
+                 بنك المواضيع - 10 موضوعات
                 </Link>
 
                 {[
@@ -1608,18 +1672,25 @@ function App() {
         <Route path="/NewTopic1" element={<NewTopic1 />} />
 
 
+        <Route path="/NewTopic1/Ta7eyaaHome" element={<Ta7eyaaHome />} />
+        <Route path="/NewTopic1/Ta7eyaa/Ta7eyaaIm" element={<Ta7eyaaIm />} />
+
+
         <Route path="/NewTopic1/HausHome" element={<HausHome />} />
+        <Route path="/NewTopic1/Haus/HausIm" element={<HausIm />} />
+        <Route path="/NewTopic1/Haus/HausAsaas" element={<HausAsaas />} />
         <Route path="/NewTopic1/Haus/Haus" element={<Haus />} />
-        <Route path="/NewTopic1/Haus/HausQuestion" element={<HausQuestion />} />
         <Route path="/NewTopic1/Haus/HausConversation" element={<HausConversation />} />
         <Route path="/NewTopic1/Haus/HausSentences" element={<HausSentences />} />
         <Route path="/NewTopic1/Haus/HausRooms" element={<HausRooms />} />
         <Route path="/NewTopic1/Haus/HausClean" element={<HausClean />} />
         <Route path="/NewTopic1/Haus/HausNaber" element={<HausNaber />} />
+        <Route path="/NewTopic1/Haus/HausQuestion" element={<HausQuestion />} />
+        <Route path="/NewTopic1/Haus/HausQuestion2" element={<HausQuestion2 />} />
 
         <Route path="/NewTopic1/FamilyHome" element={<FamilyHome />} />
+        <Route path="/NewTopic1/Family/FamilyIm" element={<FamilyIm />} />
         <Route path="/NewTopic1/Family/Family" element={<Family />} />
-        <Route path="/NewTopic1/Family/FamilyQuestion" element={<FamilyQuestion />} />
         <Route path="/NewTopic1/Family/FamilySentences" element={<FamilySentences />} />
         <Route path="/NewTopic1/Family/FamilyConversation" element={<FamilyConversation />} />
         <Route path="/NewTopic1/Family/FamilyWifeConversation" element={<FamilyWifeConversation />} />
@@ -1630,17 +1701,22 @@ function App() {
         {/* <Route path="/NewTopic1/Family/FamilyChild" element={<FamilyChild />} /> */}
         <Route path="/NewTopic1/Family/FamilyCelebrations" element={<FamilyCelebrations />} />
         <Route path="/NewTopic1/Family/FamilyProblems" element={<FamilyProblems />} />
+        <Route path="/NewTopic1/Family/FamilyQuestion" element={<FamilyQuestion />} />
+        <Route path="/NewTopic1/Family/FamilyQuestion2" element={<FamilyQuestion2 />} />
 
 
 
         <Route path="/NewTopic1/ChildHome" element={<ChildHome />} />
+        <Route path="/NewTopic1/Child/ChildKalemat" element={<ChildKalemat />} />
         <Route path="/NewTopic1/Child/Child" element={<Child />} />
         <Route path="/NewTopic1/Child/ChildClothes" element={<ChildClothes />} />
         <Route path="/NewTopic1/Child/ChildSentences" element={<ChildSentences />} />
+        <Route path="/NewTopic1/Child/ChildQuestion" element={<ChildQuestion />} />
 
 
 
         <Route path="/NewTopic1/FoodAndDrinkHome" element={<FoodAndDrinkHome />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkIm" element={<FoodAndDrinkIm />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkAf3aal" element={<FoodAndDrinkAf3aal />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkSefat" element={<FoodAndDrinkSefat />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkHangry" element={<FoodAndDrinkHangry />} />
@@ -1658,10 +1734,15 @@ function App() {
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkZayoot" element={<FoodAndDrinkZayoot />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrink3sal" element={<FoodAndDrink3sal />} />
         <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkMshrobat" element={<FoodAndDrinkMshrobat />} />
+        <Route path="/NewTopic1/FoodAndDrink/FoodAndDrinkQuestion" element={<FoodAndDrinkQuestion />} />
+
 
         <Route path="/NewTopic1/SuperMarktHome" element={<SuperMarktHome />} />
         <Route path="/NewTopic1/SuperMarkt/SuperMarkt" element={<SuperMarkt />} />
+        <Route path="/NewTopic1/SuperMarkt/SuperMarktBuy" element={<SuperMarktBuy />} />
+        <Route path="/NewTopic1/SuperMarkt/SuperMarktKascher" element={<SuperMarktKascher />} />
         <Route path="/NewTopic1/SuperMarkt/SuperMarktSentences" element={<SuperMarktSentences />} />
+        <Route path="/NewTopic1/SuperMarkt/SuperMarktQuestion" element={<SuperMarktQuestion />} />
 
 
         <Route path="/NewTopic1/KitchenHome" element={<KitchenHome />} />
@@ -1669,13 +1750,56 @@ function App() {
         <Route path="/NewTopic1/Kitchen/KitchenAdawat" element={<KitchenAdawat />} />
         <Route path="/NewTopic1/Kitchen/KitchenAghezaa" element={<KitchenAghezaa />} />
         <Route path="/NewTopic1/Kitchen/KitchenMostalzamaat" element={<KitchenMostalzamaat />} />
+        <Route path="/NewTopic1/Kitchen/KitchenQuestion" element={<KitchenQuestion />} />
 
 
         <Route path="/NewTopic1/RestaurantHome" element={<RestaurantHome />} />
+        <Route path="/NewTopic1/Restaurant/RestaurantMat3am" element={<RestaurantMat3am />} />
         <Route path="/NewTopic1/Restaurant/RestaurantInside" element={<RestaurantInside />} />
         <Route path="/NewTopic1/Restaurant/RestaurantCaffee" element={<RestaurantCaffee />} />
         <Route path="/NewTopic1/Restaurant/RestaurantTalabaat" element={<RestaurantTalabaat />} />
         <Route path="/NewTopic1/Restaurant/RestaurantNezaam" element={<RestaurantNezaam />} />
+        <Route path="/NewTopic1/Restaurant/RestaurantQuestion" element={<RestaurantQuestion />} />
+
+
+        <Route path="/NewTopic1/CityAndTransportaHome" element={<CityAndTransportaHome />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaAf3al" element={<CityAndTransportaAf3al />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaMadena" element={<CityAndTransportaMadena />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaMabany" element={<CityAndTransportaMabany />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaMwasalat" element={<CityAndTransportaMwasalat />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaMror" element={<CityAndTransportaMror />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransporta7orof" element={<CityAndTransporta7orof />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaKarat" element={<CityAndTransportaKarat />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaTabe3a" element={<CityAndTransportaTabe3a />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaWe7dat" element={<CityAndTransportaWe7dat />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaMataar" element={<CityAndTransportaMataar />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaMetro" element={<CityAndTransportaMetro />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransporta7agz" element={<CityAndTransporta7agz />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaWasf" element={<CityAndTransportaWasf />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaMaschkelaa" element={<CityAndTransportaMaschkelaa />} />
+        <Route path="/NewTopic1/CityAndTransporta/CityAndTransportaQuestion" element={<CityAndTransportaQuestion />} />
+
+
+
+        <Route path="/NewTopic1/SafarWaSey7aHome" element={<SafarWaSey7aHome />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aAf3al" element={<SafarWaSey7aAf3al />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7a" element={<SafarWaSey7a />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aRe7alat" element={<SafarWaSey7aRe7alat />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aFanadek" element={<SafarWaSey7aFanadek />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aMata3em" element={<SafarWaSey7aMata3em />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aTaks" element={<SafarWaSey7aTaks />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aTasawok" element={<SafarWaSey7aTasawok />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aSafar" element={<SafarWaSey7aSafar />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aMatar" element={<SafarWaSey7aMatar />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aFondok" element={<SafarWaSey7aFondok />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aRe7laa" element={<SafarWaSey7aRe7laa />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aTayaraan" element={<SafarWaSey7aTayaraan />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aAamaken" element={<SafarWaSey7aAamaken />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aAmaknSey7a" element={<SafarWaSey7aAmaknSey7a />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aTaa5eer" element={<SafarWaSey7aTaa5eer />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aAmaan" element={<SafarWaSey7aAmaan />} />
+        <Route path="/NewTopic1/SafarWaSey7a/SafarWaSey7aQuestion" element={<SafarWaSey7aQuestion />} />
+
 
 
 {/*  */}

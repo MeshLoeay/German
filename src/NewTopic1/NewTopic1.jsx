@@ -210,12 +210,16 @@ export default function NewTopic1() {
     // مجموعة المنزل لوحدها
     [
       {
-        to: "/NewTopic1/HausHome",
-        label: "المنزل و السكن",
+        to: "/NewTopic1/Ta7eyaaHome",
+        label: "التحيه و التعارف",
       },
       {
         to: "/NewTopic1/FamilyHome",
         label: "العائله",
+      },
+      {
+        to: "/NewTopic1/HausHome",
+        label: "المنزل و السكن",
       },
       {
         to: "/NewTopic1/ChildHome",
@@ -236,6 +240,14 @@ export default function NewTopic1() {
       {
         to: "/NewTopic1/SuperMarktHome",
         label: "السوبر ماركت",
+      },
+      {
+        to: "/NewTopic1/CityAndTransportaHome",
+        label: "المدينه و الاماكن و المواصلات",
+      },
+      {
+        to: "/NewTopic1/SafarWaSey7aHome",
+        label: "السفر و السياحه و الرحلات و الفنادق",
       },
 
     ],
@@ -273,7 +285,7 @@ export default function NewTopic1() {
                     position: 'relative',
                     overflow: 'visible',
                     display: 'block',
-                    padding: '14px 18px',
+                    padding: '14px 0',
                     backgroundColor: 'rgba(40, 0, 0, 0.9)',
                     color: 'inherit',
                     textDecoration: 'none',

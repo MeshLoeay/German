@@ -10,8 +10,20 @@ export default function HausHome() {
         label: "كلمات فى السوبر ماركت",
       },
       {
+        to: "/NewTopic1/SuperMarkt/SuperMarktBuy",
+        label: "مشتريات من السوبر ماركت",
+      },
+      {
+        to: "/NewTopic1/SuperMarkt/SuperMarktKascher",
+        label: "جمل - الكاشير",
+      },
+      {
         to: "/NewTopic1/SuperMarkt/SuperMarktSentences",
         label: "جمل - فى السوبر ماركت",
+      },
+      {
+        to: "/NewTopic1/SuperMarkt/SuperMarktQuestion",
+        label: "أسئله - فى السوبر ماركت",
       },
 
     ],

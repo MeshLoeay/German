@@ -6,6 +6,10 @@ export default function HausHome() {
     // مجموعة المنزل لوحدها
     [
       {
+        to: "/NewTopic1/Child/ChildKalemat",
+        label: "كلمات عن الاطفال و الطفوله",
+      },
+      {
         to: "/NewTopic1/Child/ChildClothes",
         label: "كلمات عن ملابس الاطفال",
       },
@@ -16,6 +20,10 @@ export default function HausHome() {
       {
         to: "/NewTopic1/Child/ChildSentences",
         label: "جمل - عن الاطفال و التربيه",
+      },
+      {
+        to: "/NewTopic1/Child/ChildQuestion",
+        label: "اسئله - عن الاطفال و التربيه",
       },
 
 

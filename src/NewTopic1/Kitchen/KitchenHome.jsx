@@ -21,6 +21,10 @@ export default function HausHome() {
         to: "/NewTopic1/Kitchen/KitchenMatba5",
         label: "جمل - الطهى فى المطبخ",
       },
+      {
+        to: "/NewTopic1/Kitchen/KitchenQuestion",
+        label: "أسئله - عن المطبخ",
+      },
 
 
     ],

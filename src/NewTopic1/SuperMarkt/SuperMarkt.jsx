@@ -183,7 +183,8 @@ const supermarketData = [
     pluralWord: '',
     arabic: 'يشتري',
     sentences: [
-      { german: 'Wir müssen heute viel kaufen.', arabic: 'يجب أن نشتري الكثير اليوم.' }
+      { german: 'Wir müssen heute viel kaufen.', arabic: 'يجب أن نشتري الكثير اليوم.' },
+      { german: 'Ich möchte das kaufen.', arabic: 'أريد شراء هذا.' }
     ]
   },
   {
@@ -251,7 +252,9 @@ const supermarketData = [
     pluralWord: 'die Produkte',
     arabic: 'المنتج',
     sentences: [
-      { german: 'Dieses Produkt ist billiger.', arabic: 'هذا المنتج أرخص.' }
+      { german: 'Dieses Produkt ist billiger.', arabic: 'هذا المنتج أرخص.' },
+      { german: 'Ist dieses Produkt noch verfügbar?', arabic: 'هل هذا المنتج ما زال متوفرًا؟' },
+      { german: 'Ich suche dieses Produkt.', arabic: 'أبحث عن هذا المنتج.' }
     ]
   },
   {
@@ -286,7 +289,10 @@ const supermarketData = [
     pluralWord: 'die Tüten',
     arabic: 'الكيس',
     sentences: [
-      { german: 'Brauchen Sie eine Tüte?', arabic: 'هل تحتاجون كيسًا؟' }
+      { german: 'Brauchen Sie eine Tüte?', arabic: 'هل تحتاجون كيسًا؟' },
+      { german: 'Möchten Sie eine Tüte?', arabic: 'هل تريد كيسًا؟' },
+      { german: 'Ich brauche keine Tüte, danke.', arabic: 'لا أحتاج إلى كيس، شكرًا.' },
+      { german: 'Haben Sie eine Tüte?', arabic: 'هل لديكم كيس؟' }
     ]
   },
   {
@@ -323,6 +329,39 @@ const supermarketData = [
       { german: 'Der Joghurt ist abgelaufen.', arabic: 'الزبادي انتهت صلاحيته.' }
     ]
   },
+  {
+    id: 281,
+    categoryNum: 2,
+    categoryTitle: 'التسوق والعربة والكميات — Einkauf & Mengen',
+    german: 'verfügbar',
+    pluralWord: '',
+    arabic: 'متوفر',
+    sentences: [
+      { german: 'Ist dieses Produkt noch verfügbar?', arabic: 'هل هذا المنتج ما زال متوفرًا؟' }
+    ]
+  },
+  {
+    id: 282,
+    categoryNum: 2,
+    categoryTitle: 'التسوق والعربة والكميات — Einkauf & Mengen',
+    german: 'die Größe',
+    pluralWord: 'die Größen',
+    arabic: 'المقاس',
+    sentences: [
+      { german: 'Haben Sie eine andere Größe?', arabic: 'هل لديكم مقاس آخر؟' }
+    ]
+  },
+  {
+    id: 283,
+    categoryNum: 2,
+    categoryTitle: 'التسوق والعربة والكميات — Einkauf & Mengen',
+    german: 'zurückgeben',
+    pluralWord: '',
+    arabic: 'يرجع / يستبدل',
+    sentences: [
+      { german: 'Kann ich das zurückgeben?', arabic: 'هل يمكنني إرجاع هذا؟' }
+    ]
+  },
 
   // 3. الأسعار والعروض — Preise & Angebote
   {
@@ -346,7 +385,8 @@ const supermarketData = [
     arabic: 'يكلّف',
     sentences: [
       { german: 'Wie viel kostet ein Liter Milch?', arabic: 'كم سعر لتر الحليب؟' },
-      { german: 'Ein Kilo kostet drei Euro.', arabic: 'سعر الكيلو ثلاثة يورو.' }
+      { german: 'Ein Kilo kostet drei Euro.', arabic: 'سعر الكيلو ثلاثة يورو.' },
+      { german: 'Wie viel kostet das?', arabic: 'كم سعر هذا؟' }
     ]
   },
   {
@@ -379,7 +419,8 @@ const supermarketData = [
     pluralWord: '',
     arabic: 'مناسب السعر',
     sentences: [
-      { german: 'Haben Sie etwas Günstigeres?', arabic: 'هل لديكم شيء أرخص؟' }
+      { german: 'Haben Sie etwas Günstigeres?', arabic: 'هل لديكم شيء أرخص؟' },
+      { german: 'Gibt es das auch günstiger?', arabic: 'هل يوجد منه بسعر أرخص؟' }
     ]
   },
   {
@@ -391,7 +432,9 @@ const supermarketData = [
     arabic: 'العرض',
     sentences: [
       { german: 'Die Bananen sind im Angebot.', arabic: 'الموز في العرض.' },
-      { german: 'Der Kaffee ist im Angebot.', arabic: 'القهوة في العرض.' }
+      { german: 'Der Kaffee ist im Angebot.', arabic: 'القهوة في العرض.' },
+      { german: 'Ist das im Angebot?', arabic: 'هل هذا عليه عرض؟' },
+      { german: 'Wo finde ich die Angebote?', arabic: 'أين أجد العروض؟' }
     ]
   },
   {
@@ -416,6 +459,17 @@ const supermarketData = [
       { german: 'Gibt es eine Rabattkarte?', arabic: 'هل توجد بطاقة خصم؟' }
     ]
   },
+  {
+    id: 361,
+    categoryNum: 3,
+    categoryTitle: 'الأسعار والعروض — Preise & Angebote',
+    german: 'die Kundenkarte',
+    pluralWord: 'die Kundenkarten',
+    arabic: 'بطاقة العميل',
+    sentences: [
+      { german: 'Brauche ich eine Kundenkarte?', arabic: 'هل أحتاج إلى بطاقة العميل؟' }
+    ]
+  },
 
   // 4. الكاشير والدفع والفاتورة — Kasse & Bezahlen
   {
@@ -428,7 +482,9 @@ const supermarketData = [
     sentences: [
       { german: 'Ich suche die Kasse.', arabic: 'أبحث عن الكاشير.' },
       { german: 'Die Kasse ist dort rechts.', arabic: 'الكاشير هناك على اليمين.' },
-      { german: 'Die Kasse ist dort vorne.', arabic: 'صندوق الدفع هناك في الأمام.' }
+      { german: 'Die Kasse ist dort vorne.', arabic: 'صندوق الدفع هناك في الأمام.' },
+      { german: 'Wo sind die Kassen?', arabic: 'أين صناديق الدفع؟' },
+      { german: 'Wo ist die Kasse?', arabic: 'أين صندوق الدفع؟' }
     ]
   },
   {
@@ -462,7 +518,8 @@ const supermarketData = [
     arabic: 'يدفع',
     sentences: [
       { german: 'Kann ich mit Karte bezahlen?', arabic: 'هل يمكنني الدفع بالبطاقة؟' },
-      { german: 'Ich bezahle lieber bar.', arabic: 'أفضل الدفع نقدًا.' }
+      { german: 'Ich bezahle lieber bar.', arabic: 'أفضل الدفع نقدًا.' },
+      { german: 'Kann ich bar bezahlen?', arabic: 'هل يمكنني الدفع نقدًا؟' }
     ]
   },
   {
@@ -518,7 +575,8 @@ const supermarketData = [
     pluralWord: 'die Kassenbons',
     arabic: 'الإيصال',
     sentences: [
-      { german: 'Kann ich bitte den Kassenbon haben?', arabic: 'هل يمكنني الحصول على الإيصال من فضلك؟' }
+      { german: 'Kann ich bitte den Kassenbon haben?', arabic: 'هل يمكنني الحصول على الإيصال من فضلك؟' },
+      { german: 'Kann ich bitte den Kassenbon bekommen?', arabic: 'هل يمكنني الحصول على إيصال الدفع من فضلك؟' }
     ]
   },
   {
@@ -530,6 +588,74 @@ const supermarketData = [
     arabic: 'الفاتورة',
     sentences: [
       { german: 'Ich habe die Rechnung verloren.', arabic: 'أضعت الفاتورة.' }
+    ]
+  },
+  {
+    id: 461,
+    categoryNum: 4,
+    categoryTitle: 'الكاشير والدفع والفاتورة — Kasse & Bezahlen',
+    german: 'die Quittung',
+    pluralWord: 'die Quittungen',
+    arabic: 'الإيصال',
+    sentences: [
+      { german: 'Ich brauche eine Quittung.', arabic: 'أحتاج إلى إيصال.' }
+    ]
+  },
+
+  // 5. المساعدة والعبارات اليومية — Hilfe & Redewendungen
+  {
+    id: 47,
+    categoryNum: 5,
+    categoryTitle: 'المساعدة والعبارات اليومية — Hilfe & Redewendungen',
+    german: 'helfen',
+    pluralWord: '',
+    arabic: 'يساعد',
+    sentences: [
+      { german: 'Können Sie mir bitte helfen?', arabic: 'هل يمكنك مساعدتي من فضلك؟' }
+    ]
+  },
+  {
+    id: 48,
+    categoryNum: 5,
+    categoryTitle: 'المساعدة والعبارات اليومية — Hilfe & Redewendungen',
+    german: 'Entschuldigung!',
+    pluralWord: '',
+    arabic: 'عذرًا!',
+    sentences: [
+      { german: 'Entschuldigung, wo finde ich das?', arabic: 'عذرًا، أين أجد هذا؟' }
+    ]
+  },
+  {
+    id: 49,
+    categoryNum: 5,
+    categoryTitle: 'المساعدة والعبارات اليومية — Hilfe & Redewendungen',
+    german: 'Danke schön.',
+    pluralWord: '',
+    arabic: 'شكرًا جزيلًا.',
+    sentences: [
+      { german: 'Danke schön für die Hilfe.', arabic: 'شكرًا جزيلًا على المساعدة.' }
+    ]
+  },
+  {
+    id: 50,
+    categoryNum: 5,
+    categoryTitle: 'المساعدة والعبارات اليومية — Hilfe & Redewendungen',
+    german: 'Kein Problem.',
+    pluralWord: '',
+    arabic: 'لا توجد مشكلة.',
+    sentences: [
+      { german: 'Kein Problem, ich helfe gern.', arabic: 'لا توجد مشكلة، أساعد بكل سرور.' }
+    ]
+  },
+  {
+    id: 51,
+    categoryNum: 5,
+    categoryTitle: 'المساعدة والعبارات اليومية — Hilfe & Redewendungen',
+    german: 'Auf Wiedersehen!',
+    pluralWord: '',
+    arabic: 'إلى اللقاء!',
+    sentences: [
+      { german: 'Auf Wiedersehen und einen schönen Tag!', arabic: 'إلى اللقاء ويوم سعيد!' }
     ]
   }
 ];
@@ -591,7 +717,7 @@ function SentenceRow({ sentence, speakGerman, renderColoredSentence }) {
   );
 }
 
-export default function SupermarktUndEinkaufenSentencesPage() {
+export default function SupermarktSentencesPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [openCards, setOpenCards] = useState({ 1: true });
 
@@ -928,12 +1054,12 @@ export default function SupermarktUndEinkaufenSentencesPage() {
       `}
       </style>
 
-      <h1 className="page-title">السوبرماركت والبيع والشراء (1 - 46)</h1>
+      <h1 className="page-title">السوبرماركت والتسوق (1 - 51)</h1>
 
       <div className="search-container">
         <input
           type="text"
-          placeholder="ابحث عن كلمة أو عرض أو دفع أو جملة..."
+          placeholder="ابحث عن كلمة أو جملة في السوبرماركت..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           className="search-input"
