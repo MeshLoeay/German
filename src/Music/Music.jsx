@@ -99,6 +99,27 @@ for (let i = 0; i < colorPalette.length; i += 6) {
 
 const NAVY_FOG = '9, 19, 38';
 
+const pageBgPresets = [
+  {
+    id: 'default',
+    label: 'افتراضي',
+    left: 'rgba(9, 19, 38, 1)',
+    right: 'rgba(9, 19, 38, 1)'
+  },
+  {
+    id: 'cyan-pink-full',
+    label: 'لبني كامل + بمبي كامل',
+    left: 'rgba(0, 201, 251, 1)',
+    right: 'rgba(219, 39, 119, 1)'
+  },
+  {
+    id: 'teal-pink-half',
+    label: 'بترولي كامل + بمبي نص أوباستي',
+    left: 'rgba(15, 76, 92, 1)',
+    right: 'rgba(219, 39, 119, 0.5)'
+  }
+];
+
 const shadePresets = [
   { id: 'plain', label: 'شفاف كحلي' },
   { id: 'soft', label: 'سايح خفيف' },
@@ -133,6 +154,8 @@ function buildShadeBackground(shadeId, primaryColor, secondaryColor, angleDeg, o
 
 export default function GermanExpressionsPage() {
   const [searchTerm, setSearchTerm] = useState('');
+  const [pageBgId, setPageBgId] = useState('default');
+  const [pageBgSwapped, setPageBgSwapped] = useState(false);
   const [shadeId, setShadeId] = useState('split-clear');
   const [opacityMode, setOpacityMode] = useState('full'); // 'full' | 'half'
   const [rotate45, setRotate45] = useState(true);
@@ -142,6 +165,14 @@ export default function GermanExpressionsPage() {
 
   const primaryColor = colorPalette.find((c) => c.id === primaryColorId) || colorPalette[2];
   const secondaryColor = colorPalette.find((c) => c.id === secondaryColorId) || colorPalette[6];
+
+  const activePageBg = pageBgPresets.find((p) => p.id === pageBgId) || pageBgPresets[0];
+  const pageLeftColor = pageBgSwapped ? activePageBg.right : activePageBg.left;
+  const pageRightColor = pageBgSwapped ? activePageBg.left : activePageBg.right;
+  const pageBackground =
+    pageBgId === 'default'
+      ? 'transparent'
+      : `linear-gradient(90deg, ${pageLeftColor} 0%, ${pageRightColor} 100%)`;
 
   const angleDeg = rotate45 ? -45 : 90;
   const isSolidFull =
@@ -206,7 +237,15 @@ export default function GermanExpressionsPage() {
   let lastCategoryNum = null;
 
   return (
-    <div style={{ padding: '15px 15px 40px 15px', color: 'inherit', background: 'transparent' }}>
+    <div
+      style={{
+        minHeight: '100vh',
+        padding: '15px 15px 40px 15px',
+        color: '#ffffff',
+        background: pageBackground,
+        transition: 'background 0.25s ease'
+      }}
+    >
       <style>{`
         .page-title {
           text-align: center;
@@ -349,7 +388,7 @@ export default function GermanExpressionsPage() {
           padding: 8px 12px;
           border-radius: 20px;
           border: 1px solid currentColor;
-          background: transparent;
+          background: rgba(9, 19, 38, 0.35);
           color: inherit;
           font-size: 0.95rem;
           font-weight: 700;
@@ -486,8 +525,29 @@ export default function GermanExpressionsPage() {
         </div>
       </div>
 
-      {/* 5 زراير درجات + زرار دوران -45 درجة + عكس الألوان */}
+      {/* أزرار خلفية الصفحة وعكس اتجاه ألوانها */}
       <div className="controls-stack">
+        <div className="gradient-controls" role="group" aria-label="تغيير خلفية الصفحة">
+          {pageBgPresets.map((preset) => (
+            <button
+              key={preset.id}
+              type="button"
+              className={`gradient-btn ${pageBgId === preset.id ? 'active' : ''}`}
+              onClick={() => setPageBgId(preset.id)}
+            >
+              {preset.label}
+            </button>
+          ))}
+          <button
+            type="button"
+            className={`gradient-btn ${pageBgSwapped ? 'active' : ''}`}
+            onClick={() => setPageBgSwapped((prev) => !prev)}
+          >
+            عكس خلفية الصفحة
+          </button>
+        </div>
+
+        {/* 5 زراير درجات + زرار دوران -45 درجة + عكس الألوان */}
         <div className="gradient-controls" role="group" aria-label="اختيار درجة الخلفية">
           {shadePresets.map((preset) => (
             <button
