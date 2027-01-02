@@ -9,6 +9,10 @@ export default function HausHome() {
         to: "/NewTopic1/Ta7eyaa/Ta7eyaaIm",
         label: "اهم كلمات التحيه و التعارف",
       },
+      {
+        to: "/NewTopic1/Ta7eyaa/Ta7eyaaMo7dsaa",
+        label: "محادثات - عن التعارف",
+      },
 
 
 

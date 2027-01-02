@@ -29,6 +29,10 @@ export default function HausHome() {
         to: "/NewTopic1/Restaurant/RestaurantQuestion",
         label: "أسئله - عن المطعم و الطعام",
       },
+      {
+        to: "/NewTopic1/Restaurant/RestaurantMo7dsaa",
+        label: "محادثه - عن المطعم",
+      },
 
 
     ],

@@ -45,6 +45,14 @@ export default function GermanNumbersApp() {
   const teens = ["Zehn", "Elf", "Zwölf", "Dreizehn", "Vierzehn", "Fünfzehn", "Sechzehn", "Siebzehn", "Achtzehn", "Neunzehn"];
   const tens = ["", "", "Zwanzig", "Dreißig", "Vierzig", "Fünfzig", "Sechzig", "Siebzig", "Achtzig", "Neunzig"];
 
+  const getDynamicFontSize = (text, baseRem = 1.4, minRem = 0.85) => {
+    const len = (text || '').length;
+    if (len <= 14) return `${baseRem}rem`;
+    const excess = len - 14;
+    const nextSize = Math.max(minRem, baseRem - excess * 0.025);
+    return `${nextSize.toFixed(2)}rem`;
+  };
+
   const getGermanNumberData = (n) => {
     let deHTML = "";
     let dePure = "";
@@ -64,7 +72,7 @@ export default function GermanNumbersApp() {
         let unitWord = (u === 1) ? "ein" : units[u];
         deHTML = (
           <span>
-            {unitWord}<span style={{ color: '#ec4899', fontWeight: '900', margin: '0 1px' }}>und</span>{tens[t].toLowerCase()}
+            {unitWord}<span style={{ color: '#ec4899', fontWeight: '900', margin: '0' }}>und</span>{tens[t].toLowerCase()}
           </span>
         );
         dePure = `${(u === 1) ? "ein" : units[u]}und${tens[t].toLowerCase()}`;
@@ -108,34 +116,57 @@ export default function GermanNumbersApp() {
     return { html: deHTML, pure: dePure };
   };
 
-  // دالة لتوليد نطق العمر والسنوات (Neunzehn...)
+  // دالة لتوليد نطق السن / العمر والسنوات (مع Hundert: Neunzehnhundert...)
   const getAgeOrYearPronunciation = (n) => {
-    if (n >= 1900 && n < 2000) {
+    if (n >= 1100 && n < 2000) {
+      let hundreds = Math.floor(n / 100);
       let remainder = n % 100;
+      let hundredData = getGermanNumberData(hundreds);
       let remData = getGermanNumberData(remainder);
-      let pureWord = `neunzehn${remData.pure}`;
+      let pureWord = `${hundredData.pure}hundert${remainder > 0 ? remData.pure : ''}`;
 
       return {
         pure: pureWord,
         html: (
-          <span style={{ display: 'inline-flex', flexWrap: 'wrap', justifyContent: 'center', gap: '8px' }}>
-            <span style={{ color: '#f97316', fontWeight: 'bold' }}>neunzehn</span>
-            <span style={{ color: '#4ade80', fontWeight: 'bold' }}>{remData.pure}</span>
+          <span style={{ display: 'inline', letterSpacing: '0' }}>
+            <span style={{ color: '#f97316', fontWeight: 'bold' }}>{hundredData.pure}</span>
+            <span style={{ color: '#ec4899', fontWeight: 'bold' }}>hundert</span>
+            {remainder > 0 && <span style={{ color: '#4ade80', fontWeight: 'bold' }}>{remData.pure}</span>}
           </span>
         )
       };
-    } else if (n >= 2000 && n <= 2026) {
+    } else if (n >= 2000 && n <= 2027) {
       let remainder = n % 100;
       let remData = getGermanNumberData(remainder);
-      let pureWord = `zweitausend${remData.pure}`;
+      let pureWord = `zweitausend${remainder > 0 ? remData.pure : ''}`;
 
       return {
         pure: pureWord,
         html: (
-          <span style={{ display: 'inline-flex', flexWrap: 'wrap', justifyContent: 'center', gap: '8px' }}>
+          <span style={{ display: 'inline', letterSpacing: '0' }}>
             <span style={{ color: '#f97316', fontWeight: 'bold' }}>zwei</span>
             <span style={{ color: '#4ade80', fontWeight: 'bold' }}>tausend</span>
             {remainder > 0 && <span style={{ color: '#ec4899', fontWeight: 'bold' }}>{remData.pure}</span>}
+          </span>
+        )
+      };
+    }
+    return null;
+  };
+
+  // دالة لتوليد نطق الفلوس والأسعار والمبالغ (بدون Hundert: Neunzehn...)
+  const getMoneyPronunciation = (n) => {
+    if (n >= 1900 && n < 2000) {
+      let remainder = n % 100;
+      let remData = getGermanNumberData(remainder);
+      let pureWord = `neunzehn${remainder > 0 ? remData.pure : ''}`;
+
+      return {
+        pure: pureWord,
+        html: (
+          <span style={{ display: 'inline', letterSpacing: '0' }}>
+            <span style={{ color: '#38bdf8', fontWeight: 'bold' }}>neunzehn</span>
+            {remainder > 0 && <span style={{ color: '#4ade80', fontWeight: 'bold' }}>{remData.pure}</span>}
           </span>
         )
       };
@@ -145,37 +176,14 @@ export default function GermanNumbersApp() {
       let right = n % 100;
       let leftData = getGermanNumberData(left);
       let rightData = getGermanNumberData(right);
-      let pureWord = `${leftData.pure}${rightData.pure}`;
+      let pureWord = `${leftData.pure}${right > 0 ? rightData.pure : ''}`;
 
       return {
         pure: pureWord,
         html: (
-          <span style={{ display: 'inline-flex', flexWrap: 'wrap', justifyContent: 'center', gap: '8px' }}>
-            <span style={{ color: '#f97316', fontWeight: 'bold' }}>{leftData.pure}</span>
-            <span style={{ color: '#4ade80', fontWeight: 'bold' }}>{rightData.pure}</span>
-          </span>
-        )
-      };
-    }
-    return null;
-  };
-
-  // دالة لتوليد نطق الفلوس والأسعار والمبالغ (Neunzehnhundert...)
-  const getMoneyPronunciation = (n) => {
-    if (n >= 1100 && n < 2000) {
-      let hundreds = Math.floor(n / 100);
-      let remainder = n % 100;
-      let hundredData = getGermanNumberData(hundreds);
-      let remData = getGermanNumberData(remainder);
-      let pureWord = `${hundredData.pure}hundert${remData.pure}`;
-
-      return {
-        pure: pureWord,
-        html: (
-          <span style={{ display: 'inline-flex', flexWrap: 'wrap', justifyContent: 'center', gap: '6px' }}>
-            <span style={{ color: '#38bdf8', fontWeight: 'bold' }}>{hundredData.pure}</span>
-            <span style={{ color: '#ec4899', fontWeight: 'bold' }}>hundert</span>
-            {remainder > 0 && <span style={{ color: '#4ade80', fontWeight: 'bold' }}>{remData.pure}</span>}
+          <span style={{ display: 'inline', letterSpacing: '0' }}>
+            <span style={{ color: '#38bdf8', fontWeight: 'bold' }}>{leftData.pure}</span>
+            {right > 0 && <span style={{ color: '#4ade80', fontWeight: 'bold' }}>{rightData.pure}</span>}
           </span>
         )
       };
@@ -218,7 +226,7 @@ export default function GermanNumbersApp() {
     setCheckedAnswers(false);
   };
 
-// eslint-disable-next-line react-hooks/exhaustive-deps
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => {
     handleRender('0-100');
     generateRandomList(0, 100, 15);
@@ -407,6 +415,17 @@ export default function GermanNumbersApp() {
       width: '100%',
       boxSizing: 'border-box'
     }}>
+      <style>{`
+        input[type='number']::-webkit-outer-spin-button,
+        input[type='number']::-webkit-inner-spin-button {
+          -webkit-appearance: none;
+          margin: 0;
+        }
+        input[type='number'] {
+          -moz-appearance: textfield;
+          appearance: textfield;
+        }
+      `}</style>
 
       <h1
         onClick={() => speakText('Die Zahlen')}
@@ -479,8 +498,8 @@ export default function GermanNumbersApp() {
           }}>
             <div style={{ fontWeight: 'bold', fontSize: '1rem', textAlign: 'center' }}>
               🎧 اسمع الارقام من الرقم اللى انتا عاوزه للرقم اللى انتا عاوزه
-              <br/>
-              <span style={{color:"red"}}>السرعات تطبق على الموقع كله</span>
+              <br />
+              <span style={{ color: "red" }}>السرعات تطبق على الموقع كله</span>
             </div>
 
             {/* الأزرار الثلاثة لتحديد سرعة النطق جنبًا إلى جنب */}
@@ -674,8 +693,8 @@ export default function GermanNumbersApp() {
                   fontSize: '1rem'
                 }}
               >
-                 (ملحوظة هامّة حول نطق الأرقام والسنوات والأسعار)
-                <br/>
+                (ملحوظة هامّة حول نطق الأرقام والسنوات والأسعار)
+                <br />
                 اضغط هنا
               </button>
 
@@ -696,20 +715,22 @@ export default function GermanNumbersApp() {
                   <strong style={{ color: '#22c55e' }}>💡 متى نستخدم كل طريقة والأرقام بالألمانية؟</strong>
                   <ul style={{ paddingRight: '18px', marginTop: '6px', marginBottom: '0' }}>
                     <li>
-                      <strong>في الرقم العادي (Standard):</strong> يُقرأ بالطريقة القياسية الحسابية التفصيلية.<br/>
+                      <strong>في الرقم العادي (Standard):</strong> يُقرأ بالطريقة القياسية الحسابية التفصيلية.<br />
                       <span style={{ direction: 'ltr', display: 'inline-block', color: '#38bdf8', fontWeight: 'bold' }}>Tausendneunhundertneunundneunzig (1999)</span>
                     </li>
                     <li style={{ marginTop: '8px' }}>
-                      <strong>في حالة السن / العمر والسنوات (Jahre / Alter):</strong> تُقرأ باختصار مقسمة لجزأين بدون Hundert.<br/>
-                      <span style={{ direction: 'ltr', display: 'inline-block', color: '#f97316', fontWeight: 'bold' }}>Neunzehnneunundneunzig (1999)</span>
+                      <strong>في حالة السن / العمر والسنوات (Jahre / Alter):</strong> تُقرأ بالمئات المقسمة باستخدام Hundert.<br />
+                      <span style={{ direction: 'ltr', display: 'inline-block', color: '#f97316', fontWeight: 'bold' }}>
+                        Neunzehn<span style={{ color: '#ec4899', textDecoration: 'underline' }}>hundert</span>neunundneunzig (1999)
+                      </span>
                     </li>
                     <li style={{ marginTop: '8px' }}>
-                      <strong>في حالة الفلوس والأسعار والمبالغ (Geld / Preise):</strong> تُقرأ بالمئات المقسمة لتحديد القيمة.<br/>
-                      <span style={{ direction: 'ltr', display: 'inline-block', color: '#ec4899', fontWeight: 'bold' }}>Neunzehnhundertneunundneunzig (1999)</span>
+                      <strong>في حالة الفلوس والأسعار والمبالغ (Geld / Preise):</strong> تُقرأ باختصار مقسمة لجزأين بدون Hundert.<br />
+                      <span style={{ direction: 'ltr', display: 'inline-block', color: '#ec4899', fontWeight: 'bold' }}>Neunzehnneunundneunzig (1999)</span>
                     </li>
                   </ul>
-                  <h4 style={{ marginTop: '8px',textAlign:"center",color:"red" }}>اكتب فى خانه معرفه الارقام
-                    <br/>
+                  <h4 style={{ marginTop: '8px', textAlign: "center", color: "red" }}>اكتب فى خانه معرفه الارقام
+                    <br />
                     و هتفهم كلامى
                   </h4>
                 </div>
@@ -777,7 +798,7 @@ export default function GermanNumbersApp() {
                     </span>
                   </div>
 
-                  {/* 1. المربع الأول (الرقم العادي) بدون جملة "في حالة الرقم العادي" */}
+                  {/* 1. المربع الأول (الرقم العادي) بدون علامة سكرول */}
                   <div
                     onClick={() => speakText(gerData.pure)}
                     style={{
@@ -804,18 +825,19 @@ export default function GermanNumbersApp() {
                       {item.ar}
                     </span>
                     <span style={{
-                      fontSize: '1.4rem',
+                      fontSize: getDynamicFontSize(gerData.pure, 1.4, 0.85),
                       fontWeight: 'bold',
                       direction: 'ltr',
-                      overflowX: 'auto',
                       maxWidth: '100%',
-                      wordBreak: 'break-word'
+                      wordBreak: 'break-word',
+                      overflowWrap: 'anywhere',
+                      letterSpacing: '0'
                     }}>
                       {gerData.html}
                     </span>
                   </div>
 
-                  {/* 2. المربع الثاني (في حالة العمر والسنوات) */}
+                  {/* 2. المربع الثاني (في حالة السن / العمر والسنوات - مع Hundert) */}
                   {ageData && (
                     <div style={{ width: '100%', marginTop: '15px', boxSizing: 'border-box' }}>
                       <div style={{
@@ -835,7 +857,7 @@ export default function GermanNumbersApp() {
                           WebkitTextFillColor: '#ec4899',
                           marginTop: '2px'
                         }}>
-                          (يعني لو هتقول سنك أو سنة ميلادك)
+                          (طريقة المئات المقسمة باستخدام Hundert)
                         </div>
                       </div>
                       <div
@@ -860,11 +882,11 @@ export default function GermanNumbersApp() {
                       >
                         <span style={{ fontSize: '1.2rem', opacity: 0.9 }}>🔊</span>
                         <div style={{
-                          fontSize: '1.3rem',
+                          fontSize: getDynamicFontSize(ageData.pure, 1.3, 0.85),
                           fontWeight: 'bold',
                           direction: 'ltr',
-                          wordBreak: 'keep-all',
-                          overflowWrap: 'break-word',
+                          wordBreak: 'break-word',
+                          overflowWrap: 'anywhere',
                           whiteSpace: 'normal',
                           maxWidth: '100%',
                           lineHeight: '1.5'
@@ -875,7 +897,7 @@ export default function GermanNumbersApp() {
                     </div>
                   )}
 
-                  {/* 3. المربع الثالث (في حالة الفلوس والأسعار والمبالغ) */}
+                  {/* 3. المربع الثالث (في حالة الفلوس والأسعار والمبالغ - بدون Hundert) */}
                   {moneyData && (
                     <div style={{ width: '100%', marginTop: '15px', boxSizing: 'border-box' }}>
                       <div style={{
@@ -892,7 +914,7 @@ export default function GermanNumbersApp() {
                           opacity: 0.8,
                           marginTop: '2px'
                         }}>
-                          (طريقة المئات المقسمة)
+                          (مقسمة لجزأين بدون Hundert)
                         </div>
                       </div>
                       <div
@@ -917,11 +939,11 @@ export default function GermanNumbersApp() {
                       >
                         <span style={{ fontSize: '1.2rem', opacity: 0.9 }}>🔊</span>
                         <div style={{
-                          fontSize: '1.3rem',
+                          fontSize: getDynamicFontSize(moneyData.pure, 1.3, 0.85),
                           fontWeight: 'bold',
                           direction: 'ltr',
-                          wordBreak: 'keep-all',
-                          overflowWrap: 'break-word',
+                          wordBreak: 'break-word',
+                          overflowWrap: 'anywhere',
                           whiteSpace: 'normal',
                           maxWidth: '100%',
                           lineHeight: '1.5'
@@ -1147,5 +1169,6 @@ const inputStyle = {
   outline: 'none',
   textAlign: 'center',
   background: 'transparent',
-  color: 'inherit'
+  color: 'inherit',
+  overflow: 'hidden'
 };

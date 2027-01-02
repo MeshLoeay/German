@@ -73,6 +73,10 @@ export default function HausHome() {
         to: "/NewTopic1/SafarWaSey7a/SafarWaSey7aQuestion",
         label: "أسئله - السفر و السياحه و الفنادق",
       },
+      {
+        to: "/NewTopic1/SafarWaSey7a/SafarWaSey7aMo7adsaa",
+        label: "محادثه - السفر و السياحه و الفنادق",
+      },
 
 
 

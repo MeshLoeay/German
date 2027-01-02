@@ -65,6 +65,10 @@ export default function HausHome() {
         to: "/NewTopic1/CityAndTransporta/CityAndTransportaQuestion",
         label: "أسئله - عن الاماكن و المواصلات",
       },
+      {
+        to: "/NewTopic1/CityAndTransporta/CityAndTransportaMo7adsaa",
+        label: "محادثه - عن الاماكن و المواصلات",
+      },
 
 
     ],

@@ -25,6 +25,10 @@ export default function HausHome() {
         to: "/NewTopic1/Kitchen/KitchenQuestion",
         label: "أسئله - عن المطبخ",
       },
+      {
+        to: "/NewTopic1/Kitchen/KitchenMo7adsaa",
+        label: "محادثات - عن المطبخ",
+      },
 
 
     ],

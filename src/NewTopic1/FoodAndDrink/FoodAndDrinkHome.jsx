@@ -81,6 +81,10 @@ export default function HausHome() {
         to: "/NewTopic1/FoodAndDrink/FoodAndDrinkQuestion",
         label: "أسئله - عن الطعام و الشراب",
       },
+      {
+        to: "/NewTopic1/FoodAndDrink/FoodAndDrinkMo7dsaa",
+        label: "محادثه - عن الطعام و الشراب",
+      },
 
     ],
   ];

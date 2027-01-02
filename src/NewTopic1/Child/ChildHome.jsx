@@ -25,6 +25,10 @@ export default function HausHome() {
         to: "/NewTopic1/Child/ChildQuestion",
         label: "اسئله - عن الاطفال و التربيه",
       },
+      {
+        to: "/NewTopic1/Child/ChildMo7adsaa",
+        label: "محادثه - مع الاطفال",
+      },
 
 
 
