@@ -10,6 +10,14 @@ export default function HausHome() {
         label: "اهم كلمات التحيه و التعارف",
       },
       {
+        to: "/NewTopic1/Ta7eyaa/Ta7eyaaKalemat",
+        label: "جمل - التحيه و التعارف",
+      },
+      {
+        to: "/NewTopic1/Ta7eyaa/Ta7eyaaWada3",
+        label: "جمل - الوداع و الشكر و الاعتذار",
+      },
+      {
         to: "/NewTopic1/Ta7eyaa/Ta7eyaaMo7dsaa",
         label: "محادثات - عن التعارف",
       },

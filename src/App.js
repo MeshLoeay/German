@@ -211,6 +211,8 @@ import NewTopic1 from './NewTopic1/NewTopic1';
 
 import Ta7eyaaHome from './NewTopic1/Ta7eyaa/Ta7eyaaHome';
 import Ta7eyaaIm from './NewTopic1/Ta7eyaa/Ta7eyaaIm';
+import Ta7eyaaKalemat from './NewTopic1/Ta7eyaa/Ta7eyaaKalemat';
+import Ta7eyaaWada3 from './NewTopic1/Ta7eyaa/Ta7eyaaWada3';
 import Ta7eyaaMo7dsaa from './NewTopic1/Ta7eyaa/Ta7eyaaMo7dsaa';
 
 
@@ -1681,6 +1683,8 @@ function App() {
 
         <Route path="/NewTopic1/Ta7eyaaHome" element={<Ta7eyaaHome />} />
         <Route path="/NewTopic1/Ta7eyaa/Ta7eyaaIm" element={<Ta7eyaaIm />} />
+        <Route path="/NewTopic1/Ta7eyaa/Ta7eyaaKalemat" element={<Ta7eyaaKalemat />} />
+        <Route path="/NewTopic1/Ta7eyaa/Ta7eyaaWada3" element={<Ta7eyaaWada3 />} />
         <Route path="/NewTopic1/Ta7eyaa/Ta7eyaaMo7dsaa" element={<Ta7eyaaMo7dsaa />} />
 
 
