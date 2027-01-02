@@ -211,7 +211,7 @@ export default function NewTopic1() {
     [
       {
         to: "/NewTopic1/Ta7eyaaHome",
-        label: "التحيه و التعارف",
+        label: "التحيه و التعارف و الوداع",
       },
       {
         to: "/NewTopic1/FamilyHome",
